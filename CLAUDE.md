@@ -26,7 +26,7 @@ Live: https://stationsix.github.io/365-books/ (deploys on every push to `main`).
 - Batch 1 (Strategy): complete. All 30 picks verified.
 - Batch 2 (Innovation and Technology): complete. All 30 picks verified.
 - Batch 3 (Mindset for Builders): complete. All 35 picks verified.
-- Batch 4 (Management, Teams and Culture): selection approved (Work Rules! replaced The Practice of Management; The Effective Executive is Drucker's pick for Habits). Ranks 1 to 4 verified (High Output Management, The Fearless Organization, Radical Candor, The Culture Map); next up, continue in rank order from rank 5 (Crucial Conversations).
+- Batch 4 (Management, Teams and Culture): selection approved (Work Rules! replaced The Practice of Management; The Effective Executive is Drucker's pick for Habits). Ranks 1 to 7 verified (High Output Management, The Fearless Organization, Radical Candor, The Culture Map, Crucial Conversations, Drive, The Human Side of Enterprise); next up, continue in rank order from rank 8 (The Five Dysfunctions of a Team).
 - Later batches: Claude chooses the theme order and drafts each selection in time to keep summaries flowing. Joe approves each selection before its books are summarized.
 - Accounts, hosting and brand (exploring, Joe deciding): reader accounts via Supabase, move to Cloudflare with a private repo and a custom domain, possible new brand name. Read `planning/accounts-hosting-brand.md` first; its open questions are Joe's call.
 - Site: progress logging via GitHub Issue form + Action, Pagefind search, Amazon affiliate tag (after ~20 summaries), custom domain once there's content.
