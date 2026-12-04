@@ -45,14 +45,14 @@ Persona scores: Operator / Professor / Skeptic / Mindset Coach / Modernist / Rea
 | 22 | *The No Asshole Rule* | Robert I. Sutton | 2007 | 3.81 | 4 / 3 / 4 / 3 / 3 / 5 | Claude (canon) |
 | 23 | *No Rules Rules* | Reed Hastings, Erin Meyer | 2020 | 3.79 | 4 / 3 / 3 / 3 / 4 / 5 | Claude (canon) |
 | 24 | *Humanocracy* | Gary Hamel, Michele Zanini | 2020 | 3.69 | 4 / 3 / 3 / 3 / 5 / 4 | Public lists |
-| 25 | *Who* | Geoff Smart, Randy Street | 2008 | 3.67 | 5 / 2 / 3 / 2 / 4 / 4 | Operator |
-| 26 | *First, Break All the Rules* | Marcus Buckingham, Curt Coffman | 1999 | 3.67 | 4 / 4 / 3 / 3 / 3 / 4 | Public lists |
+| 25 | *First, Break All the Rules* | Marcus Buckingham, Curt Coffman | 1999 | 3.67 | 4 / 4 / 3 / 3 / 3 / 4 | Public lists |
+| 26 | *Who* | Geoff Smart, Randy Street | 2008 | 3.67 | 5 / 2 / 3 / 2 / 4 / 4 | Operator |
 | 27 | *Work Rules!* | Laszlo Bock | 2015 | 3.66 | 4 / 4 / 3 / 3 / 4 / 4 | Claude (canon) |
 | 28 | *An Everyone Culture* | Robert Kegan, Lisa Laskow Lahey | 2016 | 3.66 | 3 / 5 / 3 / 4 / 4 / 3 | Mindset Coach |
 | 29 | *Organizational Culture and Leadership* | Edgar H. Schein | 1985 | 3.63 | 3 / 5 / 4 / 2 / 3 / 2 | Public lists |
 | 30 | *The Principles of Scientific Management* | Frederick Winslow Taylor | 1911 | 3.56 | 2 / 5 / 4 / 1 / 5 / 2 | Claude (canon) |
 
-Ties are broken by panel score, then by the Operator's score as the theme's lead persona. That puts *Radical Candor* 3rd and *Crucial Conversations* 5th on the same 4.12.
+Ties are broken by panel score, then by the Operator's score as the theme's lead persona. That puts *Radical Candor* 3rd and *Crucial Conversations* 5th on the same 4.12. Ranks 25 and 26 were corrected on 2026-12-03: unrounded, *First, Break All the Rules* scores 3.675 to *Who*'s 3.667, and it also wins the tie rule on panel score (3.50 to 3.33), so it ranks 25th and *Who* 26th. The picks themselves did not change.
 
 **Balance check:** era: 2 pre-1980 · 13 from 1980 to 2009 · 15 from 2010 on (after the Drucker swap), still the most even spread of any batch. Origin: 21 US, 4 non-US (Semler, Nonaka and Takeuchi, Bungay Stanier, Skelton and Pais), 5 mixed (Grove, Schein, Meyer twice, the Hamel and Zanini and Buckingham and Goodall teams). Women authors: 9 of 30 books (Edmondson, Scott, Meyer twice, Heen, Wallace, Amabile, Zhuo, Lahey). Japan, Brazil and Europe are each represented once; the strongest non-US book left out is *Amoeba Management* (Inamori, 3.33).
 
