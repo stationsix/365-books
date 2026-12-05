@@ -1,6 +1,6 @@
 # Batch 5: Habits, Focus and Performance (theme 2), v01
 
-Status: **draft for Joe's review**. 66 candidates scored, 30 picks, 5 alternates, 1 routed to another theme. Fourteen books were routed here from Batches 1 to 4; *Four Thousand Weeks* carries its Batch 3 score unchanged, and the rest were scored fresh here.
+Status: **draft for Joe's review** (two swaps applied 2026-12-05). 66 candidates scored, 30 picks, 5 alternates, 1 routed to another theme. Fourteen books were routed here from Batches 1 to 4; *Four Thousand Weeks* carries its Batch 3 score unchanged, and the rest were scored fresh here.
 
 ## How to review
 Mark each pick **approve**, **veto** or **swap**. Anything you don't mark counts as approved. Three calls are flagged for you below (the Skeptic as lead persona and the popular books it cost, the two old books at the bottom, and the size of the habit and attention clusters).
@@ -45,23 +45,24 @@ Persona scores: Operator / Professor / Skeptic / Mindset Coach / Modernist / Rea
 | 21 | *Rest* | Alex Soojung-Kim Pang | 2016 | 3.59 | 3 / 4 / 4 / 4 / 4 / 4 | Modernist |
 | 22 | *The Pomodoro Technique* | Francesco Cirillo | 2006 | 3.59 | 4 / 2 / 3 / 3 / 3 / 5 | Reader's Advocate |
 | 23 | *Work Clean* | Dan Charnas | 2016 | 3.58 | 5 / 3 / 3 / 3 / 4 / 4 | Operator |
-| 24 | *The ONE Thing* | Gary Keller, Jay Papasan | 2013 | 3.57 | 4 / 2 / 2 / 4 / 3 / 5 | Public lists |
-| 25 | *Peak Performance* | Brad Stulberg, Steve Magness | 2017 | 3.56 | 4 / 3 / 4 / 4 / 3 / 4 | Mindset Coach |
-| 26 | *Hyperfocus* | Chris Bailey | 2018 | 3.55 | 4 / 3 / 3 / 3 / 4 / 4 | Public lists |
-| 27 | *The 4 Disciplines of Execution* | Chris McChesney, Sean Covey, Jim Huling | 2012 | 3.54 | 5 / 3 / 3 / 2 / 3 / 4 | Claude (canon) |
-| 28 | *How to Take Smart Notes* | Sonke Ahrens | 2017 | 3.52 | 3 / 4 / 4 / 2 / 5 / 3 | Professor |
-| 29 | *Parkinson's Law* | C. Northcote Parkinson | 1957 | 3.52 | 3 / 3 / 4 / 2 / 4 / 4 | Skeptic |
+| 24 | *Peak Performance* | Brad Stulberg, Steve Magness | 2017 | 3.56 | 4 / 3 / 4 / 4 / 3 / 4 | Mindset Coach |
+| 25 | *The 4 Disciplines of Execution* | Chris McChesney, Sean Covey, Jim Huling | 2012 | 3.54 | 5 / 3 / 3 / 2 / 3 / 4 | Claude (canon) |
+| 26 | *How to Take Smart Notes* | Sonke Ahrens | 2017 | 3.52 | 3 / 4 / 4 / 2 / 5 / 3 | Professor |
+| 27 | *Parkinson's Law* | C. Northcote Parkinson | 1957 | 3.52 | 3 / 3 / 4 / 2 / 4 / 4 | Skeptic |
+| 28 | *Building a Second Brain* | Tiago Forte | 2022 | 3.52 | 4 / 2 / 3 / 2 / 5 / 4 | Modernist |
+| 29 | *The Procrastination Equation* | Piers Steel | 2011 | 3.38 | 3 / 5 / 5 / 3 / 3 / 3 | Skeptic |
 | 30 | *How to Live on 24 Hours a Day* | Arnold Bennett | 1908 | 3.37 | 3 / 3 / 3 / 4 / 3 / 4 | Professor |
 
+Ties are broken by panel score, then by the Skeptic's score as the theme's lead persona. That puts *Rest* ahead of *The Pomodoro Technique* on the same 3.59, and *Parkinson's Law* ahead of *Building a Second Brain* on 3.52.
 
-Ties are broken by panel score, then by the Skeptic's score as the theme's lead persona. That puts *Rest* 21st ahead of *The Pomodoro Technique* on the same 3.59, and *How to Take Smart Notes* 28th ahead of *Parkinson's Law* on 3.52.
+**Joe's swaps (2026-12-05):** *Building a Second Brain* in for *Hyperfocus*, and *The Procrastination Equation* in for *The ONE Thing*. Both incoming books were the panel's near-misses; the swaps thin the two heaviest clusters (attention and time) and fill the two thinnest (work systems and procrastination). *Hyperfocus* and *The ONE Thing* become alternates.
 
-**Balance check:** era: 3 pre-1980 · 5 from 1980 to 2009 · 22 from 2010 on. Origin: 18 US, 7 non-US (Burkeman, Koch, Bailey, Cirillo, Ahrens, Parkinson, Bennett), 5 mixed (Drucker, McKeown, Eyal and Li, Fishbach, Whillans). Women authors: 7 of 30 books (Li, Wood, Fishbach, Mark, Beilock, Whillans, McGonigal). Britain is well represented (four books) and Italy and Germany appear once each; Asia is missing, and no strong candidate from there turned up.
+**Balance check:** era: 3 pre-1980 · 5 from 1980 to 2009 · 22 from 2010 on. Origin: 18 US, 7 non-US (Burkeman, Koch, Steel, Cirillo, Ahrens, Parkinson, Bennett), 5 mixed (Drucker, McKeown, Eyal and Li, Fishbach, Whillans). Women authors: 7 of 30 books (Li, Wood, Fishbach, Mark, Beilock, Whillans, McGonigal). Britain is well represented (four books) and Italy and Germany appear once each; Asia is missing, and no strong candidate from there turned up.
 
 ## Flagged for Joe
 1. **The Skeptic leads, and it cost three famous books.** *Willpower* (Baumeister and Tierney) is out because its central idea, ego depletion, came close to zero in a 2016 registered replication run across 23 labs. *Why We Sleep* is out on disputed claims, and *Eat That Frog!* on a Professor score of 1. All three are bestsellers your readers will look for. *Why We Sleep* becomes an honorable mention so the site can say why it missed. If you'd rather have *Willpower* or *Why We Sleep* on the list with a hard critiques section, the 30th slot is the place.
-2. **Two old books at the bottom.** *How to Live on 24 Hours a Day* (1908) was lifted from 37th (debate 9) to give the theme a baseline older than the productivity industry, and it's public domain, so every claim can be checked. *Parkinson's Law* (1957) made the cutoff on score, but most of it satirizes bureaucracies rather than personal work (debate 8). If you'd rather keep working books in those slots, *Building a Second Brain* and *Make Time* are the first alternates.
-3. **Two big clusters.** Four picks are about forming habits (*Atomic Habits*, *The Power of Habit*, *Tiny Habits*, *Good Habits, Bad Habits*) and six are about attention (*Deep Work*, *Indistractable*, *Attention Span*, *The Shallows*, *Hyperfocus*, *The Pomodoro Technique*). The panel kept both because they are the two words in the theme's name (debates 3 and 5). Trimming one from each would make room for *Building a Second Brain* and *168 Hours*.
+2. **Two old books at the bottom.** *How to Live on 24 Hours a Day* (1908) was lifted from 37th (debate 9) to give the theme a baseline older than the productivity industry, and it's public domain, so every claim can be checked. *Parkinson's Law* (1957) made the cutoff on score, but most of it satirizes bureaucracies rather than personal work (debate 8). If you'd rather keep working books in those slots, *Make Time* and *Hyperfocus* are the first alternates.
+3. **Two big clusters (resolved).** Habits had four picks and attention six; time and priorities turned out to be the largest at eight. Joe trimmed attention and time with the two swaps above, leaving habit formation 4, attention 5, time and priorities 7, work systems 6, motivation and procrastination 4, energy and pressure 4.
 
 ## The wildcard round
 
@@ -79,8 +80,8 @@ Ties are broken by panel score, then by the Skeptic's score as the theme's lead 
 | *How to Take Smart Notes* | Sonke Ahrens | Professor | 3.52 | pick |
 | *Parkinson's Law* | C. Northcote Parkinson | Skeptic | 3.52 | pick |
 | *How to Live on 24 Hours a Day* | Arnold Bennett | Professor | 3.37 | pick (lifted from 37th) |
-| *Building a Second Brain* | Tiago Forte | Modernist | 3.52 | alternate: Lost the knowledge-system slot to *How to Take Smart Notes* (4 to 2) |
-| *The Procrastination Equation* | Piers Steel | Skeptic | 3.38 | alternate: Lost the procrastination slot to *The Now Habit* (4 to 2) |
+| *Building a Second Brain* | Tiago Forte | Modernist | 3.52 | pick (Joe's swap for *Hyperfocus*) |
+| *The Procrastination Equation* | Piers Steel | Skeptic | 3.38 | pick (Joe's swap for *The ONE Thing*) |
 | *A World Without Email* | Cal Newport | Modernist | 3.52 | cut: Author cap; Newport's second slot went to *Deep Work* |
 | *The Art of Learning* | Josh Waitzkin | Mindset Coach | 3.39 | cut: Below cutoff; reads as a Mindset book |
 | *Feel-Good Productivity* | Ali Abdaal | Modernist | 3.34 | cut: Below cutoff |
@@ -90,20 +91,20 @@ Ties are broken by panel score, then by the Skeptic's score as the theme's lead 
 | *Personal Kanban* | Jim Benson, Tonianne DeMaria Barry | Operator | 3.02 | cut: Below cutoff |
 | *Discipline Equals Freedom* | Jocko Willink | Mindset Coach | 2.82 | cut: Below cutoff |
 
-**Nominator scorecard:** Professor 5 of 5, Skeptic 2 of 3 (1 alternate), Modernist 2 of 5 (including *Four Thousand Weeks*, carried from Batch 3; 1 alternate), Reader's Advocate 1 of 3, Operator 1 of 3, Mindset Coach 1 of 3. The Operator still has the most 5s among the picks (*The Effective Executive*, *Deep Work*, *Atomic Habits*, *Getting Things Done*, *Measure What Matters*, *Work Clean*, *4DX*); the Mindset Coach's best books in this space are already in Mindset for Builders.
+**Nominator scorecard:** Professor 5 of 5, Skeptic 3 of 3 (one by Joe's swap), Modernist 3 of 5 (including *Four Thousand Weeks*, carried from Batch 3, and one by Joe's swap), Reader's Advocate 1 of 3, Operator 1 of 3, Mindset Coach 1 of 3. The Operator still has the most 5s among the picks (*The Effective Executive*, *Deep Work*, *Atomic Habits*, *Getting Things Done*, *Measure What Matters*, *Work Clean*, *4DX*); the Mindset Coach's best books in this space are already in Mindset for Builders.
 
 ## Debates
 1. **Where Habits ends and Mindset begins.** Mindset for Builders already holds *The 7 Habits*, *Flow*, *Peak*, *Grit*, *Ultralearning* and *Mastery*, and it's complete. The panel used one test: does the book teach a practice for doing the work, or a way of seeing yourself? *The Art of Learning*, *Discipline Equals Freedom* and *Hidden Potential* were scored here but read as Mindset books, and all three fell below the cutoff.
 2. **Drucker's saved slot.** You held his last slot for *The Effective Executive* in Batch 4, and it ranks 1st here on its own score. The Operator and the Professor called it the first book on knowledge-worker productivity; the Modernist scored it 5 because its central question, "what can I contribute?", gets sharper when AI does more of the tasks.
 3. **The habit cluster** (flag 3). *Atomic Habits* is the most-read; *Good Habits, Bad Habits* is the lab evidence behind the whole genre; *Tiny Habits* is Fogg's own behavior model from his Stanford lab. The Skeptic wanted *The Power of Habit* out as the book Clear's later synthesis absorbed. The Reader's Advocate and the Operator answered that its keystone-habit and organizational chapters cover ground Clear doesn't. It stayed, 4 to 2.
 4. **Willpower and ego depletion** (flag 1). *Willpower* scored 1 from the Skeptic: the 2016 multi-lab replication found almost no ego-depletion effect, and that idea is the spine of the book. *The Willpower Instinct* leans on the same research in places but rests mostly on practical self-control exercises; it stays at 20th on the condition that its critiques section covers the replication problem.
-5. **The attention cluster** (flag 3). *Deep Work* is the anchor; *Indistractable* covers internal triggers; *Attention Span* is the research; *The Shallows* is the Modernist's case for what networked tools do to reading and thinking; *Hyperfocus* adds the deliberate mind-wandering half (scatterfocus); *The Pomodoro Technique* is the most-used single method. *Make Time* lost on overlap and is an alternate. *Stolen Focus* covers the same ground as *The Shallows* and *Attention Span* with weaker evidence, in the Skeptic's view, and is cut.
-6. **The knowledge-system slot: *How to Take Smart Notes* vs. *Building a Second Brain*.** Near-tied at 3.52. The Modernist nominated Forte, then switched: when AI can capture and summarize everything, the scarce skill is Luhmann's habit of writing your own connections, which is Ahrens's subject. The Professor and the Skeptic preferred Ahrens's grounding in a documented system. The vote went 4 to 2 (Operator and Reader's Advocate for Forte).
-7. **Procrastination: *The Now Habit* vs. *The Procrastination Equation*.** Steel's book has the stronger evidence (it grew out of his meta-analysis), and the Skeptic and the Professor backed it. The other four preferred Fiore's tools (the unschedule, guilt-free play) and noted that *Get It Done* already carries the motivation science. Fiore won 4 to 2; Steel is an alternate and the Skeptic's specialist pick.
+5. **The attention cluster** (flag 3). *Deep Work* is the anchor; *Indistractable* covers internal triggers; *Attention Span* is the research; *The Shallows* is the Modernist's case for what networked tools do to reading and thinking; *The Pomodoro Technique* is the most-used single method. *Hyperfocus* (which adds deliberate mind-wandering) was picked here, then swapped out by Joe for *Building a Second Brain*; it and *Make Time* are alternates. *Stolen Focus* covers the same ground as *The Shallows* and *Attention Span* with weaker evidence, in the Skeptic's view, and is cut.
+6. **The knowledge-system slot: *How to Take Smart Notes* vs. *Building a Second Brain*.** Near-tied at 3.52. The Modernist nominated Forte, then switched: when AI can capture and summarize everything, the scarce skill is Luhmann's habit of writing your own connections, which is Ahrens's subject. The Professor and the Skeptic preferred Ahrens's grounding in a documented system. The vote went 4 to 2 (Operator and Reader's Advocate for Forte). Joe later brought Forte in too, in place of *Hyperfocus*, so the theme carries both knowledge-system books.
+7. **Procrastination: *The Now Habit* vs. *The Procrastination Equation*.** Steel's book has the stronger evidence (it grew out of his meta-analysis), and the Skeptic and the Professor backed it. The other four preferred Fiore's tools (the unschedule, guilt-free play) and noted that *Get It Done* already carries the motivation science. Fiore won 4 to 2. Joe then brought Steel in as well, in place of *The ONE Thing*, so the theme has the practical book and the evidence book on procrastination.
 8. ***Parkinson's Law* fit** (flag 2). Most of the book mocks committees and bureaucratic growth, which is Management territory, and Management is complete. The Skeptic argued the title essay is the sharpest AI-era test in the theme: when AI shrinks a task, does the work expand to fill the time anyway? The Operator added that every timeboxing method in the list (Pomodoro, *Make Time*, *4DX*'s cadence) is a defense against it. Kept 4 to 2 (Professor and Mindset Coach against).
 9. ***How to Live on 24 Hours a Day* lifted from 37th** (flag 2). The Professor and the Reader's Advocate argued that a 1908 pamphlet already makes the core claims of the modern genre (protect the hours outside work, start small, treat attention as trainable), which makes it the best test of what is new in the books above it. It also fixes the era skew a little and is public domain. *168 Hours* makes the same case with time logs and becomes an alternate. The vote went 4 to 2 (Operator and Modernist against).
 10. **Goals and execution.** *Measure What Matters* (OKRs) and *The 4 Disciplines of Execution* (lead measures and a weekly cadence) were routed here from Strategy as execution habits. The Skeptic noted that *Measure What Matters* is partly an investor's success story about his own portfolio, so its critiques section must cover survivorship. *The 12 Week Year* got a 5 from the Operator but adds little beyond those two.
-11. **Author caps.** Cal Newport uses his second slot on *Deep Work*; *Digital Minimalism* is an alternate, and *A World Without Email* and *Slow Productivity* are cut on the cap. Steve Magness uses his second with *Peak Performance* and Kelly McGonigal hers with *The Willpower Instinct*. Charles Duhigg, Greg McKeown and Chris Bailey each place one book (*Smarter Faster Better*, *Effortless* and *The Productivity Project* are cut). Daniel Pink's *When* would have used his second slot but fell below the cutoff. Stephen Covey's *First Things First* is cut as Quadrant II at book length, already in *The 7 Habits*; Sean Covey's *4DX* is a different author. Adam Grant places nothing here, which keeps his last slot open for *Think Again* or *Give and Take*.
+11. **Author caps.** Cal Newport uses his second slot on *Deep Work*; *Digital Minimalism* is an alternate, and *A World Without Email* and *Slow Productivity* are cut on the cap. Steve Magness uses his second with *Peak Performance* and Kelly McGonigal hers with *The Willpower Instinct*. Charles Duhigg and Greg McKeown each place one book (*Smarter Faster Better* and *Effortless* are cut, as is Bailey's *The Productivity Project*). Daniel Pink's *When* would have used his second slot but fell below the cutoff. Stephen Covey's *First Things First* is cut as Quadrant II at book length, already in *The 7 Habits*; Sean Covey's *4DX* is a different author. Adam Grant places nothing here, which keeps his last slot open for *Think Again* or *Give and Take*.
 12. **One routing after scoring.** *The Organized Mind* (3.34) is about how the brain handles information overload and decisions, a better fit for Decisions and Behavioral Economics. It carries its score.
 
 ## Honorable mentions
@@ -115,16 +116,15 @@ Up to three per theme from books that missed the list (alternates allowed). A **
 | --- | --- | --- | --- | --- |
 | *The Miracle Morning* | Hal Elrod | 2.68 | Crowd favorite | A long-running bestseller; the Professor and the Skeptic scored it 1. Joe's choice: it was influential for him (replaced *Eat That Frog!*) |
 | *Why We Sleep* | Matthew Walker | 3.31 | Crowd favorite | The Skeptic scored it 1 over disputed claims; *Rest* and *The Power of Full Engagement* carry recovery |
-| *The Procrastination Equation* | Piers Steel | 3.38 | Specialist's pick (Skeptic, 5) | Lost the procrastination slot to *The Now Habit* 4 to 2 |
 
 ## Alternates
 | Title | Author | Final | Nominated by | Why not a pick |
 | --- | --- | --- | --- | --- |
 | *Digital Minimalism* | Cal Newport | 3.65 | Public lists | Newport's second slot went to *Deep Work* |
-| *Building a Second Brain* | Tiago Forte | 3.52 | Modernist | Lost the knowledge-system slot to *How to Take Smart Notes* (4 to 2) |
-| *Make Time* | Jake Knapp, John Zeratsky | 3.50 | Public lists | Below cutoff; overlaps *Deep Work*, *Indistractable* and *Hyperfocus* |
+| *The ONE Thing* | Gary Keller, Jay Papasan | 3.57 | Public lists | Joe swapped it out for *The Procrastination Equation*; overlaps *Essentialism* |
+| *Hyperfocus* | Chris Bailey | 3.55 | Public lists | Joe swapped it out for *Building a Second Brain* |
+| *Make Time* | Jake Knapp, John Zeratsky | 3.50 | Public lists | Below cutoff; overlaps *Deep Work* and *Indistractable* |
 | *168 Hours* | Laura Vanderkam | 3.47 | Public lists | Below cutoff; Bennett makes the same case a century earlier |
-| *The Procrastination Equation* | Piers Steel | 3.38 | Skeptic | Lost the procrastination slot to *The Now Habit* (4 to 2) |
 
 ## Routed to other themes
 | Title | Author | Final | Nominated by | Destination |

@@ -36,3 +36,4 @@
 | 2026-11-26 | Optional `year_display` front-matter field shows a label (e.g. "c. 5th century BC") for books without a modern publication year; the numeric `year` stays for data |
 | 2026-11-26 | Translated classics (e.g. The Prince, The Book of Five Rings) follow a public-domain translation whenever one exists, so the full text can be checked |
 | 2026-12-05 | Batch 5 theme is Habits, Focus and Performance (Joe's call). Lead persona for its honorable mentions: the Skeptic. Selection drafted for approval |
+| 2026-12-05 | Batch 5 swaps (Joe): Building a Second Brain in for Hyperfocus, The Procrastination Equation in for The ONE Thing. The Miracle Morning replaces Eat That Frog! as a crowd-favorite honorable mention; The Procrastination Equation's specialist card is dropped now that it's a pick |
