@@ -1,6 +1,6 @@
 # Batch 5: Habits, Focus and Performance (theme 2), v01
 
-Status: **draft for Joe's review** (two swaps applied 2026-12-05). 66 candidates scored, 30 picks, 5 alternates, 1 routed to another theme. Fourteen books were routed here from Batches 1 to 4; *Four Thousand Weeks* carries its Batch 3 score unchanged, and the rest were scored fresh here.
+Status: **approved by Joe, 2026-12-05** (with two swaps). 66 candidates scored, 30 picks, 5 alternates, 1 routed to another theme. Fourteen books were routed here from Batches 1 to 4; *Four Thousand Weeks* carries its Batch 3 score unchanged, and the rest were scored fresh here.
 
 ## How to review
 Mark each pick **approve**, **veto** or **swap**. Anything you don't mark counts as approved. Three calls are flagged for you below (the Skeptic as lead persona and the popular books it cost, the two old books at the bottom, and the size of the habit and attention clusters).
