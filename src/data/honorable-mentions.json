@@ -130,5 +130,38 @@
     "final": 3.33,
     "blurb": "The former chief executive of AlliedSignal and Honeywell and a veteran adviser to CEOs argue that execution is a discipline, run through three core processes: people, strategy and operations.",
     "why_not": "The Operator scored it 5 as the book that makes leaders own follow-through. The Skeptic and the Modernist scored it 2, and High Output Management covers operating rhythm with more rigor."
+  },
+  {
+    "theme": "habits-focus",
+    "title": "The Miracle Morning",
+    "author": "Hal Elrod",
+    "year": 2012,
+    "lane": "crowd",
+    "champion": null,
+    "final": 2.68,
+    "blurb": "A bestselling case for owning the first hour of the day, built around a routine called SAVERS: silence, affirmations, visualization, exercise, reading and scribing (journaling).",
+    "why_not": "The Reader's Advocate scored it 5 for how easy it is to start tomorrow, but the Professor and the Skeptic scored it 1: it rests on the author's own experience rather than research. Atomic Habits and Tiny Habits teach how to build any routine, a morning one included, on firmer evidence."
+  },
+  {
+    "theme": "habits-focus",
+    "title": "Why We Sleep",
+    "author": "Matthew Walker",
+    "year": 2017,
+    "lane": "crowd",
+    "champion": null,
+    "final": 3.31,
+    "blurb": "A neuroscientist's bestselling case that sleep underpins memory, learning, health and performance, and that most adults get far too little of it.",
+    "why_not": "The Skeptic scored it 1. Critics, among them the independent researcher Alexey Guzey, documented claims that go further than the studies behind them. The panel agreed sleep matters; Rest and The Power of Full Engagement carry recovery on firmer ground."
+  },
+  {
+    "theme": "habits-focus",
+    "title": "Digital Minimalism",
+    "author": "Cal Newport",
+    "year": 2019,
+    "lane": "runner",
+    "champion": null,
+    "final": 3.65,
+    "blurb": "Newport makes the case for a philosophy of technology use: keep the few digital tools that serve what you value, drop the rest, and reset with a 30-day digital declutter.",
+    "why_not": "It was the highest-scoring book in the theme to miss the list. Quality didn't keep it out; the site's two-books-per-author cap did. Newport's So Good They Can't Ignore You is in Mindset for Builders, and Deep Work took his second slot here."
   }
 ]

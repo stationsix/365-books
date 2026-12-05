@@ -35,3 +35,7 @@
 | 2026-11-26 | The Art of War follows the Lionel Giles translation (1910, public domain) rather than Griffith or Minford, so every claim and quote can be checked against the full text; Joe agreed |
 | 2026-11-26 | Optional `year_display` front-matter field shows a label (e.g. "c. 5th century BC") for books without a modern publication year; the numeric `year` stays for data |
 | 2026-11-26 | Translated classics (e.g. The Prince, The Book of Five Rings) follow a public-domain translation whenever one exists, so the full text can be checked |
+| 2026-12-05 | Batch 5 theme is Habits, Focus and Performance (Joe's call). Lead persona for its honorable mentions: the Skeptic. Selection drafted for approval |
+| 2026-12-05 | Batch 5 swaps (Joe): Building a Second Brain in for Hyperfocus, The Procrastination Equation in for The ONE Thing. The Miracle Morning replaces Eat That Frog! as a crowd-favorite honorable mention; The Procrastination Equation's specialist card is dropped now that it's a pick |
+| 2026-12-05 | Honorable mentions gain a third lane, top runner-up: the highest-scoring book that missed the list. Batch 5's third card is Digital Minimalism (3.65, kept out only by the author cap) |
+| 2026-12-05 | New optional section, further exploration (Joe): books that missed for a structural reason but are useful for a specific purpose. Each card says what the book is, why it's not on the list and what it's useful for. Use only when a book truly fits; no quota. Data in `src/data/further-exploration.json`. First entry: Daily Rituals (Batch 5) |

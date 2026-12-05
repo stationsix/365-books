@@ -1,0 +1,67 @@
+status,title,author,year,origin,nominator,sources,final,rubric,panel,operator,professor,skeptic,coach,modernist,advocate,inf,dur,dist,prac,ai,read,reason,note
+pick,The Effective Executive,Peter F. Drucker,1967,mixed,Public lists,SF;SY;Routed from Management,4.49,4.65,4.33,5,5,4,3,5,4,5,5,4,5,5,3,,"Effectiveness can be learned; released Dec 1966, copyright 1967"
+pick,Deep Work,Cal Newport,2016,US,Public lists,SF;TT;TF;EN;SY;Routed from Mindset,4.37,4.4,4.33,5,4,3,4,5,5,5,4,4,4,5,4,,"Focused work as a scarce, valuable skill"
+pick,Atomic Habits,James Clear,2018,US,Public lists,SF;DGH;EN;SY;Routed from Mindset,4.33,4.5,4.17,5,3,3,5,4,5,5,4,4,5,4,5,,Systems over goals; the four laws of behavior change
+pick,Getting Things Done,David Allen,2001,US,Public lists,SF;TT;EN;SY;Routed from Mindset,4.06,4.45,3.67,5,3,3,3,4,4,5,4,5,5,4,3,,"Capture, clarify, organize, reflect, engage; cite the 2015 revised edition"
+pick,Essentialism,Greg McKeown,2014,mixed,Public lists,SF;TT;EN;SY;Routed from Mindset,4.05,4.1,4,4,3,3,5,4,5,4,4,4,4,4,5,,Less but better
+pick,The Power of Full Engagement,"Jim Loehr, Tony Schwartz",2003,US,Public lists,SY,4.02,4.2,3.83,4,3,3,5,4,4,4,5,4,4,4,4,,"Manage energy, not time"
+pick,Indistractable,"Nir Eyal, Julie Li",2019,mixed,Public lists,TF,3.99,4.15,3.83,4,3,3,4,5,4,4,4,4,4,5,4,,Traction vs distraction; internal triggers
+pick,"Good Habits, Bad Habits",Wendy Wood,2019,US,Professor,Wildcard,3.98,3.95,4,3,5,5,3,4,4,3,5,4,4,4,4,,Habit science from the lab; context over willpower
+pick,Get It Done,Ayelet Fishbach,2022,mixed,Public lists,EN,3.96,3.75,4.17,4,5,5,3,4,4,3,4,4,4,4,4,,"The science of motivation, from Chicago Booth"
+pick,The Power of Habit,Charles Duhigg,2012,US,Public lists,SF;DGH;EN;Routed from Mindset,3.93,4.2,3.67,4,3,3,4,3,5,5,4,4,4,3,5,,"Cue, routine, reward; keystone habits"
+pick,Tiny Habits,BJ Fogg,2019,US,Public lists,DGH,3.92,4,3.83,4,4,3,4,3,5,4,4,4,5,3,4,,"Behavior = motivation, ability, prompt"
+pick,Attention Span,Gloria Mark,2023,US,Professor,Wildcard,3.88,3.75,4,3,5,5,3,5,3,3,4,4,3,5,4,,Two decades of attention research at work
+pick,The 80/20 Principle,Richard Koch,1997,non-US,Public lists,SF;TT,3.85,4.2,3.5,4,3,3,3,4,4,4,5,4,4,4,4,,Pareto applied to work and life
+pick,Choke,Sian Beilock,2010,US,Professor,Wildcard,3.8,3.6,4,4,5,4,4,3,4,3,4,4,4,3,4,,Why performance fails under pressure
+pick,The Shallows,Nicholas Carr,2010,US,Claude (canon),K,3.76,3.85,3.67,2,4,4,3,5,4,4,4,4,2,5,4,,What the internet does to attention
+pick,Four Thousand Weeks,Oliver Burkeman,2021,non-US,Modernist,Wildcard (carried from Batch 3);TT,3.74,3.65,3.83,3,3,4,4,4,5,3,3,4,4,4,5,,Finitude and time; carried from Batch 3
+pick,Time Smart,Ashley Whillans,2020,mixed,Skeptic,Wildcard,3.67,3.35,4,3,5,5,3,4,4,2,4,4,4,3,4,,Time poverty and buying time
+pick,Measure What Matters,John Doerr,2018,US,Claude (canon),K;Routed from Strategy,3.65,3.8,3.5,5,3,3,2,4,4,4,3,4,4,4,4,,OKRs
+pick,The Now Habit,Neil Fiore,1989,US,Public lists,DGH,3.63,3.6,3.67,4,3,3,5,3,4,3,4,4,4,3,4,,Procrastination as fear; the unschedule
+pick,The Willpower Instinct,Kelly McGonigal,2011,US,Public lists,DGH,3.61,3.55,3.67,3,3,3,5,3,5,3,4,3,4,3,5,,Self-control as a trainable skill
+pick,Rest,Alex Soojung-Kim Pang,2016,US,Modernist,Wildcard,3.59,3.35,3.83,3,4,4,4,4,4,2,4,4,3,4,4,,Deliberate rest as part of work
+pick,The Pomodoro Technique,Francesco Cirillo,2006,non-US,Reader's Advocate,Wildcard,3.59,3.85,3.33,4,2,3,3,3,5,4,4,3,5,3,4,,"25-minute intervals; self-published 2006, cite the 2018 Currency edition"
+pick,Work Clean,Dan Charnas,2016,US,Operator,Wildcard,3.58,3.5,3.67,5,3,3,3,4,4,2,4,4,4,4,4,,Mise-en-place for knowledge work
+pick,Peak Performance,"Brad Stulberg, Steve Magness",2017,US,Mindset Coach,Wildcard,3.56,3.45,3.67,4,3,4,4,3,4,3,4,3,4,3,4,,Stress plus rest equals growth
+pick,The 4 Disciplines of Execution,"Chris McChesney, Sean Covey, Jim Huling",2012,US,Claude (canon),K;Routed from Strategy,3.54,3.75,3.33,5,3,3,2,3,4,3,4,4,5,3,4,,"Wildly important goals, lead measures, scoreboard, cadence"
+pick,How to Take Smart Notes,Sonke Ahrens,2017,non-US,Professor,Wildcard,3.52,3.55,3.5,3,4,4,2,5,3,2,4,5,3,5,3,,Luhmann's slip-box; writing as thinking
+pick,Parkinson's Law,C. Northcote Parkinson,1957,non-US,Skeptic,Wildcard,3.52,3.7,3.33,3,3,4,2,4,4,4,4,4,2,4,4,,Work expands to fill the time available
+pick,Building a Second Brain,Tiago Forte,2022,US,Modernist,Wildcard,3.52,3.7,3.33,4,2,3,2,5,4,3,3,4,4,5,4,,CODE and PARA
+pick,The Procrastination Equation,Piers Steel,2011,non-US,Skeptic,Wildcard,3.38,3.1,3.67,3,5,5,3,3,3,2,4,4,3,3,3,,"Temporal motivation theory, from meta-analysis"
+pick,How to Live on 24 Hours a Day,Arnold Bennett,1908,non-US,Professor,Wildcard,3.37,3.4,3.33,3,3,3,4,3,4,2,5,3,4,3,4,,Public domain; the original time book
+alternate,Digital Minimalism,Cal Newport,2019,US,Public lists,SF;TF,3.65,3.8,3.5,3,3,3,4,4,4,4,3,4,4,4,4,Newport's second slot went to Deep Work; honorable mention (top runner-up),Technology use on purpose
+alternate,The ONE Thing,"Gary Keller, Jay Papasan",2013,US,Public lists,SF;DGH;Routed from Mindset,3.57,3.8,3.33,4,2,2,4,3,5,4,4,3,4,3,5,Joe swapped it out for The Procrastination Equation; overlaps Essentialism,The focusing question
+alternate,Hyperfocus,Chris Bailey,2018,non-US,Public lists,TF,3.55,3.6,3.5,4,3,3,3,4,4,3,4,3,4,4,4,Joe swapped it out for Building a Second Brain,Hyperfocus and scatterfocus
+alternate,Make Time,"Jake Knapp, John Zeratsky",2018,US,Public lists,TT;EN,3.5,3.5,3.5,4,2,3,3,4,5,3,3,3,4,4,5,"Below cutoff; overlaps Deep Work, Indistractable and Hyperfocus","Highlight, laser, energize, reflect"
+alternate,168 Hours,Laura Vanderkam,2010,US,Public lists,TT;EN,3.47,3.6,3.33,4,3,3,3,3,4,3,4,4,4,3,4,Below cutoff; Bennett makes the same case a century earlier,Time logs; you have more time than you think
+routed,The Organized Mind,Daniel J. Levitin,2014,mixed,Claude (canon),K,3.34,3.35,3.33,3,4,4,2,4,3,3,4,3,3,4,3,Route to Decisions and Behavioral Economics,Cognitive science of information overload
+cut,A World Without Email,Cal Newport,2021,US,Modernist,Wildcard,3.52,3.55,3.5,4,4,3,2,5,3,3,3,4,3,5,4,Author cap: Newport's second slot went to Deep Work,The hyperactive hive mind
+cut,The Art of Learning,Josh Waitzkin,2007,US,Mindset Coach,Wildcard,3.39,3.45,3.33,3,2,3,5,3,4,3,4,4,3,3,4,Below cutoff; reads as a Mindset book,Chess to tai chi; learning to perform
+cut,Hidden Potential,Adam Grant,2023,US,Claude (canon),K,3.35,3.2,3.5,3,3,3,4,3,5,3,3,3,3,3,5,"Below cutoff; reads as a Mindset book, and Grant's last slot is better spent in Decisions or Sales",Character skills and scaffolding
+cut,First Things First,"Stephen R. Covey, A. Roger Merrill, Rebecca R. Merrill",1994,US,Claude (canon),K;Routed from Management,3.34,3.35,3.33,4,3,3,4,3,3,3,4,3,4,3,3,"Below cutoff; Quadrant II at book length, already in The 7 Habits",Quadrant II at book length
+cut,When,Daniel H. Pink,2018,US,Public lists,TT,3.34,3.35,3.33,3,3,3,3,3,5,3,3,4,3,3,5,Below cutoff; would spend Pink's second slot,"Peak, trough, rebound"
+cut,Feel-Good Productivity,Ali Abdaal,2023,non-US,Modernist,Wildcard,3.34,3.35,3.33,3,2,2,4,4,5,3,3,3,4,3,5,Below cutoff,"Energize, unblock, sustain"
+cut,Stolen Focus,Johann Hari,2022,non-US,Claude (canon),K,3.34,3.35,3.33,2,3,2,4,4,5,3,3,3,3,4,5,Below cutoff; overlaps The Shallows and Attention Span with weaker evidence,Attention as a systemic crisis
+cut,Slow Productivity,Cal Newport,2024,US,Claude (canon),K,3.33,3.15,3.5,3,3,3,4,4,4,2,3,3,4,4,4,Author cap: Newport's second slot went to Deep Work,"Fewer things, natural pace, obsess over quality"
+cut,Why We Sleep,Matthew Walker,2017,mixed,Reader's Advocate,Wildcard,3.31,3.45,3.17,3,3,1,4,3,5,4,3,4,3,2,5,Below cutoff; disputed claims (Skeptic scored it 1),Sleep science; disputed claims
+cut,Smarter Faster Better,Charles Duhigg,2016,US,Public lists,SF,3.29,3.25,3.33,3,3,3,3,4,4,3,3,3,3,4,4,Below cutoff; The Power of Habit is Duhigg's stronger book,Eight concepts of productivity
+cut,The 12 Week Year,"Brian P. Moran, Michael Lennington",2013,US,Operator,Wildcard,3.28,3.4,3.17,5,2,2,3,3,4,3,3,3,5,3,4,Below cutoff; Measure What Matters and 4DX cover goal cadence,Twelve weeks as a year
+cut,Daily Rituals,Mason Currey,2013,US,Reader's Advocate,Wildcard,3.28,3.4,3.17,3,2,2,4,3,5,3,4,3,3,3,5,"Below cutoff; portraits, not a method. Listed for further exploration",How 161 artists worked
+cut,Succeed,Heidi Grant Halvorson,2010,US,Public lists,DGH,3.22,3.1,3.33,3,4,4,3,3,3,2,4,3,4,3,3,Below cutoff,Goal science
+cut,Making Ideas Happen,Scott Belsky,2010,US,Claude (canon),K;Routed from Innovation,3.21,3.25,3.17,4,2,3,3,3,4,3,3,3,4,3,4,Below cutoff,Action method for creative work
+cut,Your Brain at Work,David Rock,2009,mixed,Public lists,TF,3.21,3.25,3.17,3,3,2,4,3,4,3,3,3,4,3,4,Below cutoff,Neuroscience-flavored work habits
+cut,The Productivity Project,Chris Bailey,2016,non-US,Public lists,SF;TT;TF,3.1,3.2,3,3,2,2,3,3,5,3,3,2,4,3,5,Below cutoff; Hyperfocus is Bailey's stronger book,A year of productivity experiments
+cut,Tools of Titans,Tim Ferriss,2016,US,Public lists,SF;Routed from Mindset,3.1,3.2,3,3,1,2,4,3,5,4,3,2,3,3,4,"Below cutoff; interview anthology, little original argument","Routines of top performers, from the podcast"
+cut,Willpower,"Roy F. Baumeister, John Tierney",2011,US,Public lists,DGH,3.08,3.15,3,3,4,1,4,2,4,4,2,4,3,2,4,Below cutoff; ego depletion failed a large multi-lab replication,Ego depletion
+cut,Eat That Frog!,Brian Tracy,2001,mixed,Public lists,SF;TT;EN;Routed from Mindset,3.07,3.3,2.83,4,1,2,3,2,5,4,3,2,4,2,5,Below cutoff; the Professor scored it 1,Do the hardest task first
+cut,Personal Kanban,"Jim Benson, Tonianne DeMaria Barry",2011,US,Operator,Wildcard,3.02,3.05,3,4,2,3,2,4,3,2,3,3,4,4,3,Below cutoff,"Visualize work, limit work in progress"
+cut,Focus,Daniel Goleman,2013,US,Public lists,TF,3.01,2.85,3.17,3,3,3,4,3,3,3,3,2,3,3,3,Below cutoff,"Inner, other and outer focus"
+cut,The Bullet Journal Method,Ryder Carroll,2018,US,Public lists,SF,2.96,3.25,2.67,4,1,2,3,2,4,3,3,4,4,2,4,Below cutoff,Analog rapid logging
+cut,Free to Focus,Michael Hyatt,2019,US,Public lists,TF,2.92,2.85,3,4,2,2,3,3,4,2,3,2,4,3,4,Below cutoff,"Stop, cut, act"
+cut,Effortless,Greg McKeown,2021,mixed,Claude (canon),K,2.92,2.85,3,3,2,2,4,3,4,2,3,3,3,3,4,Below cutoff; overlaps Essentialism,Make the essential easy
+cut,Organize Tomorrow Today,"Jason Selk, Tom Bartow, Matthew Rudy",2015,US,Public lists,TT;EN,2.85,2.7,3,4,2,2,4,2,4,2,3,2,4,2,4,Below cutoff,Plan tomorrow's priorities tonight
+cut,Mini Habits,Stephen Guise,2013,US,Public lists,DGH,2.84,2.85,2.83,3,2,2,4,2,4,2,3,3,4,2,4,Below cutoff,Stupid-small daily habits
+cut,Discipline Equals Freedom,Jocko Willink,2017,US,Mindset Coach,Wildcard,2.82,2.8,2.83,4,1,1,5,2,4,3,3,2,3,2,4,Below cutoff; reads as a Mindset book,Field manual for discipline
+cut,The Compound Effect,Darren Hardy,2010,US,Claude (canon),K,2.73,2.8,2.67,3,1,2,4,2,4,3,3,2,3,2,4,Below cutoff,Small choices compound
+cut,The Miracle Morning,Hal Elrod,2012,US,Claude (canon),K,2.68,2.7,2.67,3,1,1,4,2,5,3,2,2,3,2,5,"Below cutoff; honorable mention (crowd favorite, Joe's choice)",Morning routine (SAVERS)
+cut,High Performance Habits,Brendon Burchard,2017,US,Public lists,DGH,2.65,2.8,2.5,3,1,1,4,2,4,3,3,2,3,2,4,Below cutoff,Six habits from a coach's survey
