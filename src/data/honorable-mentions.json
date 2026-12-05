@@ -130,5 +130,38 @@
     "final": 3.33,
     "blurb": "The former chief executive of AlliedSignal and Honeywell and a veteran adviser to CEOs argue that execution is a discipline, run through three core processes: people, strategy and operations.",
     "why_not": "The Operator scored it 5 as the book that makes leaders own follow-through. The Skeptic and the Modernist scored it 2, and High Output Management covers operating rhythm with more rigor."
+  },
+  {
+    "theme": "habits-focus",
+    "title": "The Miracle Morning",
+    "author": "Hal Elrod",
+    "year": 2012,
+    "lane": "crowd",
+    "champion": null,
+    "final": 2.68,
+    "blurb": "A bestselling case for owning the first hour of the day, built around a routine called SAVERS: silence, affirmations, visualization, exercise, reading and scribing (journaling).",
+    "why_not": "The Reader's Advocate scored it 5 for how easy it is to start tomorrow, but the Professor and the Skeptic scored it 1: it rests on the author's own experience rather than research. Atomic Habits and Tiny Habits teach how to build any routine, a morning one included, on firmer evidence."
+  },
+  {
+    "theme": "habits-focus",
+    "title": "Why We Sleep",
+    "author": "Matthew Walker",
+    "year": 2017,
+    "lane": "crowd",
+    "champion": null,
+    "final": 3.31,
+    "blurb": "A neuroscientist's bestselling case that sleep underpins memory, learning, health and performance, and that most adults get far too little of it.",
+    "why_not": "The Skeptic scored it 1. Critics, among them the independent researcher Alexey Guzey, documented claims that go further than the studies behind them. The panel agreed sleep matters; Rest and The Power of Full Engagement carry recovery on firmer ground."
+  },
+  {
+    "theme": "habits-focus",
+    "title": "The Procrastination Equation",
+    "author": "Piers Steel",
+    "year": 2011,
+    "lane": "specialist",
+    "champion": "The Skeptic",
+    "final": 3.38,
+    "blurb": "A University of Calgary researcher distills his meta-analysis of procrastination studies into one formula: motivation rises with expectancy and value, and falls with impulsiveness and delay.",
+    "why_not": "The Skeptic scored it 5 as the best-evidenced book on procrastination. It lost the theme's procrastination slot 4 to 2 to The Now Habit, which the panel found more practical, and Get It Done already carries the motivation science."
   }
 ]

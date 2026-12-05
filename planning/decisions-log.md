@@ -35,3 +35,4 @@
 | 2026-11-26 | The Art of War follows the Lionel Giles translation (1910, public domain) rather than Griffith or Minford, so every claim and quote can be checked against the full text; Joe agreed |
 | 2026-11-26 | Optional `year_display` front-matter field shows a label (e.g. "c. 5th century BC") for books without a modern publication year; the numeric `year` stays for data |
 | 2026-11-26 | Translated classics (e.g. The Prince, The Book of Five Rings) follow a public-domain translation whenever one exists, so the full text can be checked |
+| 2026-12-05 | Batch 5 theme is Habits, Focus and Performance (Joe's call). Lead persona for its honorable mentions: the Skeptic. Selection drafted for approval |
