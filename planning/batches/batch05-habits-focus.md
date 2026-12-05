@@ -59,7 +59,7 @@ Ties are broken by panel score, then by the Skeptic's score as the theme's lead 
 **Balance check:** era: 3 pre-1980 · 5 from 1980 to 2009 · 22 from 2010 on. Origin: 18 US, 7 non-US (Burkeman, Koch, Bailey, Cirillo, Ahrens, Parkinson, Bennett), 5 mixed (Drucker, McKeown, Eyal and Li, Fishbach, Whillans). Women authors: 7 of 30 books (Li, Wood, Fishbach, Mark, Beilock, Whillans, McGonigal). Britain is well represented (four books) and Italy and Germany appear once each; Asia is missing, and no strong candidate from there turned up.
 
 ## Flagged for Joe
-1. **The Skeptic leads, and it cost three famous books.** *Willpower* (Baumeister and Tierney) is out because its central idea, ego depletion, came close to zero in a 2016 registered replication run across 23 labs. *Why We Sleep* is out on disputed claims, and *Eat That Frog!* on a Professor score of 1. All three are bestsellers your readers will look for. Two of them become honorable mentions so the site can say why they missed. If you'd rather have *Willpower* or *Why We Sleep* on the list with a hard critiques section, the 30th slot is the place.
+1. **The Skeptic leads, and it cost three famous books.** *Willpower* (Baumeister and Tierney) is out because its central idea, ego depletion, came close to zero in a 2016 registered replication run across 23 labs. *Why We Sleep* is out on disputed claims, and *Eat That Frog!* on a Professor score of 1. All three are bestsellers your readers will look for. *Why We Sleep* becomes an honorable mention so the site can say why it missed. If you'd rather have *Willpower* or *Why We Sleep* on the list with a hard critiques section, the 30th slot is the place.
 2. **Two old books at the bottom.** *How to Live on 24 Hours a Day* (1908) was lifted from 37th (debate 9) to give the theme a baseline older than the productivity industry, and it's public domain, so every claim can be checked. *Parkinson's Law* (1957) made the cutoff on score, but most of it satirizes bureaucracies rather than personal work (debate 8). If you'd rather keep working books in those slots, *Building a Second Brain* and *Make Time* are the first alternates.
 3. **Two big clusters.** Four picks are about forming habits (*Atomic Habits*, *The Power of Habit*, *Tiny Habits*, *Good Habits, Bad Habits*) and six are about attention (*Deep Work*, *Indistractable*, *Attention Span*, *The Shallows*, *Hyperfocus*, *The Pomodoro Technique*). The panel kept both because they are the two words in the theme's name (debates 3 and 5). Trimming one from each would make room for *Building a Second Brain* and *168 Hours*.
 
@@ -109,9 +109,11 @@ Ties are broken by panel score, then by the Skeptic's score as the theme's lead 
 ## Honorable mentions
 Up to three per theme from books that missed the list (alternates allowed). A **crowd favorite** is culturally popular (on two or more of the public lists, or a famous long-running bestseller) but scored low. A **specialist's pick** got a 5 from the theme's lead persona, here the Skeptic, and still lost. They get a short card on the site's Honorable mentions page, no full summary, and don't count toward the 365. Card text lives in `src/data/honorable-mentions.json`.
 
+**Note for drafting:** *The Miracle Morning* card should carry a line on why the book mattered to Joe. Before writing it, ask Joe for more detail on his story with the book; don't invent or infer it. The card that ships with this PR is a neutral placeholder without that line.
+
 | Title | Author | Final | Lane | Why it missed |
 | --- | --- | --- | --- | --- |
-| *Eat That Frog!* | Brian Tracy | 3.07 | Crowd favorite | On 3 of the 6 public lists; the Professor scored it 1, and its one big idea fits in a sentence |
+| *The Miracle Morning* | Hal Elrod | 2.68 | Crowd favorite | A long-running bestseller; the Professor and the Skeptic scored it 1. Joe's choice: it was influential for him (replaced *Eat That Frog!*) |
 | *Why We Sleep* | Matthew Walker | 3.31 | Crowd favorite | The Skeptic scored it 1 over disputed claims; *Rest* and *The Power of Full Engagement* carry recovery |
 | *The Procrastination Equation* | Piers Steel | 3.38 | Specialist's pick (Skeptic, 5) | Lost the procrastination slot to *The Now Habit* 4 to 2 |
 

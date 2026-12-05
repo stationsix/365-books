@@ -27,7 +27,7 @@ Live: https://stationsix.github.io/365-books/ (deploys on every push to `main`).
 - Batch 2 (Innovation and Technology): complete. All 30 picks verified.
 - Batch 3 (Mindset for Builders): complete. All 35 picks verified.
 - Batch 4 (Management, Teams and Culture): complete. All 30 picks verified (Work Rules! replaced The Practice of Management; The Effective Executive is Drucker's pick for Habits).
-- Batch 5 (Habits, Focus and Performance): selection drafted in `planning/batches/batch05-habits-focus.md`, waiting on Joe's approval. No Batch 5 summaries until he approves it; unattended runs stop here and list it as the open question.
+- Batch 5 (Habits, Focus and Performance): selection drafted in `planning/batches/batch05-habits-focus.md`, waiting on Joe's approval. No Batch 5 summaries until he approves it; unattended runs stop here and list it as the open question. Before finalizing Batch 5's honorable mentions, ask Joe for more detail on his story with *The Miracle Morning* and add a line about it to its card; don't write that line without him.
 - Later batches: Claude chooses the theme order and drafts each selection in time to keep summaries flowing. Joe approves each selection before its books are summarized.
 - Accounts, hosting and brand (exploring, Joe deciding): reader accounts via Supabase, move to Cloudflare with a private repo and a custom domain, possible new brand name. Read `planning/accounts-hosting-brand.md` first; its open questions are Joe's call.
 - Site: progress logging via GitHub Issue form + Action, Pagefind search, Amazon affiliate tag (after ~20 summaries), custom domain once there's content.
