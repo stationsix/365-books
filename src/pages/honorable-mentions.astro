@@ -1,16 +1,23 @@
 ---
 // Honorable mentions: books that missed a theme's list but earned a nod.
 // Source: src/data/honorable-mentions.json. They are not summarized and don't count toward the 365.
+// Further exploration (optional per theme): src/data/further-exploration.json. Books that missed for a
+// structural reason but are useful for a specific purpose.
 import Base from '../layouts/Base.astro';
 import mentions from '../data/honorable-mentions.json';
+import explore from '../data/further-exploration.json';
 import { themes } from '../lib/books';
 import ThemeIcon from '../components/ThemeIcon.astro';
 import { url } from '../lib/url';
 
-const lanes = { crowd: 'Crowd favorite', specialist: "Specialist's pick" };
+const lanes = { crowd: 'Crowd favorite', specialist: "Specialist's pick", runner: 'Top runner-up' };
 const groups = themes
-  .map((t) => ({ theme: t, items: mentions.filter((m) => m.theme === t.slug) }))
-  .filter((g) => g.items.length > 0);
+  .map((t) => ({
+    theme: t,
+    items: mentions.filter((m) => m.theme === t.slug),
+    extra: explore.filter((e) => e.theme === t.slug),
+  }))
+  .filter((g) => g.items.length > 0 || g.extra.length > 0);
 ---
 
 <Base title="Honorable mentions" description="Famous books and panel favorites that didn't make a theme's list, and why.">
@@ -21,8 +28,13 @@ const groups = themes
       <p class="lead">
         Up to three per theme: books that didn't make the list but deserve a word. A{' '}
         <strong>crowd favorite</strong> is famous and widely read but scored low with the panel. A{' '}
-        <strong>specialist's pick</strong> got a 5 from the persona who leads that theme and still lost.
+        <strong>specialist's pick</strong> got a 5 from the persona who leads that theme and still lost. A{' '}
+        <strong>top runner-up</strong> is the highest-scoring book that missed the list.
         They aren't summarized and don't count toward the 365.
+      </p>
+      <p>
+        Some themes also list books for <strong>further exploration</strong>: books that don't fit the
+        summary format or the list, but are worth reading for a specific purpose.
       </p>
       <p class="note">Scores and reasons are the panel's, which means Claude's judgment. See <a href={url('/how-its-made/')}>how it's made</a>.</p>
     </header>
@@ -43,6 +55,23 @@ const groups = themes
             </li>
           ))}
         </ul>
+        {g.extra.length > 0 && (
+          <>
+            <h3 class="explore-header">Further exploration</h3>
+            <ul class="mentions">
+              {g.extra.map((e) => (
+                <li>
+                  <p class="mention__lane">Further exploration · score {e.final.toFixed(2)}</p>
+                  <h3><em>{e.title}</em></h3>
+                  <p class="mention__meta">{e.author} · {e.year}</p>
+                  <p>{e.what_it_is}</p>
+                  <p class="mention__why"><strong>Why it's not on the list:</strong> {e.why_not}</p>
+                  <p class="mention__why"><strong>Useful for:</strong> {e.useful_for}</p>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
       </section>
     ))}
   </article>
@@ -72,5 +101,6 @@ const groups = themes
   .mention__meta { color: var(--muted); font-size: 15px; }
   .mention__why { font-size: 15px; color: var(--muted); }
   .mention__why strong { color: var(--text); }
+  .explore-header { margin: 32px 0 16px; font-size: 18px; }
   @media (max-width: 900px) { .mentions { grid-template-columns: 1fr; } }
 </style>

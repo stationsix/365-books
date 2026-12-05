@@ -108,14 +108,22 @@ Ties are broken by panel score, then by the Skeptic's score as the theme's lead 
 12. **One routing after scoring.** *The Organized Mind* (3.34) is about how the brain handles information overload and decisions, a better fit for Decisions and Behavioral Economics. It carries its score.
 
 ## Honorable mentions
-Up to three per theme from books that missed the list (alternates allowed). A **crowd favorite** is culturally popular (on two or more of the public lists, or a famous long-running bestseller) but scored low. A **specialist's pick** got a 5 from the theme's lead persona, here the Skeptic, and still lost. They get a short card on the site's Honorable mentions page, no full summary, and don't count toward the 365. Card text lives in `src/data/honorable-mentions.json`.
+Up to three per theme from books that missed the list (alternates allowed). A **crowd favorite** is culturally popular (on two or more of the public lists, or a famous long-running bestseller) but scored low. A **specialist's pick** got a 5 from the theme's lead persona, here the Skeptic, and still lost. A **top runner-up** is the highest-scoring book that missed (lane added 2026-12-05). They get a short card on the site's Honorable mentions page, no full summary, and don't count toward the 365. Card text lives in `src/data/honorable-mentions.json`.
 
 **Note for drafting:** *The Miracle Morning* card should carry a line on why the book mattered to Joe. Before writing it, ask Joe for more detail on his story with the book; don't invent or infer it. The card that ships with this PR is a neutral placeholder without that line.
 
 | Title | Author | Final | Lane | Why it missed |
 | --- | --- | --- | --- | --- |
 | *The Miracle Morning* | Hal Elrod | 2.68 | Crowd favorite | A long-running bestseller; the Professor and the Skeptic scored it 1. Joe's choice: it was influential for him (replaced *Eat That Frog!*) |
+| *Digital Minimalism* | Cal Newport | 3.65 | Top runner-up | Highest-scoring book to miss; kept out only by the author cap |
 | *Why We Sleep* | Matthew Walker | 3.31 | Crowd favorite | The Skeptic scored it 1 over disputed claims; *Rest* and *The Power of Full Engagement* carry recovery |
+
+## Further exploration
+Books that missed for a structural reason but are useful for a specific purpose. Optional; used only when a book truly fits. Card text lives in `src/data/further-exploration.json`.
+
+| Title | Author | Final | Why it's not on the list | Useful for |
+| --- | --- | --- | --- | --- |
+| *Daily Rituals* | Mason Currey | 3.28 | A catalogue, not an argument: nothing for the summary format or the AI-era lens to work with | A menu of real routines to borrow from and mix (Joe's suggestion) |
 
 ## Alternates
 | Title | Author | Final | Nominated by | Why not a pick |
