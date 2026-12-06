@@ -32,7 +32,7 @@ Persona scores: Operator / Professor / Skeptic / Mindset Coach / Modernist / Rea
 | 8 | *Good Habits, Bad Habits* | Wendy Wood | 2019 | 3.98 | 3 / 5 / 5 / 3 / 4 / 4 | Professor |
 | 9 | *Get It Done* | Ayelet Fishbach | 2022 | 3.96 | 4 / 5 / 5 / 3 / 4 / 4 | Public lists |
 | 10 | *The Power of Habit* | Charles Duhigg | 2012 | 3.93 | 4 / 3 / 3 / 4 / 3 / 5 | Public lists |
-| 11 | *Tiny Habits* | BJ Fogg | 2019 | 3.92 | 4 / 4 / 3 / 4 / 3 / 5 | Public lists |
+| 11 | *Tiny Habits* | BJ Fogg | 2020 | 3.92 | 4 / 4 / 3 / 4 / 3 / 5 | Public lists |
 | 12 | *Attention Span* | Gloria Mark | 2023 | 3.88 | 3 / 5 / 5 / 3 / 5 / 3 | Professor |
 | 13 | *The 80/20 Principle* | Richard Koch | 1997 | 3.85 | 4 / 3 / 3 / 3 / 4 / 4 | Public lists |
 | 14 | *Choke* | Sian Beilock | 2010 | 3.80 | 4 / 5 / 4 / 4 / 3 / 4 | Professor |
