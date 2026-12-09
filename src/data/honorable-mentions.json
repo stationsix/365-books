@@ -163,5 +163,38 @@
     "final": 3.65,
     "blurb": "Newport makes the case for a philosophy of technology use: keep the few digital tools that serve what you value, drop the rest, and reset with a 30-day digital declutter.",
     "why_not": "It was the highest-scoring book in the theme to miss the list. Quality didn't keep it out; the site's two-books-per-author cap did. Newport's So Good They Can't Ignore You is in Mindset for Builders, and Deep Work took his second slot here."
+  },
+  {
+    "theme": "leadership",
+    "title": "The 21 Irrefutable Laws of Leadership",
+    "author": "John C. Maxwell",
+    "year": 1998,
+    "lane": "crowd",
+    "champion": null,
+    "final": 3.03,
+    "blurb": "Maxwell's best-known book defines leadership as influence and sets out 21 laws, starting with the Law of the Lid: a person's leadership ability caps how effective they and their organization can be.",
+    "why_not": "It appears on four of the six lists the panel drew from, and the Reader's Advocate scored it 5 for how easy it is to use. The Professor and the Skeptic scored it 1: the laws are asserted through stories rather than tested. The Leadership Challenge covers similar ground with survey research behind it."
+  },
+  {
+    "theme": "leadership",
+    "title": "Leadership Without Easy Answers",
+    "author": "Ronald A. Heifetz",
+    "year": 1994,
+    "lane": "runner",
+    "champion": null,
+    "final": 3.67,
+    "blurb": "The book that founded adaptive leadership. Heifetz separates technical problems, which experts can solve, from adaptive challenges, where a leader's job is to help people face hard realities and change, not to hand them answers.",
+    "why_not": "It was the highest-scoring book in the theme to miss the list. Leadership on the Line, which Heifetz wrote with Marty Linsky in 2002, carries the same model in a more practical form, and the panel chose not to spend two slots on one framework."
+  },
+  {
+    "theme": "leadership",
+    "title": "How the Mighty Fall",
+    "author": "Jim Collins",
+    "year": 2009,
+    "lane": "runner",
+    "champion": null,
+    "final": 3.55,
+    "blurb": "Collins turns his research on great companies around and asks how they decline. He traces five stages, starting with hubris born of success and ending with capitulation, and argues that decline can be caught and reversed if leaders see it early.",
+    "why_not": "It scored above the cutoff. Quality didn't keep it out; the site's two-books-per-author cap did. Good to Great and Great by Choice took Collins's two slots."
   }
 ]
