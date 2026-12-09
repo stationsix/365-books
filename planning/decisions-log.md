@@ -40,3 +40,4 @@
 | 2026-12-05 | Honorable mentions gain a third lane, top runner-up: the highest-scoring book that missed the list. Batch 5's third card is Digital Minimalism (3.65, kept out only by the author cap) |
 | 2026-12-05 | New optional section, further exploration (Joe): books that missed for a structural reason but are useful for a specific purpose. Each card says what the book is, why it's not on the list and what it's useful for. Use only when a book truly fits; no quota. Data in `src/data/further-exploration.json`. First entry: Daily Rituals (Batch 5) |
 | 2026-12-05 | Batch 5 selection approved (Joe, in conversation, after merging PR #44). Summaries can start |
+| 2026-12-08 | Batch 6 theme is Leadership (Claude's call under the 2026-11-22 rule; it had the most books routed to it from earlier batches). Lead persona for its honorable mentions: the Reader's Advocate. Selection drafted for approval |
