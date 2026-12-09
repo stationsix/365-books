@@ -52,6 +52,9 @@ const groups = themes
               <p class="mention__meta">{m.author} · {m.year}</p>
               <p>{m.blurb}</p>
               <p class="mention__why"><strong>Why it missed:</strong> {m.why_not}</p>
+              {'joe_note' in m && m.joe_note && (
+                <p class="mention__joe"><strong>Why it's here, from Joe:</strong> {m.joe_note}</p>
+              )}
             </li>
           ))}
         </ul>
@@ -101,6 +104,7 @@ const groups = themes
   .mention__meta { color: var(--muted); font-size: 15px; }
   .mention__why { font-size: 15px; color: var(--muted); }
   .mention__why strong { color: var(--text); }
+  .mention__joe { font-size: 15px; border-left: 2px solid var(--brand); padding-left: 12px; }
   .explore-header { margin: 32px 0 16px; font-size: 18px; }
   @media (max-width: 900px) { .mentions { grid-template-columns: 1fr; } }
 </style>
