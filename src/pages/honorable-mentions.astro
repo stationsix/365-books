@@ -9,6 +9,7 @@ import explore from '../data/further-exploration.json';
 import { themes } from '../lib/books';
 import ThemeIcon from '../components/ThemeIcon.astro';
 import { url } from '../lib/url';
+import { mentionId } from '../lib/mentions';
 
 const lanes = { crowd: 'Crowd favorite', specialist: "Specialist's pick", runner: 'Top runner-up' };
 const groups = themes
@@ -44,7 +45,7 @@ const groups = themes
         <h2 class="section-header hm-header"><span class="num">{String(i + 1).padStart(2, '0')}</span> /<ThemeIcon slug={g.theme.slug} size={20} class="hm-icon" />{g.theme.name}</h2>
         <ul class="mentions">
           {g.items.map((m) => (
-            <li>
+            <li id={mentionId(m.title)}>
               <p class="mention__lane">
                 {lanes[m.lane as keyof typeof lanes]}{m.champion && ` · ${m.champion}`} · score {m.final.toFixed(2)}
               </p>

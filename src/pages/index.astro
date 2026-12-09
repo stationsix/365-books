@@ -6,6 +6,8 @@ import ProgressGrid from '../components/ProgressGrid.astro';
 import ThemeIcon from '../components/ThemeIcon.astro';
 import { byRank, getLiveBooks, newestFirst, sumTags, themeName, themes, verdictStats } from '../lib/books';
 import { url } from '../lib/url';
+import mentions from '../data/honorable-mentions.json';
+import { mentionId } from '../lib/mentions';
 
 const books = await getLiveBooks();
 const totals = sumTags(books);
@@ -18,9 +20,12 @@ const verdicts = [
 // The home page shows only the newest few; every live book is listed under its theme.
 const LATEST_COUNT = 3;
 const latest = newestFirst(books).slice(0, LATEST_COUNT);
+const lanes = { crowd: 'Crowd favorite', specialist: "Specialist's pick", runner: 'Top runner-up' };
 const themeCounts = themes.map((t) => {
   const themeBooks = byRank(books.filter((b) => b.data.theme === t.slug));
-  return { ...t, books: themeBooks, done: themeBooks.length };
+  // Honorable mentions close out each theme's list; full cards live on /honorable-mentions/.
+  const themeMentions = mentions.filter((m) => m.theme === t.slug);
+  return { ...t, books: themeBooks, done: themeBooks.length, mentions: themeMentions };
 });
 ---
 
@@ -114,6 +119,22 @@ const themeCounts = themes.map((t) => {
                     </li>
                   ))}
                 </ul>
+                {t.mentions.length > 0 && (
+                  <div class="theme__mentions">
+                    <p class="label theme__mentions-label">Honorable mentions</p>
+                    <ul class="theme__books">
+                      {t.mentions.map((m) => (
+                        <li>
+                          <a class="theme-book theme-book--mention" href={url(`/honorable-mentions/#${mentionId(m.title)}`)}>
+                            <span class="theme-book__title"><em>{m.title}</em></span>
+                            <span class="theme-book__author">{m.author}</span>
+                            <span class="theme-book__lane">{lanes[m.lane as keyof typeof lanes]}</span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
               </details>
             ) : (
               <div class="theme__head">
@@ -224,6 +245,11 @@ const themeCounts = themes.map((t) => {
   .theme-book__title { grid-area: title; font-weight: 600; line-height: 1.3; }
   .theme-book__author { grid-area: author; color: var(--muted); font-size: 14px; }
   .theme-book__verdict { grid-area: verdict; }
+  .theme__mentions { padding: 8px 18px 8px; }
+  .theme__mentions-label { margin: 8px 0 4px; color: var(--muted); }
+  .theme__mentions .theme__books { padding: 0; }
+  .theme-book--mention { grid-template-columns: 1fr auto; grid-template-areas: 'title lane' 'author lane'; }
+  .theme-book__lane { grid-area: lane; font-family: var(--font-mono); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); text-align: right; white-space: nowrap; }
   .library__more { margin: 16px 0 0; font-family: var(--font-mono); font-size: 14px; }
 
   @media (max-width: 860px) {
@@ -239,5 +265,7 @@ const themeCounts = themes.map((t) => {
     .themes { grid-template-columns: 1fr; }
     .theme__books { grid-template-columns: 1fr; }
     .theme-book { grid-template-columns: 1fr 80px; }
+    .theme-book--mention { grid-template-columns: 1fr; grid-template-areas: 'lane' 'title' 'author'; }
+    .theme-book--mention .theme-book__lane { text-align: left; }
   }
 </style>
