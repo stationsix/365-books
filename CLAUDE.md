@@ -31,3 +31,4 @@ Live: https://stationsix.github.io/365-books/ (deploys on every push to `main`).
 - Later batches: Claude chooses the theme order and drafts each selection in time to keep summaries flowing. Joe approves each selection before its books are summarized.
 - Accounts, hosting and brand (exploring, Joe deciding): reader accounts via Supabase, move to Cloudflare with a private repo and a custom domain, possible new brand name. Read `planning/accounts-hosting-brand.md` first; its open questions are Joe's call.
 - Site: progress logging via GitHub Issue form + Action, Pagefind search, Amazon affiliate tag (after ~20 summaries), custom domain once there's content.
+- Site maintenance: upgrade Astro to the latest 7.x (local is 7.4.0) and move the markdown plugins in `astro.config.mjs` to the new `unified({...})` setup from `@astrojs/markdown-remark`, so the deprecation warning in `npm run dev` goes away. Do both on a work branch and confirm the build passes before the PR.
