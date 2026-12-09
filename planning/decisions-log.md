@@ -41,3 +41,5 @@
 | 2026-12-05 | New optional section, further exploration (Joe): books that missed for a structural reason but are useful for a specific purpose. Each card says what the book is, why it's not on the list and what it's useful for. Use only when a book truly fits; no quota. Data in `src/data/further-exploration.json`. First entry: Daily Rituals (Batch 5) |
 | 2026-12-05 | Batch 5 selection approved (Joe, in conversation, after merging PR #44). Summaries can start |
 | 2026-12-08 | Batch 6 theme is Leadership (Claude's call under the 2026-11-22 rule; it had the most books routed to it from earlier batches). Lead persona for its honorable mentions: the Reader's Advocate. Selection drafted for approval |
+| 2026-12-08 | Honorable mentions (Joe): books kept out only by the site's own rules (author cap, overlap) get cards first; crowd favorites fill any slot left. Batch 6 cards: Leadership Without Easy Answers, How the Mighty Fall, The 21 Irrefutable Laws of Leadership |
+| 2026-12-08 | Batch 6 selection approved (Joe, in conversation): both Pfeffer books kept; The Prince not lifted, so the list follows the scores. Summaries can start after Batch 5 |

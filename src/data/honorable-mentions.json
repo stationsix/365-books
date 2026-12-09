@@ -177,17 +177,6 @@
   },
   {
     "theme": "leadership",
-    "title": "The 48 Laws of Power",
-    "author": "Robert Greene",
-    "year": 1998,
-    "lane": "crowd",
-    "champion": null,
-    "final": 3.15,
-    "blurb": "A long-running bestseller that distills power into 48 maxims, each illustrated with stories from history, beginning with \"never outshine the master.\"",
-    "why_not": "Four of the six personas scored it 2: it reads as a catalogue of tactics for courtiers more than a guide to leading people. Jeffrey Pfeffer's Power, which made the list, makes the case that power matters in organizations with research behind it."
-  },
-  {
-    "theme": "leadership",
     "title": "Leadership Without Easy Answers",
     "author": "Ronald A. Heifetz",
     "year": 1994,
@@ -196,5 +185,16 @@
     "final": 3.67,
     "blurb": "The book that founded adaptive leadership. Heifetz separates technical problems, which experts can solve, from adaptive challenges, where a leader's job is to help people face hard realities and change, not to hand them answers.",
     "why_not": "It was the highest-scoring book in the theme to miss the list. Leadership on the Line, which Heifetz wrote with Marty Linsky in 2002, carries the same model in a more practical form, and the panel chose not to spend two slots on one framework."
+  },
+  {
+    "theme": "leadership",
+    "title": "How the Mighty Fall",
+    "author": "Jim Collins",
+    "year": 2009,
+    "lane": "runner",
+    "champion": null,
+    "final": 3.55,
+    "blurb": "Collins turns his research on great companies around and asks how they decline. He traces five stages, starting with hubris born of success and ending with capitulation, and argues that decline can be caught and reversed if leaders see it early.",
+    "why_not": "It scored above the cutoff. Quality didn't keep it out; the site's two-books-per-author cap did. Good to Great and Great by Choice took Collins's two slots."
   }
 ]

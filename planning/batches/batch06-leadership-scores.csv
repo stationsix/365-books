@@ -31,14 +31,14 @@ pick,Who Says Elephants Can't Dance?,Louis V. Gerstner Jr.,2002,US,Claude (canon
 pick,Leadership: In Turbulent Times,Doris Kearns Goodwin,2018,US,Reader's Advocate,SF,3.53,3.4,3.67,3,4,3,4,3,5,3,4,3,3,3,5,,Four presidents and how adversity shaped their leadership
 pick,Hit Refresh,Satya Nadella,2017,mixed,Public lists,Routed from Management,3.53,3.4,3.67,4,3,2,4,5,4,3,3,3,3,5,4,,Culture renewal at Microsoft
 pick,Leadership Is an Art,Max De Pree,1987,US,Mindset Coach,RD,3.5,3.5,3.5,3,3,3,5,3,4,3,5,3,3,3,4,,The leader as servant and debtor
-alternate,Leaders Eat Last,Simon Sinek,2014,US,Public lists,SF;RD;BU;HS;Routed from Management,3.49,3.65,3.33,3,2,2,5,3,5,4,4,3,3,3,5,Sinek's second slot went to Start with Why (his first is The Infinite Game in Mindset),The circle of safety
+alternate,Leaders Eat Last,Simon Sinek,2014,US,Public lists,SF;RD;BU;HS;Routed from Management,3.49,3.65,3.33,3,2,2,5,3,5,4,4,3,3,3,5,Below cutoff; Sinek's cap would also block it,The circle of safety
 alternate,The Dichotomy of Leadership,"Jocko Willink, Leif Babin",2018,US,Public lists,SF,3.47,3.6,3.33,4,2,3,4,3,4,3,4,4,4,3,4,Below cutoff; extends Extreme Ownership rather than adding a new idea,Balancing the opposing pulls of leadership
 alternate,Built to Last,"Jim Collins, Jerry I. Porras",1994,US,Public lists,SF;Routed from Strategy,3.46,3.75,3.17,4,3,2,3,3,4,5,3,4,3,3,4,"Below cutoff; would spend Collins's second slot, which went to Great by Choice",Visionary companies; core ideology and BHAGs
 alternate,Legacy,James Kerr,2013,non-US,Public lists,RD,3.45,3.4,3.5,4,2,2,5,3,5,3,4,3,3,3,5,Below cutoff; the strongest non-US candidate to miss,Leadership lessons from the All Blacks
 alternate,True North,"Bill George, Peter Sims",2007,US,Public lists,SM;BU,3.44,3.55,3.33,3,3,2,5,3,4,4,4,3,3,3,4,Below cutoff; On Becoming a Leader and Leadership Is an Art carry the inner-work case,Authentic leadership from life stories
 routed,Tribes,Seth Godin,2008,US,Public lists,SF;SM,3.33,3.5,3.17,3,2,2,4,4,4,4,3,3,3,4,4,Route to Marketing and Brand,Anyone can lead a tribe
 cut,Leadership Without Easy Answers,Ronald A. Heifetz,1994,US,Professor,Wildcard,3.67,4.0,3.33,2,5,4,3,4,2,4,5,5,3,4,2,Overlap: Leadership on the Line carries Heifetz's adaptive-leadership model in practical form; honorable mention (top runner-up),The founding text of adaptive leadership
-cut,How the Mighty Fall,Jim Collins,2009,US,Claude (canon),K,3.55,3.6,3.5,4,3,3,3,4,4,3,4,4,3,4,4,Author cap: Collins's two slots went to Good to Great and Great by Choice,"Five stages of decline, starting with hubris"
+cut,How the Mighty Fall,Jim Collins,2009,US,Claude (canon),K,3.55,3.6,3.5,4,3,3,3,4,4,3,4,4,3,4,4,Author cap: Collins's two slots went to Good to Great and Great by Choice; honorable mention (top runner-up),"Five stages of decline, starting with hubris"
 cut,Leadership and Self-Deception,The Arbinger Institute,2000,US,Public lists,SF,3.43,3.7,3.17,3,2,2,5,3,4,4,4,4,3,3,4,Below cutoff,Getting out of the box
 cut,Trillion Dollar Coach,"Eric Schmidt, Jonathan Rosenberg, Alan Eagle",2019,US,Operator,Wildcard,3.43,3.35,3.5,5,2,2,4,3,5,3,3,3,4,3,5,Below cutoff,Bill Campbell's coaching of Silicon Valley leaders
 cut,The Mind of the Leader,"Rasmus Hougaard, Jacqueline Carter",2018,non-US,Mindset Coach,HBR,3.41,3.15,3.67,3,3,3,5,4,4,2,3,3,4,4,4,Below cutoff,"Mindfulness, selflessness and compassion"
@@ -48,7 +48,7 @@ cut,Wooden on Leadership,"John Wooden, Steve Jamison",2005,US,Public lists,SM,3.
 cut,Leadership and the One Minute Manager,"Ken Blanchard, Patricia Zigarmi, Drea Zigarmi",1985,US,Operator,Wildcard,3.31,3.45,3.17,4,3,2,3,2,5,4,3,3,4,2,5,Below cutoff,Situational leadership as a fable
 cut,The Prince,Niccolo Machiavelli,1532,non-US,Claude (canon),Routed from Strategy,3.2,3.9,2.5,2,3,3,2,2,3,5,5,4,2,3,3,Below cutoff on its Batch 1 score (carried); flag 3,"Power and statecraft; written 1513, published 1532"
 cut,Leading,"Alex Ferguson, Michael Moritz",2015,non-US,Reader's Advocate,Wildcard,3.19,3.05,3.33,4,2,3,4,2,5,3,3,3,3,2,5,Below cutoff,Lessons from 26 years at Manchester United
-cut,The 48 Laws of Power,Robert Greene,1998,US,Public lists,SF;Routed from Mindset,3.15,3.8,2.5,2,2,2,2,3,4,5,4,4,2,3,4,Below cutoff; honorable mention (crowd favorite),Power as a game of historical maxims
+cut,The 48 Laws of Power,Robert Greene,1998,US,Public lists,SF;Routed from Mindset,3.15,3.8,2.5,2,2,2,2,3,4,5,4,4,2,3,4,Below cutoff,Power as a game of historical maxims
 cut,The Truth About Leadership,"James M. Kouzes, Barry Z. Posner",2010,US,Public lists,RD,3.12,2.9,3.33,3,3,3,4,3,4,2,4,2,3,3,4,Below cutoff; The Leadership Challenge holds Kouzes and Posner's research,Ten truths distilled from their research
 cut,It's Your Ship,D. Michael Abrashoff,1999,US,Operator,Wildcard,3.11,3.05,3.17,4,2,2,4,2,5,3,3,2,4,2,5,Below cutoff; Turn the Ship Around! covers a ship command with a fuller method,Command of the USS Benfold
 cut,Good Power,Ginni Rometty,2023,US,Modernist,HBR;HS,3.08,3.0,3.17,3,2,2,4,4,4,2,3,3,3,4,4,Below cutoff,IBM's former CEO on changing in service of others
