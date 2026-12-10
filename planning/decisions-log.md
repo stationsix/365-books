@@ -43,3 +43,4 @@
 | 2026-12-08 | Batch 6 theme is Leadership (Claude's call under the 2026-11-22 rule; it had the most books routed to it from earlier batches). Lead persona for its honorable mentions: the Reader's Advocate. Selection drafted for approval |
 | 2026-12-08 | Honorable mentions (Joe): books kept out only by the site's own rules (author cap, overlap) get cards first; crowd favorites fill any slot left. Batch 6 cards: Leadership Without Easy Answers, How the Mighty Fall, The 21 Irrefutable Laws of Leadership |
 | 2026-12-08 | Batch 6 selection approved (Joe, in conversation): both Pfeffer books kept; The Prince not lifted, so the list follows the scores. Summaries can start after Batch 5 |
+| 2026-12-10 | Batch 7 theme is Entrepreneurship (Claude's call under the 2026-11-22 rule; Joe agreed in conversation). It had the biggest open canon and 14 books routed to it. Lead persona for its honorable mentions: the Operator. Selection drafted for approval |

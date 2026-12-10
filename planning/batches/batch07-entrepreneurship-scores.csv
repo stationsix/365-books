@@ -1,0 +1,66 @@
+status,title,author,year,origin,nominator,sources,final,rubric,panel,operator,professor,skeptic,coach,modernist,advocate,inf,dur,dist,prac,ai,read,reason,note
+pick,The Lean Startup,Eric Ries,2011,US,Public lists,SF;SS;VV;BL;TB;Routed from earlier batches,4.44,4.55,4.33,5,4,3,4,5,5,5,4,5,5,4,4,,Build-measure-learn and the minimum viable product
+pick,The Hard Thing About Hard Things,Ben Horowitz,2014,US,Public lists,SF;SS;VV;TB;Routed from earlier batches,4.33,4.5,4.17,5,3,4,4,4,5,5,4,4,5,4,5,,The founder-CEO's job when nothing works
+pick,The Mom Test,Rob Fitzpatrick,2013,non-US,Public lists,SF;SS,4.33,4.5,4.17,5,3,4,3,5,5,3,5,5,5,5,5,,How to learn from customers who are being polite
+pick,The E-Myth Revisited,Michael E. Gerber,1995,US,Public lists,SF;ZP;BL;Routed from earlier batches,4.30,4.6,4.0,5,3,3,4,4,5,5,5,4,5,4,4,,Technician vs. entrepreneur; the business as a system
+pick,The Four Steps to the Epiphany,Steve Blank,2005,US,Public lists,SF;VV,4.03,4.4,3.67,4,5,4,2,4,3,5,5,5,4,4,2,,Customer development; the source Lean Startup builds on
+pick,Why Startups Fail,Tom Eisenmann,2021,US,Skeptic,Wildcard;SS,3.93,3.7,4.17,4,5,5,3,4,4,3,3,5,4,4,4,,Six failure patterns from Harvard research
+pick,Rework,"Jason Fried, David Heinemeier Hansson",2010,mixed,Public lists,SF;SS;TB;Routed from earlier batches,3.88,4.1,3.67,4,2,3,4,4,5,4,4,4,4,4,5,,"Small, calm, profitable"
+pick,Hackers & Painters,Paul Graham,2004,US,Modernist,Wildcard,3.83,4.0,3.67,3,4,3,3,5,4,4,4,4,3,5,4,,"Essays on startups, wealth and making things"
+pick,Traction,"Gabriel Weinberg, Justin Mares",2015,US,Public lists,Routed from earlier batches,3.78,3.9,3.67,5,3,3,3,4,4,3,4,4,5,4,4,,Bullseye: testing channels to find first customers
+pick,Lean Analytics,"Alistair Croll, Benjamin Yoskovitz",2013,non-US,Modernist,Wildcard,3.73,3.8,3.67,5,3,4,2,5,3,3,4,4,4,5,3,,"One metric that matters, by stage and model"
+pick,The Personal MBA,Josh Kaufman,2010,US,Reader's Advocate,Routed from earlier batches from Strategy,3.73,3.95,3.5,4,2,3,4,3,5,4,4,3,5,3,5,,
+pick,Small Giants,Bo Burlingham,2005,US,Public lists,Routed from earlier batches,3.72,3.6,3.83,4,4,4,4,3,4,3,4,5,3,3,4,,Companies that choose to be great instead of big
+pick,The Minimalist Entrepreneur,Sahil Lavingia,2021,US,Modernist,Wildcard,3.69,3.55,3.83,5,2,3,4,5,4,2,3,3,5,5,5,,"Profitable from day one, community first"
+pick,Founders at Work,Jessica Livingston,2007,US,Public lists,SF;SS,3.69,3.55,3.83,4,4,4,3,4,4,4,4,3,3,3,4,,Founders' own accounts of the early days
+pick,The 4-Hour Workweek,Tim Ferriss,2007,US,Public lists,SF;SS;Routed from earlier batches,3.67,4.0,3.33,3,2,2,4,4,5,5,3,4,3,4,5,,"Lifestyle design, automation and outsourcing"
+pick,The Founder's Dilemmas,Noam Wasserman,2012,US,Skeptic,Wildcard;TB,3.66,3.65,3.67,4,5,5,2,3,3,3,4,5,4,3,3,,Rich vs. king: the data on founder choices
+pick,Made in America,"Sam Walton, John Huey",1992,US,Public lists,SF,3.61,3.55,3.67,5,3,3,4,3,4,4,4,3,3,3,4,,Founder memoir: Walmart
+pick,Anything You Want,Derek Sivers,2011,mixed,Public lists,SF;BL,3.61,3.55,3.67,4,2,3,5,3,5,3,4,4,3,3,5,,Forty short lessons from CD Baby
+pick,Let My People Go Surfing,Yvon Chouinard,2005,US,Mindset Coach,Wildcard,3.60,3.7,3.5,3,3,3,5,3,4,4,4,4,3,3,4,,Founder memoir and philosophy: Patagonia
+pick,Built to Sell,John Warrillow,2011,non-US,Public lists,SF,3.59,3.85,3.33,5,2,3,3,3,4,3,4,4,5,3,5,,A business that runs (and sells) without the owner
+pick,The $100 Startup,Chris Guillebeau,2012,US,Public lists,SF;SS;BL,3.55,3.6,3.5,4,2,3,4,3,5,4,3,3,4,3,5,,Microbusinesses started on almost nothing
+pick,Shoe Dog,Phil Knight,2016,US,Public lists,SF,3.55,3.6,3.5,3,3,3,5,2,5,5,4,3,2,2,5,,Founder memoir: Nike's first eighteen years
+pick,Profit First,Mike Michalowicz,2014,US,Public lists,ZP;BL,3.54,3.75,3.33,5,2,3,3,2,5,4,3,4,5,2,5,,Pay profit first; cash management for owners
+pick,Effectuation,Saras D. Sarasvathy,2008,US,Professor,Wildcard,3.52,3.55,3.5,3,5,4,3,4,2,3,4,5,3,4,2,,How expert entrepreneurs actually reason
+pick,Lost and Founder,Rand Fishkin,2018,US,Public lists,BL;TB,3.49,3.15,3.83,4,3,4,4,4,4,2,3,4,4,3,4,,What startup myths cost one founder
+pick,The Messy Middle,Scott Belsky,2018,US,Operator,Wildcard,3.48,3.3,3.67,4,3,3,4,4,4,2,3,4,4,4,4,,Enduring the long middle of a venture
+pick,Blitzscaling,"Reid Hoffman, Chris Yeh",2018,US,Public lists,Routed from earlier batches,3.48,3.8,3.17,4,3,2,2,5,3,4,3,4,3,5,4,,Speed over efficiency under uncertainty
+pick,The Art of the Start 2.0,Guy Kawasaki,2015,US,Public lists,SF;Routed from earlier batches,3.47,3.6,3.33,4,2,3,4,3,4,4,3,3,4,3,5,,"Starting anything, from pitch to launch"
+pick,Company of One,Paul Jarvis,2019,non-US,Mindset Coach,Wildcard,3.40,3.3,3.5,3,2,3,5,4,4,2,3,4,4,4,4,,The case against growth
+pick,High Growth Handbook,Elad Gil,2018,US,Operator,Wildcard,3.39,3.45,3.33,5,3,3,2,4,3,3,3,3,5,4,3,,"Scaling from 10 to 1,000 people"
+alternate,The Startup Owner's Manual,"Steve Blank, Bob Dorf",2012,US,Public lists,SF;SS,3.65,3.8,3.5,4,4,4,2,4,3,4,4,3,5,4,2,"Overlaps The Four Steps to the Epiphany (same author, same method); lost 4 to 2",Step-by-step customer development
+alternate,Running Lean,Ash Maurya,2012,mixed,Public lists,Routed from earlier batches,3.62,3.75,3.5,4,3,3,3,4,4,3,4,3,5,4,4,Overlaps The Lean Startup and Lean Analytics; lost 4 to 2 (flag 1),Lean Canvas and a working plan for lean
+alternate,Value Proposition Design,"Alexander Osterwalder, Yves Pigneur, Gregory Bernarda, Alan Smith",2014,non-US,Claude (canon),K,3.41,3.65,3.17,4,3,3,2,4,3,3,4,3,5,4,3,Overlaps Business Model Generation (Strategy) and The Mom Test,Fit between customer jobs and the offer
+alternate,That Will Never Work,Marc Randolph,2019,US,Public lists,TB,3.35,3.2,3.5,4,2,3,4,3,5,3,3,3,3,3,5,Below cutoff; the strongest founder memoir to miss,Founder memoir: the birth of Netflix
+alternate,Disciplined Entrepreneurship,Bill Aulet,2013,US,Professor,Wildcard,3.33,3.5,3.17,4,4,3,2,3,3,3,4,3,5,3,3,Below cutoff; the best classroom method to miss,MIT's 24 steps
+routed,The Power Law,Sebastian Mallaby,2022,non-US,Claude (canon),K,3.62,3.4,3.83,3,5,4,2,5,4,3,3,4,2,5,4,"Route to Money: Finance, Investing, Economics",History of venture capital
+routed,The Entrepreneurial State,Mariana Mazzucato,2013,non-US,Professor,Wildcard,3.44,3.55,3.33,2,5,4,2,4,3,4,3,5,2,4,3,"Route to Money: Finance, Investing, Economics",The state as risk-taker behind innovation
+routed,Traction (EOS),Gino Wickman,2007,US,Public lists,SF,3.42,3.85,3.0,4,2,2,3,3,4,4,4,3,5,3,4,Route to Operations and Systems,Entrepreneurial Operating System
+routed,Clockwork,Mike Michalowicz,2018,US,Public lists,BL;Routed from earlier batches,3.20,3.4,3.0,4,2,2,3,3,4,3,3,3,5,3,4,Route to Operations and Systems,A business that runs itself
+routed,Subscribed,"Tien Tzuo, Gabe Weisert",2018,US,Public lists,ZP,3.08,3.15,3.0,3,3,3,2,4,3,3,3,3,3,4,3,Route to Marketing and Brand,The subscription business model
+routed,Scaling Up,Verne Harnish,2014,US,Public lists,Routed from earlier batches,2.99,3.15,2.83,4,2,2,3,3,3,3,3,3,4,3,3,Route to Operations and Systems,Rockefeller Habits 2.0
+routed,"Capitalism, Socialism and Democracy",Joseph A. Schumpeter,1942,non-US,Claude (canon),K,2.92,3.5,2.33,1,5,3,1,3,1,5,4,5,1,3,1,"Route to Money: Finance, Investing, Economics",Creative destruction
+cut,Beyond Entrepreneurship 2.0,"Jim Collins, Bill Lazier",2020,US,Public lists,BL,3.34,3.35,3.33,4,3,3,3,3,4,3,4,3,4,3,3,Author cap (Collins's two slots are in Leadership),Turning a startup into an enduring company
+cut,Buy Then Build,Walker Deibel,2018,US,Operator,Wildcard,3.32,3.3,3.33,5,3,3,2,3,4,2,3,4,5,3,4,Below cutoff,Entrepreneurship by acquisition
+cut,Lean Customer Development,Cindy Alvarez,2014,US,Operator,Wildcard,3.32,3.3,3.33,4,3,3,2,4,4,2,3,3,5,4,4,Below cutoff,Customer interviews for product teams
+cut,Made in Japan,Akio Morita,1986,non-US,Professor,Wildcard,3.25,3.0,3.5,4,4,4,3,3,3,3,3,4,2,3,3,Below cutoff,"Founder memoir: Sony, and the Japanese way of business"
+cut,Venture Deals,"Brad Feld, Jason Mendelson",2011,US,Public lists,VV,3.25,3.5,3.0,5,3,3,1,3,3,3,4,3,5,3,3,Below cutoff; a reference on term sheets rather than an argument,Term sheets explained
+cut,Startup Nation,"Dan Senor, Saul Singer",2009,mixed,Reader's Advocate,Wildcard,3.22,3.1,3.33,3,4,3,3,3,4,3,3,4,2,3,4,Below cutoff,Why Israel produces so many startups
+cut,The Start-up of You,"Reid Hoffman, Ben Casnocha",2012,US,Public lists,SF,3.21,3.25,3.17,3,2,2,4,4,4,3,3,3,3,4,4,Below cutoff,Run your career like a startup
+cut,Getting to Plan B,"John Mullins, Randy Komisar",2009,US,Professor,Wildcard,3.19,3.05,3.33,4,4,4,2,3,3,2,3,4,4,3,3,Below cutoff,Testing the business model until it works
+cut,Super Founders,Ali Tamaseb,2021,mixed,Skeptic,Wildcard,3.19,3.05,3.33,3,4,4,2,4,3,2,3,4,3,4,3,Below cutoff,Data on what billion-dollar founders had in common
+cut,What You Do Is Who You Are,Ben Horowitz,2019,US,Claude (canon),K,3.13,3.1,3.17,3,3,3,3,3,4,3,3,3,3,3,4,Below cutoff,Culture through history's examples
+cut,Secrets of Sand Hill Road,Scott Kupor,2019,US,Public lists,VV;BL,3.12,3.25,3.0,4,3,3,1,3,4,3,3,3,4,3,4,Below cutoff; overlaps Venture Deals,"How VCs think, from the inside"
+cut,How I Built This,Guy Raz,2020,US,Public lists,TB,3.03,2.9,3.17,3,2,2,4,3,5,3,3,2,3,2,5,Below cutoff,Lessons from the podcast's founders
+cut,Masters of Scale,"Reid Hoffman, June Cohen, Deron Triff",2021,US,Public lists,BL,3.01,2.85,3.17,3,2,2,4,4,4,2,3,2,3,4,4,Below cutoff,Podcast lessons in book form
+cut,My Life and Work,"Henry Ford, Samuel Crowther",1922,US,Claude (canon),K,2.97,3.1,2.83,3,4,2,2,3,3,4,3,3,2,3,3,Below cutoff,Ford on production and enterprise
+cut,Startup CEO,Matt Blumberg,2013,US,Public lists,VV,2.95,2.9,3.0,5,2,3,2,3,3,2,3,2,5,3,3,Below cutoff,Field guide for first-time CEOs
+cut,Losing My Virginity,Richard Branson,1998,non-US,Reader's Advocate,Wildcard,2.94,3.05,2.83,3,2,2,4,2,4,4,3,3,2,2,4,Below cutoff,Founder memoir: Virgin
+cut,The Startup Way,Eric Ries,2017,US,Claude (canon),K,2.92,3.0,2.83,3,3,2,3,3,3,3,3,2,4,3,3,Below cutoff; overlaps The Lean Startup,Lean startup inside big companies
+cut,Delivering Happiness,Tony Hsieh,2010,US,Public lists,SF;ZP;Routed from earlier batches from Leadership,2.88,3.1,2.67,3,1,1,4,2,5,4,2,3,3,2,5,Below cutoff (score carried from Batch 4); honorable mention (crowd favorite),Zappos culture
+cut,Unapologetically Ambitious,Shellye Archambeau,2020,US,Public lists,SS,2.85,2.7,3.0,3,2,2,4,3,4,2,3,3,3,2,4,Below cutoff,Career memoir of a Silicon Valley CEO
+cut,Grinding It Out,"Ray Kroc, Robert Anderson",1977,US,Reader's Advocate,Wildcard,2.82,2.8,2.83,4,2,2,3,2,4,3,3,3,2,2,4,Below cutoff,Founder memoir: McDonald's
+cut,Pour Your Heart Into It,"Howard Schultz, Dori Jones Yang",1997,US,Mindset Coach,Wildcard,2.82,2.8,2.83,3,2,2,4,2,4,3,3,2,3,2,4,Below cutoff,Founder memoir: Starbucks
+cut,Crush It!,Gary Vaynerchuk,2009,US,Public lists,SF;TB,2.71,2.75,2.67,3,1,1,4,3,4,3,2,2,3,3,4,Below cutoff,Turn a passion into a personal brand
+cut,The Millionaire Fastlane,MJ DeMarco,2011,US,Public lists,SF;BL,2.62,2.75,2.5,3,1,1,4,2,4,3,2,3,3,2,4,Below cutoff,Build a business instead of saving slowly
