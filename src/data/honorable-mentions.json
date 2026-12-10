@@ -197,5 +197,38 @@
     "final": 3.55,
     "blurb": "Collins turns his research on great companies around and asks how they decline. He traces five stages, starting with hubris born of success and ending with capitulation, and argues that decline can be caught and reversed if leaders see it early.",
     "why_not": "It scored above the cutoff. Quality didn't keep it out; the site's two-books-per-author cap did. Good to Great and Great by Choice took Collins's two slots."
+  },
+  {
+    "theme": "entrepreneurship",
+    "title": "The Startup Owner's Manual",
+    "author": "Steve Blank, Bob Dorf",
+    "year": 2012,
+    "lane": "runner",
+    "champion": null,
+    "final": 3.65,
+    "blurb": "Blank's customer development method turned into a step-by-step field guide. It treats a startup as a temporary organization searching for a repeatable, scalable business model, uses the Business Model Canvas to organize the founders' guesses, and walks through testing each one with customers, with checklists for every step.",
+    "why_not": "It was the highest-scoring book in the theme to miss the list. The Four Steps to the Epiphany, Blank's original statement of the same method, took the place, and The Lean Startup already carries the most usable version of it. The panel chose not to spend a third slot on one process."
+  },
+  {
+    "theme": "entrepreneurship",
+    "title": "Running Lean",
+    "author": "Ash Maurya",
+    "year": 2012,
+    "lane": "runner",
+    "champion": null,
+    "final": 3.62,
+    "blurb": "Maurya's hands-on guide to lean startup practice. It introduces the Lean Canvas, his one-page adaptation of the Business Model Canvas for early-stage ventures, and shows how to find the riskiest assumptions in a plan and test them with customers before building much.",
+    "why_not": "It scored above the cutoff and missed only on overlap. The list already covers the method (The Lean Startup), its source (The Four Steps to the Epiphany), its metrics (Lean Analytics) and customer interviews (The Mom Test), and the canvas it adapts is Business Model Generation, which is in Strategy."
+  },
+  {
+    "theme": "entrepreneurship",
+    "title": "Delivering Happiness",
+    "author": "Tony Hsieh",
+    "year": 2010,
+    "lane": "crowd",
+    "champion": null,
+    "final": 2.88,
+    "blurb": "Hsieh's account of his path from LinkExchange, the company he co-founded and sold to Microsoft in 1999, to running Zappos, where he made culture the first priority: ten core values used in hiring, customer service as everyone's job, and an offer that paid new hires to quit if they didn't fit.",
+    "why_not": "It appears on two of the six lists the panel drew from and was a number one New York Times bestseller. It scored 2.88 when the Management panel first weighed it, with the Professor and the Skeptic at 1: it is one company's story told by its CEO, and the claim that happiness drives profit is argued from Zappos alone."
   }
 ]
