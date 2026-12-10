@@ -1,6 +1,6 @@
 # Batch 7: Entrepreneurship (theme 7), v01
 
-Status: **drafted for Joe's approval, 2026-12-10.** 65 candidates scored, 30 picks, 5 alternates, 7 routed to other themes. Fourteen books were routed here from Batches 1 to 6; the two already scored in earlier batches (*The Personal MBA* in Batch 1, *Delivering Happiness* in Batch 4) carry their scores over unchanged, and the rest were scored fresh here.
+Status: **approved by Joe, 2026-12-10, with the 30 picks as drafted.** He kept *The 4-Hour Workweek* (flag 2), ruled that scores win over the authors' gender (flag 3), and moved *Running Lean* to an honorable mention without displacing any pick (flag 1). 65 candidates scored, 30 picks, 5 alternates, 7 routed to other themes. Fourteen books were routed here from Batches 1 to 6; the two already scored in earlier batches (*The Personal MBA* in Batch 1, *Delivering Happiness* in Batch 4) carry their scores over unchanged, and the rest were scored fresh here.
 
 ## How to review
 Mark each pick **approve**, **veto** or **swap**. Anything you don't mark counts as approved. Three calls are flagged for you below: *Running Lean* kept out on overlap, *The 4-Hour Workweek* kept in despite two low scores, and the thinnest share of women authors of any batch.
@@ -102,8 +102,8 @@ Ties are broken by unrounded score, then panel score, then the Operator's score 
 8. **Hackers & Painters.** Paul Graham's essays place 8th on the Modernist's nomination. The Operator scored it 3 (it's essays, not a method), but its pieces on how startups create wealth shaped a generation of founders, and the essays are free online, which makes verification easy.
 9. **Author caps.** Jim Collins's two slots are in Leadership, so *Beyond Entrepreneurship 2.0* is cut. Alexander Osterwalder's second slot was open, but *Value Proposition Design* overlaps *Business Model Generation* and is an alternate. Reid Hoffman places *Blitzscaling* and nothing else (*Masters of Scale* and *The Start-up of You* scored lower). Ben Horowitz's *What You Do Is Who You Are* is a culture book, which is Management's ground. Mike Michalowicz places *Profit First*; *Clockwork* was routed.
 
-## Honorable mentions (proposed)
-Up to three per theme from books that missed the list (alternates allowed). Per your 2026-12-08 rule, books kept out only by the site's own rules (author cap, overlap) get cards first, and crowd favorites fill any slot left. Card text goes into `src/data/honorable-mentions.json` after you approve.
+## Honorable mentions (approved)
+Up to three per theme from books that missed the list (alternates allowed). Per your 2026-12-08 rule, books kept out only by the site's own rules (author cap, overlap) get cards first, and crowd favorites fill any slot left. Cards are in `src/data/honorable-mentions.json`.
 
 | Title | Author | Final | Lane | Why it missed |
 | --- | --- | --- | --- | --- |
@@ -111,7 +111,7 @@ Up to three per theme from books that missed the list (alternates allowed). Per 
 | *Running Lean* | Ash Maurya | 3.62 | Top runner-up | Above the cutoff; cut only on overlap (flag 1) |
 | *Delivering Happiness* | Tony Hsieh | 2.88 | Crowd favorite | On two of the six lists and a long-running bestseller; scored low in Batch 4 and the score carries |
 
-The Operator's 5s that missed (*Venture Deals*, *Buy Then Build*, *Startup CEO*) were passed over for the specialist lane because three cards is the cap. *Venture Deals* is a candidate for further exploration: it missed because it's a reference rather than an argument, and it's the book to read before signing a term sheet. Your call whether to card it.
+The Operator's 5s that missed (*Venture Deals*, *Buy Then Build*, *Startup CEO*) were passed over for the specialist lane because three cards is the cap. *Venture Deals* was suggested for further exploration (a reference rather than an argument, useful before signing a term sheet); not carded unless Joe asks.
 
 ## Alternates
 | Title | Author | Final | Nominated by | Why not a pick |
