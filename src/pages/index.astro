@@ -27,7 +27,7 @@ const themeCounts = themes.map((t) => {
   // Honorable mentions close out each theme's list; full cards live on /honorable-mentions/.
   const themeMentions = mentions.filter((m) => m.theme === t.slug);
   // Placement notes: famous books a reader might expect here that live in another theme.
-  // The note links to the book once its summary is live; until then it names the theme.
+  // The note links to the book once its summary is live.
   const notes = placementNotes
     .filter((n) => n.theme === t.slug)
     .map((n) => ({ ...n, book: books.find((b) => b.data.title === n.title) }));
@@ -143,8 +143,8 @@ const themeCounts = themes.map((t) => {
                 )}
                 {t.notes.map((n) => (
                   <p class="theme__note">
-                    Looking for <em>{n.title}</em>? {n.note}{' '}
-                    {n.book ? <a href={url(`/books/${n.book.id}/`)}>Read the summary</a> : <span>That theme arrives in a later batch.</span>}
+                    Looking for <em>{n.title}</em>? {n.note}
+                    {n.book && <>{' '}<a href={url(`/books/${n.book.id}/`)}>Read the summary</a></>}
                   </p>
                 ))}
               </details>
