@@ -1,0 +1,64 @@
+status,title,author,year,origin,nominator,sources,final,rubric,panel,operator,professor,skeptic,coach,modernist,advocate,inf,dur,dist,prac,ai,read,reason,note
+pick,Positioning,"Al Ries, Jack Trout",1981,US,Public lists,SF;SH;IN;CX;BI,4.47,4.60,4.33,5,4,3,4,5,5,5,5,5,4,4,4,,Owning a position in the prospect's mind
+pick,Crossing the Chasm,Geoffrey A. Moore,1991,US,Public lists,SF;IN;BI;Routed from earlier batches,4.30,4.60,4.00,5,5,3,3,4,4,5,5,5,4,4,4,,The gap between early adopters and the mainstream
+pick,Made to Stick,"Chip Heath, Dan Heath",2007,US,Public lists,SF;SH;Routed from earlier batches,4.23,4.45,4.00,4,4,3,4,4,5,4,5,4,5,4,5,,Six traits of ideas that survive (SUCCESs)
+pick,Scientific Advertising,Claude C. Hopkins,1923,US,Professor,Wildcard,4.18,4.35,4.00,4,5,4,3,5,3,4,5,5,4,4,4,,"Advertising as salesmanship, tested and measured"
+pick,Obviously Awesome,April Dunford,2019,non-US,Public lists,BL;CX;BI;Routed from earlier batches,4.17,4.00,4.33,5,3,4,4,5,5,3,4,4,5,4,5,,A repeatable process for product positioning
+pick,How Brands Grow,Byron Sharp,2010,non-US,Public lists,SF;BI,4.04,4.25,3.83,4,5,5,2,4,3,4,5,5,4,4,3,,"Evidence for reach, penetration and mental availability"
+pick,Ogilvy on Advertising,David Ogilvy,1983,mixed,Public lists,SF;BL;BI,4.02,4.20,3.83,4,4,3,4,3,5,5,4,4,4,3,5,,The craft of advertising that sells
+pick,This Is Marketing,Seth Godin,2018,US,Public lists,SF;SH,3.98,3.95,4.00,4,3,3,5,4,5,4,4,3,4,4,5,,Marketing as serving the smallest viable audience
+pick,Purple Cow,Seth Godin,2003,US,Public lists,SF;BI;Routed from earlier batches,3.97,4.10,3.83,4,3,2,4,5,5,4,4,4,3,5,5,,Be remarkable or be invisible
+pick,Contagious,Jonah Berger,2013,US,Public lists,SF;SH;BI,3.89,3.95,3.83,4,4,4,3,3,5,4,4,4,4,3,5,,Six drivers of word of mouth (STEPPS)
+pick,Alchemy,Rory Sutherland,2019,non-US,Mindset Coach,Wildcard,3.84,3.85,3.83,3,3,3,5,4,5,3,4,5,3,4,5,,The value of ideas that don't make logical sense
+pick,Hacking Growth,"Sean Ellis, Morgan Brown",2017,US,Public lists,SH;BI,3.81,3.95,3.67,5,3,3,3,4,4,4,3,4,5,4,4,,Cross-functional growth teams and rapid experiments
+pick,Everybody Writes,Ann Handley,2014,US,Public lists,SH;CX,3.76,3.85,3.67,4,2,3,4,4,5,3,4,3,5,4,5,,Writing as every marketer's core skill
+pick,The Long and the Short of It,"Les Binet, Peter Field",2013,non-US,Skeptic,Wildcard,3.73,3.80,3.67,4,5,5,2,4,2,4,4,4,4,4,2,,"Brand building vs. sales activation, from campaign data"
+pick,The Attention Merchants,Tim Wu,2016,US,Skeptic,Wildcard,3.72,3.60,3.83,2,5,4,3,5,4,3,4,4,2,5,4,,A history of harvesting attention to sell it
+alternate,Permission Marketing,Seth Godin,1999,US,Public lists,SF;SH;IN,3.72,4.10,3.33,3,4,3,3,3,4,5,4,5,3,3,4,Seth Godin's two-book cap; This Is Marketing and Purple Cow scored higher (flag 2),Earning attention instead of interrupting
+pick,Hooked,Nir Eyal,2014,US,Public lists,SF;SH;BL;CX;Routed from earlier batches,3.70,3.90,3.50,4,3,2,3,5,4,4,3,4,4,4,5,,The hook model for habit-forming products
+pick,The Experience Economy,"B. Joseph Pine II, James H. Gilmore",1999,US,Professor,Wildcard,3.70,3.90,3.50,3,5,3,3,4,3,4,4,5,3,4,3,,Staging experiences as a distinct economic offering
+pick,Product-Led Growth,Wes Bush,2019,non-US,Modernist,Wildcard,3.68,3.70,3.67,5,2,3,3,5,4,3,3,4,5,4,4,,Letting the product do the acquiring
+pick,Different,Youngme Moon,2010,US,Professor,Wildcard,3.68,3.70,3.67,3,4,3,4,4,4,3,4,4,3,4,5,,"Why competition makes brands alike, and how to escape"
+pick,Building a StoryBrand,Donald Miller,2017,US,Public lists,SF;SH,3.63,3.75,3.50,5,2,2,4,3,5,4,3,3,5,3,5,,"The customer as hero, the brand as guide"
+pick,$100M Offers,Alex Hormozi,2021,US,Public lists,BL,3.58,3.65,3.50,5,2,2,4,3,5,3,3,4,5,3,5,,Building an offer too good to refuse
+pick,Selling the Invisible,Harry Beckwith,1997,US,Public lists,SH;IN,3.53,3.55,3.50,4,3,3,3,3,5,3,4,3,4,3,5,,"Marketing services, where the product can't be seen"
+pick,The Cluetrain Manifesto,"Rick Levine, Christopher Locke, Doc Searls, David Weinberger",2000,US,Modernist,Wildcard,3.49,3.65,3.33,2,4,3,3,5,3,4,3,4,2,5,4,,Markets are conversations
+pick,Building Distinctive Brand Assets,Jenni Romaniuk,2018,non-US,Skeptic,Wildcard,3.49,3.65,3.33,4,4,5,2,3,2,3,4,4,5,3,3,,"Building the colors, shapes and cues buyers recognize"
+pick,Confessions of the Pricing Man,Hermann Simon,2015,non-US,Operator,Wildcard,3.47,3.60,3.33,5,4,3,2,3,3,3,4,4,4,3,4,,"How price drives profit, from the pricing consultant"
+alternate,The 22 Immutable Laws of Marketing,"Al Ries, Jack Trout",1993,US,Public lists,SF,3.47,3.60,3.33,4,3,2,3,3,5,4,3,3,4,3,5,"Overlaps Positioning (same authors, same core idea); lost 4 to 2","Twenty-two rules on leadership, category and focus"
+pick,The Tipping Point,Malcolm Gladwell,2000,non-US,Public lists,SF;Routed from earlier batches,3.43,3.70,3.17,2,3,2,4,3,5,5,3,4,2,3,5,,How ideas spread like epidemics
+pick,"Trust Me, I'm Lying",Ryan Holiday,2012,US,Public lists,SF,3.42,3.50,3.33,2,3,4,2,5,4,3,3,4,2,5,5,,A media manipulator's account of how blogs make news
+alternate,Zag,Marty Neumeier,2006,US,Mindset Coach,Wildcard,3.42,3.50,3.33,4,2,2,4,4,4,3,3,3,4,4,5,Overlaps Purple Cow and Different on radical differentiation; lost 4 to 2,Radical differentiation in 17 steps
+pick,The Brand Gap,Marty Neumeier,2003,US,Claude (canon),K,3.37,3.40,3.33,3,3,2,4,3,5,3,4,3,3,3,5,,Bridging business strategy and design
+pick,The 1-Page Marketing Plan,Allan Dib,2016,non-US,Public lists,SF;SH;BL;Routed from earlier batches,3.34,3.35,3.33,5,2,2,3,3,5,3,3,2,5,3,5,,A nine-box marketing plan for small business
+alternate,Tested Advertising Methods,John Caples,1932,US,Public lists,SH,3.33,3.50,3.17,4,3,3,2,4,3,3,4,3,4,4,3,Overlaps Scientific Advertising (the same test-and-measure school),Headlines and copy proven by mail-order tests
+alternate,Confessions of an Advertising Man,David Ogilvy,1963,mixed,Reader's Advocate,Wildcard,3.33,3.50,3.17,3,3,2,4,2,5,4,4,3,3,2,5,"Overlaps Ogilvy on Advertising (same author, the later and fuller book)","Ogilvy's first book, on running an agency"
+cut,Tribes,Seth Godin,2008,US,Public lists,SF;SM;Routed from Batch 6,3.33,3.50,3.17,3,2,2,4,4,4,4,3,3,3,4,4,Seth Godin's two-book cap; below cutoff,Anyone can lead a tribe
+pick,The Ultimate Question 2.0,"Fred Reichheld, Rob Markey",2011,US,Operator,Wildcard,3.33,3.65,3.00,5,3,2,2,3,3,4,3,4,4,3,4,,Net Promoter Score and loyalty as growth
+cut,Play Bigger,"Al Ramadan, Dave Peterson, Christopher Lochhead, Kevin Maney",2016,US,Modernist,Wildcard,3.28,3.40,3.17,4,3,2,3,4,3,3,3,4,3,4,4,Below cutoff,"Category design: create the market, then lead it"
+cut,"Hey, Whipple, Squeeze This",Luke Sullivan,1998,US,Mindset Coach,Wildcard,3.26,3.35,3.17,3,2,2,4,3,5,3,3,3,4,3,5,Below cutoff,A copywriter's guide to great ads
+cut,"They Ask, You Answer",Marcus Sheridan,2017,US,Operator,Wildcard,3.26,3.35,3.17,5,2,3,3,2,4,3,3,3,5,2,5,Below cutoff,Answering buyers' real questions as content
+cut,Guerrilla Marketing,Jay Conrad Levinson,1984,US,Public lists,SF;IN,3.25,3.50,3.00,4,3,2,3,2,4,4,3,4,4,2,4,Below cutoff,Low-budget marketing for small business
+cut,No Logo,Naomi Klein,1999,non-US,Skeptic,Wildcard,3.23,3.45,3.00,1,4,4,3,3,3,5,3,4,1,3,4,Below cutoff,The case against brand culture
+cut,$100M Leads,Alex Hormozi,2023,US,Public lists,BL,3.21,3.25,3.17,5,2,2,3,3,4,2,3,3,5,3,5,Below cutoff,Four core ways to get leads
+cut,Why We Buy,Paco Underhill,1999,US,Reader's Advocate,Wildcard,3.18,3.20,3.17,3,3,3,3,2,5,3,3,4,3,2,5,Below cutoff,Observational science of shopping
+cut,Building Strong Brands,David A. Aaker,1996,US,Professor,Wildcard,3.14,3.45,2.83,3,5,3,2,2,2,4,4,4,3,2,3,Below cutoff,Brand equity and brand identity systems
+cut,Designing Brand Identity,Alina Wheeler,2003,US,Public lists,BI,3.14,3.45,2.83,4,3,3,2,2,3,4,4,3,4,2,3,Below cutoff,Reference process for brand identity work
+cut,Breakthrough Advertising,Eugene M. Schwartz,1966,US,Claude (canon),K,3.12,3.40,2.83,4,3,2,3,3,2,3,4,4,4,3,2,Below cutoff,Matching copy to the market's awareness
+cut,Subscribed,"Tien Tzuo, Gabe Weisert",2018,US,Public lists,ZP;Routed from Batch 7,3.08,3.15,3.00,3,3,3,2,4,3,3,3,3,3,4,3,Below cutoff,The subscription business model
+cut,Marketing Artificial Intelligence,"Paul Roetzer, Mike Kaput",2022,US,Modernist,Wildcard,3.05,3.10,3.00,4,2,2,2,5,3,2,2,3,4,5,4,Below cutoff,A marketer's primer on AI tools and adoption
+cut,All Marketers Are Liars,Seth Godin,2005,US,Public lists,SF,3.05,3.10,3.00,3,2,2,4,3,4,3,3,3,3,3,4,Below cutoff,Marketing as the stories customers tell themselves
+cut,The New Rules of Marketing and PR,David Meerman Scott,2007,US,Public lists,SF,2.94,3.05,2.83,3,2,2,3,3,4,3,2,3,4,3,4,Below cutoff,Publishing directly to buyers online
+cut,Growth Hacker Marketing,Ryan Holiday,2014,US,Public lists,SF;BL,2.92,3.00,2.83,3,2,2,3,3,4,3,2,3,3,3,5,Below cutoff,A short primer on growth hacking
+cut,Marketing Management,Philip Kotler,1967,US,Professor,Wildcard,2.84,3.35,2.33,2,5,3,1,2,1,5,4,3,3,2,1,Below cutoff,The standard marketing textbook
+cut,Inside the Tornado,Geoffrey A. Moore,1995,US,Claude (canon),Routed from earlier batches,2.83,3.00,2.67,3,3,3,2,3,2,3,3,3,3,3,3,Below cutoff,Hypergrowth after the chasm
+cut,Differentiate or Die,"Jack Trout, Steve Rivkin",2000,US,Claude (canon),Routed from earlier batches,2.81,2.95,2.67,3,2,2,3,3,3,3,3,2,3,3,4,Below cutoff,Differentiation as survival
+cut,The Life of P.T. Barnum,P. T. Barnum,1855,US,Public lists,IN,2.76,2.85,2.67,2,3,2,3,3,3,3,3,3,2,3,3,Below cutoff,The showman's own account of promotion
+cut,"Jab, Jab, Jab, Right Hook",Gary Vaynerchuk,2013,US,Public lists,SF;BL,2.71,2.75,2.67,3,2,2,3,2,4,3,2,3,3,2,4,Below cutoff,"Give value on social, then ask"
+cut,The Anatomy of Buzz,Emanuel Rosen,2000,US,Public lists,BI,2.68,2.70,2.67,3,3,3,2,2,3,2,3,3,3,2,4,Below cutoff,How word-of-mouth networks work
+cut,Unleashing the Ideavirus,Seth Godin,2000,US,Claude (canon),Routed from earlier batches,2.63,2.75,2.50,2,2,2,3,3,3,3,2,3,2,3,4,Below cutoff,Ideas that spread customer to customer
+cut,Epic Content Marketing,Joe Pulizzi,2013,US,Public lists,SH,2.63,2.75,2.50,3,2,2,3,2,3,3,2,2,4,2,4,Below cutoff,Content marketing as a business strategy
+cut,Lovemarks,Kevin Roberts,2004,non-US,Reader's Advocate,Wildcard,2.55,2.60,2.50,2,2,1,4,2,4,3,2,3,2,2,4,Below cutoff,"Brands that earn love, not just respect"
+cut,Buyology,Martin Lindstrom,2008,non-US,Public lists,SH;IN,2.47,2.60,2.33,2,2,1,3,2,4,3,2,3,2,2,4,Below cutoff,Neuromarketing studies of why we buy
+cut,Dotcom Secrets,Russell Brunson,2015,US,Public lists,SF;BL,2.46,2.75,2.17,4,1,1,2,2,3,3,2,2,4,2,4,Below cutoff,Sales funnels for online business
+cut,Top of Mind,John Hall,2017,US,Public lists,SH;BL,2.43,2.35,2.50,3,2,2,3,2,3,2,2,2,3,2,4,Below cutoff,Staying memorable through helpful content
