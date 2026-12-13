@@ -179,4 +179,4 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Modernist | 3 | Candor and team-first ideas hold, but its technology stories predate today's tools. |
 | The Reader's Advocate | 5 | Pixar stories make it the management book people pass along. |
 
-**Final score 3.89** (rubric 3.95, panel 3.83), ranked 14th of 68 Management, Teams and Culture candidates, level with *The Culture Code* and listed just behind it. A Mindset Coach wildcard nominated in Batch 2 (Innovation and Technology) and routed here by that batch's debate over the Coach's nominees (item 10), because its lessons are about running a creative culture. It carried its 3.89 score with it.
+**Final score 3.89** (rubric 3.95, panel 3.83), ranked 15th of 68 Management, Teams and Culture candidates, level with *The Culture Code* and listed just behind it. A Mindset Coach wildcard nominated in Batch 2 (Innovation and Technology) and routed here by that batch's debate over the Coach's nominees (item 10), because its lessons are about running a creative culture. It carried its 3.89 score with it.

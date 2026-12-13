@@ -178,4 +178,4 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Modernist | 4 | When tools never stop, deciding when to stop becomes the human skill. |
 | The Reader's Advocate | 4 | Lively stories and a clear structure, if long on examples. |
 
-**Final score 3.59** (rubric 3.35, panel 3.83), ranked 21st of 66 Habits, Focus and Performance candidates. It was one of the Modernist's wildcards. It tied *The Pomodoro Technique* on 3.59 and went ahead on panel score, under the theme's tie-break rule. When the panel cut *Why We Sleep* over disputed claims, it left recovery to this book and *The Power of Full Engagement*.
+**Final score 3.59** (rubric 3.35, panel 3.83), ranked 22nd of 66 Habits, Focus and Performance candidates. It was one of the Modernist's wildcards. It tied *The Pomodoro Technique* on 3.59 and went ahead on panel score, under the theme's tie-break rule. When the panel cut *Why We Sleep* over disputed claims, it left recovery to this book and *The Power of Full Engagement*.

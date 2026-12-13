@@ -185,4 +185,4 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Modernist | 4 | The high-tech illusion is the right warning for teams adopting AI tools. |
 | The Reader's Advocate | 4 | Short, witty chapters you can read in any order. |
 
-**Final score 4.02** (rubric 4.20, panel 3.83), ranked 11th of 68 Management, Teams and Culture candidates. It sits just behind *The Coaching Habit* (4.05) and just ahead of *Thanks for the Feedback* (3.95); a 1989 BYTE review called it the *Mythical Man-Month* for the 1990s, and Brooks's book sits in the Innovation and Technology theme.
+**Final score 4.02** (rubric 4.20, panel 3.83), ranked 12th of 68 Management, Teams and Culture candidates. It sits just behind *The Coaching Habit* (4.05) and just ahead of *Thanks for the Feedback* (3.95); a 1989 BYTE review called it the *Mythical Man-Month* for the 1990s, and Brooks's book sits in the Innovation and Technology theme.

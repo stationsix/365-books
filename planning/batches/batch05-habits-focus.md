@@ -2,6 +2,8 @@
 
 Status: **approved by Joe, 2026-12-05** (with two swaps). 66 candidates scored, 30 picks, 5 alternates, 1 routed to another theme. Fourteen books were routed here from Batches 1 to 4; *Four Thousand Weeks* carries its Batch 3 score unchanged, and the rest were scored fresh here.
 
+**Revised 2026-12-13 (Joe):** the author cap is now two books per author within a theme, not across the site. *Digital Minimalism* (3.65) joins as a 31st pick at 18th, tied with *Measure What Matters* on every measure and listed first alphabetically. *A World Without Email*, Newport's third book here, takes its place as the top runner-up honorable mention. The theme grows to 31; Decisions and Money drop to 29 so the total stays 365. Debate 11 below records the original call.
+
 ## How to review
 Mark each pick **approve**, **veto** or **swap**. Anything you don't mark counts as approved. Three calls are flagged for you below (the Skeptic as lead persona and the popular books it cost, the two old books at the bottom, and the size of the habit and attention clusters).
 
@@ -17,7 +19,7 @@ Mark each pick **approve**, **veto** or **swap**. Anything you don't mark counts
 
 Sources: SF = [Shortform, 100 Best Productivity Books](https://shortform.com/best-books/genre/best-productivity-books-of-all-time) · TT = [TeamBuilding.com, Best Time Management Books](https://teambuilding.com/blog/time-management-books) · TF = [TeamBuilding.com, Best Focus Books](https://teambuilding.com/blog/focus-books) · DGH = [Develop Good Habits, 33 Best Habit Books](https://www.developgoodhabits.com/top-habit-books/) · EN = [Entrepreneur, 17 Best Time Management and Productivity Books](https://www.entrepreneur.com/living/15-of-the-best-time-management-and-productivity-books-of/329378) · SY = [Scott H. Young, The 10 Best Books on Productivity](https://www.goodreads.com/author_blog_posts/22678271-the-10-best-books-on-productivity) · K = Claude (canon)
 
-## The 30 picks
+## The 31 picks
 Persona scores: Operator / Professor / Skeptic / Mindset Coach / Modernist / Reader's Advocate.
 
 | # | Title | Author | Year | Final | Personas | Nominated by |
@@ -39,19 +41,20 @@ Persona scores: Operator / Professor / Skeptic / Mindset Coach / Modernist / Rea
 | 15 | *The Shallows* | Nicholas Carr | 2010 | 3.76 | 2 / 4 / 4 / 3 / 5 / 4 | Claude (canon) |
 | 16 | *Four Thousand Weeks* | Oliver Burkeman | 2021 | 3.74 | 3 / 3 / 4 / 4 / 4 / 5 | Modernist |
 | 17 | *Time Smart* | Ashley Whillans | 2020 | 3.67 | 3 / 5 / 5 / 3 / 4 / 4 | Skeptic |
-| 18 | *Measure What Matters* | John Doerr | 2018 | 3.65 | 5 / 3 / 3 / 2 / 4 / 4 | Claude (canon) |
-| 19 | *The Now Habit* | Neil Fiore | 1989 | 3.63 | 4 / 3 / 3 / 5 / 3 / 4 | Public lists |
-| 20 | *The Willpower Instinct* | Kelly McGonigal | 2011 | 3.61 | 3 / 3 / 3 / 5 / 3 / 5 | Public lists |
-| 21 | *Rest* | Alex Soojung-Kim Pang | 2016 | 3.59 | 3 / 4 / 4 / 4 / 4 / 4 | Modernist |
-| 22 | *The Pomodoro Technique* | Francesco Cirillo | 2006 | 3.59 | 4 / 2 / 3 / 3 / 3 / 5 | Reader's Advocate |
-| 23 | *Work Clean* | Dan Charnas | 2016 | 3.58 | 5 / 3 / 3 / 3 / 4 / 4 | Operator |
-| 24 | *Peak Performance* | Brad Stulberg, Steve Magness | 2017 | 3.56 | 4 / 3 / 4 / 4 / 3 / 4 | Mindset Coach |
-| 25 | *The 4 Disciplines of Execution* | Chris McChesney, Sean Covey, Jim Huling | 2012 | 3.54 | 5 / 3 / 3 / 2 / 3 / 4 | Claude (canon) |
-| 26 | *How to Take Smart Notes* | Sonke Ahrens | 2017 | 3.52 | 3 / 4 / 4 / 2 / 5 / 3 | Professor |
-| 27 | *Parkinson's Law* | C. Northcote Parkinson | 1957 | 3.52 | 3 / 3 / 4 / 2 / 4 / 4 | Skeptic |
-| 28 | *Building a Second Brain* | Tiago Forte | 2022 | 3.52 | 4 / 2 / 3 / 2 / 5 / 4 | Modernist |
-| 29 | *The Procrastination Equation* | Piers Steel | 2011 | 3.38 | 3 / 5 / 5 / 3 / 3 / 3 | Skeptic |
-| 30 | *How to Live on 24 Hours a Day* | Arnold Bennett | 1908 | 3.37 | 3 / 3 / 3 / 4 / 3 / 4 | Professor |
+| 18 | *Digital Minimalism* | Cal Newport | 2019 | 3.65 | 3 / 3 / 3 / 4 / 4 / 4 | Public lists |
+| 19 | *Measure What Matters* | John Doerr | 2018 | 3.65 | 5 / 3 / 3 / 2 / 4 / 4 | Claude (canon) |
+| 20 | *The Now Habit* | Neil Fiore | 1989 | 3.63 | 4 / 3 / 3 / 5 / 3 / 4 | Public lists |
+| 21 | *The Willpower Instinct* | Kelly McGonigal | 2011 | 3.61 | 3 / 3 / 3 / 5 / 3 / 5 | Public lists |
+| 22 | *Rest* | Alex Soojung-Kim Pang | 2016 | 3.59 | 3 / 4 / 4 / 4 / 4 / 4 | Modernist |
+| 23 | *The Pomodoro Technique* | Francesco Cirillo | 2006 | 3.59 | 4 / 2 / 3 / 3 / 3 / 5 | Reader's Advocate |
+| 24 | *Work Clean* | Dan Charnas | 2016 | 3.58 | 5 / 3 / 3 / 3 / 4 / 4 | Operator |
+| 25 | *Peak Performance* | Brad Stulberg, Steve Magness | 2017 | 3.56 | 4 / 3 / 4 / 4 / 3 / 4 | Mindset Coach |
+| 26 | *The 4 Disciplines of Execution* | Chris McChesney, Sean Covey, Jim Huling | 2012 | 3.54 | 5 / 3 / 3 / 2 / 3 / 4 | Claude (canon) |
+| 27 | *How to Take Smart Notes* | Sonke Ahrens | 2017 | 3.52 | 3 / 4 / 4 / 2 / 5 / 3 | Professor |
+| 28 | *Parkinson's Law* | C. Northcote Parkinson | 1957 | 3.52 | 3 / 3 / 4 / 2 / 4 / 4 | Skeptic |
+| 29 | *Building a Second Brain* | Tiago Forte | 2022 | 3.52 | 4 / 2 / 3 / 2 / 5 / 4 | Modernist |
+| 30 | *The Procrastination Equation* | Piers Steel | 2011 | 3.38 | 3 / 5 / 5 / 3 / 3 / 3 | Skeptic |
+| 31 | *How to Live on 24 Hours a Day* | Arnold Bennett | 1908 | 3.37 | 3 / 3 / 3 / 4 / 3 / 4 | Professor |
 
 Ties are broken by panel score, then by the Skeptic's score as the theme's lead persona. That puts *Rest* ahead of *The Pomodoro Technique* on the same 3.59, and *Parkinson's Law* ahead of *Building a Second Brain* on 3.52.
 
@@ -82,7 +85,7 @@ Ties are broken by panel score, then by the Skeptic's score as the theme's lead 
 | *How to Live on 24 Hours a Day* | Arnold Bennett | Professor | 3.37 | pick (lifted from 37th) |
 | *Building a Second Brain* | Tiago Forte | Modernist | 3.52 | pick (Joe's swap for *Hyperfocus*) |
 | *The Procrastination Equation* | Piers Steel | Skeptic | 3.38 | pick (Joe's swap for *The ONE Thing*) |
-| *A World Without Email* | Cal Newport | Modernist | 3.52 | cut: Author cap; Newport's second slot went to *Deep Work* |
+| *A World Without Email* | Cal Newport | Modernist | 3.52 | alternate: Newport's third book in the theme (author cap); honorable mention |
 | *The Art of Learning* | Josh Waitzkin | Mindset Coach | 3.39 | cut: Below cutoff; reads as a Mindset book |
 | *Feel-Good Productivity* | Ali Abdaal | Modernist | 3.34 | cut: Below cutoff |
 | *Why We Sleep* | Matthew Walker | Reader's Advocate | 3.31 | cut: Below cutoff; disputed claims (flag 1) |
@@ -97,7 +100,7 @@ Ties are broken by panel score, then by the Skeptic's score as the theme's lead 
 1. **Where Habits ends and Mindset begins.** Mindset for Builders already holds *The 7 Habits*, *Flow*, *Peak*, *Grit*, *Ultralearning* and *Mastery*, and it's complete. The panel used one test: does the book teach a practice for doing the work, or a way of seeing yourself? *The Art of Learning*, *Discipline Equals Freedom* and *Hidden Potential* were scored here but read as Mindset books, and all three fell below the cutoff.
 2. **Drucker's saved slot.** You held his last slot for *The Effective Executive* in Batch 4, and it ranks 1st here on its own score. The Operator and the Professor called it the first book on knowledge-worker productivity; the Modernist scored it 5 because its central question, "what can I contribute?", gets sharper when AI does more of the tasks.
 3. **The habit cluster** (flag 3). *Atomic Habits* is the most-read; *Good Habits, Bad Habits* is the lab evidence behind the whole genre; *Tiny Habits* is Fogg's own behavior model from his Stanford lab. The Skeptic wanted *The Power of Habit* out as the book Clear's later synthesis absorbed. The Reader's Advocate and the Operator answered that its keystone-habit and organizational chapters cover ground Clear doesn't. It stayed, 4 to 2.
-4. **Willpower and ego depletion** (flag 1). *Willpower* scored 1 from the Skeptic: the 2016 multi-lab replication found almost no ego-depletion effect, and that idea is the spine of the book. *The Willpower Instinct* leans on the same research in places but rests mostly on practical self-control exercises; it stays at 20th on the condition that its critiques section covers the replication problem.
+4. **Willpower and ego depletion** (flag 1). *Willpower* scored 1 from the Skeptic: the 2016 multi-lab replication found almost no ego-depletion effect, and that idea is the spine of the book. *The Willpower Instinct* leans on the same research in places but rests mostly on practical self-control exercises; it stays at 21st on the condition that its critiques section covers the replication problem.
 5. **The attention cluster** (flag 3). *Deep Work* is the anchor; *Indistractable* covers internal triggers; *Attention Span* is the research; *The Shallows* is the Modernist's case for what networked tools do to reading and thinking; *The Pomodoro Technique* is the most-used single method. *Hyperfocus* (which adds deliberate mind-wandering) was picked here, then swapped out by Joe for *Building a Second Brain*; it and *Make Time* are alternates. *Stolen Focus* covers the same ground as *The Shallows* and *Attention Span* with weaker evidence, in the Skeptic's view, and is cut.
 6. **The knowledge-system slot: *How to Take Smart Notes* vs. *Building a Second Brain*.** Near-tied at 3.52. The Modernist nominated Forte, then switched: when AI can capture and summarize everything, the scarce skill is Luhmann's habit of writing your own connections, which is Ahrens's subject. The Professor and the Skeptic preferred Ahrens's grounding in a documented system. The vote went 4 to 2 (Operator and Reader's Advocate for Forte). Joe later brought Forte in too, in place of *Hyperfocus*, so the theme carries both knowledge-system books.
 7. **Procrastination: *The Now Habit* vs. *The Procrastination Equation*.** Steel's book has the stronger evidence (it grew out of his meta-analysis), and the Skeptic and the Professor backed it. The other four preferred Fiore's tools (the unschedule, guilt-free play) and noted that *Get It Done* already carries the motivation science. Fiore won 4 to 2. Joe then brought Steel in as well, in place of *The ONE Thing*, so the theme has the practical book and the evidence book on procrastination.
@@ -115,7 +118,7 @@ Up to three per theme from books that missed the list (alternates allowed). A **
 | Title | Author | Final | Lane | Why it missed |
 | --- | --- | --- | --- | --- |
 | *The Miracle Morning* | Hal Elrod | 2.68 | Crowd favorite | A long-running bestseller; the Professor and the Skeptic scored it 1. Joe's choice: it was influential for him (replaced *Eat That Frog!*) |
-| *Digital Minimalism* | Cal Newport | 3.65 | Top runner-up | Highest-scoring book to miss; kept out only by the author cap |
+| *A World Without Email* | Cal Newport | 3.52 | Top runner-up | Newport's third book in the theme; kept out only by the two-per-theme author cap (replaced *Digital Minimalism*'s card, 2026-12-13) |
 | *Why We Sleep* | Matthew Walker | 3.31 | Crowd favorite | The Skeptic scored it 1 over disputed claims; *Rest* and *The Power of Full Engagement* carry recovery |
 
 ## Further exploration
@@ -128,8 +131,8 @@ Books that missed for a structural reason but are useful for a specific purpose.
 ## Alternates
 | Title | Author | Final | Nominated by | Why not a pick |
 | --- | --- | --- | --- | --- |
-| *Digital Minimalism* | Cal Newport | 3.65 | Public lists | Newport's second slot went to *Deep Work* |
 | *The ONE Thing* | Gary Keller, Jay Papasan | 3.57 | Public lists | Joe swapped it out for *The Procrastination Equation*; overlaps *Essentialism* |
+| *A World Without Email* | Cal Newport | 3.52 | Modernist | Newport's third book in the theme (author cap, from 2026-12-13); honorable mention |
 | *Hyperfocus* | Chris Bailey | 3.55 | Public lists | Joe swapped it out for *Building a Second Brain* |
 | *Make Time* | Jake Knapp, John Zeratsky | 3.50 | Public lists | Below cutoff; overlaps *Deep Work* and *Indistractable* |
 | *168 Hours* | Laura Vanderkam | 3.47 | Public lists | Below cutoff; Bennett makes the same case a century earlier |

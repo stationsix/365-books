@@ -179,4 +179,4 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Modernist | 4 | The real-team test is a ready framework for teams that include AI tools. |
 | The Reader's Advocate | 3 | Sound but dense; the 2009 HBR interview covers the core in a fraction of the time. |
 
-**Final score 3.84** (rubric 3.85, panel 3.83), ranked 18th of 68 Management, Teams and Culture candidates, just behind *Team Topologies* (3.85) and just ahead of *The Progress Principle* (3.83). The panel split: the Professor and the Skeptic scored it 5 for its research base, while the Mindset Coach scored it 2 as a book about team design rather than personal growth.
+**Final score 3.84** (rubric 3.85, panel 3.83), ranked 19th of 68 Management, Teams and Culture candidates, just behind *Team Topologies* (3.85) and just ahead of *The Progress Principle* (3.83). The panel split: the Professor and the Skeptic scored it 5 for its research base, while the Mindset Coach scored it 2 as a book about team design rather than personal growth.

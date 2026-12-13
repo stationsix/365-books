@@ -180,4 +180,4 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Modernist | 4 | Teams working with AI still need people who feel safe saying it got something wrong. |
 | The Reader's Advocate | 5 | The culture book managers actually finish. |
 
-**Final score 3.89** (rubric 3.95, panel 3.83), ranked 13th of 68 Management, Teams and Culture candidates, level with *Creativity, Inc.* and listed just ahead. Closest debate: the Skeptic wanted it out as a popular retelling of Edmondson's and Google's research. The Reader's Advocate answered that Coyle's book is the one managers actually finish, and it adds belonging and purpose to safety. It stayed, 4 to 2.
+**Final score 3.89** (rubric 3.95, panel 3.83), ranked 14th of 68 Management, Teams and Culture candidates, level with *Creativity, Inc.* and listed just ahead. Closest debate: the Skeptic wanted it out as a popular retelling of Edmondson's and Google's research. The Reader's Advocate answered that Coyle's book is the one managers actually finish, and it adds belonging and purpose to safety. It stayed, 4 to 2.

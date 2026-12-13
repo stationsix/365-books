@@ -180,4 +180,4 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Modernist | 5 | Cognitive load is the question every manager faces as AI agents join the work. |
 | The Reader's Advocate | 3 | Clear and short, but written for technology organizations. |
 
-**Final score 3.85** (rubric 4.20, panel 3.50), ranked 17th of 68 Management, Teams and Culture candidates, just behind *The Knowledge-Creating Company* and ahead of *Leading Teams*. Operations and Systems claimed it, but the panel kept it here, 4 to 2, because it is about designing teams around cognitive load; Operations keeps *Accelerate* and *The Phoenix Project*.
+**Final score 3.85** (rubric 4.20, panel 3.50), ranked 18th of 68 Management, Teams and Culture candidates, just behind *The Knowledge-Creating Company* and ahead of *Leading Teams*. Operations and Systems claimed it, but the panel kept it here, 4 to 2, because it is about designing teams around cognitive load; Operations keeps *Accelerate* and *The Phoenix Project*.

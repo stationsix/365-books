@@ -181,4 +181,4 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Modernist | 4 | Asks what progress feels like once AI does much of the output. |
 | The Reader's Advocate | 3 | The core fits in an article; the book adds stories and repetition. |
 
-**Final score 3.83** (rubric 3.65, panel 4.00), ranked 19th of 68 Management, Teams and Culture candidates, just behind *Leading Teams* at 3.84. It tied on score with *Maverick* and ranks ahead of it on the stronger panel score (4.00 to 3.67).
+**Final score 3.83** (rubric 3.65, panel 4.00), ranked 20th of 68 Management, Teams and Culture candidates, just behind *Leading Teams* at 3.84. It tied on score with *Maverick* and ranks ahead of it on the stronger panel score (4.00 to 3.67).
