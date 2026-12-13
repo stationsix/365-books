@@ -230,5 +230,38 @@
     "final": 2.88,
     "blurb": "Hsieh's account of his path from LinkExchange, the company he co-founded and sold to Microsoft in 1999, to running Zappos, where he made culture the first priority: ten core values used in hiring, customer service as everyone's job, and an offer that paid new hires to quit if they didn't fit.",
     "why_not": "It appears on two of the six lists the panel drew from and was a number one New York Times bestseller. It scored 2.88 when the Management panel first weighed it, with the Professor and the Skeptic at 1: it is one company's story told by its CEO, and the claim that happiness drives profit is argued from Zappos alone."
+  },
+  {
+    "theme": "marketing-brand",
+    "title": "Permission Marketing",
+    "author": "Seth Godin",
+    "year": 1999,
+    "lane": "runner",
+    "champion": null,
+    "final": 3.72,
+    "blurb": "Godin's case that interruption advertising was losing its power, and that marketers should earn people's permission to send them messages that are anticipated, personal and relevant.",
+    "why_not": "It was the highest-scoring book in the theme to miss the list. Quality didn't keep it out; the site's limit of two books per author in a theme did. This Is Marketing and Purple Cow both scored higher, and This Is Marketing carries its core idea forward."
+  },
+  {
+    "theme": "marketing-brand",
+    "title": "The 22 Immutable Laws of Marketing",
+    "author": "Al Ries, Jack Trout",
+    "year": 1993,
+    "lane": "runner",
+    "champion": null,
+    "final": 3.47,
+    "blurb": "Ries and Trout's short rulebook for competing in a category, from the law of leadership (being first beats being better) to the law of focus (own one word in the customer's mind).",
+    "why_not": "It scored above the cutoff and sits near the top of many marketing reading lists. The panel left it out because Positioning, by the same authors, ranks first and carries its central idea."
+  },
+  {
+    "theme": "marketing-brand",
+    "title": "Zag",
+    "author": "Marty Neumeier",
+    "year": 2006,
+    "lane": "runner",
+    "champion": null,
+    "final": 3.42,
+    "blurb": "Neumeier's short, visual guide to radical differentiation: when everyone else zigs, zag, with a step-by-step process for finding a position no competitor holds.",
+    "why_not": "It scored above the cutoff, but Purple Cow and Different already make the case for standing apart, and the panel chose not to spend a third slot on it. Neumeier's The Brand Gap made the list."
   }
 ]

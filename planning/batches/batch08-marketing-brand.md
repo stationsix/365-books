@@ -1,6 +1,6 @@
 # Batch 8: Marketing and Brand (theme 8), v01
 
-Status: **draft for Joe's review.** 63 candidates scored, 30 picks, 5 alternates. Thirteen books were routed here from Batches 1 to 7. The two already scored in earlier batches (*Tribes* in Batch 6, *Subscribed* in Batch 7) carry their scores over unchanged, and the rest were scored fresh here. About twenty more books from the public lists were routed to themes still to come without scoring, led by *Influence* (flag 1).
+Status: **approved by Joe, 2026-12-13, with the 30 picks as drafted.** *Influence* stays in Sales with a reader note under this theme (flag 1), Godin's cap holds (flag 2), and the author cap is per theme (flag 3). Honorable-mention cards added. 63 candidates scored, 30 picks, 5 alternates. Thirteen books were routed here from Batches 1 to 7. The two already scored in earlier batches (*Tribes* in Batch 6, *Subscribed* in Batch 7) carry their scores over unchanged, and the rest were scored fresh here. About twenty more books from the public lists were routed to themes still to come without scoring, led by *Influence* (flag 1).
 
 ## How to review
 Mark each pick **approve**, **veto** or **swap**. Anything you don't mark counts as approved. Three calls were flagged below, and all three are now decided: *Influence* left for Sales, *Permission Marketing* kept out by Seth Godin's two-book cap, and the author cap clarified as per theme.
@@ -105,8 +105,8 @@ Ties are broken by unrounded score, then panel score, then the Modernist's score
 10. **Customer loyalty at the cutoff.** *The Ultimate Question 2.0* (Net Promoter Score) takes the last slot. The Skeptic scored it 2, since research has questioned NPS as a predictor of growth, but the metric is used almost everywhere and the list needs one book on keeping customers. *The Experience Economy* (17th) and *Different* (19th) also argue from the customer's side.
 11. **Author caps.** The cap is two books per author in this theme (flag 3). Only Seth Godin hit it (flag 2). David Ogilvy, Marty Neumeier, Alex Hormozi, Geoffrey Moore and Ryan Holiday each place one book, with their second book cut on overlap or score rather than the cap. Tim Wu, Nir Eyal, Hermann Simon and the Heath brothers also have books in other themes, which no longer counts. *When Coffee and Kale Compete* (jobs to be done) was left out as overlapping *Competing Against Luck* in Innovation.
 
-## Honorable mentions (proposed)
-Up to three per theme from books that missed the list (alternates allowed). Per your 2026-12-08 rule, books kept out only by the site's own rules (author cap, overlap) get cards first, and crowd favorites fill any slot left. Cards go into `src/data/honorable-mentions.json` after approval.
+## Honorable mentions (approved)
+Up to three per theme from books that missed the list (alternates allowed). Per your 2026-12-08 rule, books kept out only by the site's own rules (author cap, overlap) get cards first, and crowd favorites fill any slot left. Cards are in `src/data/honorable-mentions.json`.
 
 | Title | Author | Final | Lane | Why it missed |
 | --- | --- | --- | --- | --- |
