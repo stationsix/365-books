@@ -156,14 +156,14 @@
   },
   {
     "theme": "habits-focus",
-    "title": "Digital Minimalism",
+    "title": "A World Without Email",
     "author": "Cal Newport",
-    "year": 2019,
+    "year": 2021,
     "lane": "runner",
     "champion": null,
-    "final": 3.65,
-    "blurb": "Newport makes the case for a philosophy of technology use: keep the few digital tools that serve what you value, drop the rest, and reset with a 30-day digital declutter.",
-    "why_not": "It was the highest-scoring book in the theme to miss the list. Quality didn't keep it out; the site's two-books-per-author cap did. Newport's So Good They Can't Ignore You is in Mindset for Builders, and Deep Work took his second slot here."
+    "final": 3.52,
+    "blurb": "Newport's case against the hyperactive hive mind, the always-on flow of unscheduled messages that runs most knowledge work, and for replacing it with deliberate processes for how work gets assigned, tracked and discussed.",
+    "why_not": "It scored above the cutoff. Quality didn't keep it out; the site's limit of two books per author in a theme did. Deep Work and Digital Minimalism, both by Newport, made the list and scored higher."
   },
   {
     "theme": "leadership",
@@ -196,7 +196,7 @@
     "champion": null,
     "final": 3.55,
     "blurb": "Collins turns his research on great companies around and asks how they decline. He traces five stages, starting with hubris born of success and ending with capitulation, and argues that decline can be caught and reversed if leaders see it early.",
-    "why_not": "It scored above the cutoff. Quality didn't keep it out; the site's two-books-per-author cap did. Good to Great and Great by Choice took Collins's two slots."
+    "why_not": "It scored above the cutoff. Quality didn't keep it out; the site's limit of two books per author in a theme did. Good to Great and Great by Choice took Collins's two slots."
   },
   {
     "theme": "entrepreneurship",

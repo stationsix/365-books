@@ -2,6 +2,8 @@
 
 Status: **approved by Joe (2026-11-22)** with one change: *Work Rules!* replaces *The Practice of Management* (flag 1). Originally drafted with 68 candidates scored, 30 picks, 5 alternates, 2 routed to other themes. Eleven books were routed here from Batches 1 to 3; the six already scored in Batch 1 or 2 carry their scores over unchanged.
 
+**Revised 2026-12-13 (Joe):** the author cap is now two books per author within a theme, not across the site. *The Practice of Management* (4.08) joins as a 31st pick at 9th, tied with *The Five Dysfunctions of a Team* and placed behind it on the Operator's score (5 to 4). *Work Rules!* stays. The theme grows to 31; Decisions and Money drop to 29 so the total stays 365. Flag 1 and debate 2 below record the original call.
+
 ## How to review
 Mark each pick **approve**, **veto** or **swap**. Anything you don't mark counts as approved. Three calls are flagged for you below (Drucker's last slot, *The Principles of Scientific Management*, and the AI-and-work books that lost).
 
@@ -16,7 +18,7 @@ Mark each pick **approve**, **veto** or **swap**. Anything you don't mark counts
 
 Sources: SF = [Shortform, 100 Best Management Books](https://www.shortform.com/best-books/genre/best-management-books-of-all-time) · SC = [Shortform, 15 Best Business Management Books Chosen by Top Leaders](https://www.shortform.com/blog/best-business-management-books/) · TB = [TeamBuilding.com, Best Teamwork Books](https://teambuilding.com/blog/teamwork-books) · IT = [Innovation Training, Best Books on Company Culture](https://www.innovationtraining.org/best-books-on-company-culture) · PI = [The Predictive Index, 12 Leadership Books for Managers](https://www.predictiveindex.com/blog/be-a-great-manager-with-these-12-leadership-books/) · RP = [Rise People, People and Culture Books for HR](https://risepeople.com/?p=5019) · K = Claude (canon)
 
-## The 30 picks
+## The 31 picks
 Persona scores: Operator / Professor / Skeptic / Mindset Coach / Modernist / Reader's Advocate.
 
 | # | Title | Author | Year | Final | Personas | Nominated by |
@@ -29,30 +31,31 @@ Persona scores: Operator / Professor / Skeptic / Mindset Coach / Modernist / Rea
 | 6 | *Drive* | Daniel H. Pink | 2009 | 4.09 | 3 / 3 / 3 / 5 / 4 / 5 | Public lists |
 | 7 | *The Human Side of Enterprise* | Douglas McGregor | 1960 | 4.09 | 3 / 5 / 4 / 4 / 4 / 3 | Professor |
 | 8 | *The Five Dysfunctions of a Team* | Patrick Lencioni | 2002 | 4.08 | 5 / 2 / 2 / 4 / 4 / 5 | Public lists |
-| 9 | *The Fifth Discipline* | Peter M. Senge | 1990 | 4.06 | 3 / 5 / 3 / 4 / 5 / 3 | Public lists |
-| 10 | *The Coaching Habit* | Michael Bungay Stanier | 2016 | 4.05 | 5 / 2 / 3 / 5 / 4 / 5 | Public lists |
-| 11 | *Peopleware* | Tom DeMarco, Timothy Lister | 1987 | 4.02 | 4 / 4 / 4 / 3 / 4 / 4 | Public lists |
-| 12 | *Thanks for the Feedback* | Douglas Stone, Sheila Heen | 2014 | 3.95 | 4 / 4 / 4 / 4 / 4 / 4 | Mindset Coach |
-| 13 | *The Culture Code* | Daniel Coyle | 2018 | 3.89 | 4 / 3 / 3 / 4 / 4 / 5 | Public lists |
-| 14 | *Creativity, Inc.* | Ed Catmull, Amy Wallace | 2014 | 3.89 | 4 / 3 / 3 / 5 / 3 / 5 | Mindset Coach |
-| 15 | *Nine Lies About Work* | Marcus Buckingham, Ashley Goodall | 2019 | 3.88 | 4 / 4 / 5 / 3 / 4 / 4 | Skeptic |
-| 16 | *The Knowledge-Creating Company* | Ikujiro Nonaka, Hirotaka Takeuchi | 1995 | 3.88 | 3 / 5 / 4 / 2 / 5 / 2 | Professor |
-| 17 | *Team Topologies* | Matthew Skelton, Manuel Pais | 2019 | 3.85 | 5 / 3 / 3 / 2 / 5 / 3 | Modernist |
-| 18 | *Leading Teams* | J. Richard Hackman | 2002 | 3.84 | 4 / 5 / 5 / 2 / 4 / 3 | Professor |
-| 19 | *The Progress Principle* | Teresa Amabile, Steven Kramer | 2011 | 3.83 | 4 / 5 / 4 / 4 / 4 / 3 | Professor |
-| 20 | *Maverick* | Ricardo Semler | 1993 | 3.83 | 3 / 3 / 3 / 5 / 4 / 4 | Mindset Coach |
-| 21 | *The Making of a Manager* | Julie Zhuo | 2019 | 3.81 | 5 / 2 / 3 / 4 / 3 / 5 | Public lists |
-| 22 | *The No Asshole Rule* | Robert I. Sutton | 2007 | 3.81 | 4 / 3 / 4 / 3 / 3 / 5 | Claude (canon) |
-| 23 | *No Rules Rules* | Reed Hastings, Erin Meyer | 2020 | 3.79 | 4 / 3 / 3 / 3 / 4 / 5 | Claude (canon) |
-| 24 | *Humanocracy* | Gary Hamel, Michele Zanini | 2020 | 3.69 | 4 / 3 / 3 / 3 / 5 / 4 | Public lists |
-| 25 | *First, Break All the Rules* | Marcus Buckingham, Curt Coffman | 1999 | 3.67 | 4 / 4 / 3 / 3 / 3 / 4 | Public lists |
-| 26 | *Who* | Geoff Smart, Randy Street | 2008 | 3.67 | 5 / 2 / 3 / 2 / 4 / 4 | Operator |
-| 27 | *Work Rules!* | Laszlo Bock | 2015 | 3.66 | 4 / 4 / 3 / 3 / 4 / 4 | Claude (canon) |
-| 28 | *An Everyone Culture* | Robert Kegan, Lisa Laskow Lahey | 2016 | 3.66 | 3 / 5 / 3 / 4 / 4 / 3 | Mindset Coach |
-| 29 | *Organizational Culture and Leadership* | Edgar H. Schein | 1985 | 3.63 | 3 / 5 / 4 / 2 / 3 / 2 | Public lists |
-| 30 | *The Principles of Scientific Management* | Frederick Winslow Taylor | 1911 | 3.56 | 2 / 5 / 4 / 1 / 5 / 2 | Claude (canon) |
+| 9 | *The Practice of Management* | Peter F. Drucker | 1954 | 4.08 | 4 / 5 / 4 / 2 / 4 / 3 | Claude (canon) |
+| 10 | *The Fifth Discipline* | Peter M. Senge | 1990 | 4.06 | 3 / 5 / 3 / 4 / 5 / 3 | Public lists |
+| 11 | *The Coaching Habit* | Michael Bungay Stanier | 2016 | 4.05 | 5 / 2 / 3 / 5 / 4 / 5 | Public lists |
+| 12 | *Peopleware* | Tom DeMarco, Timothy Lister | 1987 | 4.02 | 4 / 4 / 4 / 3 / 4 / 4 | Public lists |
+| 13 | *Thanks for the Feedback* | Douglas Stone, Sheila Heen | 2014 | 3.95 | 4 / 4 / 4 / 4 / 4 / 4 | Mindset Coach |
+| 14 | *The Culture Code* | Daniel Coyle | 2018 | 3.89 | 4 / 3 / 3 / 4 / 4 / 5 | Public lists |
+| 15 | *Creativity, Inc.* | Ed Catmull, Amy Wallace | 2014 | 3.89 | 4 / 3 / 3 / 5 / 3 / 5 | Mindset Coach |
+| 16 | *Nine Lies About Work* | Marcus Buckingham, Ashley Goodall | 2019 | 3.88 | 4 / 4 / 5 / 3 / 4 / 4 | Skeptic |
+| 17 | *The Knowledge-Creating Company* | Ikujiro Nonaka, Hirotaka Takeuchi | 1995 | 3.88 | 3 / 5 / 4 / 2 / 5 / 2 | Professor |
+| 18 | *Team Topologies* | Matthew Skelton, Manuel Pais | 2019 | 3.85 | 5 / 3 / 3 / 2 / 5 / 3 | Modernist |
+| 19 | *Leading Teams* | J. Richard Hackman | 2002 | 3.84 | 4 / 5 / 5 / 2 / 4 / 3 | Professor |
+| 20 | *The Progress Principle* | Teresa Amabile, Steven Kramer | 2011 | 3.83 | 4 / 5 / 4 / 4 / 4 / 3 | Professor |
+| 21 | *Maverick* | Ricardo Semler | 1993 | 3.83 | 3 / 3 / 3 / 5 / 4 / 4 | Mindset Coach |
+| 22 | *The Making of a Manager* | Julie Zhuo | 2019 | 3.81 | 5 / 2 / 3 / 4 / 3 / 5 | Public lists |
+| 23 | *The No Asshole Rule* | Robert I. Sutton | 2007 | 3.81 | 4 / 3 / 4 / 3 / 3 / 5 | Claude (canon) |
+| 24 | *No Rules Rules* | Reed Hastings, Erin Meyer | 2020 | 3.79 | 4 / 3 / 3 / 3 / 4 / 5 | Claude (canon) |
+| 25 | *Humanocracy* | Gary Hamel, Michele Zanini | 2020 | 3.69 | 4 / 3 / 3 / 3 / 5 / 4 | Public lists |
+| 26 | *First, Break All the Rules* | Marcus Buckingham, Curt Coffman | 1999 | 3.67 | 4 / 4 / 3 / 3 / 3 / 4 | Public lists |
+| 27 | *Who* | Geoff Smart, Randy Street | 2008 | 3.67 | 5 / 2 / 3 / 2 / 4 / 4 | Operator |
+| 28 | *Work Rules!* | Laszlo Bock | 2015 | 3.66 | 4 / 4 / 3 / 3 / 4 / 4 | Claude (canon) |
+| 29 | *An Everyone Culture* | Robert Kegan, Lisa Laskow Lahey | 2016 | 3.66 | 3 / 5 / 3 / 4 / 4 / 3 | Mindset Coach |
+| 30 | *Organizational Culture and Leadership* | Edgar H. Schein | 1985 | 3.63 | 3 / 5 / 4 / 2 / 3 / 2 | Public lists |
+| 31 | *The Principles of Scientific Management* | Frederick Winslow Taylor | 1911 | 3.56 | 2 / 5 / 4 / 1 / 5 / 2 | Claude (canon) |
 
-Ties are broken by panel score, then by the Operator's score as the theme's lead persona. That puts *Radical Candor* 3rd and *Crucial Conversations* 5th on the same 4.12. Ranks 25 and 26 were corrected on 2026-12-03: unrounded, *First, Break All the Rules* scores 3.675 to *Who*'s 3.667, and it also wins the tie rule on panel score (3.50 to 3.33), so it ranks 25th and *Who* 26th. The picks themselves did not change.
+Ties are broken by panel score, then by the Operator's score as the theme's lead persona. That puts *Radical Candor* 3rd and *Crucial Conversations* 5th on the same 4.12. Ranks 25 and 26 were corrected on 2026-12-03: unrounded, *First, Break All the Rules* scores 3.675 to *Who*'s 3.667, and it also wins the tie rule on panel score (3.50 to 3.33), so it ranks 26th and *Who* 27th. The picks themselves did not change.
 
 **Balance check:** era: 2 pre-1980 · 13 from 1980 to 2009 · 15 from 2010 on (after the Drucker swap), still the most even spread of any batch. Origin: 21 US, 4 non-US (Semler, Nonaka and Takeuchi, Bungay Stanier, Skelton and Pais), 5 mixed (Grove, Schein, Meyer twice, the Hamel and Zanini and Buckingham and Goodall teams). Women authors: 9 of 30 books (Edmondson, Scott, Meyer twice, Heen, Wallace, Amabile, Zhuo, Lahey). Japan, Brazil and Europe are each represented once; the strongest non-US book left out is *Amoeba Management* (Inamori, 3.33).
 
@@ -118,7 +121,6 @@ Up to three per theme from books that missed the list (alternates allowed). A **
 ## Alternates
 | Title | Author | Final | Nominated by | Why not a pick |
 | --- | --- | --- | --- | --- |
-| *The Practice of Management* | Peter F. Drucker | 4.08 | Claude (canon) | Joe saved Drucker's last slot for *The Effective Executive* (Habits) |
 | *Hard Facts, Dangerous Half-Truths and Total Nonsense* | Jeffrey Pfeffer, Robert I. Sutton | 3.63 | Skeptic | Tied with Schein; lost the last culture slot 4 to 2 |
 | *The Manager's Path* | Camille Fournier | 3.62 | Public lists | Overlaps *The Making of a Manager*; the stronger engineering-manager pick |
 | *The Alliance* | Reid Hoffman, Ben Casnocha, Chris Yeh | 3.61 | Public lists | Below cutoff; the best book on the employer-employee deal |

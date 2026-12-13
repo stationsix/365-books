@@ -181,4 +181,4 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Modernist | 4 | Process time is exactly what delegating to software looks like. |
 | The Reader's Advocate | 4 | Lively kitchen scenes make a dry subject readable, if long. |
 
-**Final score 3.58** (rubric 3.50, panel 3.67), ranked 23rd of 66 Habits, Focus and Performance candidates. It was the Operator's only wildcard to make the list; *The 12 Week Year* and *Personal Kanban* fell below the cutoff. No panel debate turned on it: it cleared the cutoff on score, carried by the Operator's 5 and the Modernist's and the Reader's Advocate's 4s.
+**Final score 3.58** (rubric 3.50, panel 3.67), ranked 24th of 66 Habits, Focus and Performance candidates. It was the Operator's only wildcard to make the list; *The 12 Week Year* and *Personal Kanban* fell below the cutoff. No panel debate turned on it: it cleared the cutoff on score, carried by the Operator's 5 and the Modernist's and the Reader's Advocate's 4s.

@@ -171,4 +171,4 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Modernist | 5 | Algorithmic management is Taylorism with better instruments. |
 | The Reader's Advocate | 2 | Short and free, but dated and condescending in tone. |
 
-**Final score 3.56** (rubric 3.95, panel 3.17), ranked 30th of 68 Management, Teams and Culture candidates. It fell outside the 30 on scores alone, and the panel lifted it into the 30 by a 4 to 2 vote, the Operator and the Mindset Coach against. The Modernist argued no book on the list is a sharper test of what expires and what transcends, and the Professor added that every later book on the list is partly an argument with Taylor.
+**Final score 3.56** (rubric 3.95, panel 3.17), ranked 31st of 68 Management, Teams and Culture candidates. It fell outside the 30 on scores alone, and the panel lifted it into the 30 by a 4 to 2 vote, the Operator and the Mindset Coach against. The Modernist argued no book on the list is a sharper test of what expires and what transcends, and the Professor added that every later book on the list is partly an argument with Taylor.

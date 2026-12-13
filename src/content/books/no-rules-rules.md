@@ -189,4 +189,4 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Modernist | 4 | Context instead of control is how work gets delegated now, to people and to software. |
 | The Reader's Advocate | 5 | Brisk, two voices, packed with stories; easy to finish and argue about. |
 
-**Final score 3.79** (rubric 3.90, panel 3.67), ranked 23rd of 68 Management, Teams and Culture candidates, just behind *The No Asshole Rule* at 3.81 and ahead of *Humanocracy* at 3.69. Debate: the author cap and overlap. Meyer uses both her slots in this theme, with this book and *The Culture Map*. *Powerful*, by Netflix's former chief talent officer Patty McCord, was cut as overlapping this book.
+**Final score 3.79** (rubric 3.90, panel 3.67), ranked 24th of 68 Management, Teams and Culture candidates, just behind *The No Asshole Rule* at 3.81 and ahead of *Humanocracy* at 3.69. Debate: the author cap and overlap. Meyer uses both her slots in this theme, with this book and *The Culture Map*. *Powerful*, by Netflix's former chief talent officer Patty McCord, was cut as overlapping this book.

@@ -188,4 +188,4 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Modernist | 3 | Sound on recovery, but written before tools that never switch off. |
 | The Reader's Advocate | 4 | Short, clear and full of athlete stories, with a practical plan at the end. |
 
-**Final score 3.56** (rubric 3.45, panel 3.67), ranked 24th of 66 Habits, Focus and Performance candidates. It was one of the Mindset Coach's wildcards. Under the author cap (debate 11), Steve Magness uses his second slot here, after *Do Hard Things* in Mindset for Builders; the panel kept it alongside *Rest* because it frames recovery as half of a training cycle rather than a case for working less.
+**Final score 3.56** (rubric 3.45, panel 3.67), ranked 25th of 66 Habits, Focus and Performance candidates. It was one of the Mindset Coach's wildcards. Steve Magness also has *Do Hard Things* in Mindset for Builders; the panel kept this book alongside *Rest* because it frames recovery as half of a training cycle rather than a case for working less.

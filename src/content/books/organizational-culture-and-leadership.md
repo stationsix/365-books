@@ -172,4 +172,4 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Modernist | 3 | Useful for reading how teams take up new tools, but built on older case studies. |
 | The Reader's Advocate | 2 | Dense and academic; a textbook more than a read. |
 
-**Final score 3.63** (rubric 4.10, panel 3.17), ranked 29th of 68 Management, Teams and Culture candidates, nominated from the Predictive Index list. It tied *Hard Facts, Dangerous Half-Truths and Total Nonsense* for the last culture slot. The Professor argued Schein's three levels are the definition half the culture books above it borrow; the Skeptic preferred *Hard Facts* as the theme's evidence-based management book. Schein won 4 to 2.
+**Final score 3.63** (rubric 4.10, panel 3.17), ranked 30th of 68 Management, Teams and Culture candidates, nominated from the Predictive Index list. It tied *Hard Facts, Dangerous Half-Truths and Total Nonsense* for the last culture slot. The Professor argued Schein's three levels are the definition half the culture books above it borrow; the Skeptic preferred *Hard Facts* as the theme's evidence-based management book. Schein won 4 to 2.

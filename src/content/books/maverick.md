@@ -175,4 +175,4 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Modernist | 4 | A ready test for AI-era monitoring: does this control earn its cost? |
 | The Reader's Advocate | 4 | A lively, funny memoir that reads fast. |
 
-**Final score 3.83** (rubric 4.00, panel 3.67), ranked 20th of 68 Management, Teams and Culture candidates. It tied on score with *The Progress Principle*, which ranks ahead on the stronger panel score (4.00 to 3.67), and it won a self-management slot over *Reinventing Organizations* on the Skeptic's point that several of that book's model companies later retreated from self-management.
+**Final score 3.83** (rubric 4.00, panel 3.67), ranked 21st of 68 Management, Teams and Culture candidates. It tied on score with *The Progress Principle*, which ranks ahead on the stronger panel score (4.00 to 3.67), and it won a self-management slot over *Reinventing Organizations* on the Skeptic's point that several of that book's model companies later retreated from self-management.

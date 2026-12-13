@@ -178,4 +178,4 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Modernist | 4 | Its warnings about rating systems matter more as scoring people gets automated. |
 | The Reader's Advocate | 4 | Nine clear arguments, each readable in an evening. |
 
-**Final score 3.88** (rubric 3.75, panel 4.00), ranked 15th of 68 Management, Teams and Culture candidates, level with *The Knowledge-Creating Company* and listed ahead on panel score. Closest debate: author caps. Buckingham uses both his slots in this theme, with *First, Break All the Rules*; the Skeptic argued the pair is worth keeping because this book partly corrects the earlier one.
+**Final score 3.88** (rubric 3.75, panel 4.00), ranked 16th of 68 Management, Teams and Culture candidates, level with *The Knowledge-Creating Company* and listed ahead on panel score. Closest debate: author caps. Buckingham uses both his slots in this theme, with *First, Break All the Rules*; the Skeptic argued the pair is worth keeping because this book partly corrects the earlier one.

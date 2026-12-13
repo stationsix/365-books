@@ -188,4 +188,4 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Modernist | 3 | Shame and trust still decide whether teams speak up, but the book predates the feeds and tools that now shape both. |
 | The Reader's Advocate | 4 | Warm, candid and personal, with a famous TED talk as an easy way in. |
 
-**Final score 3.60** (rubric 3.70, panel 3.5), ranked 24th of 68 Mindset for Builders candidates. It came from the public lists, on two of them. The closest call was an author cap: Brown got one slot, and *The Gifts of Imperfection* was cut as an overlap, leaving *Daring Greatly* for its chapter on work and leadership.
+**Final score 3.60** (rubric 3.70, panel 3.5), ranked 24th of 68 Mindset for Builders candidates. It came from the public lists, on two of them. The closest call was an overlap: *The Gifts of Imperfection* was cut, leaving *Daring Greatly* for its chapter on work and leadership.

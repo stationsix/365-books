@@ -187,4 +187,4 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Modernist | 4 | Feedback now arrives from tools all day; receiving it well matters more. |
 | The Reader's Advocate | 4 | Clear and well illustrated, if a little long. |
 
-**Final score 3.95** (rubric 3.90, panel 4.00), ranked 12th of 68 Management, Teams and Culture candidates. No debate named it. It is a Mindset Coach wildcard that placed, and the only pick on which all six personas gave the same score: it covers the receiver's side of feedback that *Radical Candor* and *Crucial Conversations* leave open.
+**Final score 3.95** (rubric 3.90, panel 4.00), ranked 13th of 68 Management, Teams and Culture candidates. No debate named it. It is a Mindset Coach wildcard that placed, and the only pick on which all six personas gave the same score: it covers the receiver's side of feedback that *Radical Candor* and *Crucial Conversations* leave open.

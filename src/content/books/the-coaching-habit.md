@@ -180,4 +180,4 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Modernist | 4 | When AI hands out answers, a manager's job shifts to asking better questions. |
 | The Reader's Advocate | 5 | Short, friendly and built to be used, not just read. |
 
-**Final score 4.05** (rubric 4.10, panel 4.00), ranked 10th of 68 Management, Teams and Culture candidates. Closest debate: whether it belonged in Leadership. The panel kept it here because it is about the weekly mechanics of managing people.
+**Final score 4.05** (rubric 4.10, panel 4.00), ranked 11th of 68 Management, Teams and Culture candidates. Closest debate: whether it belonged in Leadership. The panel kept it here because it is about the weekly mechanics of managing people.

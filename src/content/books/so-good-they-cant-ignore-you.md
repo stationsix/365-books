@@ -177,4 +177,4 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Modernist | 4 | Its question of what makes a skill rare and valuable is the AI-era career question. |
 | The Reader's Advocate | 5 | Short, clear and organized around four rules anyone can apply. |
 
-**Final score 4.28** (rubric 4.55, panel 4.0), ranked 4th of 68 Mindset for Builders candidates. A wildcard nomination from the Operator. Recorded decision: under the author caps, Newport uses one slot here; *Deep Work* and *Digital Minimalism* will compete for his second in Habits, Focus and Performance.
+**Final score 4.28** (rubric 4.55, panel 4.0), ranked 4th of 68 Mindset for Builders candidates. A wildcard nomination from the Operator. Newport also has *Deep Work* and *Digital Minimalism* in Habits, Focus and Performance.

@@ -177,4 +177,4 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Modernist | 4 | When tools take the routine work, growing people becomes the job. |
 | The Reader's Advocate | 3 | Rewarding, but dense and academic in places. |
 
-**Final score 3.66** (rubric 3.65, panel 3.67), ranked 28th of 68 Management, Teams and Culture candidates. It came in as the Mindset Coach's wildcard and was also on Innovation Training's list of culture books. It ties *Work Rules!* on both final and panel score and ranks just behind it on the Operator's score (3 to 4), the theme's lead-persona tie-break; *Organizational Culture and Leadership* follows at 29th with 3.63.
+**Final score 3.66** (rubric 3.65, panel 3.67), ranked 29th of 68 Management, Teams and Culture candidates. It came in as the Mindset Coach's wildcard and was also on Innovation Training's list of culture books. It ties *Work Rules!* on both final and panel score and ranks just behind it on the Operator's score (3 to 4), the theme's lead-persona tie-break; *Organizational Culture and Leadership* follows at 30th with 3.63.

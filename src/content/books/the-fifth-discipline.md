@@ -185,4 +185,4 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Modernist | 5 | Feedback loops and delays are exactly what goes wrong when AI agents join the work. |
 | The Reader's Advocate | 3 | Rewarding but long and abstract in places; the opening chapters carry the most. |
 
-**Final score 4.06** (rubric 4.30, panel 3.83), ranked 9th of 68 Management, Teams and Culture candidates. Operations and Systems claimed it, but the panel kept it here 4 to 2 because its disciplines are about how groups learn; Operations keeps *Thinking in Systems*.
+**Final score 4.06** (rubric 4.30, panel 3.83), ranked 10th of 68 Management, Teams and Culture candidates. Operations and Systems claimed it, but the panel kept it here 4 to 2 because its disciplines are about how groups learn; Operations keeps *Thinking in Systems*.
