@@ -7,6 +7,7 @@ import ThemeIcon from '../components/ThemeIcon.astro';
 import { byRank, getLiveBooks, newestFirst, sumTags, themeName, themes, verdictStats } from '../lib/books';
 import { url } from '../lib/url';
 import mentions from '../data/honorable-mentions.json';
+import placementNotes from '../data/placement-notes.json';
 import { mentionId } from '../lib/mentions';
 
 const books = await getLiveBooks();
@@ -25,7 +26,12 @@ const themeCounts = themes.map((t) => {
   const themeBooks = byRank(books.filter((b) => b.data.theme === t.slug));
   // Honorable mentions close out each theme's list; full cards live on /honorable-mentions/.
   const themeMentions = mentions.filter((m) => m.theme === t.slug);
-  return { ...t, books: themeBooks, done: themeBooks.length, mentions: themeMentions };
+  // Placement notes: famous books a reader might expect here that live in another theme.
+  // The note links to the book once its summary is live; until then it names the theme.
+  const notes = placementNotes
+    .filter((n) => n.theme === t.slug)
+    .map((n) => ({ ...n, book: books.find((b) => b.data.title === n.title) }));
+  return { ...t, books: themeBooks, done: themeBooks.length, mentions: themeMentions, notes };
 });
 ---
 
@@ -135,6 +141,12 @@ const themeCounts = themes.map((t) => {
                     </ul>
                   </div>
                 )}
+                {t.notes.map((n) => (
+                  <p class="theme__note">
+                    Looking for <em>{n.title}</em>? {n.note}{' '}
+                    {n.book ? <a href={url(`/books/${n.book.id}/`)}>Read the summary</a> : <span>That theme arrives in a later batch.</span>}
+                  </p>
+                ))}
               </details>
             ) : (
               <div class="theme__head">
@@ -246,6 +258,8 @@ const themeCounts = themes.map((t) => {
   .theme-book__author { grid-area: author; color: var(--muted); font-size: 14px; }
   .theme-book__verdict { grid-area: verdict; }
   .theme__mentions { padding: 8px 18px 8px; }
+  .theme__note { margin: 0; padding: 8px 18px 14px; font-size: 14px; color: var(--muted); }
+  .theme__note a { color: var(--text); }
   .theme__mentions-label { margin: 8px 0 4px; color: var(--muted); }
   .theme__mentions .theme__books { padding: 0; }
   .theme-book--mention { grid-template-columns: 1fr auto; grid-template-areas: 'title lane' 'author lane'; }
