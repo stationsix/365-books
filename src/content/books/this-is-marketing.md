@@ -20,7 +20,6 @@ sources:
   - "https://en.wikipedia.org/wiki/Seth_Godin"
   - "https://www.goodreads.com/work/quotes/62963936"
   - "https://www.goodreads.com/notes/40510807-this-is-marketing/83937129-s-bastien-fournier?page=1"
-  - "https://coachingforleaders.com/wp-content/uploads/2019/01/l1-this-is-marketing.pdf"
   - "https://startupnation.com/books/seth-godin-smallest-viable-market/"
   - "https://issuu.com/smakprov/docs/9780241370148"
   - "https://sive.rs/book/ThisIsMarketing"
@@ -58,7 +57,7 @@ The book is a synthesis rather than a manual, closing with a simple marketing wo
 
 ### 1. Start with the people, not the product · Transcends
 
-Godin takes Theodore Levitt's old line that people do not want a quarter-inch drill bit, they want a quarter-inch hole, and says it does not go far enough. They want the shelf that goes on the wall once the hole is drilled, and beyond that the feeling it brings: to feel safe and respected. People do not want what you make; they want what it will do for them and how it will make them feel. So he tells marketers to find the lock first and then cut the key, starting from a group's wants and fears rather than from a finished thing in search of buyers. "Better," he adds, is decided by the buyer, not the maker.
+Godin takes Theodore Levitt's old line that people do not want a quarter-inch drill bit, they want a quarter-inch hole, and says it does not go far enough. They want the shelf that goes on the wall once the hole is drilled, and beyond that the feelings they get once the shelf is up. People do not want what you make; they want what it will do for them and how it will make them feel. So he tells marketers to find the lock first and then cut the key, starting from a group's wants and fears rather than from a finished thing in search of buyers. "Better," he adds, is decided by the buyer, not the maker.
 
 *Why it transcends:* When any team can produce a passable product or ad in an afternoon, knowing what a person actually wants to feel is the scarce part of the work.
 
@@ -70,7 +69,7 @@ Instead of chasing everyone, Godin asks for the smallest viable market: the smal
 
 ### 3. Choose your extremes · Evolves
 
-Positioning, in Godin's version, is a picture: draw two axes that your audience cares about (speed, price, purity, privacy, sustainability and so on), plot the alternatives, and pick the corner that no one else holds. His example is the Grateful Dead, who chose live shows over polished studio albums and long, sprawling jams for a relatively small audience of devoted fans. Instead of relying on radio, they let fans record the shows, and the tapes spread the music. Choose your extremes, he says, and you choose your market. The trap is picking the popular axes and landing in a crowded market.
+Positioning, in Godin's version, is a picture: draw two axes that your audience cares about (speed, price, purity, privacy, sustainability and so on), plot the alternatives, and pick the corner that no one else holds. His example is the Grateful Dead, who chose live shows over polished studio albums and long, sprawling jams for devoted fans. Instead of relying on radio, they let fans record the shows, and the tapes spread the music. Choose your extremes, he says, and you choose your market. The trap is picking the popular axes and landing in a crowded market.
 
 *Why it evolves:* The chart still clarifies a choice, but when an AI assistant summarizes products for a buyer, the axes that count are the ones it can find written about you across the web, not only the ones you drew.
 
@@ -88,7 +87,7 @@ Change needs tension. Habits are a pattern, and getting someone to break one (to
 
 ### 6. Permission, trust and the slow work of brand · Evolves
 
-Advertising is unearned attention, aimed at people already overloaded with ads. Permission, an idea Godin first set out in *Permission Marketing*, is earned the way dating is: nobody asks for the sale at the first meeting. Its simplest test is whether people would miss you if you stopped showing up. He insists you own that permission rather than rent it from a social platform, which can charge you to reach your own followers. He also splits paid media in two: direct marketing, which asks for action now and must be measured, and brand marketing, which builds trust through consistent, patient repetition and is hard to measure. He compares the best marketers to farmers rather than hunters.
+Advertising is unearned attention, aimed at people already overloaded with ads. Permission, an idea Godin first set out in *Permission Marketing*, is earned over time, not bought. Its simplest test is whether people would miss you if you stopped showing up. He insists you own that permission rather than sharecrop on a social platform you don't control. He also splits paid media in two: direct marketing, which asks for action now and must be measured, and brand marketing, which builds trust through consistent, patient repetition and is hard to measure. He compares the best marketers to farmers rather than hunters.
 
 *Why it evolves:* Owned channels matter more as platforms and AI answers stand between brands and audiences, but much of the discovery that once ran through search and feeds now runs through assistants, where permission is harder to build.
 
@@ -125,7 +124,7 @@ Ask me 5 questions about who already loves my work, what they believe and what t
 Draw Godin's two-axis map and find a corner you can own.
 
 ```text
-"This Is Marketing" by Seth Godin describes positioning as a chart: pick two axes your audience cares about (such as speed, price, purity, privacy, sustainability, convenience), plot the alternatives, and choose the extremes no one else holds. The Grateful Dead chose live shows and long jams for a small audience of devoted fans over polished studio albums and radio. The trap is picking the popular axes and joining a crowded market.
+"This Is Marketing" by Seth Godin describes positioning as a chart: pick two axes your audience cares about (such as speed, price, purity, privacy, sustainability, convenience), plot the alternatives, and choose the extremes no one else holds. The Grateful Dead chose live shows and long jams for devoted fans over polished studio albums and radio. The trap is picking the popular axes and joining a crowded market.
 
 Ask me 4 questions about my audience and the alternatives they consider. Then suggest three pairs of axes, plot me and the alternatives on each in a simple text grid, and recommend the pair where I hold an empty corner my audience actually cares about.
 
