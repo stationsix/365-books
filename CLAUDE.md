@@ -21,6 +21,7 @@ Live: https://stationsix.github.io/365-books/ (deploys on every push to `main`).
 - Never push to or merge into `main` without Joe's yes: that publishes the site. Pushing a work branch and opening a pull request is fine; leave the merge to Joe.
 - Branches named `cleanup/*` belong to the summary cleanup (`planning/quality/cleanup.md`). The daily batch and the spec build never build on them, count them as their own, or edit `planning/quality/cleanup-tracker.csv`.
 - Unattended runs: work through the Next list in order, stop at anything that is Joe's call (selection approvals), and list those open questions at the top of the PR description. Keep the Next list current in the same PR.
+- Quality check (`planning/quality/`): before a batch PR goes up, every new summary passes `npm run check -- <slug>` and a blind score per `planning/quality/scorer.md` against `planning/quality/rubric.md`, with one gold-set book scored alongside as a control. A book that fails gets one fix round; if it fails again, leave it out of the PR and list it for Joe. Add a row per scored book to `planning/efficiency/log.csv`. Never edit the rubric or `planning/quality/gold-set.md`.
 - Joe has no print copies of the books. Never leave a claim for him to check against the book: confirm it from another excerpt or reliable source, or cut or soften it, before the PR goes up.
 - Joe is new to Astro and GitHub Actions: explain unfamiliar tooling as you go.
 

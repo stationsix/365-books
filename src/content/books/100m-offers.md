@@ -155,7 +155,7 @@ When I bring a pricing change, a new package or a launch, check it against these
 
 ## Critiques and caveats
 
-The book offers frameworks drawn from Hormozi's own businesses, not research. Goodreads reviewers object that it oversimplifies the sources it borrows from, reads in places like an advertisement for his company and courses, and repackages old marketing principles; one questioned his claimed results. The Power Moves review doubts that most businesses can charge premium prices and notes that low-price firms such as IKEA and Walmart win. Small Business Trends, though positive, said it probably leaves out most solo operators. The examples lean on gyms, coaching and agencies, so physical-product sellers must translate.
+The book offers frameworks drawn from Hormozi's own businesses, not research. Goodreads reviewers object that it oversimplifies the sources it borrows from, reads in places like an advertisement for his company and courses, and repackages old marketing principles; one questioned his claimed results. The Power Moves review doubts that most businesses can charge premium prices and notes that low-price firms such as IKEA and Walmart win. Small Business Trends, though positive, noted that Hormozi's own consulting takes only companies with more than $3 million in sales, which probably leaves out most solo operators, and that the book and a free course steer readers toward that work. The examples lean on gyms, coaching and agencies, so physical-product sellers must translate.
 
 ## Read it or skip it
 
@@ -171,7 +171,7 @@ The book offers frameworks drawn from Hormozi's own businesses, not research. Go
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-15 by a separate review pass. It confirmed both quotes, the value equation, the pricing cycle and the guarantee advice, and cut or softened several lines no source supported, keeping only the AI views in the episode's own show notes. Confidence is medium because the book is in copyright and no full text was checked: the content rests on the publisher listing, the author's company site and interviews, reader highlights and published reviews. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-15 by a separate review pass. It confirmed both quotes, the value equation, the pricing cycle and the guarantee advice, and cut or softened several lines no source supported, keeping only the AI views in the episode's own show notes. Confidence is medium because the book is in copyright and no full text was checked: the content rests on the publisher listing, the author's company site and interviews, reader highlights and published reviews. A blind quality check on 2026-12-15 then corrected the Small Business Trends critique to what the reviewer said. Not a substitute for reading the book.
 
 ## How it made the list
 

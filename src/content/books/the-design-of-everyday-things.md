@@ -16,6 +16,8 @@ sources:
   - "https://jnd.org/the-design-of-everyday-things-revised-and-expanded/"
   - "https://andrewclark.super.site/product-book-summaries/the-design-of-everyday-things"
   - "https://www.nngroup.com/people/don-norman/"
+  - "https://bactra.org/reviews/everyday-things/"
+  - "https://www.nngroup.com/articles/two-ux-gulfs-evaluation-execution/"
 joe_read: null
 joe_rating: null
 joe_note: null
@@ -98,7 +100,7 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Find where a product, form or internal tool is quietly confusing people.
 
 ```text
-I just read a summary of Don Norman's "The Design of Everyday Things." Norman argues that most "user error" is design error. Good design uses signifiers (cues showing where and how to act), natural mapping between controls and effects, immediate feedback, and a system image that gives users an accurate conceptual model. It also bridges the gulf of execution (figuring out how to act) and the gulf of evaluation (figuring out whether it worked).
+I just read a summary of Don Norman's "The Design of Everyday Things." Norman argues that most "user error" is design error. Good design uses signifiers (cues showing where and how to act), natural mapping between controls and effects, immediate feedback, and a system image that gives users an accurate conceptual model. It also bridges the gulf of execution (working out which action gets you what you want) and the gulf of evaluation (figuring out whether it worked).
 
 Ask me three questions about who uses the thing I'm describing and what they're trying to do. Then review it against each principle above, list the five problems most likely to cause errors or frustration, and suggest a fix for each.
 
@@ -137,7 +139,7 @@ Whenever I bring you a product, process, form or AI rollout: start by asking who
 
 ## Critiques and caveats
 
-The book favors usability over aesthetics, and Norman himself later argued in *Emotional Design* (2004) that attractive things work better partly because they make people more tolerant of problems. Much of the evidence is anecdotal, built on observation rather than controlled studies. The concept of affordance, borrowed from psychologist J. J. Gibson, was used loosely enough that Norman had to add signifiers to repair it. Some readers find the human-centered process in the revised edition generic next to the sharper early chapters.
+The book favors usability over aesthetics, and Norman himself later argued in *Emotional Design* (2004) that attractive things work better partly because they make people more tolerant of problems. The concept of affordance, borrowed from psychologist J. J. Gibson, was used loosely enough that Norman had to add signifiers to repair it. Cosma Shalizi, reviewing the original edition, found it meandering, heavy on anecdotes and digressions, and noted that Norman never asks whether designers and businesses will actually take up his principles.
 
 ## Read it or skip it
 
@@ -151,7 +153,7 @@ The book favors usability over aesthetics, and Norman himself later argued in *E
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-10-17 by a separate review pass, which found no factual errors; it sharpened Norman's Apple title, the reason signifiers were added, and how the book treats error warnings. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-10-17 by a separate review pass, which found no factual errors; it sharpened Norman's Apple title, the reason signifiers were added, and how the book treats error warnings. A blind quality check on 2026-12-15 then replaced two critiques no source supported with one from a named reviewer, and reworded a prompt's gloss of the gulf of execution. Not a substitute for reading the book.
 
 ## How it made the list
 
