@@ -29,7 +29,6 @@ sources:
   - "https://www.marketing-psycho.com/selling-the-invisible/"
   - "https://lifeclub.org/books/selling-the-invisible-harry-beckwith-review-summary"
   - "https://joshspector.com/selling-the-invisible-book-summary/"
-  - "https://sobrief.com/books/selling-the-invisible"
 joe_read: null
 joe_rating: null
 joe_note: null
@@ -43,7 +42,7 @@ Harry Beckwith · 1997 · Marketing and Brand · 7-minute read
 
 ## The big idea
 
-Harry Beckwith graduated Phi Beta Kappa from Stanford and was editor-in-chief of the law review at the University of Oregon School of Law. In 1988 he founded Beckwith Advertising and Marketing, and he later headed Beckwith Partners, a Minneapolis firm whose clients included Progressive, Hewlett-Packard Europe and dozens of law and accounting firms. Warner Books published *Selling the Invisible* in 1997; Grand Central Publishing issues the current paperback. His later books include *The Invisible Touch*, *What Clients Love* and *Unthinking*.
+A Phi Beta Kappa graduate of Stanford, Harry Beckwith went on to edit the law review at the University of Oregon School of Law. In 1988 he founded Beckwith Advertising and Marketing, and he later headed Beckwith Partners, a Minneapolis firm whose clients included Progressive, Hewlett-Packard Europe and dozens of law and accounting firms. Warner Books published *Selling the Invisible* in 1997; Grand Central Publishing issues the current paperback. His later books include *The Invisible Touch*, *What Clients Love* and *Unthinking*.
 
 The problem he takes on is that most marketing advice was built for products. A buyer can hold a product, compare it and return it. A buyer of legal advice, accounting or consulting gets none of that: the thing being sold does not exist yet when the decision is made. Beckwith argues that this changes almost everything, from research and positioning to pricing and naming.
 
@@ -169,7 +168,7 @@ Reviewers liked the advice but not the packaging. *Publishers Weekly* (1997) sai
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-15 by a separate review pass. The check corrected the critiques to match the two period reviews, replaced a McDonald's point it could not confirm with sourced examples on brands and admitting weakness, and cut a claim about written questionnaires that rested on one summary. Confidence is medium because the book is in copyright and no full text was checked: the content rests on publisher and author pages, a 1997 trade review, a 1998 journal review, a 2005 column, reader quote pages, and published reviews and notes. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-15 by a separate review pass. The check corrected the critiques to match the two period reviews, replaced a McDonald's point it could not confirm with sourced examples on brands and admitting weakness, and cut a claim about written questionnaires that rested on one summary. Confidence is medium because the book is in copyright and no full text was checked: the content rests on publisher and author pages, a 1997 trade review, a 1998 journal review, a 2005 column, reader quote pages, and published reviews and notes. A blind quality check on 2026-12-15 then removed a paid summary site from the sources (every point it backed also rests on a free source) and reworded a line of the author's biography. Not a substitute for reading the book.
 
 ## How it made the list
 

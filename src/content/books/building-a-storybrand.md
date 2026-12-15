@@ -32,7 +32,7 @@ sources:
   - "https://pearlconsultingnyc.squarespace.com/blog/2023/5/14/is-your-storybrand-storybland"
   - "https://yukaichou.com/gamification-analysis/storybrand-donald-miller-customer-as-hero/"
   - "https://writingforyourlife.com/customers-are-much-more-motivated-to-resolve-their-inner-frustrations/"
-  - "https://www.everand.com/podcast/594940008/What-StoryBrand-Gets-Wrong-Brand-Positioning-Being-The-Guide"
+  - "https://www.podcast.app/a-guide-vs-the-guide-storybrand-critique-part-e149451828"
 joe_read: null
 joe_rating: null
 joe_note: null
@@ -64,13 +64,13 @@ Miller starts from survival. He argues that the brain is always scanning for wha
 
 This is the book's central move. Most companies cast themselves as the hero of their own story, Miller says, but buyers already have a hero, themselves, and what they need is someone to help. In a 2019 interview he summed it up as being Yoda rather than Luke Skywalker. The guide's job is to understand what the hero wants, then help them get it, while the spotlight stays on the hero. Every piece of marketing should start from what the customer wants, stated simply, and the company should enter the story only as the helper who makes that possible.
 
-*Why it transcends:* Putting the buyer's goal at the center of the message does not depend on any channel, and it is the part of the book most widely borrowed.
+*Why it transcends:* AI can draft copy in seconds, but someone still has to point it at the buyer's goal, and a message built around that goal works in a chat reply as well as on a web page.
 
 ### 3. Problems on three levels, with a villain · Transcends
 
-A story needs conflict, and Miller says businesses usually sell only the surface problem. He describes three layers: the external problem (the leaky roof, the slow software), the internal one (how it makes the customer feel, such as frustrated or embarrassed), and the philosophical one (why it is simply wrong that they should have to put up with it). Miller argues the internal frustration is what most moves people to buy. He also recommends naming a villain, a single, relatable source of the trouble, to give the conflict a clear focus.
+A story needs conflict, and Miller says businesses usually sell only the surface problem. He describes three layers: the external problem (the leaky roof, the slow software), the internal one (how it makes the customer feel, such as frustrated or embarrassed), and the philosophical one (why it is simply wrong that they should have to put up with it). Miller argues the internal frustration is what most moves people to buy. He also recommends naming a villain: one relatable cause behind the customer's trouble, so the message has a concrete thing to stand against.
 
-*Why it transcends:* People still decide with feelings and values as well as specs, and the three layers are a lasting way to find what a buyer actually wants fixed.
+*Why it transcends:* People still decide with feelings and values as well as specs. AI-written copy that names only the surface problem tends to read as generic, and the three layers remain a lasting way to find what a buyer actually wants fixed.
 
 ### 4. Empathy and authority · Evolves
 
@@ -86,7 +86,7 @@ Customers hesitate when the next step is unclear, so the guide gives them a plan
 
 ### 6. Stakes: failure, success and a new identity · Transcends
 
-A story needs something to lose and something to gain. Miller argues that brands should show what failure looks like if the customer does nothing, though only lightly: a little fear goes a long way. They should also paint a vivid picture of success. Underneath both sits transformation: customers want to become a better version of themselves, and the brand that helps them get there earns loyalty. His last principle, as the book puts it: "Never assume people understand how your brand can change their lives. Tell them."
+A story needs something to lose and something to gain. Miller argues that brands should show what failure looks like if the customer does nothing, though only lightly: a little fear goes a long way. They should also paint a vivid picture of success. Underneath both sits transformation: customers want to come out more capable or more confident than they started, and the brand that helps them get there earns loyalty. His last principle, as the book puts it: "Never assume people understand how your brand can change their lives. Tell them."
 
 *Why it transcends:* Loss, gain and identity drive choices whatever the medium, though the warning about fear matters more as persuasion gets cheaper to automate.
 
@@ -162,7 +162,7 @@ When I bring copy, a page or a pitch, check whether it puts the customer first, 
 
 ## Critiques and caveats
 
-The framework rests on Miller's experience with clients and on story theory, not on tested evidence that it lifts sales, which is why the Professor and the Skeptic scored it low. The most common complaint is sameness: Laurel Carpenter of Pearl Consulting (2023) warned that many people paste sections of their brand script straight onto their sites, making the messaging formulaic, and that the framework has no element for brand voice. Bryce McNabb argued in a September 2021 episode of his Storytelligent podcast that a business is not always the guide, and that casting it so can misfire. Yu-kai Chou notes that the stakes and villain tools can slide into fear-mongering, and that a clear message cannot fix a weak product. Reviewers including Amy Suto found the book repetitive, with the core idea arriving early, and noted that it promotes StoryBrand's courses and consulting.
+The framework rests on Miller's experience with clients and on story theory, not on tested evidence that it lifts sales, which is why the Professor and the Skeptic scored it low. The most common complaint is sameness: Laurel Carpenter of Pearl Consulting (2023) warned that many people paste sections of their brand script straight onto their sites, making the messaging formulaic, and that the framework has no element for brand voice. Bryce McNabb argued in a two-part critique on his Storytelligent podcast (part two aired in October 2021) that a business is not always the guide, and that casting it so can misfire. Yu-kai Chou notes that the stakes and villain tools can slide into fear-mongering, and that a clear message cannot fix a weak product. Reviewers including Amy Suto found the book repetitive, with the core idea arriving early, and noted that it promotes StoryBrand's courses and consulting.
 
 ## Read it or skip it
 
@@ -178,7 +178,7 @@ The framework rests on Miller's experience with clients and on story theory, not
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-15 by a separate review pass. The check confirmed both quotes and the main framework from reader quote pages, interviews and several sets of reading notes; it corrected the one-liner's parts, the process plan, the sales figure's source and a podcast host's credit, and cut an interview link that supported nothing kept. Confidence is medium because the book is in copyright and no full text was checked: the content rests on the publisher's and StoryBrand's pages, an excerpt adapted from the 2.0 edition, interviews with the author, reader quote pages, reviews and published reading notes. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-15 by a separate review pass. The check confirmed both quotes and the main framework from reader quote pages, interviews and several sets of reading notes; it corrected the one-liner's parts, the process plan, the sales figure's source and a podcast host's credit, and cut an interview link that supported nothing kept. Confidence is medium because the book is in copyright and no full text was checked: the content rests on the publisher's and StoryBrand's pages, an excerpt adapted from the 2.0 edition, interviews with the author, reader quote pages, reviews and published reading notes. A blind quality check on 2026-12-15 then reworded two lines that stayed too close to Miller's own wording, replaced a podcast source and dated the episode from its second part, and tied two lens reasons to AI. Not a substitute for reading the book.
 
 ## How it made the list
 
