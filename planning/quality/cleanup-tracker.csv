@@ -6,8 +6,8 @@ the-lean-startup,entrepreneurship,5,rewrite,0,6 unmarked definition(s); 4 toolki
 lean-in,leadership,3,targeted,0,2 unmarked definition(s); chapter tour; 3 quotes; 7 paid source(s),7,fixed,cleanup-01,
 7-powers,strategy,5,targeted,1,6 unmarked definition(s); 2 toolkit(s) reproduced; 3 quotes,0,fixed,cleanup-03,yes
 building-a-storybrand,marketing-brand,5,rewrite,1,3 toolkit(s) reproduced; chapter tour,0,fixed,cleanup-02,yes
-deep-work,habits-focus,5,rewrite,1,6 unmarked definition(s); 4 toolkit(s) reproduced; chapter tour,0,queued,cleanup-02,yes
-mans-search-for-meaning,mindset,5,rewrite,1,6 unmarked definition(s); 1 toolkit(s) reproduced; chapter tour; 3 quotes,0,queued,cleanup-02,yes
+deep-work,habits-focus,5,rewrite,1,6 unmarked definition(s); 4 toolkit(s) reproduced; chapter tour,0,fixed,cleanup-04,yes
+mans-search-for-meaning,mindset,5,rewrite,1,6 unmarked definition(s); 1 toolkit(s) reproduced; chapter tour; 3 quotes,0,fixed,cleanup-04,yes
 radical-candor,management-teams,5,targeted,1,3 toolkit(s) reproduced,0,fixed,cleanup-02,yes
 the-art-of-action,strategy,5,targeted,1,6 unmarked definition(s); 2 toolkit(s) reproduced,0,fixed,cleanup-02,yes
 the-fearless-organization,management-teams,5,targeted,1,1 unmarked definition(s); 2 toolkit(s) reproduced,0,fixed,cleanup-02,yes
@@ -17,14 +17,14 @@ flow,mindset,4,targeted,1,2 unmarked definition(s); 2 toolkit(s) reproduced; cha
 good-strategy-bad-strategy,strategy,4,targeted,1,1 unmarked definition(s); 3 toolkit(s) reproduced,0,fixed,cleanup-03,yes
 working-identity,mindset,3,rewrite,1,2 unmarked definition(s); 2 toolkit(s) reproduced; chapter tour,0,fixed,cleanup-02,yes
 100m-offers,marketing-brand,5,targeted,2,4 toolkit(s) reproduced,0,fixed,cleanup-02,
-act-like-a-leader-think-like-a-leader,leadership,5,rewrite,2,2 unmarked definition(s); 4 toolkit(s) reproduced; chapter tour; 3 paid source(s),3,two strikes,cleanup-03,
+act-like-a-leader-think-like-a-leader,leadership,5,rewrite,2,2 unmarked definition(s); 4 toolkit(s) reproduced; chapter tour; 3 paid source(s),3,queued,cleanup-03,
 ai-snake-oil,innovation-tech,5,rewrite,2,1 unmarked definition(s); 1 toolkit(s) reproduced; chapter tour,0,fixed,cleanup-03,
-alchemy,marketing-brand,5,rewrite,2,3 unmarked definition(s); chapter tour; 3 paid source(s),3,two strikes,cleanup-03,
+alchemy,marketing-brand,5,rewrite,2,3 unmarked definition(s); chapter tour; 3 paid source(s),3,queued,cleanup-03,
 anything-you-want,entrepreneurship,5,rewrite,2,4 unmarked definition(s); 2 toolkit(s) reproduced; chapter tour,0,fixed,cleanup-03,
-atomic-habits,habits-focus,5,rewrite,2,6 unmarked definition(s); 5 toolkit(s) reproduced; chapter tour; 7 paid source(s),7,queued,,
-attention-span,habits-focus,5,rewrite,2,2 toolkit(s) reproduced; chapter tour,0,queued,,
-blitzscaling,entrepreneurship,5,rewrite,2,1 unmarked definition(s); 5 toolkit(s) reproduced; chapter tour; 2 paid source(s),2,queued,,
-blue-ocean-strategy,strategy,5,rewrite,2,2 unmarked definition(s); 7 toolkit(s) reproduced,0,queued,,
+atomic-habits,habits-focus,5,rewrite,2,6 unmarked definition(s); 5 toolkit(s) reproduced; chapter tour; 7 paid source(s),7,fixed,cleanup-04,
+attention-span,habits-focus,5,rewrite,2,2 toolkit(s) reproduced; chapter tour,0,fixed,cleanup-04,
+blitzscaling,entrepreneurship,5,rewrite,2,1 unmarked definition(s); 5 toolkit(s) reproduced; chapter tour; 2 paid source(s),2,fixed,cleanup-04,
+blue-ocean-strategy,strategy,5,rewrite,2,2 unmarked definition(s); 7 toolkit(s) reproduced,0,fixed,cleanup-04,
 building-a-second-brain,habits-focus,5,rewrite,2,3 unmarked definition(s); 6 toolkit(s) reproduced; chapter tour,0,queued,,
 business-model-generation,strategy,5,rewrite,2,5 unmarked definition(s); 5 toolkit(s) reproduced; chapter tour; 1 paid source(s),1,queued,,
 change-by-design,innovation-tech,5,rewrite,2,4 unmarked definition(s); 2 toolkit(s) reproduced; chapter tour; 3 paid source(s),3,queued,,
