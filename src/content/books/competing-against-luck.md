@@ -49,7 +49,7 @@ The book builds the case through stories from companies such as Intuit, Airbnb, 
 
 ### 1. Jobs to be done · Transcends
 
-A job is the progress a person is trying to make in a particular circumstance. The authors chose the word "progress" on purpose, because it signals movement toward a goal rather than a static need. When people buy something, they **hire** it to do that job. If it does the job well, they hire it again next time; if not, they **fire** it and find something else. It echoes a line Theodore Levitt was fond of telling his students: people don't want a quarter-inch drill, they want a quarter-inch hole.
+In the authors' terms, a job is the progress someone wants to make in a specific situation. They chose the word "progress" on purpose, because it signals movement toward a goal rather than a static need. When people buy something, they **hire** it to do that job. If it does the job well, they hire it again next time; if not, they **fire** it and find something else. It echoes Theodore Levitt's old teaching point that customers are after the hole, not the drill.
 
 *Why it transcends:* The question "what is this hired to do?" doesn't depend on the technology doing the work. It applies as well to an AI agent as to a power drill.
 
@@ -145,7 +145,7 @@ Whenever I bring you a product idea, feature, metric or customer finding: ask wh
 
 ## Critiques and caveats
 
-Jobs to be done has rival versions, and their founders disagree. Tony Ulwick of Strategyn, whose Outcome-Driven Innovation defines a job as the task or goal a customer is trying to accomplish, argued in 2013 that the milkshake story gets the job wrong: a boring commute is a context, and the job is getting breakfast on the go. Product consultant Cyril Le Roux has written that the two definitions leave many product managers and marketers confused, and that the progress version demands comfort with abstraction; he treats the two as tools for different jobs, not rivals. Theodore Kinni, reviewing the book for strategy+business, found that it feels intuitively right but that putting it to work will take real effort. Our own caveat: the evidence is mostly success stories, which show the idea working but not how often it fails.
+Jobs to be done has rival versions, and their founders disagree. Tony Ulwick of Strategyn, whose Outcome-Driven Innovation defines a job as what a customer sets out to get done, argued in 2013 that the milkshake story gets the job wrong: a boring commute is a context, and the job is getting breakfast on the go. Product consultant Cyril Le Roux has written that the two definitions leave many product managers and marketers confused, and that the progress version demands comfort with abstraction; he treats the two as tools for different jobs, not rivals. Theodore Kinni, reviewing the book for strategy+business, found that it feels intuitively right but that putting it to work will take real effort. Our own caveat: the evidence is mostly success stories, which show the idea working but not how often it fails.
 
 ## Read it or skip it
 
@@ -159,7 +159,7 @@ Jobs to be done has rival versions, and their founders disagree. Tony Ulwick of 
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-11-27 by a separate review pass. The check confirmed the case details against outside sources, cut two quotes to keep the limit, and corrected the Levitt line and how two critics were described. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-11-27 by a separate review pass. The check confirmed the case details against outside sources, cut two quotes to keep the limit, and corrected the Levitt line and how two critics were described. A copyright check on 2026-12-15 reworded the definition of a job, the Levitt line and Ulwick's definition so none follows its source's wording. Not a substitute for reading the book.
 
 ## How it made the list
 
