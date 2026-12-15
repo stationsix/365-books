@@ -1,0 +1,5 @@
+date,run,slug,kind,reading_words,book_describing_words,quotes,sources_listed,sources_fetched,drafting_attempts,verification_first_pass,verification_fixes,tokens,scorer_tokens,depth,accuracy,prompts,lens,voice,filler,wording,average,pass,notes
+2026-12-15,phase-01-test,selling-the-invisible,baseline,1374,715,2,16,16,,,,,~210000,4.5,5,5,4.5,4.5,4,2.5,4.29,no,sobrief.com (paid summary site) in sources; 8-word bio run is a bare fact (clearable)
+2026-12-15,phase-01-test,100m-offers,baseline,1393,767,2,16,18,,,,,~210000,4.5,3,5,4.5,4.5,4.5,5,4.50,no,Small Business Trends critique misstates the review; 21 of 22 claims confirmed
+2026-12-15,phase-01-test,building-a-storybrand,baseline,1459,786,2,19,12,,,,,~210000,4.5,4,4.5,4,4.5,4,4,4.21,no,episode month unconfirmed; villain line near-copies the author's definition; everand.com source; truncated source URL
+2026-12-15,phase-01-test,the-design-of-everyday-things,gold-control,1225,605,0,3,19,,,,,~210000,4.5,4,5,4.5,4,4.5,3.5,4.29,no,0.57 below its 4.86 baseline (over the 0.4 limit); unattributed critique; term-plus-gloss overlap in prompt 1
