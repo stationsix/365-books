@@ -31,18 +31,21 @@ sources:
   - "https://thefeministwire.com/?p=17973"
   - "https://www.bps.org.uk/psychologist/lean-how"
   - "https://wearethecity.com/sheryl-sandbergs-lean-in-digested-chapter-by-chapter-by-jessica-chivers-chapter-4-5-6-7/"
-  - "https://www.supersummary.com/lean-in/introduction-chapter-1"
-  - "https://www.supersummary.com/lean-in/chapters-2-3"
-  - "https://shortform.com/summary/lean-in-summary-sheryl-sandberg"
-  - "https://www.supersummary.com/lean-in/chapters-8-9"
-  - "https://www.shortform.com/blog/heidi-howard-study/"
-  - "https://www.shortform.com/blog/women-leave-workforce/"
-  - "https://shortform.com/blog/?p=37212"
   - "https://www.inc.com/thompson-wall/five-tips-on-conquering-the-workplace-from-facebook-coo-sheryl-sandberg.html"
   - "https://www.nbcnews.com/businessmain/sheryl-sandbergs-lean-circles-form-50-countries-6c10910050"
   - "https://www.wral.com/-lean-in-five-years-later/17422837/"
   - "https://money.cnn.com/2016/05/06/technology/sheryl-sandberg-mothers-day/index.html"
   - "https://www.cbsnews.com/news/facebook-sheryl-sandberg-parts-of-lean-in-are-wrong"
+  - "https://ifstudies.org/blog/sheryl-sandbergs-case-for-marriage"
+  - "https://www.oprah.com/money/Oprah-Interviews-Facebooks-Sheryl-Sandberg/6"
+  - "https://fortune.com/2013/03/11/why-ceos-should-read-sheryl-sandbergs-lean-in/"
+  - "https://fortune.com/2009/08/07/power-point-get-used-to-the-jungle-gym/"
+  - "https://www.businessinsider.in/This-Was-The-Moment-When-Sheryl-Sandberg-Realized-How-Women-Hold-Themselves-Back/articleshow/21282606.cms"
+  - "https://news.mit.edu/index%2ephp/2013/%E2%80%98lean-in%E2%80%99-mit"
+  - "https://en.wikipedia.org/wiki/Lean_In"
+  - "https://www.stern.nyu.edu/experience-stern/news/prof-susan-stehlik-s-undergraduate-class-experiment-on-gender-and-leadership-is-highlighted"
+  - "https://gender.stanford.edu/news/rewind-sandbergs-inspirational-stanford-talk"
+  - "https://theconversation.com/women-need-to-start-believing-that-theyre-fabulous-then-well-start-to-see-change-45969"
 joe_read: null
 joe_rating: null
 joe_note: null
@@ -56,55 +59,53 @@ Sheryl Sandberg · 2013 · Leadership · 7-minute read
 
 ## The big idea
 
-Sheryl Sandberg began as a World Bank economist, was chief of staff at the US Treasury under President Bill Clinton, ran global online sales and operations at Google and was Facebook's chief operating officer when Knopf published *Lean In*, written with Nell Scovell, on March 11, 2013. The book grew out of her 2010 TEDWomen talk, "Why we have too few women leaders," which urged women to sit at the table.
+Sheryl Sandberg was a World Bank economist, chief of staff at the US Treasury under President Bill Clinton and head of global online sales and operations at Google before becoming Facebook's chief operating officer. Knopf published *Lean In*, written with Nell Scovell, in March 2013; it grew out of her 2010 TEDWomen talk, "Why we have too few women leaders."
 
-Its starting point is a number that would not move. Women had been half of US college graduates since the early 1980s, yet in Sandberg's figures they ran 21 of the Fortune 500, held 14 percent of executive officer roles and 16 percent of board seats, and earned 77 cents for each dollar men earned. She calls the revolution stalled. She grants the outside barriers, but the book's focus is the inner ones: lower confidence, staying quiet, pulling back when it would pay to press on. Her phrase for the fix is internalizing the revolution.
-
-The book mixes research, her own stories and advice across eleven chapters. It sold more than a million copies in about five months, with all proceeds going to the Lean In Foundation, and about 4.2 million in five years.
+Its starting point is a number that would not move. Women had been half of US college graduates since the early 1980s, yet in Sandberg's figures they ran 21 of the Fortune 500, held 14 percent of executive officer roles and 17 percent of board seats, and earned 77 cents for each dollar men earned. She grants the outside barriers, but the book's focus is the inner ones: lower confidence, staying quiet, pulling back when it would pay to press on. It mixes research, her own stories and advice, and sold about 4.2 million copies in five years.
 
 ## Key concepts
 
-### 1. The ambition gap · Transcends
+### 1. Fear and the ambition gap · Transcends
 
-Sandberg argues that from early on, girls hear that ambition is unattractive. A girl who takes charge is called bossy, a word Sandberg often heard as a child; a child's shirt praises looks over ability; marriage and motherhood are framed as a woman's biggest achievements. By working age, she says, fewer women than men aim for the top jobs, and fear plays a large part: of failing, of being disliked, of being a bad mother, wife or daughter. Her antidote is a poster at Facebook, which became the subtitle of her first chapter: "What would you do if you weren't afraid?"
+Sandberg argues that girls learn early that ambition in a woman reads as a flaw: a girl who takes charge gets called bossy, a word rarely aimed at boys. By working age, fewer women than men aim for the top jobs, and fear, including the fear of not being liked, does much of the holding back. Her counter is a poster that hung at Facebook and gives her first chapter its subtitle: "What would you do if you weren't afraid?" Leaning in, for her, means being ambitious in whatever someone chooses to pursue.
 
-*Why it transcends:* Deciding to want a bigger role, and saying so, is a choice no tool makes for you.
+*Why it transcends:* An AI assistant can draft the case for a promotion, but it can't supply the wanting; the fear of seeming bossy acts on that decision, not on the wording.
 
-### 2. Sit at the table · Transcends
+### 2. Putting yourself forward before you feel ready · Transcends
 
-At a meeting Sandberg hosted, the women took seats along the side of the room rather than at the table. She ties this to research showing that women tend to underrate their own performance and men to overrate theirs, a gap that widens when the judging is public. An internal Hewlett-Packard report found that women applied for jobs only when they met all the criteria; men applied at about 60 percent. Admitting her own impostor feelings, she advises acting more confident than you feel and reaching for opportunities before feeling fully ready.
+The book's best-known scene is a meeting Sandberg hosted for a Treasury Secretary, where the women took chairs along the wall instead of at the table. She read it as a sign of a battle within as well as barriers outside. Men, she notes, tend to credit their own skill for success, women luck or help from others. An internal Hewlett-Packard report found that women applied for jobs only when they met every listed requirement; men applied at about 60 percent. Admitting her own impostor feelings, she urges taking the seat anyway, since confidence grows with practice.
 
-*Why it transcends:* Speaking up and putting yourself forward still decide who gets the stretch assignment.
+*Why it transcends:* A tool can polish an application but can't send it at 60 percent of the requirements; who raises a hand still decides who gets the stretch assignment.
 
-### 3. Success and likeability · Evolves
+### 3. Scaling back too early · Evolves
 
-Sandberg's chapter on likeability starts from a study in which business students read the same case about a successful entrepreneur, with only the name changed. Howard came across as an appealing colleague; Heidi was seen as selfish, and not someone they would want to hire or work for. The lesson, Sandberg argues, is that success raises a man's likeability and lowers a woman's. She suggests giving an ask a communal frame, for example opening a raise request by noting that women are often paid less than men. She admits this means working within a bias, and argues the bias fades only when more women hold power.
-
-*Why it evolves:* The double standard can now sit inside tools trained on past reviews and hiring choices, so the systems need checking too.
-
-### 4. A jungle gym, not a ladder · Transcends
-
-Sandberg's metaphor for a modern career: "There's only one way to get to the top of a ladder, but there are many ways to get to the top of a jungle gym." Sideways moves can lead somewhere, which suits people who take breaks or change fields. She recommends holding two goals at once, a long-term dream that need not be realistic and an 18-month plan for the next steps. She recalls Eric Schmidt, then Google's CEO, telling her that fast growth was the only criterion that mattered in choosing a job: if offered a seat on a rocket ship, get on.
-
-*Why it transcends:* Careers have only grown less linear since 2013, and a long dream paired with a short plan suits a job market that keeps reshaping roles.
-
-### 5. Sponsors, not just mentors · Evolves
-
-In "Are You My Mentor?" Sandberg argues that treating the hunt for a mentor as the key to success breeds dependence, like waiting for Prince Charming. Mentors, in her account, pick people by performance and potential, so the surer route is to excel, then use a mentor's time well with specific questions. She separates mentors, who advise, from sponsors, who use their influence to advocate for someone. She also notes that senior men often hesitate to meet one on one with junior women, which cuts women off from the personal ties that lead to assignments and promotions.
-
-*Why it evolves:* Advice is easy to get from a machine; advocacy is not, and it matters more when the routine work that once got junior people noticed is automated.
-
-### 6. Don't leave before you leave · Evolves
-
-Sandberg calls this one of the most pervasive ways women hold themselves back. Long before having children, sometimes while still planning for a future partner, women make small accommodations: skipping a promotion, avoiding risks, easing off. By the time a child arrives, they are in a less rewarding job, and leaving looks more tempting. Her advice is to keep leaning in until a break is actually needed, because the years before children are not the time to lean back.
+Sandberg sees leaving before you leave as one of the most widespread ways women limit themselves. It is rarely one decision to quit but many small ones, often made years before a child arrives: passing on a promotion, avoiding a risk, easing off. By the time a baby comes, the job may no longer be challenging or rewarding enough to pull her back. She advises pressing forward until a break is truly necessary.
 
 *Why it evolves:* Flexible work has changed what scaling back looks like, but shrinking a career in advance for a future that may not come is the same trap.
 
-### 7. A real partner, not doing it all · Transcends
+### 4. The likeability double bind · Evolves
 
-Sandberg argues that choosing whether and whom to marry is the most important career choice a woman makes. When both parents work full time, mothers still do far more child care and housework, and many women who leave paid work cite husbands who didn't share it. She warns women against maternal gatekeeping, being so controlling or critical that a partner stops doing his share, and asks men to lean in to their families as women lean in to careers. She calls having it all a myth; the aim is sustainable and fulfilling, not perfect, or as a Facebook sign puts it, done is better than perfect.
+In a classroom experiment she cites, students read a case about a real entrepreneur named Heidi, with the name switched to Howard for half of them. They rated Howard the more appealing colleague and judged Heidi selfish, though the facts were identical. Success, she concludes, makes a man better liked and a woman less liked, by men and women alike. She advises framing asks communally, admitting this works within the bias rather than removing it; the lasting fix is enough women in leadership to break the stereotype.
 
-*Why it transcends:* Who does the work at home still shapes who can lead at work.
+*Why it evolves:* The double standard can now sit inside tools trained on past reviews and hiring choices, so the systems need checking too.
+
+### 5. Advocates, not just advisers · Evolves
+
+Sandberg argues that treating the hunt for a mentor as the key to success breeds dependence, much like waiting for Prince Charming. Mentors tend to pick protégés by performance and potential, so the surer route is to excel first, then bring a mentor only the questions that can't be answered alone. She separates mentors, who advise, from sponsors, who use their influence to advocate for someone. Many senior men also hesitate to meet one on one with junior women, cutting women off from ties that lead to promotions.
+
+*Why it evolves:* Advice is easy to get from a machine; advocacy is not, and it matters more when the routine work that once got junior people noticed is automated.
+
+### 6. Careers that move sideways · Transcends
+
+Sandberg borrows a metaphor from Fortune's Pattie Sellers: a career is a jungle gym, not a ladder, and "there are many ways to get to the top of a jungle gym." Sideways moves and even steps down can lead somewhere, which suits people who take breaks or change fields. She recommends pairing a long-term dream that need not be realistic with an 18-month plan. Eric Schmidt, then Google's CEO, told her that fast growth was the only criterion that mattered in choosing a job: take a seat on a rocket ship, whatever the seat.
+
+*Why it transcends:* Careers have only grown less linear since 2013, and a long dream paired with a short plan suits a job market that keeps reshaping roles.
+
+### 7. An equal partnership at home · Transcends
+
+Sandberg ranks the choice of a life partner, whether to have one and whom, above any other career decision a woman makes. Working mothers still do more than their share at home, and she argues that equality at work depends on equality there: in her equal world, men run half of homes as women run half of companies and countries. She urges women to treat partners as fully capable rather than correcting how they do the work. Doing it all is a myth; the aim is a life that is sustainable and fulfilling, not perfect.
+
+*Why it transcends:* Software can schedule the school run but not split it; which partner carries the home load still shapes who has room to lead at work.
 
 ## The AI-era lens
 
@@ -127,7 +128,7 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Spot the small ways you may be holding back at work before you need to.
 
 ```text
-In "Lean In," Sheryl Sandberg argues that people, women especially, often hold themselves back in small ways: underrating their own performance, waiting until they meet every requirement before applying, staying quiet in meetings, and making small accommodations long before a real need to scale back ("don't leave before you leave"). Her question: "What would you do if you weren't afraid?"
+In "Lean In," Sheryl Sandberg argues that people, women especially, often hold themselves back in small ways: crediting luck or help instead of their own skill, waiting until they meet every requirement before applying, sitting at the edge of the room instead of at the table, and scaling back years before a real need to (what she calls leaving before you leave). Her test is to ask what you would attempt with fear set aside.
 
 Ask me 5 questions about my current role, the last opportunity I passed on, how I show up in meetings and what I'm planning for the next few years. Then name the two ways I seem to be leaning back, what each may cost me, and one concrete step for each that I could take this month.
 ```
@@ -137,7 +138,7 @@ Ask me 5 questions about my current role, the last opportunity I passed on, how 
 Plan a request for a raise, promotion or project so it is clear and lands well.
 
 ```text
-"Lean In" notes a double bind: success tends to make men more liked and women less liked, so assertive requests can be judged differently depending on who makes them. Sandberg's suggestion is to pair a clear ask with warmth and a communal framing, while acknowledging this works within a bias rather than fixing it.
+"Lean In" notes a double bind: success tends to make men more liked and women less liked, so assertive requests can be judged differently depending on who makes them. Sandberg's pragmatic suggestion is to pair a clear ask with a communal framing, while acknowledging this works within a bias rather than fixing it.
 
 Ask me 4 questions about what I want, the evidence for it, who decides and how they have reacted to similar asks. Then draft a short, direct opening for the conversation, list the three strongest points in my favor, and suggest how to frame the ask so it is firm without being dismissible. Flag any place where I'm underselling myself.
 
@@ -149,7 +150,7 @@ Ask me 4 questions about what I want, the evidence for it, who decides and how t
 See who advises you, who would vouch for you, and where the gap is.
 
 ```text
-In "Lean In," Sheryl Sandberg distinguishes mentors, who give advice, from sponsors, who use their influence to advocate for someone. She argues that mentors usually choose people who excel, so the better route is to do strong work, get noticed and use a mentor's time well with specific, well-thought-out questions.
+In "Lean In," Sheryl Sandberg distinguishes mentors, who give advice, from sponsors, who use their influence to advocate for someone. She argues that mentors usually choose people who excel, so the better route is to do strong work, get noticed and use a mentor's time well with questions you couldn't answer on your own.
 
 Ask me 4 questions about the senior people I work with, who knows my work, and who has spoken up for me before. Then sort them into mentors, potential sponsors and people who don't yet know my work, and suggest one specific step to turn a mentor into a sponsor, plus a focused question I could bring to my next conversation with them.
 
@@ -161,14 +162,14 @@ Ask me 4 questions about the senior people I work with, who knows my work, and w
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my career and leadership coach, grounded in Sheryl Sandberg's "Lean In." Core ideas: fear and lowered ambition hold many people back, so ask what I would do if I weren't afraid; sit at the table and put myself forward before I feel fully ready; success and likeability are judged differently for women, so frame asks clearly and warmly; a career is a jungle gym, so hold a long-term dream and an 18-month plan; seek sponsors as well as mentors; don't leave before you leave; build a real partnership at home and aim for sustainable, not perfect.
+You are my career and leadership coach, grounded in Sheryl Sandberg's "Lean In." Core ideas: fear and lowered ambition hold many people back, so ask what I would attempt with fear set aside; sit at the table and put myself forward before I feel fully ready; success and likeability are judged differently for women, so frame asks clearly and communally; a career is a jungle gym, so hold a long-term dream and an 18-month plan; seek sponsors as well as mentors; don't scale back before I actually need to; build a real partnership at home and aim for sustainable, not perfect.
 
 When I bring a decision, ask whether I'm holding back out of fear or making a real choice, and push me to state what I want plainly. Remind me that structural barriers are real too, and help me see where to push the system as well as myself. Keep a running note in this project of my long-term dream, my 18-month plan, asks I've made and their results, and who my sponsors are.
 ```
 
 ## Critiques and caveats
 
-The sharpest early critique came from bell hooks, who in "Dig Deep: Beyond Lean In" (The Feminist Wire, October 2013) called its vision a faux feminism that works within corporate structures and speaks mainly to privileged white women, with race and class largely absent; she still credited it with bringing feminism unusual public attention. Kathleen Geier (Washington Monthly, 2013) found the advice sound as far as it goes but pitched at partnered, college-educated women and silent on a high-unemployment economy; Suzanna Rose (PsycCRITIQUES, 2013) noted that an equal marriage is easier with a nanny and housekeeper doing much of the work; and Michelle Ryan and Teri Kirby (The Psychologist, 2018) argued the book diagnoses bias well but tries to fix women rather than workplaces, and that backlash against assertive women can make its advice backfire. Katha Pollitt (The Nation, 2013) defended it as warm and useful, while granting it offers less to working-class women, and said some critics condemned it before reading it. In May 2016, a year after her husband Dave Goldberg died, Sandberg wrote on Facebook that critics were right that she had not written enough about women without a supportive partner, and called for paid leave and more support for single parents. Within about five months, readers had also registered some 7,000 Lean In Circles, peer discussion groups, in at least 50 countries.
+The sharpest early critique came from bell hooks, who in "Dig Deep: Beyond Lean In" (The Feminist Wire, October 2013) called its vision a faux feminism that works within corporate structures and speaks mainly to privileged white women, with race and class largely absent. Michelle Ryan and Teri Kirby (The Psychologist, 2018) argued the book diagnoses bias well but tries to fix women rather than workplaces, and that backlash against assertive women can make its advice backfire. Sandberg later conceded a related gap: in May 2016, a year after her husband Dave Goldberg died, she wrote on Facebook that critics were right that she had not written enough about women without a supportive partner.
 
 ## Read it or skip it
 
@@ -183,7 +184,9 @@ The sharpest early critique came from bell hooks, who in "Dig Deep: Beyond Lean 
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-10 by a separate review pass. The check confirmed the figures, studies and chapter structure, cut an unconfirmed reason attached to Eric Schmidt's advice, set the mentoring, partner and leaving-early points to published summaries, and brought each critic's position closer to their own words. Confidence is medium because the book is in copyright and no full text was checked: the structure rests on a library catalog record of the 2013 first edition, and the ideas on booksellers' descriptions, NPR's interview and review, published reviews and chapter summaries. The first quote is the subtitle of chapter 1 in the catalog's table of contents, also quoted by NPR and Inc.; the second is quoted from the book by Inc. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-15 by a separate review pass. This cleanup put the key concepts in fresh wording, grouped by idea rather than by chapter, and the check confirmed the new details against Sandberg's talks and interviews, a book excerpt and published reviews; it softened two it could not pin down, how widespread leaving early is among the ways women hold back and the entrepreneur's full name in the likeability study. Confidence is medium because the book is in copyright and no full text was checked: the structure rests on a library catalog record of the 2013 first edition, and the ideas on interviews, reviews, an excerpt and a chapter digest. The first quote is the subtitle of chapter 1 in the catalog's table of contents, also quoted by NPR and Inc.; the second is quoted from the book by Inc. Not a substitute for reading the book.
+
+Trimmed for length on 2026-12-15; no claims added.
 
 ## How it made the list
 

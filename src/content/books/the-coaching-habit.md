@@ -21,18 +21,15 @@ sources:
   - "https://openlibrary.org/books/OL27218477M/The_coaching_habit"
   - "https://kirkusreviews.com/book-reviews/michael-bungay-stanier/coaching-habit/print"
   - "https://www.mbs.works/wp-content/uploads/2021/06/CoachingHabit_PeekOpeningChapters.pdf"
-  - "https://www.supersummary.com/the-coaching-habit/introduction-1-question-masterclass-part-1-summary/"
-  - "https://www.supersummary.com/the-coaching-habit/chapter-5-question-masterclass-part-6-summary"
   - "https://www.uwyo.edu/learn/_files/docs/coaching-habit-book-summary.pdf"
   - "https://ccpfc.org/wp-content/uploads/2021/09/Synopsis-of-the-Coaching-Habit-Questions-Managers.pdf"
-  - "https://www.mindtools.com/?p=60262"
   - "https://medium.com/management-matters/seven-great-questions-for-your-coaching-conversations-f9656d525d23"
-  - "https://www.shortform.com/blog/focus-question/"
-  - "https://readingraphics.com/book-summary-the-coaching-habit/9010"
   - "https://inside.rotman.utoronto.ca/execedinsider/?p=97"
   - "https://publish.obsidian.md/dk/Reading/Books/The+Coaching+Habit"
   - "https://www.chronicle.com/blogs/profhacker/how-to-ask-great-coaching-questions"
   - "https://www.bacp.co.uk/bacp-journals/coaching-today/2024/january/where-is-the-humanity/"
+  - "https://leadx.org/articles/093-stanier-3/"
+  - "https://www.ybrikman.com/blog/2022/05/09/the-coaching-habit/"
 joe_read: null
 joe_rating: null
 joe_note: null
@@ -48,45 +45,45 @@ Michael Bungay Stanier · 2016 · Management, Teams and Culture · 7-minute read
 
 Bungay Stanier is an Australian former Rhodes Scholar who lives in Toronto and founded Box of Crayons, a company that trains managers in coaching skills. *The Coaching Habit*, first published by his own Box of Crayons Press, has sold more than a million copies.
 
-The problem he tackles: managers are urged to coach, yet few do it, because handing out answers feels quicker and easier. Advice becomes the default reply. His fix is to shrink coaching to a few questions that fit inside an ordinary conversation, and to treat it as a habit to build.
+The problem he tackles: managers are urged to coach, yet few do it, because handing out answers feels quicker and easier. Advice becomes the default reply. His fix is to shrink coaching to a handful of questions that fit inside an ordinary conversation, and to treat asking them as a habit to build.
 
-The book is short and brisk: the case for coaching, a method for changing habits, then a chapter on each of seven questions, covering the research behind it, how to ask it and how it goes wrong.
+The book is short, casual and laid out almost like a slide deck, which Kirkus warned could lead readers to underestimate it.
 
 ## Key concepts
 
 ### 1. Three vicious circles · Evolves
 
-Bungay Stanier argues that managers who don't coach get stuck in three loops. Overdependence: the more you solve your team's problems, the more they bring you, until you become the bottleneck. Overwhelm: competing priorities and constant interruptions eat your focus. Disconnection: buried in daily tasks, you lose sight of the work that has impact and meaning. Coaching is his way out: people who learn to solve their own problems stop queuing at your door, and you get time back.
+Bungay Stanier argues that managers who don't coach get stuck in three loops. Overdependence: the more a manager solves the team's problems, the more problems the team brings, until the manager becomes the bottleneck. Overwhelm: competing priorities and constant interruptions eat the manager's focus. Disconnection: buried in daily tasks, the manager loses sight of the work that has impact and meaning. Coaching is his way out: people who learn to solve their own problems stop queuing at the manager's door, and the manager gets time back.
 
 *Why it evolves:* Overdependence now has a second form: people can bring every problem to an AI tool instead of to the boss. The loop is the same, and so is the cost to their own judgment.
 
 ### 2. Coaching as a daily habit · Transcends
 
-The book's central move is to make coaching small. Bungay Stanier writes that "You can coach someone in ten minutes or less," and that "Coaching should be a daily, informal act, not an occasional, formal 'It's Coaching Time!' event." He separates coaching for performance, which fixes the problem in front of you, from coaching for development, which turns attention to the person dealing with it. To make the change stick, he draws on habit research, including Charles Duhigg's, and lists five parts to a new habit: a reason, a trigger, a micro-habit, practice and a plan. At its core is a three-part formula: name the trigger (when this happens), the old habit (instead of giving advice) and the new behavior (I will ask a question).
+The book's central move is to make coaching small. Bungay Stanier insists that "You can coach someone in ten minutes or less," and wants it to be an everyday part of managing rather than a formal event. He separates coaching for performance, which deals with the problem in front of someone, from coaching for development, which turns attention to the person dealing with it. To make the shift stick, he draws on habit research from Charles Duhigg and others and boils it down to what he calls the New Habit Formula: spot the moment that usually sets off the advice reflex, name the old response, and swap in a question.
 
 *Why it transcends:* Habits form in the same way whatever tools sit on the desk, and short, frequent conversations fit any team, in person or remote.
 
-### 3. Open and widen: Kickstart and AWE · Transcends
+### 3. Curiosity before advice · Transcends
 
-The first question, the Kickstart Question, is "What's on your mind?" It skips small talk and lets the other person go straight to what matters to them. If they need a nudge, the manager can offer three areas: projects (the work itself), people (colleagues, bosses, clients) and patterns (the ways someone gets in their own way). The second, which he calls the AWE Question and the best coaching question in the world, is "And what else?" It works because the first answer is rarely the only one or the best one. Asked a few times, it surfaces more options.
+The reflex to break is the rush to answer, which takes the thinking away from the person who owns the problem. The Kickstart Question skips small talk and lets the other person start with whatever matters most to them; if they need help choosing, the manager can offer three areas: projects, people and patterns (the ways someone gets in their own way). The AWE Question, "And what else?", is the one Bungay Stanier rates above all the others. The first answer is rarely the only one or the best one, and asking again surfaces more options and stops the manager jumping in.
 
 *Why it transcends:* Every conversation between two people benefits from a better opening and a second look before acting.
 
-### 4. Find the real issue: Focus and Foundation · Transcends
+### 4. Find the real issue · Transcends
 
-The Focus Question, "What's the real challenge here for you?", cuts past the first problem raised to the one that matters. The words "for you" keep the focus on the person in front of you, the only one you can coach. Bungay Stanier advises sticking to questions that start with "What" and avoiding "Why," which can sound like an accusation and pulls the manager back into fixing things. The Foundation Question, "What do you want?", asks people to say plainly what they are after, which takes courage. He separates wants, the surface outcome, from needs, the deeper human drivers. Throughout, the book urges managers to get comfortable with silence while the other person thinks.
+The problem someone raises first is often not the one that matters. The Focus Question steers toward the real challenge, and Bungay Stanier stresses that it asks about the challenge for this person: the only person a manager can coach is the one in the room. He advises building questions on "What" rather than "Why," which can sound like an accusation and pulls the manager back into fixing things. The Foundation Question asks people to say plainly what they want, which is easy to ask and often hard to answer. He separates wants, the surface request, from needs, the deeper drivers underneath, and urges managers to sit through the silence while the other person thinks.
 
 *Why it transcends:* Finding the real problem, and hearing what someone wants, remain human jobs.
 
-### 5. Help without rescuing: Lazy and Strategic · Evolves
+### 5. Help without rescuing · Evolves
 
-The Lazy Question, "How can I help?", makes the other person name a clear request, so you don't leap into action on a guess. Drawing on Edgar Schein, Bungay Stanier notes that offering help raises the helper's status and lowers the other person's. He also uses the Karpman Drama Triangle, with its roles of Victim, Persecutor and Rescuer, to show how over-helping keeps people stuck. The Strategic Question, "If you're saying yes to this, what are you saying no to?", borrows Michael Porter's view that strategy means choosing what not to do, and applies it to projects, people and patterns.
+The Lazy Question asks the other person what help they actually want, so the manager doesn't leap into action on a guess. Drawing on Edgar Schein's work on helping, Bungay Stanier notes that offering help raises the helper's status and lowers the other person's. He uses the Karpman Drama Triangle, with its roles of Victim, Persecutor and Rescuer, to show how rescuing keeps people stuck. The Strategic Question asks what a yes to something new would force someone to give up, borrowing Michael Porter's view that strategy means choosing what not to do, and applies it to projects, people and patterns.
 
 *Why it evolves:* AI makes more tasks look quick to say yes to, so the trade-off question matters more, and now includes which work to hand to AI.
 
 ### 6. Make it stick: the Learning Question · Evolves
 
-The last question is "What was most useful for you?" Bungay Stanier argues that telling people something rarely teaches them; learning starts when they recall and reflect on what just happened. Asked at the end of a conversation, the question turns a solved problem into a lesson that sticks.
+Bungay Stanier argues that telling people something rarely teaches them; people learn by looking back over a conversation and working out what it gave them. So he ends a conversation by asking the other person which part of it helped them most. The question makes them pull out the lesson themselves, gives the manager feedback on the conversation, and frames the exchange as worth having.
 
 *Why it evolves:* AI tools hand people finished answers all day. Pausing to ask what was useful is how a person keeps learning instead of collecting output.
 
@@ -111,9 +108,9 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Turn the advice-giving reflex into a specific new habit.
 
 ```text
-I just read a summary of Michael Bungay Stanier's "The Coaching Habit." He argues managers should stay curious and give less advice, coaching in short, daily conversations of ten minutes or less. To change a habit he uses a three-part formula: the trigger ("When this happens"), the old habit ("Instead of..."), and the new behavior ("I will ask...").
+I just read a summary of Michael Bungay Stanier's "The Coaching Habit." He argues managers should stay curious and give less advice, coaching in short, everyday conversations rather than formal sessions. To change the habit he uses his New Habit Formula: name the trigger (the moment you usually jump in with advice), the old habit you want to drop, and the new behavior, which is asking a question instead. His seven named questions: Kickstart (let them open with what matters most to them), AWE (check whether there is more before acting), Focus (find the real challenge for this person), Foundation (ask what they want), Lazy (ask what help they want from you), Strategic (ask what a yes would mean giving up) and Learning (close by asking what helped most).
 
-Ask me 4 questions about the moments when I jump in with advice or take over other people's problems. Then write two or three habit statements in his formula for my real situations, each ending with one of his questions: "What's on your mind?", "And what else?", "What's the real challenge here for you?", "What do you want?", "How can I help?", "If you're saying yes to this, what are you saying no to?" or "What was most useful for you?"
+Ask me 4 questions about the moments when I jump in with advice or take over other people's problems. Then write two or three habit statements in the trigger, old habit, new behavior format for my real situations. End each with the named question that fits best, worded the way I would naturally say it.
 ```
 
 ### 2. Rehearse a coaching conversation
@@ -121,9 +118,9 @@ Ask me 4 questions about the moments when I jump in with advice or take over oth
 Practice asking instead of telling before a real one-to-one.
 
 ```text
-Michael Bungay Stanier ("The Coaching Habit") suggests seven questions: Kickstart ("What's on your mind?"), AWE ("And what else?"), Focus ("What's the real challenge here for you?"), Foundation ("What do you want?"), Lazy ("How can I help?"), Strategic ("If you're saying yes to this, what are you saying no to?") and Learning ("What was most useful for you?"). He advises asking "What" rather than "Why," keeping the focus on the person in front of you, and allowing silence.
+Michael Bungay Stanier ("The Coaching Habit") gives managers seven named questions: Kickstart, AWE, Focus, Foundation, Lazy, Strategic and Learning. In short: let the other person choose what to talk about, keep asking whether there is more, find the real challenge for them, ask what they want, ask what help they want from you, test what a yes would cost, and close by asking what helped most. He advises building questions on "What" rather than "Why," keeping the focus on the person in front of you, and allowing silence.
 
-Ask me about the person and the issue I expect them to raise. Then play that person while I coach them. After ten exchanges, stop and tell me where I gave advice, asked "Why," or let the topic drift to absent people, and suggest a better question for each.
+Ask me about the person and the issue I expect them to raise. Then play that person while I coach them. After ten exchanges, stop and tell me where I gave advice, asked "Why," or let the topic drift to absent people, which of the seven questions I could have used, and suggest a better question for each slip.
 
 [describe the person and the situation here]
 ```
@@ -133,7 +130,7 @@ Ask me about the person and the issue I expect them to raise. Then play that per
 Check what a new commitment will cost before you take it on.
 
 ```text
-In "The Coaching Habit," Michael Bungay Stanier's Strategic Question is "If you're saying yes to this, what are you saying no to?" He applies it to projects (what to drop or postpone), people (whose expectations to reset) and patterns (habits and self-beliefs to let go of).
+In "The Coaching Habit," Michael Bungay Stanier's Strategic Question asks what saying yes to something would mean saying no to. Following Michael Porter's view that strategy is choosing what not to do, he applies it to projects (what other work won't get done), people (whose time and attention it pulls) and patterns (which habits would have to change).
 
 Ask me 3 questions about the request I'm considering and my current load, including work I could hand to AI tools or to others. Then list what saying yes would mean saying no to under projects, people and patterns, and help me draft a yes, a no or a counter-offer.
 
@@ -145,18 +142,18 @@ Ask me 3 questions about the request I'm considering and my current load, includ
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my management coach, grounded in Michael Bungay Stanier's "The Coaching Habit." Core ideas: stay curious and slow down the urge to give advice; coaching is a daily, informal act that can take ten minutes or less; over-helping traps managers in overdependence, overwhelm and disconnection; build the habit with a trigger, the old habit and a new question; the seven questions are "What's on your mind?", "And what else?", "What's the real challenge here for you?", "What do you want?", "How can I help?", "If you're saying yes to this, what are you saying no to?" and "What was most useful for you?"
+You are my management coach, grounded in Michael Bungay Stanier's "The Coaching Habit." Core ideas: stay curious and slow down the urge to give advice; coaching is an everyday, informal part of managing, often a conversation of ten minutes or less; over-helping traps managers in overdependence, overwhelm and disconnection; build the habit with his New Habit Formula (trigger, old habit, new question); and use his seven named questions: Kickstart (what matters most to them now), AWE (is there more), Focus (the real challenge for this person), Foundation (what they want), Lazy (what help they want from me), Strategic (what a yes would cost) and Learning (what helped most).
 
-When I bring a problem from my team, coach me with those questions instead of jumping to advice, one question at a time, and point out when I am rescuing someone or solving their problem for them. Keep a running note in this project of my habit statements, the conversations I've had and what each person said was most useful.
+When I bring a problem from my team, coach me with those questions instead of jumping to advice, one question at a time and in plain words, and point out when I am rescuing someone or solving their problem for them. Keep a running note in this project of my habit statements, the conversations I've had and what each person said was most useful.
 ```
 
 ## Critiques and caveats
 
-The book draws on Bungay Stanier's work training managers and on selected studies, such as Daniel Goleman's finding that coaching is the least-used leadership style, rather than on tests of the seven questions themselves. The questions assume the other person can work out their own answer. A new hire who lacks the knowledge, or someone facing a serious performance problem, may need clear direction first. There is also a risk of the script becoming the point. Coaching writers such as George Warren warn that structured models like GROW can harden into a rote process followed by rote questions, and the book itself flags the cost of asking its questions mindlessly.
+The book draws on Bungay Stanier's work training managers and on selected studies, such as Daniel Goleman's finding that coaching is the least-used of six leadership styles, rather than on tests of the seven questions themselves. The questions assume the other person can work out their own answer. A new hire who lacks the knowledge, or someone facing a serious performance problem, may need clear direction first. There is also a risk of the script becoming the point. Coaching writers such as George Warren warn that structured models like GROW can turn coaching into a checklist of stock questions, and a book built on seven named questions invites the same habit.
 
 ## Read it or skip it
 
-**Read the full book** if you manage people and catch yourself answering every question, or you want a coaching approach that fits into a busy week; it is short and full of exercises. **Skip it** if you only need the seven questions; they are all above, and *Thanks for the Feedback* or *Radical Candor* cover the harder conversations this book leaves out.
+**Read the full book** if you manage people and catch yourself answering every question, or you want a coaching approach that fits into a busy week; it is short, casual and practical. **Skip it** if you already ask more than you tell; the publisher's free excerpt covers the opening chapters, and *Thanks for the Feedback* or *Radical Candor* cover the harder conversations this book leaves out.
 
 ## Related books
 
@@ -167,7 +164,7 @@ The book draws on Bungay Stanier's work training managers and on selected studie
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-01 by a separate review pass. The check confirmed the seven questions, the two quotes and the habit method against the publisher's excerpt, summaries and reviews, dropped an unconfirmed credit to B. J. Fogg and two unconfirmed phrases, and paraphrased a reviewer's quote. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-15 by a separate review pass. This check confirmed the author facts, the habit method, the seven questions and the two quotes against the publisher's excerpt, an interview with the author, reviews and free summaries, found no copied wording, and reworded one line that sat close to the book's own phrasing on how people learn. Not a substitute for reading the book.
 
 ## How it made the list
 
