@@ -17,13 +17,11 @@ sources:
   - "https://search.centrecountylibrary.org/Record/454215/Description"
   - "https://www.heroic.us/authors/hamilton-helmer"
   - "https://manassaloi.com/booksummaries/2019/08/22/seven-powers-hamilton-helmer.html"
-  - "https://commoncog.com/7-powers-summary/"
-  - "https://www.goodreads.com/notes/33014624-7-powers/96412947-max-fakhre"
-  - "https://www.goodreads.com/notes/33014624-7-powers/96412947-max-fakhre?page=2"
   - "https://www.sachinrekhi.com/7-powers-hamilton-helmer"
   - "https://jefftowson.com/2020/12/4-problems-with-hamilton-helmers-7-powers-jeffs-asia-tech-class-podcast-62/"
   - "https://commoncog.com/c/concepts/switching-costs/"
   - "https://evansamek.substack.com/p/summary-7-powers"
+  - "https://bookshop.org/p/books/7-powers-the-foundations-of-business-strategy-hamilton-helmer/342a60a767bd1b85"
 joe_read: null
 joe_rating: null
 joe_note: null
@@ -37,55 +35,55 @@ Hamilton Helmer · 2016 · Strategy · 7-minute read
 
 ## The big idea
 
-Hamilton Helmer holds a PhD in economics from Yale and worked at Bain & Company. He founded his own strategy consultancy, where he led more than 200 projects for companies including Netflix, Adobe and Spotify, co-founded the investment firm Strategy Capital, where he is chief investment officer, and has taught business strategy in Stanford's economics department. Netflix's Reed Hastings wrote the foreword.
+Hamilton Helmer holds a Yale PhD in economics and worked at Bain & Company. His own consultancy has run more than 200 strategy projects for clients such as Netflix, Adobe and Spotify; he co-founded the investment firm Strategy Capital, where he is chief investment officer, and teaches business strategy in Stanford's economics department. Netflix's Reed Hastings wrote the foreword.
 
-Helmer defines Power as "the set of conditions creating the potential for persistent differential returns," and a strategy as "a route to continuing Power in significant markets." He sums the idea up in what he calls the Fundamental Equation of Strategy: a business's value equals its market size and growth multiplied by its long-run market share and its long-run margin above the cost of capital. Share and margin are what Power protects.
+Helmer defines Power as "the set of conditions creating the potential for persistent differential returns." Strategy, for him, is about finding lasting Power in a market large enough to be worth it. He compresses the argument into what he calls the Fundamental Equation of Strategy: a business is worth the scale of its market over time, multiplied by the share it can hold and the extra margin it can keep earning over the long run. Power is what protects those last two terms.
 
-At under 200 pages, the book has two parts: statics, which describes the seven Powers, and dynamics, which explains how and when a company acquires them. It deliberately looks at a single business, not a whole corporation; Helmer leaves corporate strategy for later work.
+The book runs to about 200 pages in two parts. Statics describes the seven Powers; dynamics explains how and when a company acquires them. Its unit of analysis is one business, not a portfolio of them.
 
 ## Key concepts
 
 ### 1. Power needs a benefit and a barrier · Transcends
 
-Every Power has two parts. The benefit is any improvement in cash flow: higher prices, lower costs or less investment. The barrier is what prevents competitors from copying the move and competing the benefit away. Power is also relative. It has to be judged against each competitor, actual and potential, because a single rival able to match the benefit is enough to drive the margin down. For any claimed advantage, the question is what stops a capable rival doing the same.
+Every Power has two parts. The benefit is anything that lifts cash flow: a firm can charge more, spend less to make its product, or need less capital. The barrier is whatever leaves competitors unable, or unwilling, to compete that benefit away. Power is relative: it must hold against every rival, current and potential, since one capable competitor matching the benefit is enough to erode the margin. For any claimed advantage, the test is what stops a strong rival doing the same thing.
 
 *Why it transcends:* When AI lets any team build a good product quickly, a benefit without a barrier fades faster than ever.
 
 ### 2. Scale and network economies · Evolves
 
-With scale economies, cost per unit falls as volume rises. The barrier is the prohibitive cost of gaining share: a smaller rival that cuts prices to grow invites retaliation from a leader with lower costs. The book's running example is Netflix: once it paid for exclusive and original shows such as *House of Cards*, a fixed content cost was spread across a far larger subscriber base than any rival had. With network economies, a product is worth more to each customer as the installed base grows, as with a professional network like LinkedIn. A follower would need a discount so large it becomes unthinkable, so these markets often end with one winner.
+With scale economies, a bigger business makes each unit more cheaply, and a smaller rival that cuts prices to grow invites retaliation from a leader whose costs are lower, so gaining share is never worth it. Netflix is the case: once it paid for original shows such as *House of Cards*, a fixed content bill was spread across far more subscribers than any rival had. With network economies, each new user makes the product more useful to everyone already on it, as with a professional network like LinkedIn. A follower would need an unthinkably deep discount, so these markets tend toward one winner.
 
 *Why it evolves:* Both still apply, but AI changes the math. Training a frontier model is a classic fixed cost, yet every request also costs compute. Network effects are weaker for many AI tools, where users switch to whichever model performs best.
 
 ### 3. Counter-positioning · Transcends
 
-A newcomer adopts a new, superior business model that the incumbent does not copy, because copying it would damage the incumbent's existing business. Helmer's barrier here is collateral damage. His main case is Vanguard's low-cost index funds: Fidelity, built on actively managed funds and their fees, held back because matching Vanguard would cannibalize its core business. Netflix played the same role against the store-based Blockbuster. Holding back is rational for the incumbent, which is what makes the position strong.
+Counter-positioning is the upstart's edge when its better business model is one the leader could copy but won't, since copying it would eat into the profits of the business the leader already runs. Helmer calls this barrier collateral damage. His main case is Vanguard's low-cost index funds: Fidelity, built on actively managed funds, judged that cheap index funds would not earn enough to offset the harm to that franchise, so it held back. Netflix played the same role against the store-based Blockbuster. Holding back is rational for the incumbent, which is what makes the upstart's position strong.
 
-*Why it transcends:* This is the clearest lens on AI disruption. When an AI service threatens to replace billable hours, seats or headcount, the incumbent's hesitation is collateral damage at work.
+*Why it transcends:* It maps closely onto AI disruption. When an AI service threatens to replace billable hours, seats or headcount, the incumbent's hesitation is collateral damage at work.
 
 ### 4. Switching costs · Evolves
 
-Switching costs are the value a customer expects to lose by moving to another supplier, and Helmer sorts them into financial, procedural and relational kinds. The benefit is the ability to charge existing customers more, which pays off only through follow-on sales to them. The barrier is that a rival must compensate customers for those costs to win them,. Helmer's example is enterprise software such as SAP, where implementation, customization and training make replacement daunting.
+Switching costs are what a customer would give up by leaving: money, effort and relationships, which Helmer sorts into financial, procedural and relational kinds. The benefit is pricing power over customers a firm already has, so it pays off only when there are more products to sell them. The barrier is that a rival must compensate those customers for everything they would lose before they move. Enterprise software such as SAP is the example: implementation, customization and training make replacing it daunting.
 
 *Why it evolves:* AI tools can cut switching costs by migrating data and rewriting integrations quickly, while AI products that learn a team's work and history build new ones.
 
 ### 5. Branding · Transcends
 
-Helmer defines branding as the durable attribution of higher value to an objectively identical offering, arising from what customers know of the seller's history. Customers pay more because of positive feelings toward the brand or because it reduces uncertainty, as with Bayer aspirin against a chemically similar store brand. His main example is Tiffany: buyers pay a premium over a comparable diamond from an online seller like Blue Nile. The barrier is hysteresis, his word for advantages that only build up over a long period of reinforcing actions. He also warns that off-brand products can dilute a brand and reset that clock.
+Branding is Power that rests on reputation: people pay extra for a name they have learned to trust, even when a rival's product is just as good. The premium comes from good feelings or from the reassurance of knowing what you will get, as with Bayer aspirin, whose steep per-tablet premium rests on trust in its consistency. His main example is Tiffany, which charges far more than the online seller Blue Nile for a comparable diamond. The barrier is hysteresis, Helmer's word for an edge that can only be built slowly, through consistent effort over many years. Products that stray from the brand's image, he warns, can erode it.
 
 *Why it transcends:* When AI makes polished content cheap, buyers lean more on reputation. A long track record is one thing AI cannot fake quickly.
 
 ### 6. Cornered resource and process power · Evolves
 
-A cornered resource is preferential access, on attractive terms, to a coveted asset that independently adds value: a patent, a mineral deposit or a rare team. Helmer points to Pixar's tight group of creative veterans, its Brain Trust, and calls the barrier "fiat," meaning ownership or choice rules out copying. Process power is embedded organization and activity sets that lower costs or improve the product and can be matched only by an extended commitment. The Toyota Production System is the example: rivals struggled to copy it for decades even after studying it closely, because the barrier is again hysteresis.
+Some firms own something no rival can buy or build for itself, such as a patent, a limestone source next to a cement plant, or a rare team. Helmer calls this a cornered resource; at Pixar, it is the Brain Trust of creative veterans. Process power comes from how a company works: practices built up so deeply over time that they show up as an edge in cost or quality nobody can copy fast. Rivals struggled to copy the Toyota Production System even though Toyota gave factory tours and tried to explain its methods.
 
 *Why it evolves:* Proprietary data and scarce research talent are today's cornered resources. Process power may weaken where AI can document and copy what a firm does, or strengthen where an organization learns to work with AI faster than rivals.
 
 ### 7. The Power Progression · Transcends
 
-All Power starts with invention, of a product, process, brand or business model, that delivers compelling value. Helmer describes three paths there: capabilities-led (Adobe Acrobat, which built on Adobe's graphics expertise), customer-led (Corning's fiber optics) and competitor-led (Sony's PlayStation). Each Power is then most likely to be established at a particular stage. In origination, before a business takes off, a firm can secure a cornered resource or counter-positioning, as Intel did when it won back rights to its microprocessor from the Japanese firm Busicom. In takeoff, the period of rapid growth, scale economies, network economies and switching costs are decided. In stability, only branding and process power remain, since both need years to build, with rare exceptions.
+Every Power begins with an invention, of a product, process, brand or business model, that customers find compelling. Helmer traces several routes to it; Adobe Acrobat turned a capability the company already had into a product. The harder lesson is timing. Powers that depend on winning share must be secured during takeoff, the stretch of rapid growth, because that chance is gone once growth slows. Powers that depend on slow accumulation can only mature in the later stability stage. A cornered resource or counter-position is usually won earlier still, as Intel did when it won back its microprocessor rights from Busicom.
 
-*Why it transcends:* The progression tells a founder which Powers are still possible now and which have already been decided.
+*Why it transcends:* Many AI markets are in takeoff right now, so the window for share-based Powers such as scale and network effects is open briefly. The progression tells an AI founder which to chase before growth settles and it shuts.
 
 ## The AI-era lens
 
@@ -120,7 +118,7 @@ Ask me four questions about my business, my customers and my strongest competito
 Look for a business model the market leader would hurt itself by copying.
 
 ```text
-In "7 Powers," counter-positioning means adopting a new, superior business model that the incumbent does not copy because doing so would damage its existing business (collateral damage). Vanguard's index funds against Fidelity's actively managed funds is the classic case.
+In "7 Powers," counter-positioning means a challenger wins with a model the market leader avoids, because adopting it would cut into the leader's current profits. Helmer calls that barrier collateral damage. Vanguard's index funds against Fidelity's actively managed funds is the classic case.
 
 Ask me three questions about the leading incumbents in my market and how they make money. Then propose two business models that would be better for customers and costly for the incumbents to copy, explain the collateral damage each incumbent would suffer, and say how long that hesitation might last.
 ```
@@ -130,7 +128,7 @@ Ask me three questions about the leading incumbents in my market and how they ma
 See which Powers are still available to you at your stage.
 
 ```text
-Helmer's "7 Powers" says Power starts with an invention that delivers compelling value, then each Power can only be won at a certain stage. Origination (before takeoff): cornered resource and counter-positioning. Takeoff (rapid growth): scale economies, network economies and switching costs, a window that closes once growth slows. Stability: branding and process power, which take years to build.
+Helmer's "7 Powers" describes a Power Progression. Every Power starts with an invention that gives customers compelling value, and each Power can be won only at certain stages. Powers that depend on winning share, such as scale and network economies, are settled during takeoff, the period of rapid growth, and the window closes once growth slows. Powers built by slow accumulation, such as brand and process, mature only in stability. A few, such as a cornered resource, must be secured before takeoff.
 
 Ask me three questions about my product, growth rate and market. Then tell me which stage I am in, which Powers are still open, which are probably already won or lost, and the two moves that matter most before my current window closes.
 ```
@@ -147,7 +145,7 @@ When I bring you a plan or decision: name the Power it builds or relies on, stat
 
 ## Critiques and caveats
 
-The strategy writer Jeff Towson praises the framework as, in Helmer's own phrase, "simple but not simplistic," yet lists four problems: it does not say where it stops working, it fits great companies in fast-changing markets rather than ordinary ones like restaurants, it helps little in stable, predictable industries, and it says little about linked platforms and ecosystems. Two caveats of our own: the book measures everything in shareholder value, so it may read more naturally for investors than for managers deciding what to do on Monday, and its cases are mostly companies that won, analyzed after the fact. By design it also leaves out corporate-level strategy across several businesses.
+The strategy writer Jeff Towson praises the framework as, in Helmer's own phrase, "simple but not simplistic," yet lists four problems with it. It never says where it stops working. It suits great companies on fast-changing ground far better than ordinary ones such as restaurants, which usually lack a lasting barrier. In his terrain map it fits markets that are unpredictable but can be shaped, and helps little in stable, predictable ones. And it has little to say about winner-take-all dynamics, linked platforms and ecosystems.
 
 ## Read it or skip it
 
@@ -162,7 +160,7 @@ The strategy writer Jeff Towson praises the framework as, in Helmer's own phrase
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-11-25 by a separate review pass. The check confirmed the bio, the two definitions quoted, the seven Powers and the book's examples from excerpts and reviews, and corrected the switching-cost types, the branding and process-power examples, an overstated stage rule and how the critiques were attributed. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-15 by a separate review pass. This pass confirmed the revised claims against the listed reviews, Towson's podcast and the author's pages, toned down two lines that overstated the book and Towson, and found no unmarked runs of Helmer's wording. Not a substitute for reading the book.
 
 ## How it made the list
 
