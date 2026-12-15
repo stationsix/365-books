@@ -1,0 +1,94 @@
+status,title,author,year,origin,nominator,sources,final,rubric,panel,operator,professor,skeptic,coach,modernist,advocate,inf,dur,dist,prac,ai,read,reason,note
+pick,Influence,Robert B. Cialdini,1984,US,Public lists,SS;SN;SP;IN;Routed from earlier batches,4.71,4.75,4.67,5,5,4,4,5,5,5,5,5,4,5,4,,Six principles of persuasion
+pick,SPIN Selling,Neil Rackham,1988,non-US,Public lists,SS;SP;PD,4.41,4.65,4.17,5,5,5,3,4,3,5,5,5,5,4,3,,"Large-sale questioning, from 35,000 observed calls"
+pick,Getting to Yes,"Roger Fisher, William Ury, Bruce Patton",1981,US,Public lists,SS;SN;SP;PON;IN;Routed from earlier batches,4.38,4.60,4.17,5,5,4,3,4,4,5,5,5,4,4,4,,"Principled negotiation: interests, not positions"
+pick,How to Win Friends and Influence People,Dale Carnegie,1936,US,Public lists,SS;SN;SP;PD;Routed from earlier batches,4.36,4.55,4.17,4,4,3,5,4,5,5,5,4,4,4,5,,Make the other person feel important
+pick,The Challenger Sale,"Matthew Dixon, Brent Adamson",2011,US,Public lists,SS;SA;PD,4.28,4.55,4.00,5,4,4,3,4,4,5,4,5,5,4,4,,"Teach, tailor, take control"
+pick,The JOLT Effect,"Matthew Dixon, Ted McKenna",2022,US,Skeptic,Wildcard,4.27,4.20,4.33,5,4,5,3,5,4,3,4,5,5,5,4,,"Most lost deals are lost to indecision, from 2.5 million recorded calls"
+pick,Never Split the Difference,"Chris Voss, Tahl Raz",2016,US,Public lists,SS;SN;SP;IN;Routed from earlier batches,4.25,4.50,4.00,5,3,3,4,4,5,5,4,4,5,4,5,,Tactical empathy from hostage negotiation
+pick,Negotiation Genius,"Deepak Malhotra, Max H. Bazerman",2007,US,Public lists,SN;PON,4.24,4.15,4.33,5,5,5,3,4,4,4,4,4,5,4,4,,"Research-based negotiation, from Harvard"
+pick,The Trusted Advisor,"David H. Maister, Charles H. Green, Robert M. Galford",2000,mixed,Claude (canon),K,4.18,4.20,4.17,5,4,4,4,4,4,4,5,4,4,4,4,,The trust equation for professional services
+pick,Magic Words,Jonah Berger,2023,US,Modernist,Wildcard,4.08,4.00,4.17,4,4,4,3,5,5,3,4,4,4,5,5,,"Which words persuade, from language analysis at scale"
+pick,To Sell Is Human,Daniel H. Pink,2012,US,Public lists,SS;SN;SP;PD;Routed from earlier batches,4.05,4.10,4.00,4,3,3,5,4,5,4,4,4,4,4,5,,"Everyone now sells; attunement, buoyancy, clarity"
+pick,How I Raised Myself from Failure to Success in Selling,Frank Bettger,1947,US,Public lists,SS,4.00,4.00,4.00,4,4,3,5,3,5,4,5,3,4,3,5,,An insurance salesman's own record of what worked
+pick,Sales Pitch,April Dunford,2023,non-US,Claude (canon),K;Routed from earlier batches,3.95,3.90,4.00,5,3,4,3,5,4,3,4,4,5,4,4,,A B2B pitch built on positioning
+pick,Getting Past No,William Ury,1991,US,Public lists,SN,3.94,4.05,3.83,4,4,4,4,3,4,4,5,4,4,3,4,,Breakthrough negotiation with difficult people
+alternate,Difficult Conversations,"Douglas Stone, Bruce Patton, Sheila Heen",1999,US,Public lists,SN;PON,3.94,4.05,3.83,4,4,4,4,3,4,4,5,4,4,3,4,"Overlaps Crucial Conversations (Management, Teams and Culture); honorable mention (top runner-up)",Three conversations in one
+pick,Bargaining for Advantage,G. Richard Shell,1999,US,Public lists,SN;IN,3.92,4.00,3.83,4,5,4,3,3,4,4,4,4,5,3,4,,"Six foundations, matched to your own style"
+pick,The Sales Acceleration Formula,Mark Roberge,2015,US,Operator,Wildcard,3.91,4.15,3.67,5,3,4,2,5,3,4,4,4,5,4,4,,"Hiring, training and managing sales with data"
+pick,Rhetoric,Aristotle,-350,non-US,Professor,Wildcard,3.88,4.25,3.50,3,5,4,3,4,2,5,5,5,3,4,2,,"Ethos, pathos, logos"
+pick,Thank You for Arguing,Jay Heinrichs,2007,US,Reader's Advocate,Wildcard,3.84,3.85,3.83,3,4,3,4,4,5,3,4,4,4,4,5,,Classical rhetoric for everyday use
+pick,Supercommunicators,Charles Duhigg,2024,US,Mindset Coach,Wildcard,3.84,3.85,3.83,3,3,3,5,4,5,3,4,4,4,4,5,,"Practical, emotional and social conversations"
+pick,Predictable Revenue,"Aaron Ross, Marylou Tyler",2011,US,Claude (canon),K;Routed from earlier batches,3.82,4.30,3.33,5,3,3,2,4,3,5,4,4,5,4,3,,Specialized sales roles and outbound as a system
+routed,The Strategy of Conflict,Thomas C. Schelling,1960,US,Professor,Wildcard,3.75,4.00,3.50,3,5,5,2,4,2,4,5,5,3,4,2,Route to Decisions and Behavioral Economics,"Commitment, threats and focal points in bargaining"
+pick,The Art and Science of Negotiation,Howard Raiffa,1982,US,Claude (canon),K,3.75,4.00,3.50,3,5,5,2,4,2,4,5,5,3,4,2,,Decision analysis applied to negotiation
+pick,Give and Take,Adam Grant,2013,US,Public lists,SN;Routed from Batch 4,3.73,3.80,3.67,3,4,3,4,3,5,4,4,4,3,3,5,,"Givers, takers, matchers; carried from Batch 4"
+pick,Pre-Suasion,Robert B. Cialdini,2016,US,Public lists,SN;SP;Routed from earlier batches,3.70,3.90,3.50,4,4,3,3,4,3,4,4,4,4,4,3,,What you do just before the ask
+pick,Women Don't Ask,"Linda Babcock, Sara Laschever",2003,US,Public lists,SN,3.68,3.70,3.67,3,4,4,4,3,4,4,4,4,3,3,4,,The gender gap in asking
+pick,Fanatical Prospecting,Jeb Blount,2015,US,Public lists,SS;SA,3.68,3.85,3.50,5,2,3,4,3,4,4,4,3,5,3,4,,"Keep the pipeline full, daily"
+pick,The Art of Negotiation,Michael Wheeler,2013,US,Public lists,PON,3.66,3.65,3.67,4,4,4,3,4,3,3,4,4,4,4,3,,Negotiation as improvisation
+pick,Negotiating the Impossible,Deepak Malhotra,2016,US,Public lists,SN;PON,3.63,3.60,3.67,4,4,4,3,3,4,3,4,4,4,3,4,,"Framing, process and empathy when you lack power"
+pick,Gap Selling,Keenan,2018,US,Public lists,SA,3.63,3.75,3.50,5,2,3,3,4,4,3,4,4,5,3,4,,Sell the gap between current and future state
+alternate,Let's Get Real or Let's Not Play,"Mahan Khalsa, Randy Illig",1999,US,Public lists,PD,3.55,3.60,3.50,4,3,3,4,3,4,3,4,4,4,3,4,Below cutoff; first alternate on score,Help clients succeed or walk away
+alternate,New Sales. Simplified.,Mike Weinberg,2012,US,Public lists,SS;Routed from earlier batches,3.55,3.60,3.50,5,2,3,4,3,4,3,4,3,5,3,4,"Below cutoff; tied with Let's Get Real on 3.55, behind it on the Professor's score",Plain new-business development
+alternate,Influence Is Your Superpower,Zoe Chance,2022,US,Reader's Advocate,Wildcard,3.54,3.25,3.83,3,3,3,5,4,5,2,3,3,4,4,5,Below cutoff; overlaps Influence and To Sell Is Human,"Ethical influence, from a Yale course"
+cut,Merchants of Doubt,"Naomi Oreskes, Erik M. Conway",2010,US,Skeptic,Wildcard,3.53,3.55,3.50,2,5,5,2,4,3,3,5,4,2,4,3,"Outside the theme: public opinion campaigns, not persuading one person",How a few scientists manufactured public doubt
+alternate,Yes!,"Noah J. Goldstein, Steve J. Martin, Robert B. Cialdini",2008,mixed,Public lists,SP,3.53,3.55,3.50,4,3,3,3,3,5,3,4,3,4,3,5,"Below cutoff; also Robert Cialdini's two-book cap (Influence, Pre-Suasion)",Fifty short findings on persuasion
+cut,Nonviolent Communication,Marshall B. Rosenberg,1999,US,Public lists,SN,3.52,3.70,3.33,2,3,3,5,3,4,4,4,4,3,3,4,Below cutoff; overlaps Crucial Conversations,"Observe, feel, need, request"
+cut,Getting More,Stuart Diamond,2010,US,Public lists,SN;IN,3.50,3.50,3.50,4,3,3,4,3,4,4,3,3,4,3,4,Below cutoff,"Standards, emotion and incremental steps"
+cut,The Challenger Customer,"Brent Adamson, Matthew Dixon, Pat Spenner, Nick Toman",2015,US,Claude (canon),K,3.49,3.65,3.33,4,3,4,2,4,3,3,4,4,4,4,3,"Below cutoff; also Matthew Dixon's two-book cap (The Challenger Sale, The JOLT Effect)",Selling to the buying group
+cut,The Science of Selling,David Hoffeld,2016,US,Public lists,SA;PD,3.48,3.45,3.50,4,4,3,3,3,4,3,4,3,4,3,4,Below cutoff,Selling aligned with how buyers decide
+cut,Propaganda,Edward L. Bernays,1928,mixed,Professor,Wildcard,3.47,3.60,3.33,2,5,4,2,4,3,4,4,4,2,4,3,"Outside the theme: shaping mass opinion is Marketing's ground, and Marketing is finished",Engineering public opinion
+routed,Mixed Signals,Uri Gneezy,2023,mixed,Skeptic,Wildcard,3.45,3.40,3.50,4,4,4,2,3,4,3,3,4,4,3,4,Route to Decisions and Behavioral Economics,Incentives send messages
+cut,SNAP Selling,Jill Konrath,2010,US,Public lists,PD,3.45,3.40,3.50,4,3,3,3,4,4,3,3,3,4,4,4,Below cutoff,"Selling to frazzled, busy buyers"
+cut,3-D Negotiation,"David A. Lax, James K. Sebenius",2006,US,Public lists,SN;PON,3.42,3.50,3.33,4,4,4,2,3,3,3,4,4,4,3,3,Below cutoff,Set up the deal before the table
+cut,Beyond Reason,"Roger Fisher, Daniel Shapiro",2005,US,Public lists,SN,3.42,3.50,3.33,3,4,4,3,3,3,3,4,4,4,3,3,Below cutoff,Five core concerns behind emotions
+cut,Never Eat Alone,"Keith Ferrazzi, Tahl Raz",2005,US,Mindset Coach,Wildcard,3.42,3.50,3.33,4,2,2,5,3,4,4,3,3,4,3,4,Below cutoff,Relationships before you need them
+cut,Pitch Anything,Oren Klaff,2011,US,Public lists,SS;SN;SP;SA;Routed from earlier batches,3.41,3.65,3.17,4,2,2,4,3,4,4,3,4,4,3,4,Below cutoff; honorable mention (crowd favorite),Frame control in the pitch
+cut,The Power of a Positive No,William Ury,2007,US,Public lists,SN,3.39,3.45,3.33,3,3,3,4,3,4,3,4,3,4,3,4,Below cutoff; also William Ury's two-book cap,"Yes, no, yes"
+cut,Cold Calling Sucks (And That's Why It Works),"Armand Farrokh, Nick Cegelski",2024,US,Public lists,SA,3.37,3.40,3.33,5,2,3,3,3,4,3,3,3,5,3,4,Below cutoff,Cold-call scripts from a sales podcast
+cut,You Can Negotiate Anything,Herb Cohen,1980,US,Public lists,SN,3.36,3.55,3.17,4,3,2,4,2,4,4,4,3,4,2,4,Below cutoff,"Power, time and information"
+cut,Exactly What to Say,Phil M. Jones,2017,non-US,Public lists,SS;SN,3.34,3.35,3.33,4,2,2,4,3,5,3,3,3,4,3,5,Below cutoff,Short phrases that move a conversation
+cut,Just Listen,Mark Goulston,2009,US,Public lists,SN,3.31,3.45,3.17,3,3,2,4,3,4,3,4,3,4,3,4,Below cutoff,Getting through to anyone
+cut,The Sales Development Playbook,Trish Bertuzzi,2016,US,Modernist,Wildcard,3.31,3.45,3.17,5,2,3,2,4,3,3,3,3,5,4,3,Below cutoff,Building an outbound sales development team
+cut,Negotiating the Nonnegotiable,Daniel Shapiro,2016,US,Public lists,SN;PON,3.26,3.35,3.17,3,4,3,3,3,3,3,4,4,3,3,3,Below cutoff,Identity-based conflict
+cut,Bargaining with the Devil,Robert Mnookin,2010,US,Public lists,SN;PON,3.23,3.30,3.17,3,4,4,2,2,4,3,4,4,3,2,4,Below cutoff,When to negotiate with an enemy
+cut,The Ultimate Sales Machine,Chet Holmes,2007,US,Public lists,SS,3.21,3.25,3.17,4,2,2,4,3,4,3,3,3,4,3,4,Below cutoff,Twelve strategies drilled to mastery
+cut,The Go-Giver,"Bob Burg, John David Mann",2007,US,Public lists,SS;PD,3.21,3.25,3.17,2,2,2,5,3,5,3,4,3,2,3,5,Below cutoff; a parable that reads as a Mindset book,A parable of giving value
+cut,The Charisma Myth,Olivia Fox Cabane,2012,non-US,Public lists,SN;SP,3.21,3.25,3.17,3,2,2,5,3,4,3,3,3,4,3,4,Below cutoff; reads as a Mindset book,"Presence, power and warmth can be learned"
+cut,Talk Like TED,Carmine Gallo,2014,US,Reader's Advocate,Wildcard,3.18,3.20,3.17,3,2,2,4,3,5,3,3,2,4,3,5,Below cutoff,Nine techniques from popular talks
+cut,The Qualified Sales Leader,John McMahon,2021,US,Operator,Wildcard,3.16,3.15,3.17,5,2,3,3,3,3,2,3,3,5,3,4,Below cutoff,Running an enterprise sales team
+cut,MEDDICC,Andy Whyte,2020,non-US,Operator,Wildcard,3.15,3.30,3.00,5,2,3,2,3,3,3,3,3,5,3,3,Below cutoff,Qualifying the complex deal
+cut,From Impossible to Inevitable,"Aaron Ross, Jason Lemkin",2016,US,Modernist,Wildcard,3.15,3.30,3.00,4,2,2,3,4,3,3,3,3,4,4,3,Below cutoff; overlaps Predictable Revenue,Hypergrowth lessons for SaaS revenue
+cut,Little Red Book of Selling,Jeffrey Gitomer,2004,US,Public lists,SS;PD,3.11,3.05,3.17,4,2,2,4,2,5,3,3,2,4,2,5,Below cutoff,"People love to buy, hate to be sold"
+cut,Negotiating Rationally,"Max H. Bazerman, Margaret A. Neale",1992,US,Public lists,SN,3.10,3.20,3.00,3,4,4,2,3,2,3,4,3,3,3,3,Below cutoff; overlaps Negotiation Genius,Biases at the table
+cut,"More Sales, Less Time",Jill Konrath,2016,US,Public lists,SA;PD,3.08,3.00,3.17,4,2,2,4,3,4,2,3,3,4,3,4,Below cutoff,Productivity for sellers
+cut,Dealmaking,Guhan Subramanian,2010,US,Public lists,PON,3.03,3.05,3.00,4,4,3,2,3,2,2,3,4,4,3,3,Below cutoff,Negotiauctions: mixing auctions and talks
+cut,Ask for It,"Linda Babcock, Sara Laschever",2008,US,Public lists,SN,3.01,2.85,3.17,3,3,3,4,2,4,2,3,3,4,2,4,Below cutoff; overlaps Women Don't Ask,The how-to sequel
+cut,Rejection Proof,Jia Jiang,2015,mixed,Mindset Coach,Wildcard,2.98,2.80,3.17,3,2,2,5,2,5,2,3,3,3,2,5,Below cutoff; reads as a Mindset book,100 days of asking to be told no
+cut,Selling to Big Companies,Jill Konrath,2005,US,Claude (canon),K,2.97,3.10,2.83,4,2,2,3,2,4,3,3,3,4,2,4,Below cutoff,Breaking into large accounts
+cut,Solution Selling,Michael T. Bosworth,1995,US,Public lists,PD,2.91,3.15,2.67,4,3,3,2,2,2,4,3,3,4,2,2,Below cutoff,"Diagnose pain, sell the solution"
+cut,The Psychology of Selling,Brian Tracy,1985,mixed,Public lists,SS;PD,2.90,2.80,3.00,3,2,2,5,2,4,3,3,2,3,2,4,Below cutoff,Self-concept and selling technique
+cut,Go for No!,"Richard Fenton, Andrea Waltz",2007,US,Public lists,PD,2.90,2.80,3.00,3,1,2,5,2,5,2,3,3,3,2,5,Below cutoff,Aim for more rejections
+cut,The Greatest Salesman in the World,Og Mandino,1968,US,Public lists,SS,2.89,2.95,2.83,2,2,1,5,2,5,3,4,2,2,2,5,Below cutoff; a parable that reads as a Mindset book,A parable of ten scrolls
+cut,Secrets of Power Negotiating,Roger Dawson,1987,mixed,Public lists,SN,2.89,2.95,2.83,4,2,2,3,2,4,3,3,2,4,2,4,Below cutoff,Gambits for each stage
+cut,Methods of Persuasion,Nick Kolenda,2013,US,Public lists,SP,2.87,2.90,2.83,3,3,2,3,3,3,2,3,3,4,3,3,Below cutoff,Persuasion research as a seven-step method
+cut,The Introvert's Edge,Matthew Pollard,2018,non-US,Public lists,PD,2.84,2.85,2.83,3,2,2,4,2,4,2,3,3,4,2,4,Below cutoff,A sales system for introverts
+cut,Start with No,Jim Camp,2002,US,Public lists,SN,2.83,3.00,2.67,4,2,2,3,2,3,3,3,3,4,2,3,Below cutoff,Invite the no; never need the deal
+cut,Objections,Jeb Blount,2018,US,Public lists,PD,2.77,2.70,2.83,4,2,2,3,2,4,2,3,2,4,2,4,Below cutoff,Handling pushback
+cut,Getting to Yes with Yourself,William Ury,2015,US,Public lists,PON,2.77,2.70,2.83,2,2,2,5,2,4,2,3,3,3,2,4,"Below cutoff; reads as a Mindset book, and William Ury's two-book cap",The inner negotiation
+cut,What Every Body Is Saying,"Joe Navarro, Marvin Karlins",2008,US,Public lists,SN;SP,2.73,2.95,2.50,3,2,1,3,2,4,3,3,3,3,2,4,Below cutoff,"Reading body language, from an FBI agent"
+cut,The Sales Bible,Jeffrey Gitomer,1994,US,Public lists,SS;SA,2.68,2.85,2.50,3,2,2,3,2,3,3,3,2,4,2,3,Below cutoff; overlaps Little Red Book of Selling,Gitomer's full reference
+cut,Swim with the Sharks Without Being Eaten Alive,Harvey Mackay,1988,US,Public lists,PD,2.63,2.60,2.67,3,2,2,3,2,4,3,2,2,3,2,4,Below cutoff,Know your customer: the Mackay 66
+cut,Spy the Lie,"Philip Houston, Michael Floyd, Susan Carnicero, Don Tennant",2012,US,Public lists,SN,2.60,2.70,2.50,3,2,2,2,2,4,2,3,3,3,2,4,Below cutoff,"Spotting deception, from former CIA officers"
+cut,Sell It Like Serhant,Ryan Serhant,2018,US,Public lists,PD,2.51,2.35,2.67,3,1,2,4,2,4,2,2,2,3,2,4,Below cutoff,Real-estate hustle
+cut,Secrets of Closing the Sale,Zig Ziglar,1984,US,Public lists,SS;PD,2.48,2.45,2.50,3,2,1,4,1,4,3,2,2,3,1,4,Below cutoff,Closing techniques and attitude
+cut,The Secret of Selling Anything,Harry Browne,1965,US,Public lists,SP,2.48,2.45,2.50,3,2,2,3,2,3,1,3,3,3,2,4,Below cutoff,Selling as helping the buyer decide
+cut,Way of the Wolf,Jordan Belfort,2017,US,Public lists,SS;SN;SP,2.46,2.75,2.17,3,1,1,3,2,3,3,2,3,3,2,4,Below cutoff,Straight Line selling
+cut,Sell or Be Sold,Grant Cardone,2011,US,Public lists,SS;Routed from earlier batches,2.34,2.35,2.33,3,1,1,4,2,3,2,2,2,3,2,4,Below cutoff,"Selling as a life skill, by force of will"
+cut,"Kiss, Bow, or Shake Hands","Terri Morrison, Wayne A. Conaway",1994,US,Public lists,IN,2.29,2.25,2.33,3,2,2,2,2,3,2,2,2,3,2,3,Below cutoff,Country-by-country business customs
+cut,How to Master the Art of Selling,Tom Hopkins,1980,US,Public lists,SS,2.26,2.35,2.17,3,2,1,3,1,3,3,2,2,3,1,3,Below cutoff,Closes and scripts
+cut,Win Bigly,Scott Adams,2017,US,Public lists,SP,2.25,2.50,2.00,2,1,1,3,2,3,2,2,3,2,3,4,Below cutoff,Persuasion through the 2016 election
+cut,Smart Calling,Art Sobczak,2010,US,Public lists,PD,2.21,2.25,2.17,3,1,2,3,1,3,2,2,2,4,1,3,Below cutoff,Researched cold calls
+cut,Trump: The Art of the Deal,"Donald J. Trump, Tony Schwartz",1987,US,Public lists,SN;SP,2.19,2.55,1.83,2,2,1,2,1,3,4,2,2,2,1,4,Below cutoff; co-writer Tony Schwartz publicly disowned the book in 2016,Deal stories from 1980s real estate
+cut,The 10X Rule,Grant Cardone,2011,US,Public lists,SS,2.10,2.20,2.00,2,1,1,3,2,3,2,2,2,2,2,4,Below cutoff; reads as a Mindset book,Massive action
