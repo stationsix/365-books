@@ -208,15 +208,11 @@ A written rubric, a small gold set of Joe's best summaries, a pass threshold and
 
 **Gold set** (`planning/quality/gold-set.md`): 3 summaries Joe picks as his best, with their baseline scores.
 
-- Joe's pick 1: pending Joe's pick
-- Joe's pick 2: pending Joe's pick
-- Joe's pick 3: pending Joe's pick
+Chosen 2026-12-15 (Joe handed the pick to Claude); details, baseline scores and runners-up are in the file.
 
-Candidates from the repo, suggested by Claude and pending Joe's pick:
-
-- *Good Strategy Bad Strategy*: one of the three pilots that set the template on Oct 16, and close to the target length (about 1,900 words).
-- *Flow*: Joe ranked it first in Mindset for Builders, and it stays lean (about 2,200 words).
-- *The Mom Test*: a practical book whose prompts have to be usable right away, so it tests the prompts line hardest.
+- *High Output Management*
+- *The Design of Everyday Things*
+- *Competing Against Luck*
 
 **How scoring works**
 
