@@ -6,12 +6,22 @@ Every book file follows this exact structure. The books in `src/content/books/` 
 - Length: about 1,200 to 1,500 words of reading text (prompts not counted). 5 to 7 minute read.
 - Book sections are third person ("Rumelt argues"), echoing the book's tone. Never written as the author speaking.
 - "The AI-era lens" and the "Why it ..." lines use the house voice: plain, curious, direct, no hype. Never guess an author's view on AI.
-- At most 2 quotes, under 25 words each, verified in a reliable source.
+- At most 2 quotes, under 25 words each, verified in a reliable source. The cap covers the whole file, prompts and project starter included.
 - 5 to 7 key concepts, each tagged Transcends, Evolves or Expires. Front matter `tags` counts must match the headings.
 - Prompts in "Apply it with AI" carry the book's key ideas inside the prompt, ask about the reader's situation first, and end with a [paste ... here] slot when they need the reader's material.
 - Reader-facing text stays tool-neutral ("your AI assistant"), never naming a specific AI product. "Written by Claude (Anthropic)" in the disclosure stays: that is authorship.
 - The site build checks the fixed section headings, 5 to 7 key concepts, and that `tags` match the headings; a mismatch fails the build.
 - No em dashes. No invented facts. Every summary passes a separate verification pass before status becomes "verified".
+
+## Original words (copyright)
+Copyright protects the author's wording and the selection of what they wrote, not the ideas. These rules keep every summary a guide that points to the book, never a stand-in for it.
+- Write every sentence in the house voice. Any run of 8 or more words taken from the book goes in quotation marks and counts toward the 2-quote cap. That includes the author's own definitions (Ries's definition of a pivot, for example): paraphrase them or quote them, never copy them unmarked.
+- Organize by idea, not by chapter. No chapter-by-chapter or part-by-part tour, no list of chapter titles, and no "the second chapter... chapter four..." walk-through. Naming one chapter when it helps the reader find something is fine.
+- Don't reproduce a book's signature toolkit word for word: its full list of questions, steps, exercises, tables or checklists. Name the tool and explain it in your own words; quote at most one item, and that item counts toward the cap. Prompts may use the tools' names ("the Focus Question") without repeating the exact wording each time.
+- Keep the book-describing parts ("The big idea" and the concept explanations, without the "Why it" lines) to about 900 words, roughly a third of the file. The AI-era lens, the prompts, the critiques and the panel are what make the page ours.
+- Don't cover every example the book uses. Pick the two or three that teach the idea best and leave the rest for the book.
+- Sources: prefer the author's own talks, articles and interviews, the publisher's page and excerpt, reviews, and research the book cites. Don't draft from paid summary services (SuperSummary, Shortform, getAbstract, Blinkist, Readingraphics and the like); a reviewer may use one to check a fact, never to borrow wording. Never use a site that hosts an unauthorized full copy of an in-copyright book.
+- The verification pass adds a copyright check: count quotes across the whole file, flag any unmarked run of 8 or more words that matches the book or a listed source, and flag chapter walk-throughs or reproduced toolkits. Record the result in the verification note.
 
 ## File skeleton
 
