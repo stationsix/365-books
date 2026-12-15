@@ -55,69 +55,67 @@ joe_note: null
 
 ## At a glance
 
-**A business is a small world you get to design: start with what you have, serve the people in front of you, say no to everything that isn't a clear yes, and never forget that the point is to be happy, not to be big.**
+**A business is a small world you get to design: start with what you have, serve the people in front of you, turn down anything that isn't a clear yes, and remember that the aim is a good life, not a big company.**
 
 Derek Sivers · 2011 · Entrepreneurship · 7-minute read
 
 ## The big idea
 
-In 1997 Derek Sivers was a full-time musician who had sold 1,500 copies of his CD at concerts, but the big online record stores would take it only through a major distributor. So he built one himself, copying shopping-cart code out of a book. Friends asked him to sell their CDs too, and the favor turned into CD Baby, founded in 1998. By the time Disc Makers bought it in 2008 it served more than 240,000 artists and had paid musicians more than $81 million. The price was $22 million, and it went not to Sivers but to a charitable trust he had already given the company to.
+In 1997 Derek Sivers was a working musician who had sold 1,500 CDs at his own shows but couldn't get into the big online stores, which took independent music only through a major distributor. With no coding background, he pieced together his own store from a programming book's examples by trial and error, then sold a friend's CD as a favor. The favor became CD Baby, founded in 1998. When Disc Makers bought it in 2008, it served over 240,000 artists and had paid musicians more than $81 million. The $22 million price went to a charitable trust that Sivers had given the company to shortly before the deal.
 
-*Anything You Want* is his account of what those ten years taught him, written, he says, in eleven days. Seth Godin's Domino Project released it in June 2011 as 40 short lessons; Penguin's Portfolio later reissued it, and in 2022 Sivers bought the rights back and self-published a third edition with eight new chapters. Sivers calls it most of what he learned in a decade, compacted into something you can read in an hour.
+*Anything You Want* is his short account of that decade, written, he says, in eleven days at Seth Godin's request. Godin's Domino imprint published it in June 2011 as 40 short stories of what he had learned; a third edition that Sivers self-published in 2022 added eight chapters.
 
 ## Key concepts
 
-### 1. Business is for making dreams come true · Transcends
+### 1. A business is a world you design · Transcends
 
-The book opens by asking readers what their compass is, because most people, Sivers argues, don't know why they are doing what they do. His own answer: business is not about money but about making dreams come true, for others and for yourself. When CD Baby started to grow, he wrote down a perfect-world distribution deal for musicians (paid every week, given their fans' contact details, never dropped for low sales, never asked to pay for placement) and made those points the company's mission. Late in the book he turns the idea on himself: you can make your role anything you want, hand off the parts you dislike, and stay small if that makes you happier. He writes that he was happier with 5 employees than 85, and happiest working alone.
+Sivers treats a company as a way to make dreams real, the customers' and the founder's. Before CD Baby grew, he pictured what an ideal distributor would do for a musician like him, starting with paying every week, and made that short wish list the company's mission. The same freedom points inward. Founders can build the job around the work they love, hand off the rest and stay small on purpose. Sivers says he was happier running 5 people than 85, and happiest of all on his own.
 
-*Why it transcends:* Deciding what a business is for, and for whom, comes before any tool choice, and it still decides most of what follows.
+*Why it transcends:* AI tools can help build almost any shape of business, so choosing the shape you actually want becomes the first decision.
 
-### 2. Start now, with a plan that fits on a napkin · Evolves
+### 2. Start tiny, on two numbers · Evolves
 
-Sivers argues that people who say they must raise money first are often more in love with being big than with being useful. Start with a humble prototype, maybe 1 percent of the grand vision. CD Baby's first site took a few days, the company started with $500 and was profitable in its second month. Its whole business model was two numbers, copied from a record store's terms: a $35 setup fee per album and $4 for each CD sold. Six years and $10 million later, those two numbers were still its sole source of income. Having no funding was an advantage, he says: no investors to please, no money to waste, and full attention on customers. He never had a long-term vision either, only the day's work of helping musicians.
+Sivers has no patience for waiting on funding. He started CD Baby with $500 and a site built in a few days, and it was profitable from the second month. His advice is to launch something humble, perhaps a hundredth of the grand plan, and grow it. The pricing fit in two figures: $35 to set up each album and $4 per CD sold, the flat cut a Woodstock record store told him it kept. After six years and $10 million, CD Baby still earned money from nothing else. With no investors, he argues, he answered only to musicians and himself.
 
-*Why it evolves:* AI tools make a first version cheaper and faster than Sivers's few days of copied code, so the "start now" advice is easier to follow, but a two-number model now has to count the running cost of every request a product makes.
+*Why it evolves:* AI makes a first version cheaper than a few days of hand-built code, but a two-number model now has to cover what each AI request costs to run, a cost a $4 cut on a CD never carried.
 
-### 3. If it's not a hit, switch · Evolves
+### 3. Switch until it's a hit, then say no to the rest · Evolves
 
-After twelve years of trying to promote his various projects, Sivers made something people actually wanted, and it seemed to promote itself. His lesson is that success comes from persistently improving and inventing, not from persistently doing what isn't working. Show each new idea to people; if several respond with real enthusiasm and would pay, pursue it, and if not, drop it and try the next. His best-known rule, from a 2009 post that became a chapter: "If you're not saying "HELL YEAH!" about something, say no." Saying no to most things leaves room for the rare one worth everything.
+Sivers spent twelve years pushing projects uphill before one caught on and seemed to sell itself. His lesson is about what persistence should mean: keep reworking and inventing, rather than keep pushing a thing people don't want. Put each new idea in front of people; if several light up and offer to pay, go ahead, and if not, drop it and try the next. The same instinct sits behind his best-known rule, first posted in 2009: "If you're not saying 'HELL YEAH!' about something, say no." Saying no to the lukewarm leaves room for the rare project worth everything.
 
-*Why it evolves:* When building an idea takes an afternoon, founders can test far more of them, so the discipline to drop the lukewarm ones and commit to the clear yes matters even more.
+*Why it evolves:* When a test version takes an afternoon, founders can try far more ideas, so dropping the lukewarm ones matters more, not less.
 
-### 4. Ideas are just a multiplier of execution · Evolves
+### 4. Ideas multiply execution · Evolves
 
-Sivers pokes fun at people who want a nondisclosure agreement before sharing a simple idea. His math: rate an idea from -1 (awful) to 20 (brilliant), rate execution from $1 (none) to $10 million (brilliant), and multiply. A brilliant idea with no execution is worth $20; the same idea with great execution is worth $20 million. So he doesn't want to hear people's ideas until he sees their execution.
+Sivers finds it funny when people want him to sign a nondisclosure agreement before they share a simple idea. His reply is a bit of arithmetic: score the idea, score how well it is carried out, and multiply. The idea scale is short, while the execution scale runs from a dollar into the millions, so in his math even the best idea, never built, is worth pocket change, and execution decides almost all of the value. So he would rather see what someone has made than hear what they plan.
 
-*Why it evolves:* AI makes basic execution cheap for everyone, so the scale shifts: competent execution becomes common, and what multiplies an idea is judgment, taste and care for customers that tools don't supply.
+*Why it evolves:* AI makes competent execution cheap and common, so the multiplier shifts: what sets a product apart is less whether it got built than the judgment, taste and customer care behind it.
 
 ### 5. Proudly exclude people · Transcends
 
-Trying to appeal to everyone, Sivers argues, is why many businesses get no attention. Say clearly what you are not, and the people you do want will feel valued and come to you. CD Baby turned away major-label acts and kept the store for independent musicians. In the same spirit he refused the formalities vendors sell through fear: a year in, CD Baby had no terms and conditions, no privacy policy and no lawyer.
+Trying to please everyone, Sivers argues, is why so many businesses go unnoticed. Say plainly what you are not, and the people you want will feel chosen and come to you. When record labels asked CD Baby to feature their stars, he refused: the store was for independent musicians who had kept their rights. He showed the same nerve toward formalities sold through fear: a year in, CD Baby had no terms and conditions, no privacy policy and no lawyer.
 
-*Why it transcends:* Saying plainly who a business is not for still helps the right customers find it, and in a crowded market it helps more.
+*Why it transcends:* In a crowded market, now filling with machine-made sameness, saying who a business is not for still helps the right customers find it.
 
-### 6. Care about your customers more than about yourself · Transcends
+### 6. Care about customers more than yourself · Transcends
 
-Asked at a conference how he would stop musicians selling from their own sites, which would kill CD Baby, Sivers said he didn't care about the company, only the musicians; if they no longer needed it, he would shut it down. A business, he writes, should be willing to die for its customers. Lose every fight: tell an upset customer they are right, since loud complainers often become loud fans. Never promise what you can't control, a lesson from 2003, when Apple's stance on iTunes left him refunding $200,000 that musicians had prepaid. And sweat the small things: twenty minutes spent turning a dull shipping email into a joke about CDs lifted with sterilized gloves onto a satin pillow brought, he writes, thousands of new customers.
+Asked at a conference how he would stop musicians from selling on their own sites, which would make CD Baby pointless, Sivers said he cared about the musicians, not the company; if they stopped needing it, he would close it. In practice, customers first means conceding arguments with upset customers, since loud critics often become loud fans; never promising what you can't control, a lesson from 2003, when an Apple deal looked lost and he refunded about $200,000 that musicians had prepaid; and polishing small details. A shipping email he spent twenty minutes rewriting as a comic tale of CDs lifted with sterile gloves onto a satin pillow brought, he says, thousands of customers.
 
-*Why it transcends:* Generosity and a human voice are noticed most when most messages are automated, and the reasoning behind them has not changed.
+*Why it transcends:* Generosity and a human voice stand out more when most messages are automated.
 
-### 7. Delegate, but don't abdicate · Evolves
+### 7. Delegate without abdicating · Evolves
 
-In 2001 CD Baby had eight employees and Sivers was still answering every question himself. He broke the habit by answering each question once, in front of the group, explaining his reasoning and having someone write it in a manual, until the questions stopped. "I had to make myself unnecessary to the running of my company." While he was away the company grew from $1 million to $20 million in four years and from 8 to 85 employees. Then he went too far. Left alone, staff built a profit-sharing plan that paid the profits to themselves; when he cancelled it, he describes it as 85 people against one. The lesson: hand over the work, not the responsibility.
+By 2001 CD Baby had eight employees and Sivers was still fielding every question. He broke the habit by answering each question once, in front of everyone, explaining the values behind the answer, and having someone write it into a manual. After about two months the questions stopped. "I had to make myself unnecessary to the running of my company." Over four years, with him mostly away, the company grew from $1 million to $20 million and from 8 to 85 people. Then he let go too far. Given free rein, staff wrote a profit-sharing plan that paid all the profits to themselves; when he cancelled it, it became, as he tells it, 85 people against one. The lesson: hand over the work, keep the responsibility.
 
-*Why it evolves:* Founders can now hand routine work to AI tools as well as people, which makes writing down how and why decisions get made even more useful, and checking the results just as necessary.
+*Why it evolves:* Founders can now hand routine work to AI tools as well as people, which makes a written record of how and why decisions get made more useful, and checking the results just as necessary.
 
 ## The AI-era lens
 
 *AI analysis*
 
-This is our reading, not the author's. *Anything You Want* came out in 2011 and is not about AI. Sivers has since written about AI on his own site. In a page dated September 28, 2026, he says he never uses AI to write as himself, though he uses language models for questions and programming help, including tests for code he wrote himself (sive.rs/ai). In a December 2024 post titled "Come and get me (both you and AI)," he wrote that he is setting down his thought processes and worldview for readers and for the AI models that will take in his words (sive.rs/getme). Beyond those pages, nothing here speaks for him.
+This is our reading, not the author's. The book came out in 2011 and is not about AI, though Sivers has since written about it on his own site. In a page dated September 28, 2026, he says he never has AI write as him, though he uses language models to answer questions, help with programming and write tests for code he wrote himself (sive.rs/ai). In a December 2024 post he said he is writing down his thinking and worldview for human readers and for the AI models that will take in his words (sive.rs/getme). Beyond those pages, nothing here speaks for him.
 
-The book's core suits a world of cheap tools. A tiny company that starts on $500, earns money from two numbers and grows by thrilling customers is easier to build now than in 1998. But when starting is nearly free, a founder can say yes to everything, so the HELL YEAH rule and the switch-if-it's-not-a-hit test become the main defenses against a pile of half-built projects.
-
-What changes is the execution side: once AI makes basic execution plentiful, the multiplier moves to judgment and care, and handing work to software agents makes the line between delegating and abdicating sharper, not softer.
+The book's real subject is restraint, the scarce skill when tools are plentiful. In 1998 Sivers's limits came built in: building took days and money was short. AI removes those brakes, so each idea now works as one chosen on purpose: the perfect-world list says what not to build, the HELL YEAH rule what not to start, exclusion whom not to serve, and the profit-sharing story what not to hand off unchecked. The four that evolve do so because costs changed; the three that transcend are about values, which no tool supplies.
 
 Verdict: 3 of 7 key concepts transcend and 4 evolve.
 
@@ -130,7 +128,7 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Write down the rules of the business you would actually want to run.
 
 ```text
-In "Anything You Want," Derek Sivers argues that a business is a small world you design: before CD Baby grew, he wrote down a musician's perfect deal (paid weekly, given fans' contact details, never dropped, never charged for placement) and made it the mission. He also says you can make your own role anything you want and stay small if that makes you happier.
+In "Anything You Want," Derek Sivers treats a business as a small world you design. Before CD Baby grew, he wrote a short list of what an ideal distributor would do for musicians (starting with paying them every week) and made that list the company's mission. He also says founders can shape their own role around the work they love and stay small if that makes them happier.
 
 Ask me 5 questions about who I serve, what they wish were different, what work energizes or drains me and how big I want this to get. Then write a short "perfect world" list for my customers, a matching list for my own role, and flag anything in my current plan that breaks either list.
 
@@ -142,7 +140,7 @@ Ask me 5 questions about who I serve, what they wish were different, what work e
 Sort your projects and requests into clear yeses and the rest.
 
 ```text
-"Anything You Want" says: if you're not saying "HELL YEAH!" about something, say no. Sivers also says success comes from improving and inventing, not from persisting with what isn't working: show an idea to people, and pursue it only if several respond with clear enthusiasm and would pay.
+"Anything You Want" by Derek Sivers offers the HELL YEAH test: anything you are not wildly excited about gets a no, which leaves room for the few things that deserve everything. Sivers also says persistence should mean reworking and inventing, not pushing what isn't working: show an idea to people, and pursue it only if several respond with real enthusiasm and offer to pay.
 
 Ask me 4 questions about my goals for the next six months and how I currently spend my time. Then sort the list below into "HELL YEAH," "no" and "test first," give one line of reasoning for each, draft a short polite decline for each "no," and design a quick enthusiasm test for each "test first."
 
@@ -154,7 +152,7 @@ Ask me 4 questions about my goals for the next six months and how I currently sp
 Turn your recurring decisions into a manual someone else can use.
 
 ```text
-In "Anything You Want," Derek Sivers stopped being interrupted by answering each recurring question once, explaining the reasoning, and writing it into a manual until the questions stopped. He warns: delegate, but don't abdicate. Hand over the work, keep the responsibility, and check results.
+In "Anything You Want," Derek Sivers stopped being interrupted by answering each recurring question once, in front of the team, explaining the reasoning, and having it written into a manual until the questions stopped. He also learned to delegate without abdicating: hand over the work, keep the responsibility, and check results.
 
 Ask me 4 questions about the questions and decisions that interrupt me most and who could take them. Then write a manual entry for each, with the decision rule and the reasoning behind it, mark which tasks could go to a person and which to software, and set a simple check I can run each month so I stay responsible without doing the work.
 
@@ -166,18 +164,18 @@ Ask me 4 questions about the questions and decisions that interrupt me most and 
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my small-business coach, grounded in Derek Sivers's "Anything You Want." Core ideas: a business is for making dreams come true for customers and for me, and I can design my role and size around what makes me happy; start now with a humble version and a simple model, without waiting for funding; if it's not a hit, switch, and if it's not a "HELL YEAH," say no; ideas are worth little without execution; proudly exclude the people I'm not for; care about customers more than about the company, lose every fight and sweat the small details; and delegate the work without abdicating the responsibility.
+You are my small-business coach, grounded in Derek Sivers's "Anything You Want." Core ideas: a business is a world I design to make dreams real for customers and for me, and I can shape my role and size around what makes me happy; start now with a humble version and a simple model, without waiting for funding; if an idea isn't a hit, switch, and if it isn't a HELL YEAH, say no; ideas are worth little without execution; proudly exclude the people I'm not for; care about customers more than about the company, concede fights and sweat the small details; and delegate the work without abdicating the responsibility.
 
-When I bring a plan, an opportunity or a problem, ask whether it serves my customers' perfect world, whether I'm excited about it, and whether it keeps the business the size I want. Keep a running note in this project of my customer promises, my current "HELL YEAH" priorities, the ideas I've tested and dropped, and what I've delegated and how I check it.
+When I bring a plan, an opportunity or a problem, ask whether it serves my customers' perfect world, whether I'm excited about it, and whether it keeps the business the size I want. Keep a running note in this project of my customer promises, my current HELL YEAH priorities, the ideas I've tested and dropped, and what I've delegated and how I check it.
 ```
 
 ## Critiques and caveats
 
-Readers praise its brevity; the blogger Jake Seliger said he learned more from its hour than from twenty spent on dense books, though he found its seize-the-day message familiar. A StoryGraph reviewer saw survivorship bias, with advice that worked for Sivers mixed in among proven practice, and objected to his dismissal of legal formalities. The book's own stories cut both ways: the founder who says to care more for customers than yourself also describes a team that turned against him, and a couple of dozen commenters under his post on deciding to sell say CD Baby's service declined after he left. Much of the text first appeared as free blog posts.
+Readers praise its brevity: the blogger Jake Seliger wrote that an hour with it taught him more than twenty hours of dense books, though he found its seize-the-day message familiar. A StoryGraph reviewer, badoit90, saw survivorship bias, with advice that merely worked for Sivers mixed in among proven practice, and rejected his dismissal of legal paperwork. The book's own stories cut both ways: the founder who puts customers first also describes a staff that turned against him, and dozens of commenters under his post on deciding to sell say CD Baby's service slipped after the sale.
 
 ## Read it or skip it
 
-**Read the full book** if you run, or want to run, a small company on your own terms and want an hour of sharp, contrarian reminders about customers, focus and what the business is for. **Skip it** if you want a method or evidence; *The Lean Startup* or *The Mom Test* give steps, and *Small Giants* gives a fuller, reported picture of staying small.
+**Read the full book** if you run, or want to run, a small company on your own terms and want an hour of sharp reminders about customers, focus and what the business is for. **Skip it** if you want a method or evidence; *The Lean Startup* or *The Mom Test* give steps, and *Small Giants* gives a fuller, reported picture of staying small.
 
 ## Related books
 
@@ -188,7 +186,7 @@ Readers praise its brevity; the blogger Jake Seliger said he learned more from i
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-12 by a separate review pass. The check confirmed the CD Baby story and figures, the two-number model, the idea multiplier, the delegation and profit-sharing episodes, the iTunes refund, both quotes and Sivers's pages on AI; it corrected the 1997 store terms, the twelve years of promoting his projects (not only his music), the conference question, a "revenue" label on the $10 million and the wording of his 2024 post, and cut a critique from a review that could not be reached. Confidence is medium because the chapters on Sivers's site are the revised 2022 third edition and were read through a tool that summarized pages and quoted only short passages, so wording may differ from the 2011 edition. Content rests on those chapters; the sale and figures on Disc Makers' 2008 release, CBS News, Wikipedia and Sivers's post on his charitable trust; publishing history on Hypebot, The Marginalian and his third-edition post; critiques on Jake Seliger, a StoryGraph review and comments on Sivers's site. Both quotes appear verbatim in his own posts. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-15 by a separate review pass. This pass confirmed the CD Baby figures, the two-number model and its Woodstock origin, the iTunes refund, the delegation story, both quotes and the critiques against Sivers's own pages and the listed reviews, and corrected how he built his first store and cut an unconfirmed line on money as a by-product. Confidence is medium because the chapters on Sivers's site are the revised 2022 edition, so wording may differ from the 2011 original. Not a substitute for reading the book.
 
 ## How it made the list
 

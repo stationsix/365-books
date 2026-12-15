@@ -9,8 +9,8 @@ The cleanup brings the summaries published before the copyright rules (`planning
 - **severity:** 0 clean to 5 serious (unmarked author definitions, a full toolkit reproduced, a chapter tour, more than 2 quotes, paid summary sources).
 - **fix_type:** `rewrite` (restructure by idea), `targeted` (fix the flagged passages), `sources` (replace paid summary sources only), `none`.
 - **priority:** the order to work in. 0 the pilot, 1 the gold-set misses, 2 to 6 the rest by severity, 8 sources-only, 9 public-domain books (rule breaks with little legal risk), 10 clean or gold set.
-- **status:** `queued`, `fixed`, `two strikes` (failed twice, waiting on Joe), `clean`, `gold-set (no change)`.
-- **batch:** the `cleanup-NN` PR that fixed it.
+- **status:** `queued`, `fixed`, `two strikes` (failed twice in the current batch, restored to its published version), `stuck` (failed a retry round too, waiting on Joe), `clean`, `gold-set (no change)`.
+- **batch:** the `cleanup-NN` PR that fixed it. On a `queued` row it names the batch where the book got two strikes, which marks the row as a retry.
 
 The screen was a model read of every file. Its counts are estimates; the fixer rechecks each book before editing.
 
@@ -20,6 +20,19 @@ The screen was a model read of every file. Its counts are estimates; the fixer r
 2. **Verify:** a second, separate pass checks every claim it touched, counts quotes across the file, and looks for runs of 8 or more words that match the book or a listed source. It updates "How this summary was made".
 3. **Score blind:** a third pass scores the old version, the new version and one gold-set summary (rotating among the three) without knowing which is which. The new version must pass the rubric (average 4.3 or higher, every floor met) and score no lower than the old one on any line. If the gold summary's average moves more than 0.4 from its gold-set score, the run's scores are thrown out and scored again.
 4. **Second attempt:** a book that fails gets one more fix aimed at the scorer's notes and is scored again. If it fails twice, it is restored to its published version, marked `two strikes`, and listed for Joe in the PR.
+5. **Retry:** on Joe's word (2026-12-15: "fold those into future batches for continued editing"), a `two strikes` row goes back to `queued` in the next batch PR, keeping its batch value. A retry starts from the better of its two failed drafts and the scorers' notes, and reuses the old version's scores from its earlier valid run rather than scoring the published version again. A retry gets two attempts like any book. If it fails both, it is restored again and marked `stuck`, and it waits for Joe instead of going back in the queue.
+
+## Batch size and search budget
+
+Set 2026-12-15 on Joe's ask to finish by 2027-01-08 without lowering the bar. Web searches are shared by every helper in one working session, and the session that ran cleanup 02 ran out partway (about 200 searches, as observed; the limit is not documented). Once searches ran out, scorers could only fetch listed sources, marked true claims "not found", and failed books on the accuracy floor. So each batch is sized to its search budget:
+
+- **Batch size:** 6 books per PR, or 8 when every book in it is `targeted` or `sources`. At most 2 of them are retries, taken first; the rest follow `priority`.
+- **Search caps per helper:** fixer 6, second-attempt fixer 3, verifier 3, scorer 15 per scoring run. Fetching a page that is already known (a listed source, the publisher's or author's site) does not count. That keeps a batch near 170 searches and leaves room for rescoring a run thrown out by the gold control.
+- **Order:** all fixes, then all verification, then scoring, so scoring is never starved.
+- **Claims a scorer can check:** the fix and the verification keep only claims that a page listed in the book's `sources` confirms and that a reader can open free. A claim with no such page is cut, or its page is added to `sources`. Scorers then confirm claims by fetching listed sources and spend their searches on the author's definitions.
+- **Log:** each batch's verification note gives the searches used, so the batch size can rise if a batch finishes well under budget or fall if a scorer runs out.
+
+One batch runs per merged PR. At 6 books a batch, the roughly 213 queued books plus retries take about 40 to 45 batches, so finishing by 2027-01-08 needs about 2 merges a day.
 
 ## Limits
 
