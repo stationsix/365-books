@@ -48,20 +48,21 @@ The site today is static and has no accounts, database or payments, so every mem
 6. As a member, I can share a named shelf, such as a book club list, with a link. The people who open it see the books on it, and members can read them in full and copy the shelf to their own.
 7. As a signed-in reader, member or not, I can request a book that isn't in the Library and upvote other readers' requests, for free.
 8. As a reader, I see when a book I voted for joins the Library.
+9. As a member, when I finish a book (read it and worked through its prompts), I can check it off at the end, and it counts toward my own progress to 365, saved to my account so it shows on any device.
 
 **Admin (Joe, launch)**
 
-9. As admin, I see book requests ranked by votes and choose which ones go into the nightly batch.
-10. As admin, I can give a test user a free account with an end date, and end it early, so I can get feedback before and after the paid launch.
-11. As admin, I can set the membership price and the free starter set.
-12. As admin, I read each nightly run's quality and efficiency notes (quality scores and tokens per book) in its pull request and decide which process changes to adopt.
+10. As admin, I see book requests ranked by votes and choose which ones go into the nightly batch.
+11. As admin, I can give a test user a free account with an end date, and end it early, so I can get feedback before and after the paid launch.
+12. As admin, I can set the membership price and the free starter set.
+13. As admin, I read each nightly run's quality and efficiency notes (quality scores and tokens per book) in its pull request and decide which process changes to adopt.
 
 **Later stage (only if paying readers ask)**
 
-13. As a member, I can enter an ISBN for a book that isn't in the Library and spend a book credit to get a private summary of it on My Shelf, reusing an existing summary if someone already generated that book.
-14. As a member, I can recommend a custom book from my shelf for the Community library.
-15. As a contributor, when Joe promotes my summary to the Library, I see a discount on next month's bill and which book earned it.
-16. As admin, I review custom summaries ranked by demand and promote one to the Library or the Community, or decline it.
+14. As a member, I can enter an ISBN for a book that isn't in the Library and spend a book credit to get a private summary of it on My Shelf, reusing an existing summary if someone already generated that book.
+15. As a member, I can recommend a custom book from my shelf for the Community library.
+16. As a contributor, when Joe promotes my summary to the Library, I see a discount on next month's bill and which book earned it.
+17. As admin, I review custom summaries ranked by demand and promote one to the Library or the Community, or decline it.
 
 ## Data model changes
 
@@ -80,12 +81,13 @@ The Library stays as markdown in the repo, the single source of truth it is toda
 | `share_links` | Links to one book or one shelf | `id`, `token` (random, unguessable), `created_by`, `target_type` (book or shelf), `target_id`, `created_at`, `revoked_at` |
 | `book_requests` | Books readers want added | `id`, `work_id`, `requested_by`, `status` (open, planned, added, declined), `created_at`, `decided_at` |
 | `book_votes` | One vote per reader per request | `request_id`, `user_id`, `created_at` |
+| `reading_progress` | Books a reader has checked off as finished | `user_id`, `work_id`, `completed_at`; one row per reader per book |
 | `settings` | Values Joe can change | membership price, free starter set (list of slugs) |
 
 Rules the schema must enforce:
 
 - **Member check:** a reader is a member while they have an active `subscriptions` row or an `access_grants` row that has started, hasn't ended and isn't revoked. One function answers this, and every gated page and query uses it.
-- **Privacy:** a reader can read only their own shelves, shelf items and votes, with a test proving one reader can't read another's rows. A shared shelf is readable through its `share_links` token only, and only while the link isn't revoked.
+- **Privacy:** a reader can read only their own shelves, shelf items, votes and reading progress, with a test proving one reader can't read another's rows. A shared shelf is readable through its `share_links` token only, and only while the link isn't revoked.
 - **What a link shows:** a book link to a non-member shows the title, author, key concepts and one prompt, never the full summary *(inferred: this keeps copyright risk down and gives a reason to join)*.
 - **One request per book:** `works.match_key` is unique, so a second request for the same book adds a vote instead of a duplicate. One vote per reader per request.
 - **Nothing deleted:** removing a shelf item sets `removed_at`; re-adding clears it.
@@ -225,7 +227,7 @@ Candidates from the repo, suggested by Claude and pending Joe's pick:
 
 ## Phased build plan
 
-Nine launch phases, each sized for one scheduled Claude Code run that ends in one pull request Joe merges, then a later stage that is not built until Joe approves it. Phase 1 can start now; Phases 2 onward wait on Joe's accounts and hosting decisions.
+Eleven launch phases, each sized for one scheduled Claude Code run that ends in one pull request Joe merges, then a later stage that is not built until Joe approves it. Phase 1 can start now; Phases 3 onward wait on Joe's accounts and hosting decisions.
 
 **Scheduling.** The shelf build runs on its own routine on Tuesdays and Fridays at 3:37 AM Eastern, one phase and one pull request per run, in the order below, starting with Phase 1 once this spec is merged. Each run starts by checking for its own open PR and continues it instead of starting fresh, the same rule the book batch follows. A run that can't move without Joe, including any run that reaches the later stage before Joe approves it, opens no PR and says why.
 
@@ -233,38 +235,42 @@ Nine launch phases, each sized for one scheduled Claude Code run that ends in on
 
 1. **Quality check, efficiency log and spec in the repo.** Add `planning/quality/rubric.md`, `planning/quality/gold-set.md` with Joe's picks and baseline scores, the scorer instructions, and `planning/efficiency/log.csv`. Add a "Quality and efficiency notes for Joe" section to the PR description, and propose (not make) the CLAUDE.md lines that turn the check on for the nightly book batch. This phase helps the book batch right away, before any member work.
    - Accepts when: the files exist, `npm run build` passes, and the PR lists the proposed CLAUDE.md wording for Joe.
-2. **Hosting move, step 1.** Follow the migration order in `planning/accounts-hosting-brand.md`: Cloudflare config, `site` and `base` moved to the domain root, Joe checks it locally. Needs Joe's domain and Cloudflare connection first.
+2. **Homepage progress fix (interim).** The homepage section "02 / Progress to 365" (`src/components/ProgressGrid.astro`) reads stale today. Its "Published" count only counts books with `status: published`, but all 238 live books are `status: verified`, so it shows 0 while 238 pages are live. Its "Read by Joe" count and dark cells come from `joe_read`, Joe's own reading log, so the section reads as Joe checking off books. Until reader accounts exist, change it to show site progress only: count every book with a live page (the same `verified` or `published` filter the site uses for pages) toward 365, show "Live" and "To go", and drop "Read by Joe" from the grid, the legend and the screen-reader label. Leave "03 / Latest summaries" (the newest three) unchanged. Leave the Reader zero page and the "Not read yet" line on book pages as they are (see open questions). Needs no decision from Joe.
+   - Accepts when: the homepage shows the live count out of 365 (238 today) with "To go" as the rest, no "Read by Joe" appears in the section, and `npm run build` passes.
+3. **Hosting move, step 1.** Follow the migration order in `planning/accounts-hosting-brand.md`: Cloudflare config, `site` and `base` moved to the domain root, Joe checks it locally. Needs Joe's domain and Cloudflare connection first.
    - Accepts when: the site builds and serves from the domain root on a Cloudflare preview link with every book page working.
-3. **Database schema and security.** Supabase migrations for the launch tables, row-level security on each, the member-check function, and an automated test that one reader can't read another's shelves or votes.
+4. **Database schema and security.** Supabase migrations for the launch tables, row-level security on each, the member-check function, and an automated test that one reader can't read another's shelves or votes.
    - Accepts when: migrations apply to a fresh project and the cross-reader test passes in CI.
-4. **Library sync.** A script that reads `src/content/books/*.md` and upserts `works` rows with `library_slug`, safe to run twice.
+5. **Library sync.** A script that reads `src/content/books/*.md` and upserts `works` rows with `library_slug`, safe to run twice.
    - Accepts when: running it twice leaves one row per live book and no duplicates.
-5. **Sign-in and My Shelf.** Google sign-in, Add to shelf and Remove buttons on each book page, and a My Shelf page. Every signed-in reader can use the shelf for now; the member gate comes in Phase 6.
+6. **Sign-in and My Shelf.** Google sign-in, Add to shelf and Remove buttons on each book page, and a My Shelf page. Every signed-in reader can use the shelf for now; the member gate comes in Phase 7.
    - Accepts when: a test reader can add, remove and re-add a Library book, and a signed-out visitor still reads the site as today.
-6. **Member access and free test accounts.** The member gate on full summaries, the free starter set from `settings`, and an admin page to grant, extend and end `access_grants` with an end date. Until payments go live, grants are the only way in, so Joe can invite test users for feedback.
+7. **Member access and free test accounts.** The member gate on full summaries, the free starter set from `settings`, and an admin page to grant, extend and end `access_grants` with an end date. Until payments go live, grants are the only way in, so Joe can invite test users for feedback.
    - Accepts when: a granted reader reads every book, an expired or revoked grant falls back to the starter set, a non-admin can't grant, and the starter set stays readable signed out.
-7. **Sharing.** Share buttons for a book and for a named shelf, the share pages, copy-to-my-shelf, and revoking a link.
+8. **Reader progress to 365.** A "Mark as finished" check at the end of each book page for signed-in members, after the prompts. Checking it saves a `reading_progress` row; unchecking it removes the book from the count. A member's account page shows their own grid and count of finished books out of 365, and the homepage progress section shows that count beside site progress when they are signed in. Signed-out visitors see site progress only, as in Phase 2. Stored in the database, not browser storage, so it follows the reader across devices.
+   - Accepts when: a member checks off a book and sees their count go up on their account page and the homepage on another browser, unchecking lowers it, one reader can't see another's progress, and a signed-out visitor sees site progress only.
+9. **Sharing.** Share buttons for a book and for a named shelf, the share pages, copy-to-my-shelf, and revoking a link.
    - Accepts when: a non-member opening a book link sees only the preview, a member sees the full book, and a revoked link shows nothing.
-8. **Book vote.** Request form, upvotes, the admin ranked list with planned, added and declined, and the export the nightly batch reads.
+10. **Book vote.** Request form, upvotes, the admin ranked list with planned, added and declined, and the export the nightly batch reads.
    - Accepts when: two readers requesting the same book give one request with two votes, a reader can't vote twice, and marking a request planned updates the export file.
-9. **Payments.** One paid tier through the payment provider *(inferred: e.g. Stripe)*, monthly and yearly prices from `settings`, webhook sync to `subscriptions`, self-serve cancel, and the terms, privacy and DMCA pages, drafted for attorney review.
+11. **Payments.** One paid tier through the payment provider *(inferred: e.g. Stripe)*, monthly and yearly prices from `settings`, webhook sync to `subscriptions`, self-serve cancel, and the terms, privacy and DMCA pages, drafted for attorney review.
    - Accepts when: in the provider's test mode, joining opens the Library, cancelling ends it at period end, a renewal updates the dates, and a reader with both a grant and a subscription is counted once.
 
 **Later stage: build only after Joe approves it in the decisions log**
 
-Gate: paying readers ask for custom books, Joe records the go-ahead in `planning/decisions-log.md`, and the IP attorney review is done. Until then a run that reaches Phase 10 opens no PR and says the later stage is waiting on Joe.
+Gate: paying readers ask for custom books, Joe records the go-ahead in `planning/decisions-log.md`, and the IP attorney review is done. Until then a run that reaches Phase 12 opens no PR and says the later stage is waiting on Joe.
 
-10. **Book credits.** A `credit_ledger` where 1 credit equals 1 new book, the balance shown in books, a monthly allowance per member, and admin grants and refunds.
+12. **Book credits.** A `credit_ledger` where 1 credit equals 1 new book, the balance shown in books, a monthly allowance per member, and admin grants and refunds.
     - Accepts when: balance equals the ledger sum after grants, spends and refunds, and only admins can grant.
-11. **Custom ISBN request.** ISBN entry, match to an existing `works` row or create one, show the price in credits, debit on confirm, queue the request, reuse an existing summary when one exists.
+13. **Custom ISBN request.** ISBN entry, match to an existing `works` row or create one, show the price in credits, debit on confirm, queue the request, reuse an existing summary when one exists.
     - Accepts when: two readers requesting the same book share one queued summary, and a bad ISBN costs nothing.
-12. **Generation worker.** A server-side scheduled job that drafts each queued summary with the Claude API, runs the separate verification call with the guardrails, stores the result privately, and refunds on failure. Records cost per summary.
+14. **Generation worker.** A server-side scheduled job that drafts each queued summary with the Claude API, runs the separate verification call with the guardrails, stores the result privately, and refunds on failure. Records cost per summary.
     - Accepts when: 5 test books run end to end, failures refund, and the PR reports the measured cost per summary.
-13. **Admin queue and review checklist.** Demand-ranked list of private summaries and reader recommendations, the checklist, and Community, Library and Decline actions.
+15. **Admin queue and review checklist.** Demand-ranked list of private summaries and reader recommendations, the checklist, and Community, Library and Decline actions.
     - Accepts when: only admins can open the queue, and every decision stores its checklist and reason.
-14. **Promotion to the Library and contributor discount.** A run that turns an approved candidate into a repo markdown file, verifies it, opens a PR, and after merge applies a discount to the contributor's next invoice, with the optional cap. Waits on Joe's 365-count answer.
+16. **Promotion to the Library and contributor discount.** A run that turns an approved candidate into a repo markdown file, verifies it, opens a PR, and after merge applies a discount to the contributor's next invoice, with the optional cap. Waits on Joe's 365-count answer.
     - Accepts when: one promoted book builds and passes verification, and its discount lands once, capped and uncapped, in test mode.
-15. **Community library.** Recommend for the Community, the Community browse page, and access as Joe decides then (an add-on, a higher tier, or included).
+17. **Community library.** Recommend for the Community, the Community browse page, and access as Joe decides then (an add-on, a higher tier, or included).
     - Accepts when: only readers with Community access can read a Community summary, and they can shelve it.
 
 **Later-stage design notes**
@@ -278,33 +284,36 @@ Gate: paying readers ask for custom books, Joe records the go-ahead in `planning
 
 The first two block the build beyond Phase 1; the rest can be answered before the phase that needs them.
 
-1. **Stack (blocks Phase 2 on):** confirm Supabase, Google sign-in, Cloudflare hosting, a private repo and the domain, as leaned in `planning/accounts-hosting-brand.md`.
-2. **Business step (blocks Phase 2 on):** a paid membership turns 365 Books from a hobby showcase into a paid product. Confirm, so it goes in the decisions log.
-3. **Free starter set (Phase 6):** which books stay free to read signed out? The business plan suggests 10 of the strongest.
-4. **Test accounts (Phase 6):** how long should a free test account last by default, and roughly how many will you hand out?
-5. **Lapsed members (Phase 6):** when a membership ends, does the reader keep a read-only view of their shelf, or fall back to the starter set?
-6. **Scope of requests (Phase 8):** business and adjacent books only, or any nonfiction?
-7. **Price and provider (Phase 9):** the monthly and yearly price, and the payment provider (Stripe is the likely default).
+1. **Stack (blocks Phase 3 on):** confirm Supabase, Google sign-in, Cloudflare hosting, a private repo and the domain, as leaned in `planning/accounts-hosting-brand.md`.
+2. **Business step (blocks Phase 3 on):** a paid membership turns 365 Books from a hobby showcase into a paid product. Confirm, so it goes in the decisions log.
+3. **Free starter set (Phase 7):** which books stay free to read signed out? The business plan suggests 10 of the strongest.
+4. **Test accounts (Phase 7):** how long should a free test account last by default, and roughly how many will you hand out?
+5. **Lapsed members (Phase 7):** when a membership ends, does the reader keep a read-only view of their shelf and progress, or fall back to the starter set?
+6. **Scope of requests (Phase 10):** business and adjacent books only, or any nonfiction?
+7. **Price and provider (Phase 11):** the monthly and yearly price, and the payment provider (Stripe is the likely default).
 8. **Library size (later stage):** does the Library grow past 365 when you promote reader books or add voted books, or does a new book replace a current pick?
-9. **Later-stage numbers:** credits per month, the price of a custom book, whether a repeat request costs less, whether unused credits roll over, the discount per promotion and the cap, and whether a Community acceptance earns a discount.
+9. **Reader zero (Phase 2 or later):** keep the Reader zero page and the "Not read yet" line on book pages as your own reading log, or retire them once readers track their own progress?
+10. **Later-stage numbers:** credits per month, the price of a custom book, whether a repeat request costs less, whether unused credits roll over, the discount per promotion and the cap, and whether a Community acceptance earns a discount.
 
 ## Joe's list, item by item
 
 | Joe's item (Dec 14) | Where it lives in this spec |
 | --- | --- |
 | AI improves the process from its own runs: quality first, less bloat | Self-improving step; Quality check; Phase 1 |
-| The Library: core books, included | Overview; Membership and billing; Phase 6 |
-| Joining gives all the books in the Library | Overview; Membership and billing; Phases 6 and 9 |
-| My Shelf: add from the Library | User story 3; Phase 5 |
-| My Shelf: custom ISBN | Later stage, Phase 11 |
-| Add or remove items on a shelf | User story 3; Data model rules; Phase 5 |
+| The Library: core books, included | Overview; Membership and billing; Phase 7 |
+| Joining gives all the books in the Library | Overview; Membership and billing; Phases 7 and 11 |
+| My Shelf: add from the Library | User story 3; Phase 6 |
+| My Shelf: custom ISBN | Later stage, Phase 13 |
+| Add or remove items on a shelf | User story 3; Data model rules; Phase 6 |
 | Books on a shelf stay available | User story 4; open question 5 |
-| Share a book or a shelf (book club) | Sharing; Phase 7 |
-| Free votes on which books come next | Book vote; Phase 8 |
-| Free accounts for test users after the public move | Membership and billing; Phase 6 |
-| The Community: books run by customers, added cost | Later stage, Phase 15 |
-| Recommend a book from my shelf for the Community | User story 14; Admin promotion flow; Phase 13 |
-| Subscription tokens build custom shelves | Later stage as book credits, Phase 10 |
+| Share a book or a shelf (book club) | Sharing; Phase 9 |
+| Free votes on which books come next | Book vote; Phase 10 |
+| Reader checks off a finished book and it counts toward their own progress to 365 | User story 9; Phase 8 |
+| Homepage progress section shows site progress, not Joe's reading, until accounts exist | Phase 2 |
+| Free accounts for test users after the public move | Membership and billing; Phase 7 |
+| The Community: books run by customers, added cost | Later stage, Phase 17 |
+| Recommend a book from my shelf for the Community | User story 15; Admin promotion flow; Phase 15 |
+| Subscription tokens build custom shelves | Later stage as book credits, Phase 12 |
 | Custom summaries private by default | Admin promotion flow; Content guardrails |
-| Admin promotes a popular reader summary without rerunning it | Admin promotion flow; Phases 13 and 14 |
-| Contributor reward is a discount, not tokens; heavy contributors riding free is fine; optional cap | Later-stage design notes; Phase 14 |
+| Admin promotes a popular reader summary without rerunning it | Admin promotion flow; Phases 15 and 16 |
+| Contributor reward is a discount, not tokens; heavy contributors riding free is fine; optional cap | Later-stage design notes; Phase 16 |
