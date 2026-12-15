@@ -1,31 +1,27 @@
 ---
-// 365 square cells: read by Joe = --text, published = lime, the rest = --empty.
-import type { Book } from '../lib/books';
+// 365 square cells: live books = lime, the rest = --empty.
+// Counts every book with a live page (verified or published, the same filter the site
+// uses for pages), so the section shows site progress. Reader progress comes later
+// with reader accounts (spec Phase 8).
+import { isLive, type Book } from '../lib/books';
 
 interface Props {
   books: Book[];
 }
 const { books } = Astro.props;
-const read = books.filter((b) => b.data.joe_read).length;
-const published = books.filter((b) => b.data.status === 'published' && !b.data.joe_read).length;
-const cells = Array.from({ length: 365 }, (_, i) =>
-  i < read ? 'read' : i < read + published ? 'published' : 'empty',
-);
-const publishedTotal = books.filter((b) => b.data.status === 'published').length;
+const GOAL = 365;
+const live = books.filter(isLive).length;
+const toGo = Math.max(GOAL - live, 0);
+const cells = Array.from({ length: GOAL }, (_, i) => (i < live ? 'live' : 'empty'));
 ---
 
 <div class="progress">
-  <div
-    class="grid"
-    role="img"
-    aria-label={`${publishedTotal} of 365 books published, ${read} read by Joe`}
-  >
+  <div class="grid" role="img" aria-label={`${live} of ${GOAL} books live, ${toGo} to go`}>
     {cells.map((c) => <span class={c}></span>)}
   </div>
   <ul class="legend">
-    <li><span class="sw published" aria-hidden="true"></span>Published <strong>{publishedTotal}</strong></li>
-    <li><span class="sw read" aria-hidden="true"></span>Read by Joe <strong>{read}</strong></li>
-    <li><span class="sw empty" aria-hidden="true"></span>To go <strong>{365 - publishedTotal}</strong></li>
+    <li><span class="sw live" aria-hidden="true"></span>Live <strong>{live}</strong></li>
+    <li><span class="sw empty" aria-hidden="true"></span>To go <strong>{toGo}</strong></li>
   </ul>
 </div>
 
@@ -36,8 +32,7 @@ const publishedTotal = books.filter((b) => b.data.status === 'published').length
     gap: 3px;
   }
   .grid span { aspect-ratio: 1; background: var(--empty); }
-  .grid .published, .sw.published { background: var(--brand); }
-  .grid .read, .sw.read { background: var(--text); }
+  .grid .live, .sw.live { background: var(--brand); }
   .sw.empty { background: var(--empty); outline: 1px solid var(--line); }
   .legend {
     list-style: none;
