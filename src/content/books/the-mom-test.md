@@ -19,18 +19,17 @@ sources:
   - "https://blackwells.co.uk/bookshop/product/The-Mom-Test-How-to-talk-to-customers--learn-if-your-business-is-a-good-idea-when-everyone-is-lying-to-you-by-Fitzpatrick-Rob/9781492180746"
   - "https://www.abebooks.com/9781492180746/Mom-Test-talk-customers-learn-1492180742/plp"
   - "https://openlibrary.org/works/OL23982116W"
-  - "https://getabstract.com/en/summary/the-mom-test/24088"
   - "https://www.indiehackers.com/post/im-rob-fitzpatrick-i-wrote-the-mom-test-book-went-through-yc-s07-learned-how-to-do-sales-as-a-techie-and-live-off-full-passive-income-ama-4989966b85"
   - "https://mtlynch.io/book-reports/the-mom-test/"
   - "https://www.ybrikman.com/blog/2023/03/29/the-mom-test/"
   - "https://lesswrong.com/posts/fuktKYSvzFMTfPpeT/the-mom-test-summary-and-thoughts"
-  - "https://www.shortform.com/blog/the-mom-test-book/"
-  - "https://www.supersummary.com/the-mom-test/summary/"
   - "https://sachinrekhi.com/the-mom-test-rob-fitzpatrick"
   - "https://productcoalition.com/the-mom-test-how-to-talk-to-customers-summary-and-insights-for-product-managers-207bd5b3264d"
   - "https://dev.to/egepakten/what-i-learned-from-the-mom-test-chapter-3-asking-important-questions-4f4d"
   - "https://thebootstrappedfounder.com/bookshelf/the-mom-test/"
   - "https://medium.com/the-wisdom-project/ask-questions-even-your-mom-cant-lie-to-rob-fitzpatrick-the-wisdom-project-dbe6608f88df"
+  - "https://www.unusual.vc/rob-fitzpatricks-mom-test/"
+  - "https://dev.to/egepakten/what-i-learned-from-the-mom-test-chapter-7-choosing-your-customers-6l6"
   - "https://www.goodreads.com/work/quotes/26235307"
   - "https://www.goodreads.com/notes/52283963-the-mom-test/34664873-vignesh/177d27c4-4dfa-4ee4-9ded-1eb95306cf6a"
 joe_read: null
@@ -46,51 +45,51 @@ Rob Fitzpatrick · 2013 · Entrepreneurship · 7-minute read
 
 ## The big idea
 
-Rob Fitzpatrick describes himself as a programmer who was forced into a customer-facing role at his first company, a startup that went through Y Combinator in the summer of 2007 and raised money from top investors before, in his words, quietly dying in year four. He says the approach took about two years of hard trial and error to figure out. In September 2013 he self-published what he had learned as a short paperback of about 135 pages.
+Rob Fitzpatrick came to customer conversations as a programmer who ended up in the customer-facing seat at his first company. That startup went through Y Combinator in the summer of 2007, won some big customers and raised money from well-known investors, then wound down in its fourth year. By his own account the method took roughly two years of trial and error, and in September 2013 he self-published the result as a short paperback of under 140 pages.
 
-Most customer conversations go wrong, and the bad data they produce is worse than useless because the errors are mostly false positives: the founder leaves convinced a bad idea is good. People, even your own mother, will tell you what you want to hear. Fitzpatrick's answer is that it is not their job to tell you the truth; it is yours to ask questions they cannot easily lie about.
+The book's diagnosis is that most customer conversations mislead founders, and they mislead in one direction: toward false confidence. People, a founder's own mother included, would rather be kind than useful, so a question about whether an idea is good draws a pleasant answer that proves nothing. Fitzpatrick doesn't blame the people being asked. Finding the truth is the founder's job, and the way to do it is to ask questions that leave no room for a polite fiction. The rest is a plain handbook, worked through sample conversations.
 
 ## Key concepts
 
-### 1. The three rules of the Mom Test · Transcends
+### 1. The Mom Test · Transcends
 
-The test that gives the book its name is a set of rules for questions that even someone who loves you cannot answer dishonestly. Talk about their life instead of your idea. Ask about specifics in the past instead of generalities or opinions about the future. Talk less and listen more. So instead of asking whether they would use or pay for your product, ask how they deal with the problem now and what else they have tried. Fitzpatrick sums up the division of labor this way: they own the problem, you own the solution.
+The test that gives the book its title is a standard for questions: a good one gets a useful answer even from someone who loves you and wants to spare your feelings. Fitzpatrick's rules for meeting it all move the conversation off the founder's idea and onto the other person's actual life. Rather than asking whether someone would use or pay for a product, which invites a guess dressed up as a promise, the founder asks how they cope with the problem today, when it last came up and what they have already tried, and then mostly listens. One of the book's best-known lines sums up the split: "They own the problem, you own the solution."
 
 *Why it transcends:* Past behavior is evidence and polite predictions are not, whatever tool you use to ask or to record the answer.
 
-### 2. Compliments, fluff and ideas · Transcends
+### 2. Hearing bad data · Transcends
 
-Fitzpatrick names three kinds of bad data. Compliments cost the speaker nothing and tell you little; his rule of thumb is that "Compliments are the fool's gold of customer learning: shiny, distracting, and worthless." Fluff comes as generic claims ("I always"), future promises ("I would") and hypotheticals ("I might"), and "I would definitely buy that" is singled out as especially dangerous. Ideas and feature requests are worth hearing but not obeying: the job is to find out why the person wants them. When fluff appears, steer back to something concrete that already happened.
+Fitzpatrick trains founders to notice three kinds of bad data. Compliments feel like progress and cost the speaker nothing; his rule of thumb is that "Compliments are the fool's gold of customer learning: shiny, distracting, and worthless." Fluff is talk that floats free of anything that happened, such as sweeping claims about habits or promises about the future, and an eager promise to buy is, in his telling, the most dangerous kind. Feature requests deserve curiosity rather than obedience: the useful move is to dig for the motive behind them.
 
 *Why it transcends:* Learning to hear the difference between a fact and a kind word is a human skill, and no transcript makes the difference for you.
 
 ### 3. Ask the questions that could kill the idea · Transcends
 
-Easy questions produce comfortable answers. Fitzpatrick tells founders to go looking for the frightening questions that could disprove the business, with a rule of thumb that you should be terrified of at least one question in every conversation. Before talking to anyone, a team should agree on its three most important things to learn. He also warns against exposing your ego, which leads people to protect you with nice words. The lesson is to learn to love bad news: bad news early is far cheaper than bad news late.
+Comfortable questions get comfortable answers. Fitzpatrick pushes founders toward the questions whose answers could sink the business, and treats a conversation with nothing frightening in it as a sign that the important questions are being dodged. Before the conversations start, the team agrees on the three things it most needs to learn. He also warns about what the book calls the pathos problem: once founders let on how much of themselves rides on the idea, people shield them with kind words. Bad news early is cheap; bad news after launch costs the company.
 
 *Why it transcends:* The temptation to avoid the scary question is the same whether you are building with a team of ten or an AI assistant over a weekend.
 
 ### 4. Keep it casual and don't pitch · Evolves
 
-Fitzpatrick prefers an informal chat to a formal interview: if it feels like they are doing you a favor by talking to you, he says, you are being too formal. Pitching pulls the conversation toward your idea and invites exactly the compliments the book warns about. He has said he has never been able to learn well from anything other than face-to-face conversations.
+Fitzpatrick prefers a relaxed chat to a scheduled interview. A useful check: if the other person seems to be granting a favor just by giving up their time, the setup has grown too stiff. Pitching does its own damage. A pitch swings the conversation toward the founder's idea and away from the customer's problems, and it invites exactly the compliments the book warns about. In a 2019 Indie Hackers AMA, he said that in-person conversation is the only way he has ever really learned from customers.
 
 *Why it evolves:* The casual, curious stance holds, but more conversations now happen on recorded video calls with automatic notes, which can make them feel more formal and can tempt a founder to read a summary instead of listening.
 
 ### 5. Commitment and advancement · Transcends
 
-A meeting succeeds, Fitzpatrick argues, only if it ends with a commitment and moves the customer forward. Commitment means giving up something they value: time (a next meeting with clear goals, a real trial), reputation (an introduction to peers or a boss, a public testimonial) or money (a letter of intent, a pre-order, a deposit). Friendly interest with no next step is a polite brush-off, and people who keep offering it become what he calls zombie leads. Being turned down is still useful information; a lead isn't real until it has had a concrete chance to say no.
+In Fitzpatrick's scoring, a meeting counts only if it ends with the customer giving something up and taking a step closer to buying. The book treats commitment as a currency the customer pays in: a pre-order or deposit is the clearest form, but a serious trial or an introduction to the boss also costs them something real. Warm interest with no next step is a polite way out, and prospects who keep offering it become what the book calls zombie customers. Rejection still teaches. A lead only becomes real once it has had a concrete chance to say no and hasn't taken it.
 
 *Why it transcends:* Willingness to give up something real is still the clearest sign that a problem matters, and it is harder to fake than any survey answer.
 
-### 6. Who-where segments and finding people to talk to · Evolves
+### 6. Who-where segments and finding people · Evolves
 
-If conversations keep turning up different problems, the customer segment is probably too broad. Fitzpatrick defines a segment as a who-where pair: a type of person and a place you can actually find them. Cold emails, meetups and landing pages can start conversations, but warm introductions through friends, advisors or investors work best, so a good conversation ends by asking who else to talk to. When a meeting is needed, he suggests a five-part request: the problem you are working on, where you are, where you are stuck, why this person in particular can help, and a clear ask.
+If conversations keep turning up different problems, the segment is probably too broad. The book's fix is to keep slicing until the group is both specific and reachable: a good segment pairs a kind of person with a place where such people can actually be found. Cold messages and events can start conversations, advisors and investors are good sources of introductions, and each good conversation should end by asking who else is worth talking to. For a formal meeting, Fitzpatrick offers a short formula for the request, built on candor about what the founder needs and why this person can help.
 
-*Why it evolves:* Warm introductions matter even more now that cold inboxes fill with machine-written outreach, and the cost of a careless cold message has gone up.
+*Why it evolves:* Introductions matter even more now that cold inboxes fill with machine-written outreach, and the cost of a careless cold message has gone up.
 
 ### 7. Customer risk, not product risk · Evolves
 
-Fitzpatrick separates two questions. Product risk is whether you can build and grow it; customer risk is whether people want it, will pay and exist in numbers. Conversations with customers address customer risk; when the real doubt is whether the thing can be built, customers alone can't settle it. He also asks the whole founding team to take part, keep notes as raw data and exact quotes rather than conclusions, and review them together, so that no one person becomes a bottleneck for what the company knows about its customers.
+Fitzpatrick separates two kinds of doubt. Customer risk is about demand: whether people want the thing, will pay for it and exist in useful numbers. Product risk is about whether it can be built at all. Conversations can settle much of the first and little of the second, so an idea heavy with technical doubt can't be validated by talking alone. He also wants the whole founding team in on the learning, with notes kept as raw material (exact words, strong reactions, names) rather than conclusions, and reviewed together so that no one person becomes the gatekeeper of what the company knows about its customers.
 
 *Why it evolves:* For many products the balance has tilted: AI tools make building cheaper and faster, so customer risk is more often the main risk left.
 
@@ -100,9 +99,9 @@ Fitzpatrick separates two questions. Product risk is whether you can build and g
 
 This is our reading, not the author's. *The Mom Test* came out in 2013, and the sources say nothing about AI, so nothing here speaks for Fitzpatrick.
 
-The book's core holds up very well. People still lie politely, compliments are still worthless as evidence, and a pre-order still means more than a promise. If anything, the book matters more when a prototype takes a weekend, because learning whether anyone wants a product is now the scarce skill, not building it.
+The book's core holds up. People still lie politely, compliments are still worthless as evidence, and a pre-order still means more than a promise. If anything, the book matters more when a prototype takes a weekend, because learning whether anyone wants a product is now the scarce skill, not building it. The cheaper the build, the more of a founder's risk sits in demand.
 
-Two things shift. First, it is now easy to ask an AI model to play your customer, and that is the trap the book describes in a new form: a simulated customer gives you opinions about the future, not facts about the past, and has nothing at stake. Treat it as a rehearsal partner, not a source of evidence. Second, recorded calls and automatic transcripts make notes easier to share but can stiffen conversations and let founders skim instead of listen.
+Two things shift. First, it is now easy to ask an AI model to play your customer, and that is the trap the book describes in a new form: a simulated customer gives you opinions about the future, not facts about the past, and has nothing at stake, so it can never make a commitment. Treat it as a rehearsal partner for wording your questions, not a source of evidence. Second, recorded calls and automatic transcripts make notes easier to share with the whole team, which the book wants, but can stiffen conversations and let founders skim instead of listen.
 
 Verdict: 4 of 7 key concepts transcend and 3 evolve.
 
@@ -115,9 +114,9 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Turn questions that invite polite lies into ones that get facts.
 
 ```text
-In "The Mom Test," Rob Fitzpatrick gives three rules for customer conversations: talk about their life instead of your idea, ask about specifics in the past instead of generalities or opinions about the future, and talk less and listen more. Asking whether someone would use or pay for a product invites polite lies; asking how they deal with the problem now, what happened the last time it came up and what else they have tried gets facts.
+In "The Mom Test," Rob Fitzpatrick argues that a good customer question gets an honest answer even from someone who wants to be kind. Good questions steer away from my idea and toward the person's own life, ask about concrete things that already happened rather than predictions, and leave me doing most of the listening. Asking whether someone would use or pay for a product invites polite lies; asking how they cope with the problem now, when it last came up and what they have already tried gets facts. Every conversation should include at least one question whose answer could sink the idea.
 
-Ask me 3 questions about my idea, who I plan to talk to, and what I most need to learn. Then check each of my draft questions against the three rules, rewrite any that fail, and add one question that could show my idea won't work.
+Ask me 3 questions about my idea, who I plan to talk to, and what I most need to learn. Then check each of my draft questions against these ideas, rewrite any that fail, and add one question that could show my idea won't work.
 
 [paste your draft interview questions here]
 ```
@@ -127,9 +126,9 @@ Ask me 3 questions about my idea, who I plan to talk to, and what I most need to
 Separate facts from compliments, fluff and ideas in your notes.
 
 ```text
-Fitzpatrick warns about three kinds of bad data in customer conversations: compliments, fluff (generic claims like "I always," future promises like "I would," hypotheticals like "I might") and feature ideas taken at face value. A meeting only counts if it ends with a commitment of time, reputation or money and moves the customer to a next step.
+"The Mom Test" names three kinds of bad data in customer conversations: compliments, fluff (vague claims about habits and promises about the future, with an eager promise to buy the most misleading of all) and feature requests taken at face value instead of probed for the motive behind them. A meeting only counts if the customer gives up something real, such as a pre-order, a serious trial or an introduction, and moves a step closer to buying.
 
-Ask me 3 questions about who this person was and what I hoped to learn. Then sort my notes into facts about past behavior, compliments, fluff and ideas. Tell me what I actually learned, whether the meeting ended with a real commitment, and what I should ask next time.
+Ask me 3 questions about who this person was and what I hoped to learn. Then sort my notes into facts about past behavior, compliments, fluff and ideas. Tell me what I actually learned, whether the meeting ended with a real commitment or a polite way out, and what I should ask next time.
 
 [paste your conversation notes here]
 ```
@@ -139,9 +138,9 @@ Ask me 3 questions about who this person was and what I hoped to learn. Then sor
 Narrow your segment and line up the right people.
 
 ```text
-In "The Mom Test," a customer segment is a who-where pair: a type of person and a place you can find them. If conversations keep surfacing different problems, the segment is probably too broad. Warm introductions beat cold outreach, a good conversation ends with "Who else should I talk to?", and a team should agree on its three most important learning goals before it starts.
+In "The Mom Test," you define a customer segment by pairing who the people are with where you can reliably find them. If conversations keep surfacing different problems, the segment is too broad and needs slicing. Advisors and investors are good sources of introductions, every good conversation should end by asking who else to talk to, and a team should agree on its three most important learning goals before it starts.
 
-Ask me 4 questions about my idea, who I think my customer is and who I already know. Then narrow my segment to a who-where pair, list my three learning goals, suggest five specific people or places to find conversations, and draft a short, clear request for one of them.
+Ask me 4 questions about my idea, who I think my customer is and who I already know. Then narrow my segment to a who-where pair, list my three learning goals, suggest five specific people or places to find conversations, and draft a short, candid meeting request for one of them that says what I need and why they in particular can help.
 ```
 
 ### Project starter
@@ -149,14 +148,14 @@ Ask me 4 questions about my idea, who I think my customer is and who I already k
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my customer-discovery coach, grounded in Rob Fitzpatrick's "The Mom Test." Core ideas: talk about the customer's life, not my idea; ask about specific past behavior, not opinions about the future; talk less and listen more. Compliments, fluff and feature ideas are bad data. Every conversation should include at least one question that could show my idea will fail. A meeting counts only if it ends with a commitment of time, reputation or money and a clear next step. Define segments as who-where pairs and narrow them until the problems repeat.
+You are my customer-discovery coach, grounded in Rob Fitzpatrick's "The Mom Test." Core ideas: steer conversations to the customer's life, not my idea; ask about concrete past behavior, not predictions; listen far more than I talk. Compliments, fluff and unprobed feature ideas are bad data. Every conversation needs at least one question that could show my idea will fail. A meeting counts only if it ends with a real commitment and a clear next step. Segments are who-where pairs, narrowed until the problems repeat. Conversations reduce customer risk, not product risk.
 
 When I bring a plan, a set of questions or notes from a conversation, check them against these ideas and point out where I'm pitching, leading or hearing what I want to hear. Never pretend to be my customer as a substitute for real conversations. Keep a running note in this project of my segment, my learning goals, the facts I've collected and the commitments I've received.
 ```
 
 ## Critiques and caveats
 
-Most readers praise the book, but some caveats recur. Michael Lynch, in a generally positive review, faulted the title's stereotype of mothers as too kind to be honest and counted only four women among the 60-plus people the book mentions; he also noted that its advice assumes founders can easily meet customers in person, and asked how customers can commit to an idea that was never pitched. A reader on LessWrong pointed out that the evidence is one practitioner's opinion, and doubted that what people have tried is as strong a signal as the book suggests, since people are not automatically strategic about their problems. A getAbstract reader found it obvious in places and overly simplistic at times.
+Michael Lynch, in a generally positive review, faulted the title's stereotype of mothers as too kind to be honest and counted only four women among the 60-plus people the book mentions. He also noted that its advice assumes founders can easily meet customers in person, and asked how customers can commit to an idea that was never pitched. In a 2024 LessWrong post, the writer adamzerner called the book essentially one practitioner's opinion, and doubted that what people have tried is as strong a signal as it suggests, since people are not automatically strategic about their problems.
 
 ## Read it or skip it
 
@@ -171,7 +170,7 @@ Most readers praise the book, but some caveats recur. Michael Lynch, in a genera
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-10 by a separate review pass. The check confirmed the bio, the three rules, the bad-data types, the commitment currencies and the quote, and corrected the page count, an invented example of exposing your ego, an unsourced "fail fast" line, the five-part meeting request, the limits of conversations on product risk and how the critiques were worded. Confidence is medium because the book is in copyright and no full text was checked: publication details rest on retailer records (Bookshop, Blackwell's, AbeBooks, getAbstract; Open Library lists a 2014 CreateSpace printing), the author's background on the book's own site and his Indie Hackers AMA, and the content on reviews and notes by Michael Lynch, Yevgeniy Brikman, Sachin Rekhi, Shortform, SuperSummary, Product Coalition, DEV Community, Arvid Kahl, LessWrong and Goodreads. The one quote appears in Lynch's review and in Goodreads reader highlights. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-15 by a separate review pass. This pass confirmed the author's background, the page count, both quotes, the pathos problem, the commitment and segment ideas and both critiques against the listed sources, and corrected the book's term for prospects who never commit (zombie customers) and two unsupported details about finding people. Not a substitute for reading the book.
 
 ## How it made the list
 

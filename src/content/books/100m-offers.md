@@ -10,7 +10,7 @@ status: "verified"
 confidence: "medium"
 read_time_min: 7
 asin: ""
-tags: { transcends: 3, evolves: 4, expires: 0 }
+tags: { transcends: 2, evolves: 4, expires: 0 }
 panel: { operator: 5, professor: 2, skeptic: 2, coach: 4, modernist: 3, advocate: 5, rubric: 3.65, panel: 3.50, final: 3.58 }
 nominated_by: "Public lists (1 of 6)"
 sources:
@@ -43,7 +43,7 @@ Alex Hormozi · 2021 · Marketing and Brand · 7-minute read
 
 ## The big idea
 
-Alex Hormozi is an entrepreneur who, with his wife Leila, runs the holding company Acquisition.com. He made his name with Gym Launch, a business that turned around struggling gyms and later licensed its systems to gym owners. Before that he owned a gym himself and struggled to keep it afloat. His company's own figures for these ventures are large, and its website adds that such results are not typical.
+Alex Hormozi is an entrepreneur who, with his wife Leila, runs the holding company Acquisition.com. He made his name with Gym Launch, a business that turned around struggling gyms and later licensed its systems to gym owners. Before that he ran a small chain of his own gyms, which reached six locations. His company's own figures for these ventures are large, and its website adds that such results are not typical.
 
 *$100M Offers* is the first book in his $100M series, self-published through Acquisition.com in July 2021 at under 200 pages. He later released the audiobook free on his podcast, *The Game*, in parts.
 
@@ -81,27 +81,21 @@ Rather than starting from what the business already sells, Hormozi works backwar
 
 *Why it evolves:* AI changes the cost column. Templates, tools and done-for-you work that once needed staff can now be cheap to deliver, so the trimming step tilts toward much richer packages, and toward rivals who can copy them quickly.
 
-### 6. Scarcity, urgency and bonuses · Evolves
+### 6. Add value, carry the risk · Evolves
 
-Hormozi then adds enhancers. Scarcity limits how many can buy, such as a cap on clients or cohort seats. Urgency limits when, such as a seasonal start date or a promotion that is about to end. Bonuses add value instead of cutting price: he tells owners never to discount the main offer, because that teaches buyers prices can be negotiated, and to stack named, priced extras that each remove a specific obstacle. He prefers tools and checklists over more training, since they ask less of the buyer.
+Hormozi's finishing moves share one aim: make saying yes feel safer and more rewarding than waiting, without lowering the price. He never discounts the core offer, because a cut price tells buyers the number is open to haggling; he raises the value instead, with extras that each clear away one more obstacle. Honest limits on capacity or timing give people a reason to decide now. Risk he treats as one of the biggest objections, arguing that a bolder guarantee usually gains more in sales than it costs in refunds, while warning that no guarantee can rescue a weak product.
 
-*Why it evolves:* Real capacity limits and real deadlines still work. Invented ones are easier to expose when buyers can check reviews and past launches in seconds, so the enhancers work only when they are true.
-
-### 7. Reverse the risk, then name it · Transcends
-
-For Hormozi, risk is among the strongest objections, so he treats guarantees as a core lever. He describes several kinds, from an unconditional refund to conditional versions that ask the buyer to do the work first, and argues that a stronger guarantee usually brings in more sales than it loses in refunds. He also warns that a guarantee cannot rescue a weak product. Finally, he gives a five-part formula for naming the offer so the right buyer sees at once who it is for and what it promises.
-
-*Why it transcends:* Taking risk off the buyer is as old as trade and works the same whether a person or an AI assistant is weighing the purchase.
+*Why it evolves:* Real limits and affordable guarantees still work, and a guarantee carries more weight when AI makes sales claims cheap to write. Invented deadlines and seat caps fare worse, because a buyer can check past launches and reviews in seconds, so only true scarcity survives.
 
 ## The AI-era lens
 
 *AI analysis*
 
-This is our reading, not the author's. The book says nothing about AI. Hormozi has spoken about it since: the show notes for his Diary of a CEO episode of July 20, 2026 say he warned against delegating your hardest thinking to a machine and named reality and reputation as the moats AI cannot erode. What follows is ours.
+This is our reading, not the author's. The book says nothing about AI. Hormozi has spoken about it since: the show notes for his Diary of a CEO episode of July 20, 2026 say he argued that handing off your hardest thinking to AI leaves you weaker, and that only reality and reputation remain as advantages AI cannot wear down. What follows is ours.
 
 The book holds up better than its loud packaging suggests. The value equation and the market-first rule describe how buyers decide, and nothing about AI changes that. What changes is the cost side. Many of the delivery vehicles Hormozi lists, such as templates, checklists, coaching calls and done-for-you work, are now cheap for anyone to produce. That cuts both ways: an owner can stack a much richer offer for the same cost, and a competitor can copy it in weeks. The lasting edge moves toward what AI cannot fake: proof of results, a guarantee the business can afford to honor, and a niche understood deeply.
 
-Verdict: 3 of 7 key concepts transcend and 4 evolve. None expire.
+Verdict: 2 of 6 key concepts transcend and 4 evolve. None expire.
 
 ## Apply it with AI
 
@@ -155,7 +149,7 @@ When I bring a pricing change, a new package or a launch, check it against these
 
 ## Critiques and caveats
 
-The book offers frameworks drawn from Hormozi's own businesses, not research. Goodreads reviewers object that it oversimplifies the sources it borrows from, reads in places like an advertisement for his company and courses, and repackages old marketing principles; one questioned his claimed results. The Power Moves review doubts that most businesses can charge premium prices and notes that low-price firms such as IKEA and Walmart win. Small Business Trends, though positive, noted that Hormozi's own consulting takes only companies with more than $3 million in sales, which probably leaves out most solo operators, and that the book and a free course steer readers toward that work. The examples lean on gyms, coaching and agencies, so physical-product sellers must translate.
+The frameworks come from Hormozi's own businesses, not from research. Lucio Buffalmano of The Power Moves doubts that many firms can charge the prices the book urges, and notes that IKEA and Walmart grew large on low prices. Ivana Taylor of Small Business Trends points out that his firm works only with companies above $3 million in sales, a bar most solo owners probably cannot clear, and that the book links to a free companion course as part of a sales funnel. Writer Amy Suto adds that the examples come from gyms, agencies and supplement brands, so readers in other trades must do the translating.
 
 ## Read it or skip it
 
@@ -171,7 +165,7 @@ The book offers frameworks drawn from Hormozi's own businesses, not research. Go
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-15 by a separate review pass. It confirmed both quotes, the value equation, the pricing cycle and the guarantee advice, and cut or softened several lines no source supported, keeping only the AI views in the episode's own show notes. Confidence is medium because the book is in copyright and no full text was checked: the content rests on the publisher listing, the author's company site and interviews, reader highlights and published reviews. A blind quality check on 2026-12-15 then corrected the Small Business Trends critique to what the reviewer said. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-15 by a separate review pass. The check confirmed both quotes in reader highlights, the six-gym chain on the author's company site, the merged guarantee and bonus advice, the episode show notes and each critique in its reviewer's own article, and found no copied wording. Confidence is medium because no full text of this in-copyright book was checked. Not a substitute for reading the book.
 
 ## How it made the list
 

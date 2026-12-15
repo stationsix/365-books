@@ -16,8 +16,16 @@ nominated_by: "Public lists (2 of 6)"
 sources:
   - "https://en.wikipedia.org/wiki/Radical_Candor"
   - "https://www.radicalcandor.com/our-approach/"
-  - "https://www.nbcnews.com/business/your-business/radical-candor-why-brutal-honesty-tech-s-hottest-management-trend-n842466"
   - "https://firstround.com/review/radical-candor-the-surprising-secret-to-being-a-good-boss/"
+  - "https://kimmalonescott.com/bio"
+  - "https://www.powells.com/book/radical-candor-fully-revised-updated-edition-be-a-kick-ass-boss-without-losing-your-humanity-9781250235374"
+  - "https://gsb.stanford.edu/insights/radical-candor-communication-shift-can-transform-your-career"
+  - "https://nextbigideaclub.com/magazine/conversation-how-empathy-gets-in-the-way-at-work-and-what-to-do-instead/21933/amp/"
+  - "https://blog.dropbox.com/topics/work-culture/kim-scott-interview"
+  - "https://review.firstround.com/warning-this-is-not-your-grandfathers-talent-planning"
+  - "https://www.radicalcandor.com/podcast/gsd_wheel/"
+  - "https://www.radicalcandor.com/keeping-it-real/"
+  - "https://vice.com/en/article/female-bosses-radical-candor-kim-scott-review"
 joe_read: null
 joe_rating: null
 joe_note: null
@@ -25,55 +33,55 @@ joe_note: null
 
 ## At a glance
 
-**Good bosses care personally and challenge directly at the same time; most managers fail not by being too harsh but by being too nice to tell people the truth.**
+**Good bosses show they care about people and challenge them directly, both at once; most managers fail not by being too harsh but by being too nice to tell people the truth.**
 
 Kim Scott · 2017 · Management, Teams and Culture · 7-minute read
 
 ## The big idea
 
-Scott led teams at Google, where she led AdSense, YouTube and DoubleClick teams, then helped develop and teach a management course at Apple University. She later coached chief executives at tech companies. The book grew out of a 2015 First Round Review article that spread widely among Silicon Valley managers.
+At Google, Kim Scott ran teams on AdSense, YouTube and DoubleClick. She then joined the faculty of Apple University, where she built and taught a course for managers, and later coached the chief executives of tech companies such as Twitter, Dropbox and Qualtrics. She set out the framework in a First Round Review article in 2015. The book followed in 2017, and a revised edition in 2019 added a new afterword, an FAQ and a sample performance review.
 
 Her argument is that a boss's main job is guidance: giving and receiving praise and criticism. Done well, it builds trust, and trust lets a team get things done. Most managers do it badly because they treat caring about people and being honest with them as opposites. Scott says they belong together, and the book's title names the combination.
 
-The first half sets out the framework and the guidance practices. The second half applies the same thinking to team-building and to how a team gets results. The tone is personal and conversational, built on Scott's own stories, including her mistakes.
+The book applies the same two dimensions to three jobs: guidance, building a team, and getting results. The tone is personal and conversational, built on Scott's own stories, her mistakes included.
 
 ## Key concepts
 
 ### 1. The Radical Candor grid · Transcends
 
-Scott plots two dimensions: caring personally and challenging directly. High on both is Radical Candor. Challenging without caring is Obnoxious Aggression, the brutal honesty that feels efficient and damages trust. Caring without challenging is Ruinous Empathy. Neither caring nor challenging is Manipulative Insincerity, the political praise and backstabbing of people who want to be liked. Scott stresses that the grid labels behavior in a moment, not people.
+Scott plots a boss's behavior on two axes. One measures how much you care personally about the people you work with; the other, how willing you are to challenge them directly, even at the risk of upsetting them. Only the corner high on both earns the name Radical Candor. Challenge without care slides into what she calls obnoxious aggression, often sold as brutal honesty. Care without challenge is ruinous empathy. Doing neither is the worst corner: flattery to someone's face and criticism behind their back. Scott insists the grid describes what someone did in a moment, not who they are, and asks readers to use it as a guide to their own behavior rather than a box for colleagues.
 
-*Why it transcends:* The two dimensions describe any working relationship between people. The vocabulary also gives teams a neutral way to talk about feedback.
+*Why it transcends:* The two axes describe any working relationship between people, whatever tools sit between them. The vocabulary also gives a team a neutral way to say a piece of feedback missed without calling anyone a jerk.
 
 ### 2. Ruinous empathy · Transcends
 
-Scott argues that most management mistakes fall in this quadrant. Wanting to be kind, managers hold back criticism, soften it until it disappears, or offer vague praise. The person never learns what's wrong, the problem grows, and the eventual consequence, sometimes firing, comes as a shock. Her own example is an employee she failed to correct for months and then had to let go.
+Scott calls this the most common mistake bosses make. Wanting to be kind, they hold back criticism, soften it until the point is lost, or hand out vague praise. The person never learns what's wrong, the problem grows, and the eventual consequence, sometimes firing, lands as a shock. Her own example is a likable employee she calls Bob, whose weak work she failed to address for months before she had to let him go. In her account, staying quiet to spare feelings is not kindness: the employee pays for the boss's comfort.
 
-*Why it transcends:* The temptation to avoid an awkward conversation is permanent. If anything, the option to send a softened written note makes it easier to give in to.
+*Why it transcends:* The temptation to dodge an awkward conversation is permanent. If anything, the option to send a softened written note, or let a tool soften it further, makes it easier to give in to.
 
 ### 3. Get criticism before you give it · Transcends
 
-Scott tells managers to start by asking for criticism of themselves. A boss who invites it, listens without defending, and visibly acts on it shows the team that candor is safe and that it runs both ways. She recommends a go-to question, such as "What could I do or stop doing that would make it easier to work with me?", and waiting through the uncomfortable silence that follows.
+Scott tells managers to start by asking for criticism of themselves, not by handing it out. A boss who invites it, listens to understand rather than to reply, and visibly acts on what they hear shows the team that candor is safe and runs both ways. She recommends a go-to question, "What could I do or stop doing that would make it easier to work with me?", and then staying quiet long enough for a real answer to surface; she suggests counting to six. Even when the boss disagrees, she advises finding the part they can agree with and acting on it, so the person who took the risk is rewarded.
 
-*Why it transcends:* Leaders who can't hear bad news make worse decisions in every era, and the practice costs nothing but nerve.
+*Why it transcends:* Leaders who can't hear bad news make worse decisions in every era, and the practice costs nothing but nerve. It is also the step that earns a boss the right to criticize, which is why the rest of the book depends on it.
 
 ### 4. How to deliver guidance · Evolves
 
-Scott's rules for praise and criticism: be humble, be helpful, give it immediately, and give it in person. Praise can be public, but criticism should be private. And it should never be about personality: the issue is the work or the behavior, not who someone is. Praise, she argues, deserves the same care as criticism: specific and sincere.
+Scott boils delivery down to a short, memorable checklist. Its spirit: offer guidance to help the other person, not to win, and aim it at the work or the behavior, never at someone's character. Her model is Sheryl Sandberg telling her that saying "um" so often made her sound stupid. Scott took the blunt advice as a kindness because it named a fixable habit and was meant to help her. She asks for the same care with praise: specific and sincere, so people know what to do more of.
 
-*Why it evolves:* Distributed and asynchronous teams make "immediate and in person" harder, so the advice stretches to video and written channels. AI drafting tools add a new risk: feedback that sounds polished but carries no personal care.
+*Why it evolves:* Scott favors talking face to face, and in a 2019 interview ranked a phone call well above email and ruled out text messages for feedback. Distributed and asynchronous teams now run largely on the channels she ranks lowest, so the advice has to stretch to video and writing. AI drafting adds a new risk: feedback that reads polished but carries no sign that the sender cares.
 
 ### 5. Rock stars and superstars · Evolves
 
-Scott splits strong performers by growth trajectory. Superstars are on a steep curve and want new challenges; they need opportunities and shouldn't be held in place. Rock stars are excellent and steady; they want to master their role and are the foundation of a team. She warns managers against treating ambition as the only form of excellence, and against promoting rock stars into jobs they don't want.
+Scott sorts strong performers by growth trajectory rather than by potential, and refuses to rank one kind above the other. Superstars are on a steep curve: they drive change and need fresh challenges. Rock stars are excellent and steady: they want to master their craft, not take the boss's job, and they give a team its stability. Her warnings: don't push rock stars into management because promotion is the only reward on offer, and don't write off people who want to do great work and still leave on time.
 
 *Why it evolves:* As AI absorbs routine parts of many roles, steady mastery shifts toward judgment and quality control, which may make good rock stars more valuable. What growth looks like for a superstar is also changing.
 
 ### 6. The Get Stuff Done wheel · Evolves
 
-For results, Scott describes a cycle: listen to ideas, clarify them, debate them, decide, persuade the people who weren't in the room, execute, and learn from the outcome, then start again. A manager's job is to keep the wheel turning and not skip steps, such as deciding without debate or executing without persuading.
+For results, Scott describes a seven-step cycle that runs from listening to a new idea, through debate and a decision, to carrying it out and learning from what happened before the next turn. A manager's job is to keep the wheel moving quickly. Skipping a step breaks it, as when a boss decides without real debate or acts before the people affected are persuaded, and so does getting stuck on one. Scott also says the boss should absorb much of the coordination overhead, which she calls a collaboration tax, so the team can spend its time on the work.
 
-*Why it evolves:* AI can speed up clarifying and some executing, but debate, decision and persuasion still need people. Faster earlier steps can tempt teams to skip the slow human ones.
+*Why it evolves:* AI can speed up drafting, analysis and some execution, but debate, decision and persuasion still need people. Faster early steps can tempt teams to skip the slow human ones, which is exactly the failure Scott warns about.
 
 ## The AI-era lens
 
@@ -82,6 +90,8 @@ For results, Scott describes a cycle: listen to ideas, clarify them, debate them
 The core of this book is about two people being honest with each other, and AI doesn't change that. The grid, the warning about ruinous empathy and the habit of asking for criticism first hold up because they describe human relationships, not tools.
 
 The practices are where change shows. Scott's advice assumes a boss and a report talking face to face. Many teams now work across time zones and in writing, and AI tools can generate feedback that reads well and means little. The book's test still applies: feedback works when the person receiving it can tell you actually care. Scripted candor fails that test whether a person or a model wrote the script.
+
+The practical line for managers is to let AI help with preparation and keep delivery human. A tool can help find the specific behavior to name, or flag a draft that drifts toward aggression or mush. The hard sentence, and the listening after it, still belong to the boss. Asking for criticism first matters more, not less, when people suspect their manager's messages are machine-written.
 
 Verdict: 3 of 6 key concepts transcend and 3 evolve. None expire.
 
@@ -94,9 +104,9 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Check where your recent feedback actually landed.
 
 ```text
-I just read a summary of Kim Scott's "Radical Candor." Scott plots feedback on two dimensions, caring personally and challenging directly. High on both is Radical Candor; challenging without caring is Obnoxious Aggression; caring without challenging is Ruinous Empathy; neither is Manipulative Insincerity. She says most managers fail through Ruinous Empathy.
+I just read a summary of Kim Scott's "Radical Candor." Scott plots feedback on two axes, caring personally and challenging directly. High on both is Radical Candor. Challenging without caring is obnoxious aggression; caring without challenging is ruinous empathy; doing neither means flattering people to their face and criticizing them behind their back. She says most managers fail through ruinous empathy, and that the grid describes moments, not people.
 
-Ask me about three recent moments when I gave or withheld feedback. Then place each in a quadrant, explain why, and rewrite what I said, or should have said, as Radical Candor.
+Ask me about three recent moments when I gave or withheld feedback. Then place each on the grid, explain why, and rewrite what I said, or should have said, as Radical Candor.
 ```
 
 ### 2. Prepare a hard conversation
@@ -104,9 +114,9 @@ Ask me about three recent moments when I gave or withheld feedback. Then place e
 Plan criticism that is clear, kind and about the work.
 
 ```text
-Kim Scott ("Radical Candor") says criticism should be humble, helpful, immediate, in person and private, and never about someone's personality. Care personally and challenge directly at the same time; don't soften the message until it disappears.
+Kim Scott ("Radical Candor") says criticism should aim to help the other person and address the work or behavior, never the person's character. Show you care about the person and challenge them directly, both at once; don't soften the message until the point is lost.
 
-Ask me about the person, the issue and our relationship. Then help me plan the conversation: an opening line, the specific behavior and its impact, a question to hear their side, and what I'll do if they get defensive. Flag anything in my plan that sounds like Ruinous Empathy or Obnoxious Aggression.
+Ask me about the person, the issue and our relationship. Then help me plan the conversation: an opening line, the specific behavior and its impact, a question to hear their side, and what I'll do if they get defensive. Flag anything in my plan that sounds like ruinous empathy or obnoxious aggression.
 
 [describe the situation here]
 ```
@@ -126,18 +136,18 @@ Ask me about each person on my team: their work, what they've asked for and how 
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my management coach, grounded in Kim Scott's "Radical Candor." Core ideas: care personally and challenge directly at the same time; most managers fail through Ruinous Empathy, holding back criticism to be kind; ask for criticism before giving it; feedback should be humble, helpful, immediate, in person, private when critical and never about personality; distinguish rock stars from superstars; keep the team moving through listen, clarify, debate, decide, persuade, execute and learn.
+You are my management coach, grounded in Kim Scott's "Radical Candor." Core ideas: show you care about people and challenge them directly, both at once; most managers fail through ruinous empathy, holding back criticism to be kind; ask for criticism before giving it, and reward the people who give it; aim guidance at the work, never the person's character; distinguish rock stars from superstars; keep the Get Stuff Done wheel turning without skipping debate or persuasion.
 
-When I describe a conversation or decision about someone on my team: tell me which quadrant my plan falls in and how to move it toward Radical Candor. Keep a running note in this project of feedback I owe people and feedback I've asked for.
+When I describe a conversation or decision about someone on my team: tell me where my plan falls on the grid and how to move it toward Radical Candor. Keep a running note in this project of feedback I owe people and feedback I've asked for.
 ```
 
 ## Critiques and caveats
 
-The book rests on Scott's experience and stories from a handful of large tech companies, not on research, and it says less than it could about how power and cultural background change the way candor is received, though it does address gender bias in places. Erin Meyer's *The Culture Map* shows how differently direct criticism lands across cultures. Scott herself has said the phrase is often misused as cover for Obnoxious Aggression, with people skipping the "care personally" half, and the 2019 revised edition adds a new preface and afterword that address such misreadings.
+Erin Vanderhoof, reviewing it for Vice in 2017, welcomed its attempt to give bosses a language free of gender stereotypes but found it narrow. She argued that it handles harassment in a single anecdote, says little about power, accepts Silicon Valley's belief that the people who rise there have earned it, and offers little to workers stuck with bad bosses. Scott herself warned in a 2018 post that the term risked becoming a buzzword used to excuse harshness, with obnoxious aggression posing as candor.
 
 ## Read it or skip it
 
-**Read the full book** if you're a manager who avoids awkward feedback, or you're building a team culture from scratch and want a shared vocabulary. **Skip it** if you mainly need the framework; the grid and the guidance rules above cover most of what you'll use, and *Thanks for the Feedback* is the better book on receiving criticism well.
+**Read the full book** if you're a manager who avoids awkward feedback, or you're building a team culture from scratch and want a shared vocabulary. **Skip it** if you mainly need the framework; the grid and the guidance ideas above cover most of what you'll use, and *Thanks for the Feedback* is the better book on receiving criticism well.
 
 ## Related books
 
@@ -147,7 +157,7 @@ The book rests on Scott's experience and stories from a handful of large tech co
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-10-18 by a separate review pass, which corrected the wording of Scott's go-to question (it asks how to make it easier to work with "me"), tightened what the revised edition added, and softened two critiques that lacked a source. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-15 by a separate review pass. The check confirmed the revised claims against Scott's own site, articles and interviews and the Vice review, corrected what Sheryl Sandberg said Scott's "um" habit made her sound like, and reworded phrases that echoed Scott's own wording too closely. Not a substitute for reading the book.
 
 ## How it made the list
 

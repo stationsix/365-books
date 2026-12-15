@@ -4,19 +4,19 @@ start-with-why,leadership,5,rewrite,0,4 unmarked definition(s); 2 toolkit(s) rep
 the-coaching-habit,management-teams,5,rewrite,0,2 unmarked definition(s); 4 toolkit(s) reproduced; chapter tour; 34 quotes; 5 paid source(s),5,fixed,cleanup-01,
 the-lean-startup,entrepreneurship,5,rewrite,0,6 unmarked definition(s); 4 toolkit(s) reproduced; 3 paid source(s),3,fixed,cleanup-01,
 lean-in,leadership,3,targeted,0,2 unmarked definition(s); chapter tour; 3 quotes; 7 paid source(s),7,fixed,cleanup-01,
-7-powers,strategy,5,targeted,1,6 unmarked definition(s); 2 toolkit(s) reproduced; 3 quotes,0,queued,,yes
-building-a-storybrand,marketing-brand,5,rewrite,1,3 toolkit(s) reproduced; chapter tour,0,queued,,yes
-deep-work,habits-focus,5,rewrite,1,6 unmarked definition(s); 4 toolkit(s) reproduced; chapter tour,0,queued,,yes
-mans-search-for-meaning,mindset,5,rewrite,1,6 unmarked definition(s); 1 toolkit(s) reproduced; chapter tour; 3 quotes,0,queued,,yes
-radical-candor,management-teams,5,targeted,1,3 toolkit(s) reproduced,0,queued,,yes
-the-art-of-action,strategy,5,targeted,1,6 unmarked definition(s); 2 toolkit(s) reproduced,0,queued,,yes
-the-fearless-organization,management-teams,5,targeted,1,1 unmarked definition(s); 2 toolkit(s) reproduced,0,queued,,yes
-the-mom-test,entrepreneurship,5,rewrite,1,5 unmarked definition(s); 4 toolkit(s) reproduced; 4 quotes; 3 paid source(s),3,queued,,yes
-the-scout-mindset,mindset,5,rewrite,1,1 unmarked definition(s); 3 toolkit(s) reproduced; chapter tour,0,queued,,yes
-flow,mindset,4,targeted,1,2 unmarked definition(s); 2 toolkit(s) reproduced; chapter tour,0,queued,,yes
-good-strategy-bad-strategy,strategy,4,targeted,1,1 unmarked definition(s); 3 toolkit(s) reproduced,0,queued,,yes
-working-identity,mindset,3,rewrite,1,2 unmarked definition(s); 2 toolkit(s) reproduced; chapter tour,0,queued,,yes
-100m-offers,marketing-brand,5,targeted,2,4 toolkit(s) reproduced,0,queued,,
+7-powers,strategy,5,targeted,1,6 unmarked definition(s); 2 toolkit(s) reproduced; 3 quotes,0,two strikes,cleanup-02,yes
+building-a-storybrand,marketing-brand,5,rewrite,1,3 toolkit(s) reproduced; chapter tour,0,fixed,cleanup-02,yes
+deep-work,habits-focus,5,rewrite,1,6 unmarked definition(s); 4 toolkit(s) reproduced; chapter tour,0,two strikes,cleanup-02,yes
+mans-search-for-meaning,mindset,5,rewrite,1,6 unmarked definition(s); 1 toolkit(s) reproduced; chapter tour; 3 quotes,0,two strikes,cleanup-02,yes
+radical-candor,management-teams,5,targeted,1,3 toolkit(s) reproduced,0,fixed,cleanup-02,yes
+the-art-of-action,strategy,5,targeted,1,6 unmarked definition(s); 2 toolkit(s) reproduced,0,fixed,cleanup-02,yes
+the-fearless-organization,management-teams,5,targeted,1,1 unmarked definition(s); 2 toolkit(s) reproduced,0,fixed,cleanup-02,yes
+the-mom-test,entrepreneurship,5,rewrite,1,5 unmarked definition(s); 4 toolkit(s) reproduced; 4 quotes; 3 paid source(s),3,fixed,cleanup-02,yes
+the-scout-mindset,mindset,5,rewrite,1,1 unmarked definition(s); 3 toolkit(s) reproduced; chapter tour,0,fixed,cleanup-02,yes
+flow,mindset,4,targeted,1,2 unmarked definition(s); 2 toolkit(s) reproduced; chapter tour,0,fixed,cleanup-02,yes
+good-strategy-bad-strategy,strategy,4,targeted,1,1 unmarked definition(s); 3 toolkit(s) reproduced,0,two strikes,cleanup-02,yes
+working-identity,mindset,3,rewrite,1,2 unmarked definition(s); 2 toolkit(s) reproduced; chapter tour,0,fixed,cleanup-02,yes
+100m-offers,marketing-brand,5,targeted,2,4 toolkit(s) reproduced,0,fixed,cleanup-02,
 act-like-a-leader-think-like-a-leader,leadership,5,rewrite,2,2 unmarked definition(s); 4 toolkit(s) reproduced; chapter tour; 3 paid source(s),3,queued,,
 ai-snake-oil,innovation-tech,5,rewrite,2,1 unmarked definition(s); 1 toolkit(s) reproduced; chapter tour,0,queued,,
 alchemy,marketing-brand,5,rewrite,2,3 unmarked definition(s); chapter tour; 3 paid source(s),3,queued,,
@@ -223,7 +223,7 @@ company-of-one,entrepreneurship,2,sources,8,2 unmarked definition(s); 2 toolkit(
 lost-and-founder,entrepreneurship,2,sources,8,1 toolkit(s) reproduced; chapter tour; 2 paid source(s),2,queued,,
 shoe-dog,entrepreneurship,2,sources,8,1 unmarked definition(s); 11 paid source(s),11,queued,,
 the-80-20-principle,habits-focus,2,sources,8,2 unmarked definition(s); 1 toolkit(s) reproduced; 3 paid source(s),3,queued,,
-selling-the-invisible,marketing-brand,1,sources,8,1 unmarked definition(s); 1 paid source(s),1,queued,,
+selling-the-invisible,marketing-brand,1,sources,8,1 unmarked definition(s); 1 paid source(s),1,two strikes,cleanup-02,
 small-giants,entrepreneurship,1,sources,8,2 unmarked definition(s); 1 paid source(s),1,queued,,
 the-innovators-dilemma,innovation-tech,1,sources,8,1 unmarked definition(s); 1 toolkit(s) reproduced; 1 paid source(s),1,queued,,
 scientific-advertising,marketing-brand,5,rewrite,9,6 unmarked definition(s); chapter tour; 3 quotes,0,"queued (public domain, low priority)",,
