@@ -9,26 +9,24 @@ status: "verified"
 confidence: "medium"
 read_time_min: 7
 asin: ""
-tags: { transcends: 4, evolves: 3, expires: 0 }
+tags: { transcends: 3, evolves: 3, expires: 0 }
 panel: { operator: 4, professor: 5, skeptic: 4, coach: 4, modernist: 4, advocate: 4, rubric: 3.90, panel: 4.17, final: 4.03 }
 nominated_by: "Public lists (1 of 6)"
 sources:
-  - "https://libcat.simmons.edu/Record/b2165191/Description"
   - "https://www.oreilly.com/library/view/act-like-a/9781422184134/"
   - "https://www.oreilly.com/library/view/-/9781647825553/"
   - "https://www.druckerforum.org/retrospective/fileadmin/user_upload/2014/files/presentations/dayII/04_plenary_3/herminia_ibarra_ch1.pdf"
+  - "https://knowledge.insead.edu/leadership-organisations/how-act-and-think-leader"
   - "https://herminiaibarra.com/?p=945"
   - "https://herminiaibarra.com/?p=943"
   - "https://herminiaibarra.com/?p=972"
+  - "https://herminiaibarra.com/how-to-revive-a-tired-network/"
   - "https://herminiaibarra.com/wp-content/uploads/2023/03/Talent-Quarterly-issue-5.pdf"
-  - "https://www.mindtools.com/acnq2ml/act-like-a-leader-think-like-a-leader/"
+  - "https://insights.som.yale.edu/insights/how-do-you-become-leader"
   - "https://strategy-business.com/article/00319"
   - "https://www.army.mod.uk/media/8215/book-review-no2-act-like-a-leader-think-like-a-leader-ibarra.pdf"
   - "https://www.businesstraveller.com/features/book-review-act-like-a-leader-think-like-a-leader/"
-  - "https://journal.getabstract.com/?p=77119"
   - "https://wholebeinginstitute.com/insights-on-outsight/"
-  - "https://www.supersummary.com/act-like-a-leader-think-like-a-leader/summary/"
-  - "https://www.goodreads.com/work/quotes/40714733"
   - "https://assets.london.edu/hxo16fanegqh/4kXtZAlGz0nh6Q4URF0e1i/904576480cf34d9ea7dfd827d1dab9b5/H__Ibarra_CV_2026.pdf"
 joe_read: null
 joe_rating: null
@@ -43,57 +41,47 @@ Herminia Ibarra · 2015 · Leadership · 7-minute read
 
 ## The big idea
 
-Herminia Ibarra is an organizational behavior professor who taught at Harvard Business School and then at INSEAD, where she held the Cora Chaired Professorship of Leadership and Learning when this book came out; she later moved to London Business School. The book grew out of an INSEAD executive program for managers stepping up to bigger roles.
+Herminia Ibarra studies how professionals change. She taught at Harvard Business School and then at INSEAD, where she held the Cora Chaired Professorship of Leadership and Learning when this book came out; she moved to London Business School in 2017. The book carries the ideas of The Leadership Transition, an INSEAD executive course she ran for more than ten years for managers moving into bigger roles, with close to 500 participants from over 30 countries.
 
-Its target is the standard advice of leadership development: know yourself first, define your authentic leadership style, then act on it. Ibarra argues that this order is backward. People change their thinking by changing what they do, and the more they look inward, the more they anchor themselves in the past. She calls the fresh, external perspective that comes from acting differently "outsight."
-
-Harvard Business Review Press published it in 2015. Five chapters follow the argument: the outsight principle, then redefining your job, networking across and out, being more playful with your self, and managing the stepping-up process, with a short conclusion titled "Act Now." Self-assessments run through it. An updated edition in 2023 added a new preface, examples and self-assessments; this summary follows the original.
-
-Readers who know Ibarra's *Working Identity* will recognize the act-first logic. That book applied it to changing careers. This one applies it to growing into a bigger leadership role, often in the same job.
+Her target is the usual order of leadership development: reflect, work out who you are as a leader, and only then behave differently. Ibarra thinks that order is backward. A person's current mindset is often the very thing holding them back, so more reflection tends to dig them deeper into it. Her alternative rests on three legs: reshape the job, widen the network, and loosen the self-image. Each leg supplies what she calls outsight. The book mixes cases with self-assessments, and an updated edition in 2023 added a new preface, examples and assessments; this summary follows the original.
 
 ## Key concepts
 
-### 1. The outsight principle · Transcends
+### 1. Outsight: act first, think later · Transcends
 
-Ibarra borrows a line from the management writer Richard Pascale: adults are more likely to act their way into a new way of thinking than to think their way into a new way of acting. Her version is blunt: "Simply put, change happens from the outside in, not from the inside out." Insight looks back at past experience; outsight comes from new experience. People come to see themselves as leaders by doing leadership work, being recognized for it by others, and gradually taking that identity on as their own. Introspection still has a place, but after the action, when there is something new to reflect on.
+Ibarra takes a cue from the management writer Richard Pascale: people usually change how they think after they change how they behave, not before. In her words: "Simply put, change happens from the outside in, not from the inside out." Insight draws on past experience and inner reflection; outsight draws on new experience and knowledge from outside. The mechanism is social. Someone takes on leadership work, other people notice and start treating them as a leader, and over time that reputation becomes part of how they see themselves. Reflection still matters, but it pays off once there is new material to reflect on.
 
-*Why it transcends:* No tool can do a leader's growing for them. New behavior, tried in front of real people, is still how a new self-image forms.
+*Why it transcends:* An AI can rehearse a hard conversation with someone, but it cannot be the peer whose changed reaction tells them they now count as a leader.
 
 ### 2. The do-it-yourself transition · Evolves
 
-Many big steps up arrive without a promotion. The book's opening case is Jacob, a 35-year-old production manager at a European food company who, after a buyout, took charge of two plants, one of them twice the size of any he had run, with the same title. His 360-degree review said he micromanaged and lost his temper, and his boss wanted more work with peers. He worked harder at the old approach, and his plan to block two hours a day for strategic thinking failed. Ibarra calls this the do-it-yourself transition: expectations grow but nobody hands over a new job description. In her October 2013 survey of 173 alumni of INSEAD executive programs, 79 percent agreed that what got them here won't get them there.
+Plenty of big steps up arrive with no promotion attached. The book's opening case is Jacob, a 35-year-old production manager at a European food maker who, after a buyout, found himself running two plants, one of them about twice the size of anything he had managed, under the same title. His 360-degree feedback flagged micromanaging and a bad temper, and his boss wanted less friction with peers. He responded by working harder at his old habits. Ibarra's name for his situation, the do-it-yourself transition, captures the trap: the expectations grow, but nobody redraws the job. In her October 2013 survey of 173 INSEAD executive alumni, 79 percent agreed that the skills that got them this far would not carry them further, yet of those saying their role's demands had grown sharply, fewer than half (47 percent) had received a promotion during the prior two years.
 
-*Why it evolves:* AI is changing what many roles require without changing their titles, so more people face a do-it-yourself transition, often at once and without a guide.
+*Why it evolves:* AI is changing what many roles demand without changing their titles, so more people face a role that has quietly grown, with no map.
 
-### 3. Redefine your job: bridge, not hub · Evolves
+### 3. The competency trap, and the bridge · Evolves
 
-Ibarra warns of the competency trap. People spend their time on what they do well, get better at it, and so have less time to learn anything else, until switching becomes too costly. A manager stuck there acts as a hub, at the center of an internal network that keeps the unit running. A leader acts as a bridge, linking the team to the rest of the organization and the outside world. The book names four leadership tasks (bridging, envisioning new possibilities, engaging people in change and embodying the change) and five first steps: develop your situation sensors, join projects outside your area, take part in activities beyond your job, communicate your personal "why," and create slack in your schedule.
+People gravitate to work they already do well, get even better at it, and so leave less room to learn anything else; each year the switch costs more. That is the competency trap, and its cure starts with the job itself. A manager stuck in it stays at the center of the unit, the person every operational question runs through. A leader becomes a bridge, connecting the team to other parts of the company and to the outside world, which is where Ibarra points Jacob. Her first steps are small and practical, such as joining a project outside one's area. In an interview with *strategy+business* she put a number on it: roughly 10 to 15 percent of one's time for that kind of side work.
 
-*Why it evolves:* AI tools can absorb some routine operational work, which frees time for bridging, but only for a leader who deliberately spends it outward rather than on more of the same.
+*Why it evolves:* AI can absorb some of the inward-facing operational work that fills a manager's day. The freed hours help only if the manager spends them outward; otherwise the trap simply refills.
 
-### 4. Network across and out · Evolves
+### 4. A network built for the next job · Evolves
 
-Left alone, Ibarra argues, networks are narcissistic and lazy: people gravitate toward others like them and toward whoever is nearby. That serves today's job better than the next one, and networks tend to lag behind a change in role. She treats networking as real work, not a self-serving extra, and answers the usual objections: that it feels inauthentic, that urgent work comes first, that relationships should form on their own. A strong network has three qualities, which she calls the BCDs: breadth across functions, levels and organizations; connectivity, linking groups that would not otherwise meet; and dynamism, a network that changes as the leader's aims change.
+Left to themselves, Ibarra argues, networks drift toward people who resemble us and people who happen to sit nearby. She calls that tendency narcissistic and lazy, and it suits today's job far better than tomorrow's. She treats deliberate networking as part of the job, even though many people find it uncomfortable and feel it means using others. Her shorthand for a useful network is the BCDs: breadth beyond one's own function, business and location; connectivity, joining up circles that rarely touch; and dynamism, a set of ties that shifts as the leader's goals shift.
 
-*Why it evolves:* AI can map an organization and suggest who to meet, but trust and sponsorship still come from people who have seen a leader's work and chosen to back it.
+*Why it evolves:* AI can map an organization and suggest who to meet. Trust and sponsorship still come from people who have seen a leader's work and chosen to back it.
 
-### 5. Be more playful with your self · Transcends
+### 5. Playing with the self · Transcends
 
-Stepping up often means doing things that feel fake at first, such as selling an idea instead of having the right answer. Ibarra contrasts chameleons, who adapt their style readily, with true-to-selfers, who stick to what feels natural; her related HBR article traces the distinction to the psychologist Mark Snyder's work on self-monitoring. In her study of investment bankers and consultants stepping up to more senior roles, the chameleons learned faster and got more mentoring. Her point is that a rigid idea of authenticity anchors a person in the past. She proposes being adaptively authentic: hold values steady and experiment with style. As she puts it, "You don't unearth your true self; it emerges from what you do."
+Stepping up means doing things that feel false at first, such as selling an idea instead of having the right answer. In a related HBR article, Ibarra draws on the psychologist Mark Snyder's two profiles: chameleons, who adjust their style to the setting, and true-to-selfers, who stay with what feels natural. In her research on bankers and consultants moving from analytical work into client-facing roles, the chameleons borrowed freely from senior people they admired, found a workable style sooner, and got more coaching from their managers. A rigid idea of authenticity, she argues, ties a person to who they used to be. The better aim is to stay adaptively authentic: keep the values, experiment with the style, and draw on many role models rather than cloning one. As she puts it in the book's opening chapter, "You don't unearth your true self; it emerges from what you do."
 
-*Why it transcends:* The pull to call a comfortable habit "just who I am" is a human one, and it blocks growth in any era.
+*Why it transcends:* AI makes borrowing easier, since it can script a pitch in a role model's style. The hard part, feeling like a fraud while trying that style in front of colleagues, stays with the person.
 
-### 6. Copy many, set learning goals, revise your story · Transcends
+### 6. Stepping up by trial and error · Transcends
 
-Three practices make identity play workable. First, borrow from many role models rather than copying one; her related HBR article borrows the playwright Wilson Mizner's line that copying one author is plagiarism, but copying many is research. Second, set learning goals instead of performance goals, so an experiment that goes badly counts as practice rather than a verdict; the article credits Carol Dweck's research for the idea. Third, don't cling to "your story": a narrative that once explained who you are can go stale, so revise it as you grow, the way you would update a resume.
+Ibarra presents stepping up as a process of trial and error rather than a plan to execute. People test a new role or behavior, hold on to the parts that pay off, let the rest go, and only over time come to see the new identity as their own. In her telling, a professional identity stays a work in progress, and a style that suits the new role grows out of these rounds of experiment rather than from a blueprint drawn up in advance.
 
-*Why it transcends:* Learning by imitation, practice and retelling is how people have always built new skills, and none of it depends on the tools at hand.
-
-### 7. Stepping up is not a straight line · Transcends
-
-The last chapter treats change as a messy process. People add new activities before dropping old ones, slide back into old habits under pressure, and correct course after setbacks; only later do the new behaviors feel like part of who they are. Ibarra illustrates it with her own story: when she became a department chair at INSEAD, she first felt the role was eating into her research and treated it as a duty, then, in the break between her terms, widened her activities and relationships and approached her second term differently. She compares stepping up to becoming a great chef, not following a recipe.
-
-*Why it transcends:* Expecting setbacks, and treating each as information, is good advice for any change a person makes.
+*Why it transcends:* AI makes a polished development plan free, but for Ibarra the plan is not where learning happens. The experiments, and colleagues' responses, still run one at a time at work.
 
 ## The AI-era lens
 
@@ -101,13 +89,13 @@ The last chapter treats change as a messy process. People add new activities bef
 
 This is our reading, not the author's; the book predates current AI tools, and we don't guess how she views them.
 
-The book's central claim, that leaders change by acting rather than by reflecting, fits a period when roles change faster than titles. Many people now face Jacob's problem: the job has shifted under them, nobody has said what the new one is, and working harder at the old one does not help. Ibarra's do-it-yourself transition is becoming the normal case.
+The book's sharpest fit with the present is Jacob's problem: roles are being rewritten faster than titles or job descriptions, so the do-it-yourself transition is turning from an occasional event into a common one, and Ibarra's warning that working harder at the old job won't help lands with more force.
 
-AI also tempts leaders back toward insight over outsight. An AI assistant is a patient partner for introspection, happy to discuss a leadership style for hours, and the book would see that as more thinking in place of doing. The better use is in support of action: preparing for a meeting outside one's area, rehearsing a pitch that feels unnatural, or reviewing what an experiment taught.
+AI also pulls the other way. A patient assistant will discuss a person's leadership style for as long as they like, which by Ibarra's logic is insight standing in for outsight. The tools are more useful around action: preparing for a meeting outside one's area, rehearsing a pitch that feels unnatural, or debriefing an experiment while it is fresh.
 
-What does not change is the social side. Outsight comes from new work with new people, and reputation comes from others seeing that work. Those still happen between people.
+What does not move is the social core: outsight needs other people to see new work and respond, and a reputation is something others grant. The concepts that evolve do so because AI changes the job and the map; the ones that transcend are about how people come to see themselves.
 
-Verdict: 4 of 7 key concepts transcend and 3 evolve. None expire.
+Verdict: 3 of 6 key concepts transcend and 3 evolve. None expire.
 
 ## Apply it with AI
 
@@ -118,9 +106,9 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 See how much of your time builds today's job and how much builds the next one.
 
 ```text
-In "Act Like a Leader, Think Like a Leader," Herminia Ibarra describes the competency trap: we spend our time on what we already do well, so we never learn what the bigger role needs. She contrasts a hub (the center of an internal network that keeps a unit running) with a bridge (linking the team to the wider organization and the outside world), and suggests five steps: develop situation sensors, join projects outside your area, take part in activities beyond your job, communicate your personal "why," and create slack in your schedule.
+In "Act Like a Leader, Think Like a Leader," Herminia Ibarra describes the competency trap: we spend our time on what we already do well, so we never learn what a bigger role needs. A manager in the trap sits at the center of the unit, where every operational question runs through them; a leader acts as a bridge, linking the team to other parts of the organization and the outside world. She suggests small first steps, such as joining a project outside your area and protecting roughly 10 to 15 percent of your time for that kind of work.
 
-Ask me 5 questions about my role, what my boss now expects, and where my time goes. Then sort my week into hub work and bridge work, name the one or two activities most likely to be keeping me in the trap, and propose three small changes from the five steps that I could make in the next month.
+Ask me 5 questions about my role, what my boss now expects, and where my time goes. Then sort my week into inward-facing operational work and bridge work, name the one or two activities most likely to be keeping me in the trap, and propose three small changes I could make in the next month, with the first one I could start this week.
 
 [paste a typical week's calendar or task list here]
 ```
@@ -130,9 +118,9 @@ Ask me 5 questions about my role, what my boss now expects, and where my time go
 Check whether your network fits the role you are growing into.
 
 ```text
-"Act Like a Leader, Think Like a Leader" argues that, left alone, networks are narcissistic (people like us) and lazy (people nearby), and that they lag behind changes in our role. A strong network has breadth across functions, levels and organizations, connectivity that links groups who would not otherwise meet, and dynamism, changing as our aims change.
+"Act Like a Leader, Think Like a Leader" argues that, left alone, our networks drift toward people like us and people near us, which serves the current job better than the next one. Ibarra's BCDs describe a stronger network: breadth beyond our own function, business and location; connectivity that joins up circles that rarely touch; and dynamism, ties that shift as our goals shift.
 
-Ask me 4 questions about the role I'm stepping into and who will matter in it. Then rate my network on breadth, connectivity and dynamism, point out where it looks narcissistic or lazy, and list five people or kinds of people I should get to know, with a natural reason to contact each.
+Ask me 4 questions about the role I'm stepping into and who will matter in it. Then judge my network against the BCDs, point out where it has drifted toward sameness or convenience, and list five people or kinds of people I should get to know, with a natural reason to contact each in the next two weeks.
 
 [paste a list of the 15 to 20 people you talk to most at work, with their role and where they sit]
 ```
@@ -142,9 +130,9 @@ Ask me 4 questions about the role I'm stepping into and who will matter in it. T
 Try a leadership behavior that doesn't feel like you yet.
 
 ```text
-In "Act Like a Leader, Think Like a Leader," Herminia Ibarra argues that a rigid idea of authenticity keeps us tied to our past. She suggests being playful with the self: borrow from several role models rather than one, set learning goals instead of performance goals, and expect to feel like a fake while learning, since that feeling is part of growth.
+In "Act Like a Leader, Think Like a Leader," Herminia Ibarra argues that we change by acting first and reflecting afterward, and that a rigid idea of authenticity keeps us tied to who we used to be. She suggests being adaptively authentic: keep your values, experiment with your style, borrow from several role models rather than copying one, and treat early awkwardness as part of learning rather than proof you are faking it.
 
-Ask me 4 questions about the behavior I want to develop, why it feels unnatural, and who does it well. Then design a two-week experiment: what to try, in which low-stakes settings, what to borrow from each role model, a learning goal for each attempt, and three questions to reflect on afterward.
+Ask me 4 questions about the behavior I want to develop, why it feels unnatural, and who does it well. Then design a two-week experiment: what to try, in which low-stakes settings, what to borrow from each role model, what I want to learn from each attempt, and three questions to reflect on afterward.
 ```
 
 ### Project starter
@@ -152,14 +140,14 @@ Ask me 4 questions about the behavior I want to develop, why it feels unnatural,
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my leadership development coach, grounded in Herminia Ibarra's "Act Like a Leader, Think Like a Leader." Core ideas: change happens from the outside in, so act first and reflect afterward (outsight, not just insight); many step-ups are do-it-yourself transitions with no new title; escape the competency trap by redefining the job as a bridge, not a hub; build a network with breadth, connectivity and dynamism, against the narcissistic and lazy default; be playful with your self, borrowing from many role models, setting learning goals and revising your story; stepping up is nonlinear, with setbacks.
+You are my leadership development coach, grounded in Herminia Ibarra's "Act Like a Leader, Think Like a Leader." Core ideas: people change how they think after changing what they do, so act first and reflect afterward (outsight over insight); many step-ups are do-it-yourself transitions with no new title; escape the competency trap by turning the job from the center of the unit into a bridge to the wider organization; build a network that reaches wide, joins up separate circles and keeps changing; stay adaptively authentic by experimenting with style while keeping values; and treat stepping up as trial and error: test new behaviors, keep the ones that pay off and let the rest go.
 
-When I bring you a plan or a problem, push me toward a small action I can try this week before more analysis, and ask who outside my usual circle is involved. Keep a running note in this project of my experiments and what each taught me, the people I'm adding to my network, how I spend my time between hub and bridge work, and how my story about myself as a leader is changing.
+When I bring you a plan or a problem, push me toward a small action I can try this week before more analysis, and ask who outside my usual circle is involved. Keep a running note in this project of my experiments and what each taught me, the people I'm adding to my network, how my time splits between inward-facing and bridge work, and how my sense of myself as a leader is changing.
 ```
 
 ## Critiques and caveats
 
-The evidence is mostly the author's own: her executive program participants, interviews and a self-reported survey of alumni, rich in cases but not a controlled test of whether acting first produces better leaders. Reviewers were mixed on the style. A getAbstract review found the case on authenticity perceptive but said the repeated "I call this" and the restated ideas might wear readers down; *Business Traveller*'s reviewer was put off by some of the terminology at first but ended up recommending the book. In *strategy+business*, Daniel Gross noted that not every organization gives people reliable slack in their schedules, and Ibarra conceded to him that the ideas are characteristically American: walking up to anyone and introducing yourself comes less easily in France. Ibarra has also said act-first is about stepping up, not about skipping careful thought on an acquisition or a financial decision.
+The evidence leans on Ibarra's own course participants, interviews and a self-reported alumni survey, not a controlled test of whether acting first makes better leaders. Tom Otley of *Business Traveller* expected to dislike the book and balked at coined terms such as outsight, yet recommended it for its practical advice once past the jargon. Daniel Gross of *strategy+business* noted that not every organization grants reliable slack for side projects, and Ibarra told strategy+business that walking up to strangers to network comes more easily in the United States than in France. Captain Alexander Shand, reviewing for the British Army's Centre for Army Leadership, suggested the playful-self idea may be the hardest to put into practice.
 
 ## Read it or skip it
 
@@ -168,13 +156,13 @@ The evidence is mostly the author's own: her executive program participants, int
 ## Related books
 
 - *Working Identity* by Herminia Ibarra
-- *What Got You Here Won't Get You There* by Marshall Goldsmith and Mark Reiter
+- *Leadership on the Line* by Ronald A. Heifetz and Marty Linsky
 - *The First 90 Days* by Michael D. Watkins
 - *Immunity to Change* by Robert Kegan and Lisa Laskow Lahey
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-09 by a separate review pass. It confirmed the chapter 1 case and figures against the publisher's excerpt and corrected the department chair story, a line on authenticity, and a remark on French networking that was Ibarra's, not the reviewer's. Confidence is medium because the book is in copyright and no full text was checked: chapter 1 rests on the publisher's pre-publication excerpt, and later chapters on Ibarra's own articles and interviews, the publisher's description and contents, reviews and chapter summaries. Both quotes come from the publisher's excerpt of chapter 1. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. That pass confirmed the opening case, survey figures and both quotes against the publisher's chapter 1 excerpt and the later ideas against Ibarra's own articles, interviews and three reviews, and reworded the passages on a manager's role and on networks to match what those pages support. Not a substitute for reading the book.
 
 ## How it made the list
 
