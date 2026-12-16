@@ -47,7 +47,7 @@ Her argument is that knowledge work runs on people volunteering what they know, 
 
 ### 1. Psychological safety · Transcends
 
-Edmondson's working definition is "the belief that the environment is safe for interpersonal risk taking." Put plainly, people expect they can float an unfinished idea, admit they are lost or flag a problem without paying for it in standing. It describes a group's climate, not anyone's personality, which is why it can differ from one team to the next inside the same organization. Her research ties it to the habits that let a team learn: asking for help, owning up to errors and trying things out. Google reached a similar conclusion in Project Aristotle, its study of its own teams, which put psychological safety first among five dynamics of effective teams.
+Edmondson's working definition is "the belief that the environment is safe for interpersonal risk taking." Put plainly, people expect they can float an unfinished idea, admit they are lost or flag a problem without paying for it in standing. It is a property of a group's climate, separate from any one person's personality, which is why it can differ from one team to the next inside the same organization. Her research ties it to the habits that let a team learn: asking for help, owning up to errors and trying things out. Google reached a similar conclusion in Project Aristotle, its study of its own teams, which put psychological safety first among five dynamics of effective teams.
 
 *Why it transcends:* Every organization still depends on people surfacing what they know. Teams that work with AI need someone willing to say "the output looks wrong."
 
@@ -89,7 +89,7 @@ The book's subject is whether people share what they know, and AI raises the sta
 
 The calculus in the third concept is the one to watch. When a model produces confident, polished work, the person who doubts it bears the social cost of slowing things down, while the benefit of the doubt is invisible until something breaks. That tilts the odds further toward silence unless leaders deliberately tilt them back.
 
-What evolves is the leader's toolkit at the edges. Framing work now includes framing AI as something to check, not something to defer to. Measuring safety becomes technically easier and ethically harder.
+What evolves is the leader's toolkit at the edges. Framing work now includes framing AI as a source people check and question, with the final call left to them. Measuring safety becomes technically easier and ethically harder.
 
 Verdict: 4 of 6 key concepts transcend and 2 evolve. None expire.
 

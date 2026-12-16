@@ -59,7 +59,7 @@ Sheryl Sandberg · 2013 · Leadership · 7-minute read
 
 ## The big idea
 
-Sheryl Sandberg was a World Bank economist, chief of staff at the US Treasury under President Bill Clinton and head of global online sales and operations at Google before becoming Facebook's chief operating officer. Knopf published *Lean In*, written with Nell Scovell, in March 2013; it grew out of her 2010 TEDWomen talk, "Why we have too few women leaders."
+Sheryl Sandberg was a World Bank economist, chief of staff at the US Treasury under President Bill Clinton and head of global online sales and operations at Google before becoming Facebook's chief operating officer. Knopf published *Lean In*, written with Nell Scovell, in March 2013; it grew out of her 2010 TEDWomen talk, *Why we have too few women leaders*.
 
 Its starting point is a number that would not move. Women had been half of US college graduates since the early 1980s, yet in Sandberg's figures they ran 21 of the Fortune 500, held 14 percent of executive officer roles and 17 percent of board seats, and earned 77 cents for each dollar men earned. She grants the outside barriers, but the book's focus is the inner ones: lower confidence, staying quiet, pulling back when it would pay to press on. It mixes research, her own stories and advice, and sold about 4.2 million copies in five years.
 

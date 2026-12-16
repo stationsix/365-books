@@ -45,7 +45,7 @@ Julia Galef · 2021 · Mindset for Builders · 7-minute read
 
 Galef hosted the podcast *Rationally Speaking* and co-founded the Center for Applied Rationality. Her starting point is a reframe: people are rarely poor reasoners across the board; they reason quite well toward the conclusions they would like to reach. She calls that posture **soldier mindset**, in which a belief is ground to hold and contrary evidence is an attacker to repel. Against it she sets **scout mindset**, which she defines as "the motivation to see things as they are, not as you wish they were."
 
-Her bolder claim, per the publisher, is that the scout's edge is learnable emotional skill and habit, not brains. She also tempered her thesis while writing. She told the science writer Christie Aschwanden in April 2021 that an early draft treated scouting as better in every case, a claim she found she could not defend; the finished book argues for more scouting than our default settings give us.
+Her bolder claim, per the publisher, is that the scout's edge comes from emotional skills and habits that anyone can learn, whatever their intelligence. She also tempered her thesis while writing. She told the science writer Christie Aschwanden in April 2021 that an early draft treated scouting as better in every case, a claim she found she could not defend; the finished book argues for more scouting than our default settings give us.
 
 ## Key concepts
 
@@ -71,17 +71,17 @@ Because motivated reasoning runs below awareness, feeling fair is poor evidence 
 
 Scouts hold beliefs in degrees. Galef includes a quiz in which readers attach a confidence level to each answer and then check, for example, whether their 70 percent answers come true about 70 percent of the time. For beliefs that resist a number, she borrows the **equivalent bet test** from Douglas Hubbard: weigh a bet on your belief against a bet on a random draw with known odds, and adjust those odds until neither bet looks better. Her comic foil is Mr. Spock. Tallying his forecasts across *Star Trek*, she found that things Spock ruled out as impossible came about in 83 percent of cases, and that his surest calls failed most often.
 
-*Why it evolves:* AI systems often sound equally sure whether they are right or wrong. Calibration now covers how much to trust a tool's answer, not just your own hunches.
+*Why it evolves:* AI systems often sound equally sure whether they are right or wrong. Calibration now covers your own hunches and also how much to trust a tool's answer.
 
 ### 5. Honest odds, steady nerve · Transcends
 
 The usual objection is that bold ventures need founders who believe beyond reason. Galef's counterexamples are the founders people cite most. Jeff Bezos, she reports, gave Amazon roughly a 30 percent chance, and Elon Musk gave SpaceX about 10 percent. They went ahead because the payoff from winning made the bet worth taking even at poor odds. She then pulls apart **epistemic confidence**, being sure your conclusions are right, and **social confidence**, the poise you project. Experiments she cites suggest people read capability more from the second, so a leader can admit doubt about the forecast while sounding steady about the plan.
 
-*Why it transcends:* When a tool can produce a hundred confident pitches, honest odds paired with a credible plan stand out more, not less.
+*Why it transcends:* When a tool can produce a hundred confident pitches, honest odds paired with a credible plan stand out all the more.
 
 ### 6. Being wrong as an update · Evolves
 
-Galef wants changing your mind to feel like routine maintenance, not a confession. Thinking in probabilities helps: sliding from 90 to 70 percent is an adjustment, not a reversal. She urges treating confusing evidence as a clue rather than a nuisance, and holds up Darwin, who made a habit of writing down contrary facts at once and spent two years on the puzzle of the peacock's tail before it led him to sexual selection. Because surroundings shape how costly an admission feels, she also advises spending time in communities that reward people for owning their mistakes.
+Galef wants changing your mind to feel as ordinary as routine maintenance. Thinking in probabilities helps: sliding from 90 to 70 percent is a modest adjustment of degree. She urges treating confusing evidence as a clue rather than a nuisance, and holds up Darwin, who made a habit of writing down contrary facts at once and spent two years on the puzzle of the peacock's tail before it led him to sexual selection. Because surroundings shape how costly an admission feels, she also advises spending time in communities that reward people for owning their mistakes.
 
 *Why it evolves:* AI makes it easy to hear the strongest version of the other side, or to build a new echo chamber that agrees with everything. The habit matters more as both choices get easier.
 
@@ -155,7 +155,7 @@ When I bring you a decision, an argument or a strong opinion: ask what I want to
 
 ## Critiques and caveats
 
-Scott Alexander found parts of the coping advice a little facile, as if the answer to comforting false beliefs were simply to hold true ones and feel good anyway, and noted that the selective skeptic test need not move you when a claim was implausible to begin with. Arnold Kling argued that the book reasons about individuals, while groups may gain from loyalty and muted dissent, up to a point. Matt Reed pointed out that followers often crave certainty, so scouting depends on surroundings that reward it. And the Bezos and Musk cases come from winners: they show honest odds can coexist with success, not that they cause it.
+Scott Alexander found parts of the coping advice a little facile, as if the answer to comforting false beliefs were simply to hold true ones and feel good anyway, and noted that the selective skeptic test need not move you when a claim was implausible to begin with. Arnold Kling argued that the book reasons about individuals, while groups may gain from loyalty and muted dissent, up to a point. Matt Reed pointed out that followers often crave certainty, so scouting depends on surroundings that reward it. And the Bezos and Musk cases come from winners: they show that honest odds can coexist with success and leave open whether they cause it.
 
 ## Read it or skip it
 

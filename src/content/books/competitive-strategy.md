@@ -16,6 +16,7 @@ nominated_by: "Public lists (4 of 5)"
 sources:
   - "https://www.isc.hbs.edu/about-michael-porter/biography/Pages/default.aspx"
   - "https://en.wikipedia.org/wiki/Michael_Porter"
+  - "https://www.simonandschuster.co.uk/books/Competitive-Strategy/Michael-E-Porter/9780684841489"
   - "https://maaw.info/ArticleSummaries/ArtSumPorter1980.htm"
   - "https://maaw.info/ArticleSummaries/ArtSumPorter1980Chp1.htm"
   - "https://maaw.info/ArticleSummaries/ArtSumPorter1980Chp2.htm"
@@ -28,7 +29,6 @@ sources:
   - "https://store.hbr.org/product/the-five-competitive-forces-that-shape-strategy/R0801E"
   - "https://ideas.repec.org/a/bla/stratm/v12y1991i3p167-185.html"
   - "https://www.scheller.gatech.edu/directory/research/strategy-innovation/rothaermel/pdf/99lrp.pdf"
-  - "https://scilit.com/publications/39e07e8824bef473198fee64e40058b5"
   - "https://en.wikipedia.org/wiki/Focus_strategy"
 joe_read: null
 joe_rating: null
@@ -37,63 +37,63 @@ joe_note: null
 
 ## At a glance
 
-**An industry's profit potential is set by five competitive forces, and a firm earns above-average returns by reading that structure and its rivals carefully, then committing to cost leadership, differentiation or focus.**
+**An industry's structure, set by five competitive forces, caps what the firms in it can earn, and a firm beats that average by reading the structure and its rivals closely and then committing to low cost, differentiation or focus.**
 
 Michael E. Porter · 1980 · Strategy · 7-minute read
 
 ## The big idea
 
-Michael Porter studied aerospace and mechanical engineering at Princeton, then earned a Harvard MBA and a PhD in business economics. The book grew out of his research and teaching at HBS and brings industrial organization economics, the study of how market structure shapes profits, to the questions managers face about competition. In 2000 Harvard made him a University Professor, its highest faculty honor.
+Michael Porter trained in aerospace engineering at Princeton, then earned a Harvard MBA and a PhD in business economics; Harvard named him a University Professor in 2000. *Competitive Strategy* carries industrial organization economics, the study of how market structure shapes profits, into the questions managers ask about markets and rivals. An Academy of Management poll of its fellows later ranked it ninth among the most influential management books of the twentieth century, and its publisher reports translations into nineteen languages.
 
-The thesis is that strategy begins with structure: the forces around a business, not just its current rivals, determine how much profit anyone can keep. Published by the Free Press, the book is built as a manual of techniques in three parts: analytical techniques (industry structure, generic strategies, competitors, signals and moves, buyers and suppliers, strategic groups, evolution); five industry environments; and strategic decisions such as vertical integration, capacity expansion and entry into new businesses.
+The book opens on a plain premise: "The essence of formulating competitive strategy is relating a company to its environment." For Porter the environment that counts most is the industry, and its structure decides how much profit any firm can keep. The book reads as an analyst's manual, dense with frameworks for sizing up industries and competitors, followed by advice for particular settings, such as emerging or declining industries, and for big commitments like vertical integration and capacity expansion.
 
 ## Key concepts
 
 ### 1. The five competitive forces · Transcends
 
-Porter argues that competition, and with it an industry's long-run profitability, is set by five forces: the threat of new entrants, the threat of substitute products or services, the bargaining power of buyers, the bargaining power of suppliers, and rivalry among current competitors. The strongest force or forces govern profitability and become the focus of strategy. Entry is deterred by barriers such as economies of scale, product differentiation, capital requirements, switching costs, access to distribution channels and government policy. Defining the industry is part of the analysis and separate from deciding where the firm itself competes.
+Porter's starting point is that profitability belongs to the industry before it belongs to any one company. Five pressures set it: firms that might enter, products from other industries that do the same job, the leverage of customers, the leverage of suppliers, and the jostling among companies already in the market. Their combined strength fixes the long-run return the whole industry can earn. Strategy then means finding the spot where the firm is best shielded from the strongest pressures, or shifting the balance in its favor. Barriers such as scale economies and switching costs decide how hard entry is, while substitutes cap prices from outside.
 
-*Why it transcends:* AI shifts the forces, lowering some entry barriers and making new substitutes, but the question of who captures the value in an industry is exactly the one to ask about it.
+*Why it transcends:* AI shifts the forces, lowering some entry barriers and creating new substitutes, but the question of who captures the value in an industry is exactly the one to ask about it.
 
 ### 2. Three generic strategies and stuck in the middle · Evolves
 
-To cope with the five forces, Porter offers three generic strategies: overall cost leadership, differentiation and focus, where focus means serving a particular buyer group, product line or geographic market better than broad competitors can. A firm that fails to commit to one of the three is stuck in the middle, lacking the cost position, the uniqueness or the narrow target to win. Porter warns that such a firm is almost certain to earn low profits. Each strategy has its own risks. A cost leader can be undone by new technology or imitators; a differentiator can see the price gap grow too large for loyalty; a focuser can see its segment blur into the broader market or be outfocused by narrower rivals.
+Against those pressures Porter sees three broad routes to above-average returns: produce at the lowest cost, offer something buyers value as unique, or concentrate on one narrow target, such as a single group of buyers, and serve it better than broad rivals can. He holds that a firm can rarely pull off more than one at once. A firm that commits to none is stuck in the middle, with no cost edge, no distinctiveness and no tight target, and he expects it to earn poor returns. Each route has its own danger: followers can learn to match a leader's costs, and rivals can carve a focuser's niche into still narrower ones.
 
 *Why it evolves:* The choice still disciplines a plan, but software and AI let some firms cut costs and personalize at the same time, which makes the trade-off less absolute than the book presents it.
 
 ### 3. Competitor analysis and the response profile · Transcends
 
-Porter's framework for studying a rival has four components: its future goals, its assumptions about itself and the industry, its current strategy, and its capabilities. Goals and assumptions drive the competitor; strategy and capabilities show what it is doing and can do. Combined, they form a competitor response profile: how satisfied the rival is with its position, what moves it is likely to make, where it is vulnerable, and what would provoke it to retaliate. The payoff is picking the battleground where a competitor is least able or least willing to respond. The same components, turned inward, test a firm's own position.
+Porter's four-part competitor analysis weighs what a rival wants and believes alongside what it is doing now and is able to do. Its goals show how likely it is to change course, and its assumptions about itself and the industry expose blind spots a firm can exploit. Combined, the four parts yield a response profile, a forecast of the rival's likely moves, where it is exposed, and what would provoke it. The payoff is choosing the ground where the rival is weakest or least inclined to fight back. Turned inward, the same parts test the firm's own position.
 
-*Why it transcends:* AI can gather the facts about a rival, but predicting what it will do from its goals, blind spots and constraints is still a judgment call, and the four components give that judgment a structure.
+*Why it transcends:* AI can gather the facts about a rival, but predicting what it will do from its goals, blind spots and constraints is still a judgment call, and the framework gives that judgment a structure.
 
-### 4. Market signals and competitive moves · Evolves
+### 4. Market signals · Evolves
 
-Market signals are any actions by competitors that reveal their intentions, motives, goals or internal situation. They include prior announcements, departures from past goals or industry norms, cross-parries (answering an attack in a different market), fighting brands and private antitrust suits, and some are bluffs. The chapter on competitive moves seeks ways to improve position without costly warfare and treats commitment as what makes a threat credible.
+Porter treats a rival's behavior as information. Any move that hints at its plans, motives or internal state counts as a signal. Advance announcements are one kind; a cross-parry, where a firm attacked in one market answers in another, is another. Signals have to be read with care because some are bluffs, though an announcement made to a wide audience is harder to walk back and so less likely to be one.
 
 *Why it evolves:* Earnings calls, pricing pages and job postings now generate signals continuously, and AI can read them at scale. The risk shifts from missing signals to drowning in them, and to pricing systems reacting to each other faster than managers can.
 
 ### 5. Strategic groups and mobility barriers · Transcends
 
-Within an industry, firms cluster into strategic groups with similar strategies on dimensions such as specialization, brand identification, product quality, technological leadership, vertical integration, cost position and price policy. Most industries contain only a few groups. Mobility barriers, the within-industry cousins of entry barriers, make it hard to move from one group to another, which helps explain why some groups are more profitable and why market shares stay fairly stable. A strategic group map plots the groups on two dimensions to expose the key competitive issues; rivalry is most volatile when several similar-sized groups chase the same customers.
+Inside one industry, firms sort into a small number of clusters whose strategies resemble each other. Moving from one cluster to another is blocked by mobility barriers, which work like entry barriers within the industry. They help explain why some clusters earn more than others and why market shares stay fairly steady. Porter recommends a strategic group map to make the main competitive issues visible, and he finds rivalry sharpest when several groups of similar size, each with its own approach, chase the same customers.
 
 *Why it transcends:* As AI re-sorts industries, mapping who competes with whom, and what it costs to move between groups, is the right first step.
 
-### 6. Industry evolution and generic environments · Evolves
+### 6. Industry evolution and industry settings · Evolves
 
-Porter rejects the product life cycle as the single model of how industries change, because stages vary in length, get skipped and can be reshaped by firms. He names evolutionary processes instead, among them changes in growth, buyer learning, diffusion of proprietary knowledge, innovation, and entry and exit. Part II covers five environments. Emerging industries face technological and strategic uncertainty and first-time buyers. In fragmented industries no firm has a significant share or can strongly influence the outcome. The transition to maturity brings slower growth and tougher rivalry. Declining industries call for leadership, niche, harvest or quick divestment, shaped by exit barriers. In global industries a competitor's position in each national market depends on its overall global position.
+Porter doubts the product life cycle as a guide, since its stages last different lengths in different industries, sometimes get skipped, and can be reshaped by innovation. He looks instead at the forces that push structure along, such as buyers learning enough about a product that differentiation fades, proprietary know-how leaking out, and established firms arriving from other markets. Strategy then shifts with the setting. An emerging industry wrestles with uncertainty over technology and strategy and sells to first-time buyers. A declining one offers choices that run from fighting for leadership to selling out early, and exit barriers can hold firms in long after profits are gone.
 
-*Why it evolves:* The processes still apply, but AI compresses them: knowledge now diffuses in months, and an emerging market can turn crowded within a year.
+*Why it evolves:* The forces still apply, but AI compresses them: knowledge now diffuses in months, and an emerging market can turn crowded within a year.
 
 ## The AI-era lens
 
 *AI analysis*
 
-*Competitive Strategy* was written for a world of factories and distribution channels, yet its method asks the questions AI makes urgent. When a new capability lowers entry barriers in one industry and creates a substitute in another, the five forces explain who gains and who loses. When a rival launches an AI feature, competitor analysis asks whether its goals and capabilities mean it will keep pushing.
+*Competitive Strategy* was written for a world of factories and distribution channels, yet its method asks the questions AI makes urgent. When a new capability lowers entry barriers in one industry and creates a substitute in another, the five forces show who gains and who loses. When a rival launches an AI feature, competitor analysis asks whether its goals and assumptions mean it will keep pushing.
 
-What changes is speed. The book assumes structure moves slowly enough to analyze and then act on. Where AI erodes switching costs or turns a product into a feature within a year, the analysis must be repeated more often.
+What changes is tempo. The book assumes structure moves slowly enough to study and then act on. Where AI wears down switching costs or turns a product into a feature within a year, the analysis has to be rerun every few months. The concepts link up here: industry evolution is what makes a five forces analysis go stale, and market signals are the early warning that a rival's position is moving.
 
-The AI reading here is ours, not the book's.
+This section is our own reading.
 
 Verdict: 3 of 6 key concepts transcend and 3 evolve. None expire.
 
@@ -106,7 +106,7 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Find out which forces hold down profits in your industry and which you can shift.
 
 ```text
-Michael Porter's "Competitive Strategy" says an industry's profitability is set by five forces: threat of new entrants, threat of substitute products or services, bargaining power of buyers, bargaining power of suppliers, and rivalry among current competitors. Entry barriers include economies of scale, product differentiation, capital requirements, switching costs, access to distribution channels and government policy. Defining the industry correctly is part of the analysis.
+Michael Porter's "Competitive Strategy" says five pressures set an industry's long-run profitability: possible new entrants, substitutes from other industries, the leverage of buyers, the leverage of suppliers, and rivalry among current firms. Barriers such as scale economies and switching costs decide how hard entry is. Strategy means finding the position best shielded from the strongest pressures, or shifting the balance in your favor.
 
 Ask me four questions about my industry, my customers, my suppliers and the alternatives buyers could turn to. Then rate each force as weak, moderate or strong with a reason, name the one or two forces that most limit profits, say how AI is changing each force, and suggest one move that would improve my position against the strongest force.
 
@@ -118,9 +118,9 @@ Ask me four questions about my industry, my customers, my suppliers and the alte
 Predict how a specific rival will act and where it is weakest.
 
 ```text
-In "Competitive Strategy," Porter analyzes a competitor through four components: its future goals, its assumptions about itself and the industry, its current strategy, and its capabilities. Together they form a response profile: how satisfied it is with its position, its likely moves, its vulnerabilities, and what would provoke it to retaliate. Market signals such as announcements, departures from precedent and fighting brands reveal intentions, and some are bluffs.
+In "Competitive Strategy," Porter's competitor analysis weighs a rival's goals and its assumptions about itself and the industry, which often hide blind spots, alongside what it is doing now and is able to do. Combined, these give a response profile: likely moves, weak spots, and what would provoke it. Market signals such as advance announcements reveal intentions, though some are bluffs.
 
-Ask me three questions about my business and why this competitor matters to me. Then build the four components for the rival, write its response profile, list the market signals I should watch, and recommend the battleground where it is least able or willing to respond.
+Ask me three questions about my business and why this competitor matters to me. Then work through each part of the analysis for the rival, write its response profile, list the market signals I should watch, and recommend the ground where it is least able or least willing to respond.
 
 [paste what you know about the competitor here]
 ```
@@ -130,7 +130,7 @@ Ask me three questions about my business and why this competitor matters to me. 
 Test whether your plan commits to a clear position or sits stuck in the middle.
 
 ```text
-Porter's "Competitive Strategy" names three generic strategies: overall cost leadership, differentiation, and focus on a particular buyer group, product line or region. A firm that fails to commit to one is "stuck in the middle" and usually earns low profits. Each strategy has risks: imitation and new technology for cost leaders, a price gap too large for loyalty for differentiators, and segments that blur or narrower rivals for focusers.
+Porter's "Competitive Strategy" names three generic strategies: being the low-cost producer, differentiation, and focus on a narrow target such as one group of buyers. A firm that commits to none ends up stuck in the middle, usually with poor returns. Each route has risks, such as followers matching a cost leader's costs or narrower rivals cutting into a focuser's niche.
 
 Ask me three questions about my pricing, costs and target customers. Then tell me which generic strategy my plan actually follows, where it is stuck in the middle, which risks apply to my choice, and what I would have to stop doing to commit fully.
 
@@ -142,18 +142,18 @@ Ask me three questions about my pricing, costs and target customers. Then tell m
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my strategy analyst, grounded in Michael E. Porter's "Competitive Strategy" (1980). Core ideas: industry profitability is set by five forces (new entrants, substitutes, buyer power, supplier power, rivalry); a firm should commit to cost leadership, differentiation or focus rather than get stuck in the middle; competitors are understood through their goals, assumptions, current strategy and capabilities; strategic groups and mobility barriers explain profit differences within an industry; industries evolve through specific processes, and emerging, fragmented, mature, declining and global industries each call for different strategies.
+You are my strategy analyst, grounded in Michael E. Porter's "Competitive Strategy" (1980). Core ideas: five forces (entrants, substitutes, buyer power, supplier power, rivalry) set an industry's profitability; a firm should commit to low cost, differentiation or focus and avoid getting stuck in the middle; a rival is understood through what it wants and believes as well as what it does and can do; strategic groups and mobility barriers explain profit differences inside an industry; industries evolve, and emerging and declining industries call for different strategies.
 
 When I bring you a plan or decision: identify which forces it affects, which generic strategy it serves, and how key competitors are likely to respond, and flag anything that drifts toward the middle. Keep a running note in this project of my industry's five forces, my strategic group, my main competitors' response profiles, and where my industry sits in its evolution.
 ```
 
 ## Critiques and caveats
 
-Richard Rumelt's 1991 paper "How Much Does Industry Matter?" found small stable industry effects and very large business-unit effects: the firm mattered more than its industry. The resource-based view shifted attention to a firm's own resources and capabilities, and Richard D'Aveni's hypercompetition work argued that firms must keep disrupting their own advantages. Hill (1988, *Academy of Management Review*) argued that low cost and differentiation can be combined, and Miller (1992) defended a viable middle ground. Other critics say Porter's conclusions lack empirical support and rest on selective case studies. Our own caveat: the book is long and its examples are dated.
+Richard Rumelt's 1991 paper "How Much Does Industry Matter?" worked from Federal Trade Commission data on business units and found small industry effects and very large business-unit effects, which puts more weight on the firm than Porter's structural view does. Jeffrey Shay and Frank Rothaermel (1999) count the five forces among the static analysis tools built for a stable environment, and point to Richard D'Aveni's hypercompetition, which holds that firms should keep replacing their existing advantages. On generic strategies, Hill (1988) argued that low cost and differentiation can be combined, and Miller (1992) defended a workable middle ground.
 
 ## Read it or skip it
 
-**Read the full book** if you analyze industries for a living and want the whole toolkit, including the chapters on declining and fragmented industries that the five forces shorthand leaves out. **Skip it** if you only need the five forces; Porter's 2008 *Harvard Business Review* article "The Five Competitive Forces That Shape Strategy" reaffirms and extends the framework in 19 pages.
+**Read the full book** if you analyze industries for a living and want the whole toolkit, including the treatment of declining and fragmented industries that the five forces shorthand leaves out. **Skip it** if you only need the five forces; Porter's 2008 *Harvard Business Review* article "The Five Competitive Forces That Shape Strategy" reaffirms and extends the framework in 19 pages.
 
 ## Related books
 
@@ -164,7 +164,7 @@ Richard Rumelt's 1991 paper "How Much Does Industry Matter?" found small stable 
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-11-26 by a separate review pass. The check confirmed the framework details against detailed chapter notes, corrected the global industry and competitive moves descriptions, and named the critics of the generic strategies. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. This pass confirmed the quote, figures and critiques against the listed sources, and cut a critique and a few details that no listed source confirmed. Not a substitute for reading the book.
 
 ## How it made the list
 

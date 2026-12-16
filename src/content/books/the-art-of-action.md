@@ -31,7 +31,7 @@ joe_note: null
 
 ## At a glance
 
-**Plans drift from reality because of three gaps, in knowledge, alignment and effects, and the cure is not more detail but clear intent: tell people what to achieve and why, then let them work out how.**
+**Plans drift from reality because of three gaps, in knowledge, alignment and effects, and the cure is clear intent: tell people what to achieve and why, then let them work out how.**
 
 Stephen Bungay · 2011 · Strategy · 7-minute read
 
@@ -39,7 +39,7 @@ Stephen Bungay · 2011 · Strategy · 7-minute read
 
 Stephen Bungay is a military historian and management writer. He spent 17 years with the Boston Consulting Group in London and Munich and later became a director of the Ashridge Strategic Management Centre in London. His earlier books include *The Most Dangerous Enemy*, a history of the Battle of Britain, and *Alamein*.
 
-*The Art of Action* starts from a problem every manager knows. Companies make sensible plans, yet what happens on the ground drifts away from what was intended, and results drift further still. Bungay argues this is not a failure of people or planning but comes with acting in an uncertain world.
+*The Art of Action* starts from a problem every manager knows. Companies make sensible plans, yet what happens on the ground drifts away from what was intended, and results drift further still. Bungay traces the drift to the uncertainty of acting in the world, which trips up capable people and sound plans alike.
 
 For a better answer he goes back to the Prussian army of the 19th century, where Helmuth von Moltke the Elder built the command style now called mission command. Bungay retells that history in detail, then turns it into a practical method for business leaders, with cases from pharmaceuticals to Formula 1 racing.
 
@@ -59,7 +59,7 @@ Bungay observes that managers meet each gap with the same instinct: more of what
 
 ### 3. Mission command: intent over instructions · Transcends
 
-The Prussian answer, which Bungay recommends, turns each instinct around. Senior commanders kept orders short and general, saying what had to be done and for what purpose, and left each level below to add the detail it needed. People were then free to change course as events unfolded, provided they still served that purpose. Moltke also warned against planning past the point where events can be foreseen. Discipline, in this model, meant thinking for yourself in line with your commander's aims, not waiting to be told.
+The Prussian answer, which Bungay recommends, turns each instinct around. Senior commanders kept orders short and general, saying what had to be done and for what purpose, and left each level below to add the detail it needed. People were then free to change course as events unfolded, provided they still served that purpose. Moltke also warned against planning past the point where events can be foreseen. Discipline, in this model, meant thinking for yourself in line with your commander's aims and acting without waiting to be told.
 
 *Why it transcends:* Teams that understand the purpose behind an order can act sensibly when the order no longer fits. That holds for a sales team, a software team or a group of people supervising AI tools.
 
@@ -75,7 +75,7 @@ Intent travels down the organization one level at a time. Each team hears the pu
 
 *Why it evolves:* AI tools can help draft a brief, compare backbriefs across teams and flag where plans drift from the stated intent. The human conversation that tests understanding still has to happen.
 
-### 6. Strategy as direction, not a plan · Evolves
+### 6. Strategy as direction · Evolves
 
 For Bungay a strategy is an intent, a guide for decisions rather than a fixed schedule, and making it and carrying it out happen together rather than in stages. In the same article he offers a test: a good intent lets people settle trade-offs, such as a salesperson weighing a big order at a thin margin. He pairs this with the military idea of the main effort: the one thing that matters most, or that everything else depends on. It gets first call on resources and gives everyone a focus when the unexpected arrives.
 

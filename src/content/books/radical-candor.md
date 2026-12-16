@@ -33,7 +33,7 @@ joe_note: null
 
 ## At a glance
 
-**Good bosses show they care about people and challenge them directly, both at once; most managers fail not by being too harsh but by being too nice to tell people the truth.**
+**Good bosses show they care about people and challenge them directly, both at once; the most common way managers fail is by being too nice to tell people the truth.**
 
 Kim Scott · 2017 · Management, Teams and Culture · 7-minute read
 
@@ -49,7 +49,7 @@ The book applies the same two dimensions to three jobs: guidance, building a tea
 
 ### 1. The Radical Candor grid · Transcends
 
-Scott plots a boss's behavior on two axes. One measures how much you care personally about the people you work with; the other, how willing you are to challenge them directly, even at the risk of upsetting them. Only the corner high on both earns the name Radical Candor. Challenge without care slides into what she calls obnoxious aggression, often sold as brutal honesty. Care without challenge is ruinous empathy. Doing neither is the worst corner: flattery to someone's face and criticism behind their back. Scott insists the grid describes what someone did in a moment, not who they are, and asks readers to use it as a guide to their own behavior rather than a box for colleagues.
+Scott plots a boss's behavior on two axes. One measures how much you care personally about the people you work with; the other, how willing you are to challenge them directly, even at the risk of upsetting them. Only the corner high on both earns the name Radical Candor. Challenge without care slides into what she calls obnoxious aggression, often sold as brutal honesty. Care without challenge is ruinous empathy. Doing neither is the worst corner: flattery to someone's face and criticism behind their back. Scott insists the grid describes what someone did in a single moment. She asks readers to use it as a guide to their own behavior and warns against turning it into a box for colleagues.
 
 *Why it transcends:* The two axes describe any working relationship between people, whatever tools sit between them. The vocabulary also gives a team a neutral way to say a piece of feedback missed without calling anyone a jerk.
 
@@ -61,19 +61,19 @@ Scott calls this the most common mistake bosses make. Wanting to be kind, they h
 
 ### 3. Get criticism before you give it · Transcends
 
-Scott tells managers to start by asking for criticism of themselves, not by handing it out. A boss who invites it, listens to understand rather than to reply, and visibly acts on what they hear shows the team that candor is safe and runs both ways. She recommends a go-to question, "What could I do or stop doing that would make it easier to work with me?", and then staying quiet long enough for a real answer to surface; she suggests counting to six. Even when the boss disagrees, she advises finding the part they can agree with and acting on it, so the person who took the risk is rewarded.
+Scott tells managers to start by asking for criticism of themselves; handing it out comes later. A boss who invites it, listens to understand rather than to reply, and visibly acts on what they hear shows the team that candor is safe and runs both ways. She recommends a go-to question, "What could I do or stop doing that would make it easier to work with me?", and then staying quiet long enough for a real answer to surface; she suggests counting to six. Even when the boss disagrees, she advises finding the part they can agree with and acting on it, so the person who took the risk is rewarded.
 
 *Why it transcends:* Leaders who can't hear bad news make worse decisions in every era, and the practice costs nothing but nerve. It is also the step that earns a boss the right to criticize, which is why the rest of the book depends on it.
 
 ### 4. How to deliver guidance · Evolves
 
-Scott boils delivery down to a short, memorable checklist. Its spirit: offer guidance to help the other person, not to win, and aim it at the work or the behavior, never at someone's character. Her model is Sheryl Sandberg telling her that saying "um" so often made her sound stupid. Scott took the blunt advice as a kindness because it named a fixable habit and was meant to help her. She asks for the same care with praise: specific and sincere, so people know what to do more of.
+Scott boils delivery down to a short, memorable checklist. Its spirit: offer guidance purely to help the other person, and aim it at the work or the behavior. Someone's character stays out of it, and so does any urge to win. Her model is Sheryl Sandberg telling her that saying "um" so often made her sound stupid. Scott took the blunt advice as a kindness because it named a fixable habit and was meant to help her. She asks for the same care with praise: specific and sincere, so people know what to do more of.
 
 *Why it evolves:* Scott favors talking face to face, and in a 2019 interview ranked a phone call well above email and ruled out text messages for feedback. Distributed and asynchronous teams now run largely on the channels she ranks lowest, so the advice has to stretch to video and writing. AI drafting adds a new risk: feedback that reads polished but carries no sign that the sender cares.
 
 ### 5. Rock stars and superstars · Evolves
 
-Scott sorts strong performers by growth trajectory rather than by potential, and refuses to rank one kind above the other. Superstars are on a steep curve: they drive change and need fresh challenges. Rock stars are excellent and steady: they want to master their craft, not take the boss's job, and they give a team its stability. Her warnings: don't push rock stars into management because promotion is the only reward on offer, and don't write off people who want to do great work and still leave on time.
+Scott sorts strong performers by growth trajectory rather than by potential, and refuses to rank one kind above the other. Superstars are on a steep curve: they drive change and need fresh challenges. Rock stars are excellent and steady: they want to master their craft, are happy to leave the boss's job to someone else, and give a team its stability. Her warnings: don't push rock stars into management because promotion is the only reward on offer, and don't write off people who want to do great work and still leave on time.
 
 *Why it evolves:* As AI absorbs routine parts of many roles, steady mastery shifts toward judgment and quality control, which may make good rock stars more valuable. What growth looks like for a superstar is also changing.
 
@@ -87,11 +87,11 @@ For results, Scott describes a seven-step cycle that runs from listening to a ne
 
 *AI analysis*
 
-The core of this book is about two people being honest with each other, and AI doesn't change that. The grid, the warning about ruinous empathy and the habit of asking for criticism first hold up because they describe human relationships, not tools.
+The core of this book is about two people being honest with each other, and AI doesn't change that. The grid, the warning about ruinous empathy and the habit of asking for criticism first hold up because they describe human relationships, which work the same whatever tools a team uses.
 
 The practices are where change shows. Scott's advice assumes a boss and a report talking face to face. Many teams now work across time zones and in writing, and AI tools can generate feedback that reads well and means little. The book's test still applies: feedback works when the person receiving it can tell you actually care. Scripted candor fails that test whether a person or a model wrote the script.
 
-The practical line for managers is to let AI help with preparation and keep delivery human. A tool can help find the specific behavior to name, or flag a draft that drifts toward aggression or mush. The hard sentence, and the listening after it, still belong to the boss. Asking for criticism first matters more, not less, when people suspect their manager's messages are machine-written.
+The practical line for managers is to let AI help with preparation and keep delivery human. A tool can help find the specific behavior to name, or flag a draft that drifts toward aggression or mush. The hard sentence, and the listening after it, still belong to the boss. Asking for criticism first matters even more when people suspect their manager's messages are machine-written.
 
 Verdict: 3 of 6 key concepts transcend and 3 evolve. None expire.
 

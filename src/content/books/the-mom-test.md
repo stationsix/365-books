@@ -87,7 +87,7 @@ If conversations keep turning up different problems, the segment is probably too
 
 *Why it evolves:* Introductions matter even more now that cold inboxes fill with machine-written outreach, and the cost of a careless cold message has gone up.
 
-### 7. Customer risk, not product risk · Evolves
+### 7. Customer risk and product risk · Evolves
 
 Fitzpatrick separates two kinds of doubt. Customer risk is about demand: whether people want the thing, will pay for it and exist in useful numbers. Product risk is about whether it can be built at all. Conversations can settle much of the first and little of the second, so an idea heavy with technical doubt can't be validated by talking alone. He also wants the whole founding team in on the learning, with notes kept as raw material (exact words, strong reactions, names) rather than conclusions, and reviewed together so that no one person becomes the gatekeeper of what the company knows about its customers.
 
@@ -99,9 +99,9 @@ Fitzpatrick separates two kinds of doubt. Customer risk is about demand: whether
 
 This section is our own reading. *The Mom Test* came out in 2013, and the sources say nothing about AI, so nothing here speaks for Fitzpatrick.
 
-The book's core holds up. People still lie politely, compliments are still worthless as evidence, and a pre-order still means more than a promise. If anything, the book matters more when a prototype takes a weekend, because learning whether anyone wants a product is now the scarce skill, not building it. The cheaper the build, the more of a founder's risk sits in demand.
+The book's core holds up. People still lie politely, compliments are still worthless as evidence, and a pre-order still means more than a promise. If anything, the book matters more when a prototype takes a weekend, because building is cheap and the scarce skill is now learning whether anyone wants the product. The cheaper the build, the more of a founder's risk sits in demand.
 
-Two things shift. First, it is now easy to ask an AI model to play your customer, and that is the trap the book describes in a new form: a simulated customer gives you opinions about the future, not facts about the past, and has nothing at stake, so it can never make a commitment. Treat it as a rehearsal partner for wording your questions, not a source of evidence. Second, recorded calls and automatic transcripts make notes easier to share with the whole team, which the book wants, but can stiffen conversations and let founders skim instead of listen.
+Two things shift. First, it is now easy to ask an AI model to play your customer, and that is the trap the book describes in a new form: a simulated customer can only offer opinions about the future. It has no past to report and nothing at stake, so it can never make a commitment. It is useful as a rehearsal partner for wording your questions; the evidence still has to come from real customers. Second, recorded calls and automatic transcripts make notes easier to share with the whole team, which the book wants, but can stiffen conversations and let founders skim instead of listen.
 
 Verdict: 4 of 7 key concepts transcend and 3 evolve.
 

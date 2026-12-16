@@ -10,23 +10,22 @@ status: "verified"
 confidence: "high"
 read_time_min: 7
 asin: ""
-tags: { transcends: 4, evolves: 3, expires: 0 }
+tags: { transcends: 3, evolves: 3, expires: 0 }
 panel: { operator: 4, professor: 4, skeptic: 4, coach: 2, modernist: 5, advocate: 4, rubric: 4.3, panel: 3.83, final: 4.06 }
 nominated_by: "Public lists"
 sources:
   - "https://oreilly.com/library/view/competing-in-the/9781633697638"
-  - "https://www.amcham.hr/storage/upload/events/sample_chapter_competing_in_the_age_of_ai_0412.pdf"
-  - "https://www.library.hbs.edu/working-knowledge/rethinking-business-strategy-in-the-age-of-ai"
   - "https://store.hbr.org/content/pdfs/1139BNpr.pdf"
-  - "https://readingraphics.com/book-summary-competing-in-the-age-of-ai/182644"
   - "https://gildan-bonus-content.s3.amazonaws.com/GIL2941_CompetingAge/GIL2941_CompetingAge_BonusPDF.pdf"
+  - "https://www.library.hbs.edu/working-knowledge/rethinking-business-strategy-in-the-age-of-ai"
   - "https://bdtechtalks.com/2020/12/02/competing-in-the-age-of-ai/"
+  - "https://blog.irvingwb.com/blog/2020/08/the-emergence-of-a-new-kind-of-firm-in-the-age-of-ai.html"
   - "https://principus.si/?p=6555"
   - "https://www.business-standard.com/article/beyond-business/our-algorithmic-planet-120100601692_1.html"
+  - "https://www.shu.edu/leadership/news/a-battle-of-the-wits-in-the-digital-era.html"
   - "https://www.hbs.edu/faculty/Pages/profile.aspx?facId=6482"
+  - "https://www.hbs.edu/faculty/Pages/profile.aspx?facId=240491"
   - "https://www.aljazeera.com/amp/economy/2020/11/3/listing-interrupted-ant-group-ipo-suspended-by-shanghai-exchange"
-  - "https://www.npr.org/2022/02/08/1079300210/peleton-to-lay-off-almost-3-000-workers-and-replace-ceo"
-  - "https://www.cnbc.com/2022/01/20/peloton-to-pause-production-of-its-bikes-treadmills-as-demand-wanes.html"
 joe_read: null
 joe_rating: null
 joe_note: null
@@ -34,71 +33,65 @@ joe_note: null
 
 ## At a glance
 
-**AI changes the firm itself, not just its products: a company run on data, algorithms and networks escapes the old limits on scale, scope and learning, and traditional firms must rebuild to compete with it.**
+**AI changes how the firm itself is built and run: a company run on data, algorithms and networks escapes the old limits on scale, scope and learning, and traditional firms must rebuild to compete with it.**
 
 Marco Iansiti and Karim R. Lakhani · 2020 · Strategy · 7-minute read
 
 ## The big idea
 
-Iansiti and Lakhani are professors at Harvard Business School. Iansiti is the David Sarnoff Professor of Business Administration, co-heads the school's Technology and Operations Management unit and cofounded the consultancy Keystone Strategy. Lakhani founded and co-directs the Laboratory for Innovation Science at Harvard and sits on the board of the Mozilla Corporation.
+Iansiti and Lakhani teach at Harvard Business School. Iansiti is the David Sarnoff Professor of Business Administration, co-heads the school's Technology and Operations Management unit and cofounded the consultancy Keystone Strategy. Lakhani founded and co-directs the Laboratory for Innovation Science at Harvard and sits on the board of the Mozilla Corporation.
 
-Their argument is that AI is a change in how firms operate, not a gadget bolted onto them. For more than a century, companies have been organized around human labor and management, and that design caps how far they can grow. A firm whose core processes run on software and data removes the human bottleneck. It does not take human-like intelligence. In the first chapter they write: "Imperfect, weak AI is already enough to transform the nature of firms and how they operate."
+Their claim is that AI reshapes the firm itself, from how it is organized to how it runs. Companies have long been built around people doing the work and managers coordinating them, and that design caps how far they can grow. When the core processes run on software and data, the human bottleneck drops out. None of this needs human-like intelligence. In the preface the authors note that "when deployed at scale, simple AI (or what we call 'weak AI') can have a huge impact."
 
 ## Key concepts
 
-### 1. Scale, scope and learning without the old limits · Transcends
+### 1. Strategic collisions · Evolves
 
-The authors separate a firm's business model, how it promises to create and capture value, from its operating model, how it actually delivers that value. An operating model has three jobs: reach scale, achieve enough scope, and learn. Traditional operating models hit diminishing returns as they grow; digital ones do not, since software copies at almost no cost. Ant Financial is the book's lead case: with fewer than ten thousand employees it served more than 700 million customers, while Bank of America employed 209,000 people to serve 67 million. Its loans follow a "3-1-0" process: three minutes to apply, one second to approve, no human involved.
+A collision happens when a digital operating model goes after a need a traditional firm already serves. Two forces drive the newcomer. Network effects make a service more valuable as more people join it; learning effects make it better as more data flows through it, and each can feed the other. The newcomer often delivers less value at first, but once it passes critical mass its value keeps climbing while the incumbent's levels off. Nokia's phones lost to the app networks around iOS and Android this way. In an interview, Iansiti set Airbnb, whose algorithms match guests with rooms, against Marriott's mostly manual system. The authors' strategic network analysis then asks what loosens a network's grip, such as users joining rival platforms at the same time, and what can tighten it, such as bridging into another network. Uber is their worked example, and Iansiti has pointed to it as a warning that fast growth does not guarantee profit.
 
-*Why it transcends:* Generative AI pushes software into drafting, coding and customer service, so the gap between digital and manual operating models has widened.
+*Why it evolves:* The collision pattern holds, as AI-native startups come at law firms, agencies and software vendors weak at first and then improving fast. The learning-effect half is less secure: large models trained on public data give rivals strong capability without an incumbent's user data.
 
 ### 2. The AI factory · Evolves
 
-At the center of the new firm sits what the authors call the AI factory, a scalable decision engine. It has four parts. The data pipeline gathers, cleans, normalizes and integrates data. Algorithm development turns that data into predictions about the business. The experimentation platform tests new prediction and decision algorithms before they go live. Software infrastructure ties it all together. Netflix is the chapter's main example: it uses viewing data to personalize recommendations, artwork and streaming quality for each member, runs constant A/B tests, and leaned on data in its bet on *House of Cards*.
+The engine behind the digital side of a collision is what the authors call the AI factory, which turns data into a steady flow of decisions. It runs as a loop. Customers use the service, their use creates data, the data sharpens predictions, and better predictions improve the service and attract more use. The authors split the factory into a few components; the unglamorous one is the pipeline that gathers scattered, inconsistent data and makes it usable. Netflix shows the loop at work, choosing the artwork each viewer sees for a title and learning from how that viewer responds.
 
-*Why it evolves:* The four parts still hold, but many firms now rent the algorithm from a model provider instead of developing it. Advantage shifts toward the data pipeline, the experiments and how well the model is wired into the work.
+*Why it evolves:* The loop still holds, but many firms now rent the prediction engine from a model provider instead of building it. Advantage moves to the data pipeline, the testing and how tightly the model is wired into daily work.
 
-### 3. From silos to an integrated data platform · Transcends
+### 3. Scale, scope and learning without the old limits · Transcends
 
-Traditional firms are built from specialized, semi-independent units, and their IT systems copy that structure, so data gets trapped in pockets. The remedy is an integrated architecture built on a shared data platform, with components connected through clean interfaces. Amazon is the key example, starting with Jeff Bezos's 2002 memo requiring teams to expose their data and functionality through internal interfaces, the step that led to Amazon's software platform and later AWS.
+The factory explains why collisions end so lopsided. The authors pull apart two ideas managers often blur. The business model is the firm's bet on how it will earn money and keep it; the operating model is the machinery of systems, processes and people that makes good on that bet. Every operating model is judged on three things: how big it can get, how many activities it can span, and how fast it improves. In a labor-based firm each gain gets harder, because more people means more coordination. A digital operating model escapes that curve: software copies at almost no cost, and each new customer adds data. Ant Financial is the showcase. With fewer than ten thousand employees it served more than 700 million customers.
 
-*Why it transcends:* A model can only work with the data it can reach, so trapped data still limits what AI can do inside a company.
+*Why it transcends:* Generative AI pushes software into drafting, coding and customer service, the work that kept even digital firms tied to headcount, so the gap between digital and labor-based operating models keeps widening.
 
 ### 4. Becoming an AI company · Transcends
 
-The central case is Microsoft under Satya Nadella, rebuilt as a cloud and AI company around Azure, alongside research on some 350 enterprises and a closing look at Fidelity Investments. The authors set out five principles for a traditional firm's transformation: one clear strategy, a clear architecture, agile product-focused teams, capabilities built inside and through partners, and governance that spans disciplines. They also lay out four stages, from siloed data to pilots, then a shared data hub, and finally a full AI factory. The point is that pilots alone do not transform a firm; the whole operating model has to change.
+Incumbents can rebuild before a collision finishes them. Walmart is rebuilding how it runs around data and AI, and the fullest story is Microsoft under Satya Nadella, which refocused on the cloud, embraced open source and set out principles for responsible AI. Fidelity's AI center of excellence is another case. The book traces a maturity path that begins with data scattered across departments, passes through one-off pilots and ends with a full AI factory, and it backs the path with an AI maturity index on which the top quarter of firms beat the bottom quarter on margins and earnings. The lesson is that pilots are only a first step; the transformation comes when the whole operating model moves.
 
-*Why it transcends:* Many companies are now stuck at the pilot stage with generative AI, the early stage the book warns firms not to mistake for transformation.
+*Why it transcends:* Many companies are stuck at the pilot stage with generative AI, the stall the book warns against.
 
-### 5. Network and learning effects · Evolves
+### 5. From silos to a shared data platform · Transcends
 
-The strategy chapter pairs network effects, where a service becomes more valuable as more people use it, with learning effects, the value added as more data flows through the same network. Together they can produce increasing returns. Several forces weaken a network's grip: clustering into local networks, multihoming when users can join rival platforms at once, and disintermediation, when users bypass the hub after the first match. Network bridging, linking previously separate networks, can strengthen a weak position.
+The hardest part of that rebuild is the architecture. Traditional firms are assembled from specialized, semi-independent units, and their IT systems copy that shape, so data stays locked inside each department. The remedy is an architecture built around one common data platform, with parts joined through clean, standard connections so new uses can plug in. Amazon is the main case, starting with Jeff Bezos's push to make teams share their data and functions across the company.
 
-*Why it evolves:* Network effects still drive marketplaces, but learning effects look less secure. Large models trained on public data give rivals strong capability without the incumbent's user data, so a data lead is harder to defend than the book implies.
+*Why it transcends:* A model can only use the data it can reach. Trapped data limits AI inside a company today just as it limited analytics before.
 
-### 6. Strategic collisions · Transcends
+### 6. The new meta and the duties of hub firms · Evolves
 
-A collision happens when a digital operating model targets a need a traditional firm serves. The entrant often delivers less value at first, but once it passes critical mass, network and learning effects drive it far beyond the incumbent. The book's cases run from smartphones, where the iPhone and Android overtook Nokia, to current battlegrounds such as home sharing and automotive, with Amazon against Barnes & Noble among earlier examples. Incumbents need not die. They can build a digital operating model of their own or make their products the best complement to the new platforms. Nokia, in the authors' telling, did neither.
+The authors call the result a "new meta," a change in the rules of competition itself. Industry boundaries blur, and value gathers in a few hub firms at the center of many networks, which can widen inequality. That power brings duties. The book works through algorithmic bias, echo chambers, data breaches such as Equifax's, and platform control, with the Cambridge Analytica affair as the warning. Its closing mandate reaches past the firm to regulation and to communities, which it treats as a complement to regulation.
 
-*Why it transcends:* AI-native startups are now colliding with law firms, agencies and software vendors in the same pattern: weak at first, then improving fast.
-
-### 7. The new meta and the ethics of digital scale · Evolves
-
-Borrowing a term from games, the authors describe a "new meta," a change in the rules of the game itself. They give five rules: change is systemic and hits all industries at once; capabilities become horizontal and universal; industries recombine; operations move from constrained to frictionless; and value concentrates in hub firms, raising inequality. The ethics chapter covers digital amplification, algorithmic bias, data security and privacy (the Equifax breach), and platform control and equity (Facebook and Cambridge Analytica). Hub firms, the authors argue, must take responsibility for the networks they control.
-
-*Why it evolves:* These risks are more pressing now, and synthetic media, model errors and training-data disputes join them, so the chapter reads as a starting list.
+*Why it evolves:* These risks are more pressing now, and synthetic media, model errors and disputes over training data join them, so the book's list reads as a starting point.
 
 ## The AI-era lens
 
 *AI analysis*
 
-*Competing in the Age of AI* predates the public arrival of large language models, but its point was that narrow, imperfect machine learning was already enough to reshape firms. Generative AI strengthens that argument by taking software into writing, analysis and conversation, the knowledge work that kept even digital firms dependent on people.
+*Competing in the Age of AI* predates the public arrival of large language models, but its point was that simple, narrow machine learning was already enough to reshape firms. Generative AI strengthens that argument by taking software into writing, analysis and conversation, the knowledge work that kept even digital firms dependent on people.
 
 What holds is the organizational advice. Freeing siloed data, running one strategy, experimenting constantly and moving past pilots remain the hard parts of adopting AI.
 
 What changes is the economics of the algorithm. The book pictures each firm building its own AI factory. Today the most capable models are rented, which lowers the barrier for traditional firms and weakens the learning effects the book counts on. The concentration it warned about has moved up a layer, to the few companies that train the largest models.
 
-Verdict: 4 of 7 key concepts transcend and 3 evolve. None expire.
+Verdict: 3 of 6 key concepts transcend and 3 evolve. None expire.
 
 ## Apply it with AI
 
@@ -106,12 +99,12 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 
 ### 1. Audit your AI factory
 
-See which of the four parts your team has, and which is the weakest link.
+Find where the data-to-decision loop in one process breaks down.
 
 ```text
-I just read a summary of "Competing in the Age of AI" by Marco Iansiti and Karim R. Lakhani. They describe an "AI factory" with four parts: a data pipeline that gathers, cleans and integrates data; algorithm development that turns data into predictions; an experimentation platform that tests new algorithms before they go live; and software infrastructure that ties it together. More use should produce more data and better predictions.
+I just read a summary of "Competing in the Age of AI" by Marco Iansiti and Karim R. Lakhani. They describe an "AI factory": a loop in which customers use a service, their use creates data, the data improves predictions, and better predictions improve the service and draw more use. The hard, unglamorous steps are turning scattered, inconsistent data into something usable and testing changes safely before they go live.
 
-Ask me four questions about one process in my business and the data behind it. Then rate each of the four parts from missing to strong, name the weakest link, and suggest the first two steps to fix it.
+Ask me four questions about one process in my business and the data behind it. Then walk the loop step by step, rate each step from missing to strong, name the weakest link, and suggest the first two things to fix this month.
 
 [paste a description of the process and the systems it uses here]
 ```
@@ -121,9 +114,9 @@ Ask me four questions about one process in my business and the data behind it. T
 Check whether a digital rival is on a path to overtake you.
 
 ```text
-Iansiti and Lakhani ("Competing in the Age of AI") say a strategic collision happens when a digital operating model targets a need a traditional firm serves. The digital rival often looks weaker at first, but once it passes critical mass, network and learning effects make its value rise quickly while the incumbent's returns flatten. Incumbents can survive by building their own digital operating model or by becoming the best complement to the new platform.
+Iansiti and Lakhani ("Competing in the Age of AI") say a strategic collision happens when a digital operating model goes after a need a traditional firm serves. The digital rival often looks weaker at first, but once it passes critical mass, network and learning effects make its value keep rising while the incumbent's levels off. Incumbents can recover: Microsoft rebuilt its operating model in time, and Walmart is rebuilding its own.
 
-Ask me three questions about my market and the rival I am worried about. Then estimate where the rival sits on its curve, list the signs that it is passing critical mass, and compare the two survival paths for my firm.
+Ask me three questions about my market and the rival I am worried about. Then estimate where the rival sits on its curve, list the signs that it is passing critical mass, and outline what rebuilding our own operating model would take, starting this quarter.
 
 [paste details of my business and the rival here]
 ```
@@ -133,9 +126,9 @@ Ask me three questions about my market and the rival I am worried about. Then es
 Find out how strong a network advantage really is.
 
 ```text
-"Competing in the Age of AI" offers a strategic network analysis. Network effects make a service more valuable as users join; learning effects add value as more data flows through. The grip weakens with clustering into local networks, multihoming when users use rivals at the same time, and disintermediation when users bypass the hub. Network bridging, linking separate networks, can strengthen a weak position.
+"Competing in the Age of AI" offers a strategic network analysis. Network effects make a service more valuable as users join; learning effects make it better as more data flows through. Some forces loosen a network's grip, such as users joining rival platforms at the same time, and some tighten it, such as bridging into another network.
 
-Ask me what the core service is and who is on each side of the network. Then assess the strength of network and learning effects, rate the risk from clustering, multihoming and disintermediation, and suggest one possible bridge to another network.
+Ask me what the core service is and who is on each side of the network. Then judge the strength of the network and learning effects, list what could loosen our grip and how likely each is, and suggest one bridge to another network we could test.
 
 [paste a description of the product or platform here]
 ```
@@ -145,14 +138,14 @@ Ask me what the core service is and who is on each side of the network. Then ass
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my strategy adviser, grounded in Marco Iansiti and Karim R. Lakhani's "Competing in the Age of AI." Core ideas: AI changes the operating model, removing the old limits on scale, scope and learning; the AI factory combines a data pipeline, algorithm development, an experimentation platform and software infrastructure; data trapped in silos must be freed through a modular, shared architecture; transformation needs one clear strategy, a clear architecture, agile product teams, built-up capabilities and governance across disciplines; digital rivals collide with traditional firms and overtake them after critical mass; hub firms must take responsibility for the networks they control.
+You are my strategy adviser, grounded in Marco Iansiti and Karim R. Lakhani's "Competing in the Age of AI." Core ideas: AI changes the operating model, removing the old limits on how big a firm can get, how much it can span and how fast it learns; the AI factory is a loop from usage to data to prediction to a better service; data trapped in departmental silos must be freed onto a shared platform; pilots are only a first step, and the whole operating model has to change; digital rivals collide with traditional firms and pull ahead after critical mass; hub firms carry duties for the networks they control.
 
-When I bring you a plan or decision: ask which part of the AI factory it strengthens, whether it frees data or traps it further, and whether it moves us past the pilot stage. Keep a running note in this project of our AI factory's maturity, the collisions we face, and the ethical risks we have flagged.
+When I bring you a plan or decision: ask which step of our data-to-decision loop it strengthens, whether it frees data or traps it further, and whether it moves us past the pilot stage. Keep a running note in this project of our AI factory's maturity, the collisions we face, and the ethical risks we have flagged.
 ```
 
 ## Critiques and caveats
 
-The book leans on cases that moved fast after it came out. Ant Group's planned stock listing was suspended by Chinese regulators in November 2020, a reminder that the hub power the book describes invites political pushback. Peloton, one of the book's three digital unicorns, paused production and cut thousands of jobs in early 2022 as pandemic demand faded. Many cases come from firms the authors know well (the book carries a disclosures section), so they illustrate the argument more than test it. Srivatsa Krishna's Business Standard review notes it says little about AI in government and public services. In our reading, the prescriptions also assume a firm builds its own models, which fewer need to do now.
+Srivatsa Krishna, reviewing it in Business Standard, wished it said more about government and how AI could change public services. Paula Alexander and Stephen Wood, writing for Seton Hall's Buccino Leadership Institute, argue that it takes for granted that firms may gather and use data about people, and suggest pairing it with Shoshana Zuboff's *The Age of Surveillance Capitalism*. One star case turned quickly: the Shanghai exchange suspended Ant Group's listing in November 2020, a day after regulators summoned its leaders. Readers should also weigh the authors' closeness to their cases. They have helped Amazon and Microsoft, two of the book's lead cases, rework their strategies, and Iansiti chairs Keystone Strategy, which has advised both.
 
 ## Read it or skip it
 
@@ -167,7 +160,7 @@ The book leans on cases that moved fast after it came out. Ant Group's planned s
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-11-25 by a separate review pass, which confirmed the chapter list, the opening quote, the four AI factory components and four transformation stages, the network forces, the five rules of the new meta and the Ant Financial figures, replaced collision examples and Netflix details the book could not be shown to use with ones it does, and tied each critique to a named source or marked it as our own reading. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. That pass confirmed the preface quote, the cases, the figures and both named critiques against the listed sources, and replaced two details no free source showed (who ran the maturity research and who funded it) with ones the sources confirm. Not a substitute for reading the book.
 
 ## How it made the list
 
