@@ -97,3 +97,21 @@ date,run,slug,kind,reading_words,book_describing_words,quotes,sources_listed,sou
 2026-12-15,cleanup-04,the-design-of-everyday-things,gold-control,,,,,,,,,,~115000,,,,,,,,4.79,,control in run b04-deep-work-s1; -0.07 vs baseline 4.86; within 0.4
 2026-12-15,cleanup-04,competing-against-luck,gold-control,,,,,,,,,,~115000,,,,,,,,4.36,,control in run b04-mans-search-for-meaning-s1; -0.43 vs baseline 4.79; over 0.4; run thrown out and rescored
 2026-12-15,cleanup-04,high-output-management,gold-control,,,,,,,,,,~115000,,,,,,,,4.57,,control in run b04-mans-search-for-meaning-s2; -0.07 vs baseline 4.64; within 0.4
+2026-12-16,cleanup-05,building-a-second-brain,baseline,1525,864,2,16,,,,,,,4.5,3,5,4.5,4.5,4,2,3.93,no,published version before cleanup 05
+2026-12-16,cleanup-05,business-model-generation,baseline,1230,693,1,8,,,,,,,3.5,3.5,4.5,4,4,4.5,1,3.57,no,published version before cleanup 05
+2026-12-16,cleanup-05,change-by-design,baseline,1338,739,1,22,,,,,,,4,3.5,5,4.5,4,4.5,1,3.79,no,published version before cleanup 05
+2026-12-16,cleanup-05,co-intelligence,baseline,1359,708,2,19,,,,,,,4.5,5,5,4.5,4.5,4.5,1,4.14,no,published version before cleanup 05
+2026-12-16,cleanup-05,act-like-a-leader-think-like-a-leader,rescore,1484,873,2,15,,1,,,~420000,~230000,4.5,5,5,5,5,4.5,5,4.86,yes,retry from cleanup-03; old scores reused from cleanup-03 baseline (3.57); started from draft2 with AI-specific Why-it reasons; passes first try; 12 searches
+2026-12-16,cleanup-05,alchemy,rescore,1399,794,1,19,,1,,,~450000,~240000,4.5,5,5,4.5,4.5,4.5,5,4.71,yes,"retry from cleanup-03; old scores reused (3.86); scored 4.57 with accuracy 4 on three unconfirmed details (short-end envelope, roughly right, Simon credit); cut under step 3a, no rescore; 15 searches"
+2026-12-16,cleanup-05,building-a-second-brain,rescore,1499,862,2,15,,1,,,~455000,~255000,4.5,5,5,4.5,5,4.5,5,4.79,yes,passes first try; 14 searches
+2026-12-16,cleanup-05,business-model-generation,rescore,1259,710,2,15,,1,,,~455000,~250000,4.5,5,4.5,4,4.5,4.5,5,4.57,yes,passes first try; Roger Martin quote correctly credited in verification; 17 searches
+2026-12-16,cleanup-05,co-intelligence,rescore,1494,799,2,16,,2,,,~635000,~485000,5,5,5,5,4.5,4.5,5,4.86,yes,try 1 4.71 failed accuracy (Stanford interview called a talk: wrong; poor software: unconfirmed); try 2 passes 4.86; 20 searches
+2026-12-16,cleanup-05,change-by-design,rescore,,,,,,2,,,~690000,~495000,4,3,5,4.5,4.5,4.5,5,4.36,no,"two strikes: try 1 4.43 failed accuracy (silenced dissent credited to Brown: wrong; several unconfirmed); try 2 4.36 failed accuracy (risk-avoidance point is reviewer Woods's own, credited to Brown); restored to published version; 30 searches"
+2026-12-16,cleanup-05,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.50,,control in run b05-act-like-a-leader-think-like-a-leader-s1; -0.14 vs baseline 4.64; within 0.4
+2026-12-16,cleanup-05,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.57,,control in run b05-alchemy-s1; -0.29 vs baseline 4.86; within 0.4
+2026-12-16,cleanup-05,competing-against-luck,gold-control,,,,,,,,,,~120000,,,,,,,,4.43,,control in run b05-building-a-second-brain-s1; -0.36 vs baseline 4.79; within 0.4
+2026-12-16,cleanup-05,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.57,,control in run b05-business-model-generation-s1; -0.07 vs baseline 4.64; within 0.4
+2026-12-16,cleanup-05,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.71,,control in run b05-change-by-design-s1; -0.15 vs baseline 4.86; within 0.4
+2026-12-16,cleanup-05,competing-against-luck,gold-control,,,,,,,,,,~120000,,,,,,,,4.43,,control in run b05-co-intelligence-s1; -0.36 vs baseline 4.79; within 0.4
+2026-12-16,cleanup-05,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.57,,control in run b05-change-by-design-s2; -0.07 vs baseline 4.64; within 0.4
+2026-12-16,cleanup-05,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.71,,control in run b05-co-intelligence-s2; -0.15 vs baseline 4.86; within 0.4

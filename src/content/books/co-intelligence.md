@@ -15,15 +15,12 @@ panel: { operator: 4, professor: 3, skeptic: 3, coach: 3, modernist: 5, advocate
 nominated_by: "Wildcard: Modernist"
 sources:
   - "https://www.penguinrandomhouse.com/books/741805/co-intelligence-by-ethan-mollick/9780593716717/"
-  - "https://urn.ub.unibe.ch/urn:ch:slsp:zbz:9780593852507:ihv:pdf"
-  - "https://issuu.com/smakprov/docs/9780753560778"
   - "https://mgmt.wharton.upenn.edu/profile/1344/"
   - "https://fortune.com/2024/04/18/ai-button-ethan-mollick-co-intelligence-book-excerpt/"
   - "https://gaiinsights.substack.com/p/32-quotes-from-ethan-mollicks-new"
   - "https://tomeri.org/notes/?p=6487"
   - "https://gsb.stanford.edu/insights/co-intelligence-ai-masterclass-ethan-mollick"
-  - "https://bigthink.com/plus/ethan-mollicks-four-guiding-principles-for-using-ai-at-work/"
-  - "https://mitsloan.mit.edu/sites/default/files/2023-10/SSRN-id4573321.pdf"
+  - "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4573321"
   - "https://www.oneusefulthing.org/p/on-the-necessity-of-a-sin"
   - "https://www.oneusefulthing.org/p/centaurs-and-cyborgs-on-the-jagged"
   - "https://www.oneusefulthing.org/p/i-cyborg-using-co-intelligence"
@@ -46,67 +43,67 @@ Ethan Mollick · 2024 · Innovation and Technology · 7-minute read
 
 ## The big idea
 
-Ethan Mollick is an associate professor of management at the Wharton School, where he co-directs the Generative AI Labs and studies how AI affects work, entrepreneurship and education. He holds a PhD and an MBA from MIT Sloan, and writes the One Useful Thing newsletter.
+Ethan Mollick teaches management at the Wharton School as an associate professor, co-directs its Generative AI Labs and studies how AI affects work, entrepreneurship and education. He holds a PhD and an MBA from MIT Sloan and writes the One Useful Thing newsletter.
 
-Portfolio published the book in April 2024, after chat assistants reached the public in late 2022. Its premise is that large language models are a new thing in the world: neither ordinary software nor people, and best treated as a partner whose strengths and failures have to be found by trial.
+Portfolio published the book in April 2024, after generative AI reached the public in late 2022. Its premise is that large language models are a new kind of thing: neither ordinary software nor people, and best approached as a partner whose strengths and failures have to be found by trying.
 
-The book has two parts. The first explains how these models are built, why aligning them with human values is hard, and four rules for working with them. The second tours AI's roles as a person, creative, coworker, tutor and coach, then closes with four scenarios for where AI could go next.
+It is a practical guide rather than a technical manual: a handful of working habits, backed by research Mollick helped run, his own experiments and real-world examples, ending on a range of possible futures instead of a single forecast.
 
 ## Key concepts
 
 ### 1. An alien co-intelligence · Evolves
 
-Mollick describes his first encounters with chat assistants as meeting something close to an alien co-intelligence. Aware of the risk of treating software as human, he still argues that "working with AI is easiest if you think of it like an alien person rather than a human-built machine." The same feature that makes these models unreliable for facts, the book argues, makes them useful for ideas.
+Mollick's starting point is that these models fit no existing category. They are built from software yet behave unlike most programs, giving different answers to the same input and sometimes making things up, and they simulate human thought without being people. He admits that talking about AI as if it thinks is a kind of sin, then commits it on purpose, arguing that "working with AI is easiest if you think of it like an alien person rather than a human-built machine." The framing is practical: expect a partner with odd strengths and blind spots, and learn them by working alongside it.
 
-*Why it evolves:* The partner framing still helps, but Mollick's own 2025 essay "On Working with Wizards" says people are moving from shaping AI's work turn by turn to receiving finished output and checking it.
+*Why it evolves:* The partner framing still helps, but Mollick's September 2025 essay "On Working with Wizards" describes people moving from shaping AI's work turn by turn to receiving finished results and judging them, more audience than collaborator.
 
 ### 2. The jagged frontier · Transcends
 
-AI's abilities form a jagged frontier: tasks that look equally hard can fall on opposite sides of it, and where a model will succeed or fail is hard to know in advance. The term comes from a 2023 field experiment Mollick co-wrote with researchers from Harvard, MIT, Warwick and Boston Consulting Group, involving 758 BCG consultants. On tasks inside the frontier, consultants using AI finished 12.2 percent more tasks, worked 25.1 percent faster and produced work rated more than 40 percent higher in quality. On a task chosen to fall outside it, they were 19 percentage points less likely to reach a correct answer than those working without AI.
+AI's abilities do not rise evenly across tasks. Two jobs that look equally hard can land on opposite sides of an invisible line, and nobody can say in advance which side a task falls on. The image comes from a 2023 field experiment Mollick co-wrote with researchers from Harvard, MIT and Warwick Business School, involving 758 Boston Consulting Group consultants. On tasks inside the frontier, those using AI finished 12.2 percent more tasks, 25.1 percent faster, with work judged about 40 percent better. On a task built to sit outside it, consultants working alone were right 84 percent of the time, and those using AI only 60 to 70 percent.
 
-*Why it transcends:* In a December 2025 newsletter post, Mollick argues that jaggedness will remain a big part of AI, even as better models change the shape of the frontier. The edge moves outward, but it stays uneven, so mapping it is a lasting skill.
+*Why it transcends:* In a December 2025 newsletter post, Mollick argues that unevenness will stay a large part of AI even as better models reshape the frontier. The edge moves outward without smoothing out, so knowing where it runs in your own work stays worth the effort.
 
 ### 3. Centaurs and cyborgs · Evolves
 
-The same study found two styles of working with AI. Centaurs divide the labor: the person takes some tasks, the machine takes others, with a clear line between them. Cyborgs blend the two, moving back and forth with the AI inside a single task. Consultants who started below average gained the most, 43 percent, against 17 percent for those above average. In a March 2024 newsletter post, Mollick describes writing the book in a mixed way himself: he rarely used AI's text, but used AI to get unstuck on paragraphs, check his reading of technical papers, and play critical readers of his drafts.
+The same study found two ways people worked with AI. Centaurs split the job cleanly, keeping the parts they do best and passing the rest to the machine. Cyborgs weave the two together, handing half-finished pieces back and forth inside one task. AI also narrowed skill gaps: the consultants who scored lowest at the start improved by 43 percent, more than the top performers did. By his own March 2024 account, Mollick wrote the book in a mixed way: the text is his, but AI suggested rewrites when he was stuck, checked his reading of research papers, and played a pompous editor critiquing early drafts.
 
 *Why it evolves:* Both styles assume a person working step by step with the machine. As AI handles longer tasks on its own, a third pattern of handing off, waiting and checking is growing alongside them.
 
-### 4. Always invite AI to the table · Transcends
+### 4. Learn it by using it · Transcends
 
-The first of the book's four rules: try AI on every task where it is legal and ethical to do so. Nobody, Mollick says in a 2024 Stanford podcast interview, knows what AI is good or bad at inside a particular job or industry. Experimenting on real work is how to find out.
+Because the frontier can't be mapped from the outside, the book's practical advice starts with experiment. Bring AI into any task where doing so is legal and ethical, and treat each attempt as a test of where it helps. In a 2024 Stanford Grit & Growth podcast interview, Mollick says nobody knows what these tools can do inside a given job or industry, and there is no secret instruction manual; the way to find out is disciplined experimentation. A companion habit keeps the testing going: assume the model in front of you is the weakest you will ever use, so a task it fails today deserves another try later.
 
-*Why it transcends:* Because the frontier keeps shifting, a personal map of where AI helps goes stale. The habit of testing it on real work outlasts any single tool.
+*Why it transcends:* A personal map of where AI helps goes stale with each model release, and parts of the book's own picture of AI already read as dated, which is the habit's point. Testing on real work and retesting what failed outlasts any one tool.
 
-### 5. Be the human in the loop · Evolves
+### 5. Stay the accountable human · Evolves
 
-The second rule: stay involved, check what the AI produces, and keep final decisions with a person. In the Stanford interview, Mollick says AI beats many people at parts of their jobs but not their whole job, and that whatever you are best at, you are almost certainly better at than the AI. His 2023 newsletter post on the BCG study warns of a related risk, drawn from a separate study: recruiters given a high-quality AI grew less careful and made worse decisions than those given a weaker one or none, as if asleep at the wheel.
+Another habit keeps a person in the loop: check the output, catch the confident errors, and own the decision. In the Stanford interview, Mollick says AI already outperforms many people at pieces of their jobs but not at the whole job, and that what you do best you almost certainly still do better than the machine. His 2023 post on the consultant study adds a warning from a separate study by his co-author Fabrizio Dell'Acqua: recruiters given a strong AI grew careless and made worse calls than those with a weaker AI or none, like drivers falling asleep at the wheel.
 
-*Why it evolves:* Staying in the loop still matters, but checking gets harder as AI output grows longer and more expert. Mollick's 2025 essay suggests people will not always be able to verify what they receive.
+*Why it evolves:* Staying in the loop still matters, but checking gets harder as AI output grows longer and more expert. Mollick's 2025 wizards essay argues that people will often be unable to verify what they receive and will have to judge results by whether they are good enough for the purpose.
 
-### 6. Tell it what kind of person it is · Expires
+### 6. Context, not costume · Expires
 
-The third rule is to treat AI like a person, but tell it what kind of person it is. Give it specific context, including a role to play: Mollick's Stanford example is an expert marketing manager in India focused on technology ventures that work with the US. In remarks quoted by Big Think, he warns that treating AI as human can also make people more easily persuaded by it, or lead them to think it is more capable than it is.
+The book also advises briefing AI the way you would brief a person, including telling it who it should be. In the Stanford podcast interview, Mollick explains that without context the models give bland, generic answers, and a role is a quick way to add some: his example casts the AI as a marketing expert working in India.
 
-*Why it expires:* The persona technique has not held up. In late 2024 Mollick wrote that roles add context but do not turn the AI into an expert, and a 2025 Wharton report he co-wrote found that expert personas do not improve factual accuracy. Giving clear context still helps; the role-play adds little.
+*Why it expires:* The persona technique has not held up. In November 2024 Mollick wrote that roles add context but do not turn the AI into an expert, and a December 2025 Wharton report he co-wrote found that expert personas do not improve factual accuracy. Clear context and task instructions still help; the role-play adds little.
 
-### 7. Assume this is the worst AI you will ever use · Transcends
+### 7. Meaning when the work writes itself · Transcends
 
-The fourth rule: a later AI will likely do better than today's, so failures are worth retrying. The book's last chapter frames the future as four scenarios: As Good As It Gets, Slow Growth, Exponential Growth and The Machine God, in which machines reach general intelligence and some form of sentience.
+In a passage Fortune excerpted, Mollick imagines a button built into everyday office software that drafts whatever you need. People will press it to escape the blank page, he predicts, at some cost to original thinking. The deeper loss is meaning. Some work, like a recommendation letter, matters because it costs the writer time and care. If one AI drafts it and another reads it, that signal is gone: "With AI-generated work sent to other AIs to assess, that sense of meaning disappears."
 
-*Why it transcends:* Many of the book's own 2023 examples of AI limits have already dated, which is the rule proving itself.
+*Why it transcends:* The more AI drafts and reads by default, the more teams have to decide which work should stay visibly human, because effort is part of what the work says. That choice doesn't get easier as models improve.
 
 ## The AI-era lens
 
 *AI analysis*
 
-*Co-Intelligence* is a field guide written early in the life of its subject, so the test is direct: which advice survived two more years of fast model improvement?
+*Co-Intelligence* is a field guide written early in its subject's life, so it can be tested directly against two more years of fast model progress.
 
-The mindset holds. Experiment on real work, expect jagged results, retry what failed, and keep a person accountable for the outcome. None of it depends on a particular model.
+The mindset holds up best because none of it depends on a particular model.
 
-The techniques aged fastest. Persona prompting, careful phrasing and the picture of AI as a chat partner you steer turn by turn all reflect models of 2023. Mollick's own newsletter has moved on: it now says larger models are less sensitive to prompting technique and describes a shift toward handing AI whole tasks and checking the results. Staying in the loop gets harder as a result, and matters more.
+The techniques aged fastest. Persona prompting and the picture of AI as a chat partner steered turn by turn reflect the models of 2023. Mollick's own newsletter has moved on: in late 2024 he wrote that larger models care less about prompting technique, and by 2025 he was describing people handing AI whole tasks and judging results they cannot fully check.
 
-The book's most durable worry may be about meaning. In a passage Fortune excerpted, the book pictures AI-written documents sent to AI-run inboxes, and warns: "With AI-generated work sent to other AIs to assess, that sense of meaning disappears." That question gets sharper as AI does more of the work.
+Those two threads now pull against each other. The jagged frontier is the reason to check AI's work; agents that run on their own make checking harder. A reader who takes one thing from the book should take the map: know where AI helps in your work, and know how you would tell when it has failed.
 
 Verdict: 3 of 7 key concepts transcend, 3 evolve and 1 expires.
 
@@ -140,10 +137,10 @@ Ask me three questions about the project, my strengths and the deadline. Then pr
 
 ### 3. Retry what failed
 
-Revisit tasks where AI let you down before, on the book's rule that today's AI is the worst you will use.
+Revisit tasks where AI let you down before, on the book's advice that today's AI is the weakest you will use.
 
 ```text
-Ethan Mollick's fourth rule in "Co-Intelligence" is to assume today's AI is the worst you will ever use: its abilities keep improving, so past failures are worth retrying. His first rule is to bring AI into every task where it is legal and ethical, because nobody knows in advance what it can do in your job.
+"Co-Intelligence" argues that AI keeps improving, so a task it failed at months ago is worth trying again, and that nobody knows in advance what it can do in a particular job, so the way to learn is to test it on real work.
 
 Ask me about two or three tasks where AI disappointed me and when I last tried. Then rewrite each attempt with clearer context and goals, tell me what a good result should look like, and suggest how often I should retest.
 
@@ -155,18 +152,18 @@ Ask me about two or three tasks where AI disappointed me and when I last tried. 
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my AI work coach, grounded in Ethan Mollick's "Co-Intelligence." Core ideas: AI is a co-intelligence with uneven abilities, a jagged frontier where it excels at some hard tasks and fails at some easy ones; always invite AI to the table on legal and ethical tasks to learn what it can do; be the human in the loop, checking outputs and keeping final decisions; give AI clear context and a role to play; assume today's AI is the worst you will ever use, so retry past failures.
+You are my AI work coach, grounded in Ethan Mollick's "Co-Intelligence." Core ideas: AI's abilities form a jagged frontier, strong at some hard tasks and weak at some easy ones; the way to find the edge is to try AI on real work wherever that is legal and ethical; a person stays accountable, checking output and owning decisions; clear context beats clever role-play; today's AI is the weakest I will use, so failures are worth retesting; and some work matters because a person put care into it.
 
 When I bring you a task or plan: ask whether it sits inside or outside the frontier, how I will check the output, and what I keep for myself. Keep a running note in this project of tasks we have tested, what worked, what failed, and when to retry.
 ```
 
 ## Critiques and caveats
 
-On LessWrong, Darren McKee, reviewing it on publication in April 2024, hoped for a bit more and found Mollick's reasons for setting aside AI as a larger threat to humanity not compelling: a book on air pollution and wildfires that refused to discuss climate change, he argued, would be an odd move. The technical writer Tom Johnson, reviewing it on his blog in December 2025, warned that regular users may find many of its observations too obvious or cursory, and that the book already feels somewhat dated. Our own caveat: the central evidence comes from a study Mollick co-wrote.
+On LessWrong in April 2024, Darren McKee wrote that he had hoped for more, and found Mollick's reasons for setting aside AI's largest risks unconvincing: skipping climate change in a book on wildfires and dirty air, he argued, would be strange. Reviewing it on his blog in December 2025, the technical writer Tom Johnson said experienced AI users may find many of its points too obvious or cursory, and that its survey of how the models work and how alignment is done has already begun to show its age. A caveat of our own: the book's central evidence comes from a study Mollick co-wrote.
 
 ## Read it or skip it
 
-**Read the full book** if you are new to AI or lead people who are, and want a short, good-humored guide to building habits that survive new models. **Skip it** if you already use AI daily: the four rules above carry most of its practical value, and Mollick's newsletter is the more current version of his thinking.
+**Read the full book** if you are new to AI or lead people who are, and want a short, good-humored guide to building habits that survive new models. **Skip it** if you already use AI daily: the habits above carry most of its practical value, and Mollick's newsletter is the more current version of his thinking.
 
 ## Related books
 
@@ -176,7 +173,7 @@ On LessWrong, Darren McKee, reviewing it on publication in April 2024, hoped for
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-11-27 by a separate review pass, which credited several claims to Mollick's newsletter, interviews and study rather than the book, corrected details of the study and reviews, and cut a critique and a line it could not confirm. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. This pass confirmed the study figures, dates, newsletter and interview attributions and both reviews against the listed sources, and corrected the wording of the persona example, one review, the description of the Stanford podcast interview and how the book contrasts AI with ordinary software. Not a substitute for reading the book.
 
 ## How it made the list
 

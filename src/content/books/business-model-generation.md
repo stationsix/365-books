@@ -15,13 +15,20 @@ panel: { operator: 5, professor: 3, skeptic: 3, coach: 3, modernist: 4, advocate
 nominated_by: "Public lists (1 of 5)"
 sources:
   - "https://www.oreilly.com/library/view/-/9780470876411/"
-  - "https://www.cimne.com/cvdata/cntr2/spc2390/dtos/dcs/businessmodelgenerationpreview.pdf"
+  - "https://www.oreilly.com/library/view/business-model-generation/9780470876411/ch03.html"
+  - "https://catalogimages.wiley.com/images/db/pdf/9780470876411.excerpt.pdf"
+  - "https://www.strategyzer.com/library/business-model-generation"
+  - "https://www.strategyzer.com/library/business-model-generation-book-summary"
+  - "https://www.strategyzer.com/library/the-business-model-canvas"
+  - "https://www.strategyzer.com/library/your-business-model-environment"
+  - "https://www.strategyzer.com/library/competition-is-not-part-of-your-business-model"
   - "https://en.wikipedia.org/wiki/Alexander_Osterwalder"
+  - "https://en.wikipedia.org/wiki/Business_model_pattern"
   - "https://www.imd.org/research-knowledge/articles/how-a-best-selling-author-crowdsourced-and-broke-every-rule-in-the-book/"
   - "https://www.marsdd.com/our-story/business-model-generation-osterwalder-rethinks-the-publishing-industry/"
-  - "https://www.supersummary.com/business-model-generation/summary/"
+  - "https://core.ac.uk/download/15567621.pdf"
+  - "https://medium.com/make-work-better/business-model-generation-9e44db83ee87"
   - "https://www.oreilly.com/library/view/-/9781118968062"
-  - "https://www.strategyzer.com/library/your-business-model-environment"
 joe_read: null
 joe_rating: null
 joe_note: null
@@ -29,55 +36,55 @@ joe_note: null
 
 ## At a glance
 
-**Any business model can be drawn on one page as nine linked building blocks, and once it is visible, a team can take it apart, compare it with known patterns and design a better one.**
+**Any business model can be drawn on one page as nine linked building blocks, and once a team can see it, they can question it, compare it with known patterns and design a better one.**
 
 Alexander Osterwalder and Yves Pigneur · 2010 · Strategy · 7-minute read
 
 ## The big idea
 
-Yves Pigneur has been a professor of management information systems at the University of Lausanne since 1984, and he supervised Alexander Osterwalder's 2004 doctoral thesis there on a business model ontology. The book turns that academic work into a practical tool, the Business Model Canvas.
+Alexander Osterwalder wrote his 2004 doctoral thesis on a business model ontology at the University of Lausanne, with Yves Pigneur as his supervisor. This book turns that research into a working tool for managers, the Business Model Canvas.
 
-The problem it tackles is that people talk about business models constantly without a shared language for them. The authors define the term simply: "A business model describes the rationale of how an organization creates, delivers, and captures value." With a common map, they argue, teams can describe a model, question it and prototype new ones.
+The problem it takes on is a missing shared language. People argue about business models without agreeing on what one contains. The authors start from a compact definition: "A business model describes the rationale of how an organization creates, delivers, and captures value." Once a team shares a map of that logic, it can describe its current model, pick it apart and prototype alternatives.
 
-The book was made the way it preaches: members of an online community paid to read and comment on drafts, and 470 practitioners from 45 countries are credited as co-creators. Their fees funded a self-published first print run of 5,000 copies before Wiley took over global distribution. The handbook is highly visual and has five parts: the canvas, patterns, design techniques, strategy and a design process.
+The book was made the way it recommends making things. Followers paid a subscription to read and comment on drafts, and 470 practitioners from 45 countries are credited as co-creators. Their fees paid for a self-published first run of 5,000 copies, and Wiley then took on global distribution. The result is a picture-heavy handbook, full of exercises and workshop scenarios, meant to be worked through by a team more than read alone.
 
 ## Key concepts
 
 ### 1. The Business Model Canvas · Transcends
 
-The canvas splits a business into nine building blocks. **Customer segments** are the groups the business serves. **Value propositions** are the bundles of products and services that create value for each segment. **Channels** are how the business reaches and communicates with customers, and **customer relationships** describe the kind of bond it keeps with each segment. **Revenue streams** are the cash each segment generates. On the other side sit **key resources**, **key activities** and **key partnerships**, the assets, work and outside network that make the offer possible, and the **cost structure** that results. Printed large on a wall, it lets a group sketch a model with sticky notes.
+The canvas fits a whole business model onto one sheet divided into nine boxes. The right half faces the market: the customers the business serves and how it reaches and keeps them. The left half holds what the business needs in order to deliver. The value proposition sits in the middle, joining the two, and the money runs along the bottom, where costs and revenue follow from every box above them. The format's real job is to make the boxes agree. A premium promise sold through a bargain channel, or a revenue stream that no customer group will pay, becomes a visible mismatch instead of a hidden one.
 
 *Why it transcends:* AI can fill in a canvas in seconds, which makes the shared map more useful, not less. The hard part was always agreeing on what goes in each box and seeing where the boxes contradict each other.
 
-### 2. Unbundling, the long tail and open models · Evolves
+### 2. Unbundling and the long tail · Evolves
 
-The book describes five recurring patterns. **Unbundling**, drawing on John Hagel and Marc Singer, separates three kinds of business that often sit awkwardly inside one firm: customer relationships, product innovation and infrastructure. **The long tail** sells a large number of niche products, each in small volume, as self-publishing platform Lulu.com does. **Open business models** bring outside ideas in, as in Procter & Gamble's Connect + Develop program, or let idle inside assets out, as GlaxoSmithKline did by placing patents for neglected diseases in a pool open to outside researchers.
+The book collects recurring model shapes into five patterns, so a team can borrow a proven structure instead of inventing one. Unbundling holds that many firms carry three different businesses under one roof: winning and keeping customers, developing new products, and running infrastructure. The pattern argues that these should ideally be separated, and asks which one a company really is and whether the others would do better on their own. The long tail turns the usual logic around, earning from a very large catalog of niche items that each sell only a little; the self-publishing service Lulu is the book's example.
 
-*Why it evolves:* AI makes the long tail cheaper to produce than ever and makes it easy to rent capabilities a firm once had to build. The patterns still hold, but the line between what to own and what to rent moves quickly.
+*Why it evolves:* AI makes long-tail products cheaper to produce than ever and makes it easy to rent capabilities a firm once had to build. The patterns still hold, but the line between what to own and what to rent moves quickly.
 
-### 3. Multi-sided platforms and free offers · Evolves
+### 3. Who pays: platforms and free offers · Evolves
 
-The other two patterns concern who pays. A **multi-sided platform** brings together two or more groups that need each other, and creates value by enabling their interactions. Google serves searchers, advertisers and content owners; the Nintendo Wii linked casual players with game developers and, unlike its rivals, made money on the console itself. **Free as a business model** lets at least one segment pay nothing while another part of the model covers the cost. The book names three versions: advertising, freemium (Skype gave calls between users away and charged for calls to ordinary phones) and bait and hook, where a cheap or free item draws customers into buying repeat items.
+Two more patterns are about who pays. A multi-sided platform earns its keep by connecting groups that need each other, so the design question is which side gets the subsidy and which side carries the bill; the book's platform case sets Nintendo's Wii against Sony's and Microsoft's consoles. Free offers let at least one group pay nothing, as long as another part of the model covers the cost. Skype is the book's freemium case: the basic service cost users nothing, and the company charged for premium options. A fifth pattern, open business models, completes the set.
 
 *Why it evolves:* Freemium worked because a free user cost almost nothing to serve. Products that run AI models pay real compute costs for every free user, so the free tier has to be designed with the cost structure in view.
 
-### 4. Design techniques · Transcends
+### 4. A design attitude · Transcends
 
-Managers, the authors argue, should borrow from designers. Six techniques follow: **customer insights**, including the empathy map, which asks what a customer thinks, feels, sees, hears, says and does; **ideation**, which starts new models from one of four epicenters: resources, the offer, customers or finances; **visual thinking**; **prototyping**, where models range from quick sketches to field tests and serve as tools for exploring options; **storytelling**; and **scenarios** of how customers use an offer or how the future might look.
+The authors want managers to work the way designers do, and they open the design section with a line from Roger Martin, then dean of the Rotman School of Management: "Businesspeople don't just need to understand designers better; they need to become designers." In practice that means creating several options before choosing among them, instead of moving straight to a decision. The book supplies six techniques for this, among them the empathy map, which sketches a customer's world from the customer's side, and quick prototypes of whole business models that make an option concrete enough to test and argue about.
 
 *Why it transcends:* Generating options is now nearly free, which makes the discipline of exploring widely and judging carefully more important.
 
-### 5. Strategy through a business model lens · Evolves
+### 5. Strategy through the canvas · Evolves
 
-The strategy section places the model in its surroundings. It scans four areas of the **business model environment**: market forces, industry forces, key trends and macroeconomic forces. It runs a SWOT assessment across the canvas blocks. It combines the canvas with the eliminate, reduce, raise and create questions from *Blue Ocean Strategy*. And it asks how a company can run more than one model at once, with Nestlé's choice to run Nespresso apart from its mass-market Nescafé business as one of its cases.
+The canvas also works as a lens on strategy. The book surrounds it with a scan of the outside forces that press on a model, such as industry rivals and key trends, and it runs a strengths, weaknesses, opportunities and threats review block by block rather than for the company as a whole. Competitors appear in that outer ring, not as a box on the canvas, which keeps the model itself about how value is made and paid for.
 
 *Why it evolves:* AI is now one of the strongest forces in the environment scan, often reshaping cost structures and channels at once. The scan needs repeating more often.
 
-### 6. A five-phase design process · Transcends
+### 6. A process for redesigning a model · Transcends
 
-The final section offers a generic process for business model innovation in five phases: **mobilize** the people and the case for change, **understand** customers, technology and the environment, **design** and test model options, **implement** the chosen prototype, and **manage** the model as it adapts over time. It asks for a design attitude: explore several options before settling on one.
+The book ends with a generic, adaptable process in five phases. It opens by mobilizing people around the case for change and closes with managing the model continuously once it is running. The design attitude carries through: test assumptions early, keep options open, and expect the model to need adjusting after launch.
 
-*Why it transcends:* The phases describe how an organization changes, not a particular technology. The "manage" phase matters more now that models age faster.
+*Why it transcends:* The phases describe how an organization changes, not a particular technology. Ongoing management matters more now that models age faster.
 
 ## The AI-era lens
 
@@ -100,9 +107,9 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Turn a description of your business into the nine building blocks and find the weak links.
 
 ```text
-I just read a summary of "Business Model Generation" by Alexander Osterwalder and Yves Pigneur. They describe any business model in nine blocks: customer segments, value propositions, channels, customer relationships, revenue streams, key resources, key activities, key partnerships and cost structure. The blocks must fit together.
+I just read a summary of "Business Model Generation" by Alexander Osterwalder and Yves Pigneur. They map any business model on one page with the Business Model Canvas, whose nine boxes are customer segments, value propositions, channels, customer relationships, revenue streams, key resources, key activities, key partnerships and cost structure. Customer-facing boxes sit on the right, the boxes for delivering the offer sit on the left, and every box must support the others.
 
-Ask me three questions about who my customers are and how I make money. Then fill in the nine blocks for the business below, mark any block that is vague or missing, and point out one place where two blocks do not support each other.
+Ask me three questions about who my customers are and how I make money. Then fill in the nine boxes for the business below, mark any box that is vague or missing, and point out one place where two boxes do not support each other.
 
 [paste a description of your business here]
 ```
@@ -112,7 +119,7 @@ Ask me three questions about who my customers are and how I make money. Then fil
 See which known patterns could reshape your model.
 
 ```text
-"Business Model Generation" names five patterns: unbundling (separating customer relationships, product innovation and infrastructure), the long tail (many niche products sold in small volumes), multi-sided platforms (linking groups that need each other), free (advertising, freemium or bait and hook) and open models (bringing outside ideas in or licensing inside assets out).
+"Business Model Generation" offers five patterns as ready-made shapes for a model: unbundling (pulling apart the customer business, the product business and the infrastructure business), the long tail (earning from many niche items that each sell a little), multi-sided platforms (connecting groups that need each other, with one side often subsidized), free (one group pays nothing while another part of the model covers the cost) and open models (letting ideas and assets cross the company's walls in either direction).
 
 Ask me two questions about my business and industry. Then sketch how each pattern could apply to us, in a few lines per pattern, including what it would do to our cost structure if serving extra customers is not free. Rank the two most promising.
 
@@ -121,12 +128,12 @@ Ask me two questions about my business and industry. Then sketch how each patter
 
 ### 3. Run a block-by-block SWOT
 
-Assess your model's strengths and threats one block at a time.
+Assess your model's strengths and threats one box at a time.
 
 ```text
-"Business Model Generation" suggests running a SWOT assessment on each of the nine canvas blocks and scanning four areas of the environment: market forces, industry forces, key trends and macroeconomic forces.
+"Business Model Generation" suggests reviewing strengths, weaknesses, opportunities and threats for each of the nine boxes of the Business Model Canvas, not just for the company as a whole, and scanning the outside forces around the model, including competitors and key trends.
 
-Ask me what my business model looks like, one block at a time, until you have all nine. Then give one strength, weakness, opportunity and threat for each block, flag which threats come from AI and other key trends, and suggest the one block I should redesign first.
+Ask me what my business model looks like, one box at a time, until you have all nine. Then give one strength, weakness, opportunity and threat for each box, flag which threats come from AI and other key trends, and suggest the one box I should redesign first.
 ```
 
 ### Project starter
@@ -134,18 +141,18 @@ Ask me what my business model looks like, one block at a time, until you have al
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my business model coach, grounded in Alexander Osterwalder and Yves Pigneur's "Business Model Generation." Core ideas: a business model is how an organization creates, delivers and captures value; it can be mapped in nine linked blocks (customer segments, value propositions, channels, customer relationships, revenue streams, key resources, key activities, key partnerships, cost structure); five patterns (unbundling, long tail, multi-sided platforms, free, open) offer starting points; design techniques such as the empathy map and quick prototypes help explore options; the environment (market, industry, trends, macroeconomics) must be scanned often.
+You are my business model coach, grounded in Alexander Osterwalder and Yves Pigneur's "Business Model Generation." Core ideas: a business model is the logic by which we make something valuable, get it to customers and earn from it; it can be mapped on the nine-box Business Model Canvas, where every box has to fit the others; five patterns (unbundling, long tail, multi-sided platforms, free, open) offer proven shapes to borrow; managers should work like designers, creating several options and prototyping them before choosing; the outside forces around the model, competitors included, must be scanned often.
 
-When I bring you an idea or change: show which blocks it touches, check that it still fits the other blocks, and suggest one alternative model to compare. Keep a running note in this project of my current canvas, and flag when a new idea quietly changes my cost structure or revenue streams.
+When I bring you an idea or change: show which boxes it touches, check that it still fits the other boxes, and suggest one alternative model to compare. Keep a running note in this project of my current canvas, and flag when a new idea quietly changes my cost structure or revenue streams.
 ```
 
 ## Critiques and caveats
 
-The canvas describes a model but says little about why one model beats another or how a company sustains an advantage, so it works best as a starting point. Competitors have no block of their own on the canvas; they appear only in the environment scan. The authors later went deeper on customers in *Value Proposition Design* (2014). The evidence is a set of illustrative cases rather than research on outcomes, and several examples, such as Skype and the Nintendo Wii, now read as history.
+In a 2012 Strategyzer post, Osterwalder wrote that readers regularly tell him the canvas is missing a block, often competition; he answered that rivals belong to the environment a model is designed for. Daniel Good, reviewing the book in 2018, enjoyed it but found it added little for someone who already used the canvas. Manuel Au-Yong Oliveira and João José Pinto Ferreira, writing a favorable review in the *African Journal of Business Management* in 2011, noted that its pictorial, exercise-led format is one most scientific publications do not favor. The authors later went deeper on customers in *Value Proposition Design* (2014).
 
 ## Read it or skip it
 
-**Read the full book** if you design new products or ventures, run strategy workshops, or need a shared visual language with a team. **Skip it** if you already use the canvas; the free one-page template and a summary cover most of the value, and *Blue Ocean Strategy* or *Playing to Win* will help more with choosing.
+**Read the full book** if you design new products or ventures, run strategy workshops, or need a shared visual language with a team. **Skip it** if you already use the canvas; the free one-page template covers much of the value, and *Blue Ocean Strategy* or *Playing to Win* will help more with choosing.
 
 ## Related books
 
@@ -155,7 +162,7 @@ The canvas describes a model but says little about why one model beats another o
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-11-24 by a separate review pass. The check confirmed the nine blocks, patterns, techniques, process phases and crowdfunded making of the book, sharpened several examples, and cut an unsourced line about established companies. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. This pass confirmed the definition, the making of the book, the patterns, techniques, process and critiques against the listed sources, and corrected the design quote, which is Roger Martin's line that the book quotes, not the authors' own words. Not a substitute for reading the book.
 
 ## How it made the list
 
