@@ -108,7 +108,7 @@ The final chapter starts with Joseph Weizenbaum, the MIT computer scientist whos
 
 *AI analysis*
 
-This is our reading, not the author's. The book predates today's AI assistants, though its last chapter opens with an early chatbot.
+This section is our own reading. The book predates today's AI assistants, though its last chapter opens with an early chatbot.
 
 Carr's worry was the hyperlink: a page full of exits that splits attention. AI assistants remove many of those exits by giving one answer, which may ease the juggling he described, but they also offer to do the reading, summarizing and drafting. His memory and van Nimwegen arguments apply directly: the struggle a tool removes may be the work that builds understanding.
 

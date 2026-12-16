@@ -16,18 +16,14 @@ nominated_by: "Claude (canon)"
 sources:
   - "https://www.barnesandnoble.com/w/competitive-advantage-michael-e-porter/1116794149"
   - "https://andersonuniversity.ecampus.com/competitive-advantage-creating-sustaining/bk/9780684841465"
+  - "https://www.simonandschuster.com/books/Competitive-Advantage/Michael-E-Porter/9780743260879"
   - "https://campus.de/uploads/tx_campus/leseproben/9783593423289.pdf"
   - "https://en.wikipedia.org/wiki/Michael_Porter"
   - "https://en.wikipedia.org/wiki/Value_chain"
-  - "https://www.supersummary.com/competitive-advantage/summary"
   - "https://ocw.mit.edu/courses/1-46-strategic-management-in-the-design-and-construction-value-chain-fall-2003/054ed17e759b5ca7da8db46bbad07e81_st_05_cost_leade.pdf"
   - "https://ocw.mit.edu/courses/1-46-strategic-management-in-the-design-and-construction-value-chain-fall-2003/9f4bc13f6c2dc5eae325aff63045d6d8_st_06_diffe_kone.pdf"
   - "https://anderson-review.ucla.edu/wp-content/uploads/2023/10/Lieberman-1.pdf"
-  - "https://scilit.com/publications/3d97e7a859f4f399b8e1dcb63cfe1b2e"
   - "https://www.ifm.eng.cam.ac.uk/research/dstools/value-chain-/"
-  - "https://networth.rhsmith.umd.edu/sites/default/files/_docs/Extract%20of%20Ch.3%20from%20Understanding%20Michael%20Porter.pdf"
-  - "https://www.unife.it/economia/lm.economics/lectures/international-marketing-sustainability/teaching-material-a-a-2019-20/porter-theory-1"
-  - "https://www.taylorfrancis.com/books/9781912281060/chapters/10.4324/9781912281060-9"
   - "https://store.hbr.org/product/from-competitive-advantage-to-corporate-strategy/87307"
   - "https://core.ac.uk/download/201495781.pdf"
   - "https://www.scheller.gatech.edu/directory/research/strategy-innovation/rothaermel/pdf/rothaermelcompetitiveadvantagefinal.pdf"
@@ -44,53 +40,51 @@ Michael E. Porter · 1985 · Strategy · 7-minute read
 
 ## The big idea
 
-Five years after *Competitive Strategy*, Michael Porter, a Harvard Business School professor trained in engineering and business economics, turned from the industry to the individual firm. The earlier book explained which industries are attractive and named three generic strategies. This one asks how a firm actually achieves low cost or differentiation, and how it keeps the lead.
+Michael Porter, a Harvard Business School professor who trained first in aerospace and mechanical engineering and then in business economics, had already analyzed industry structure and set out three generic strategies in *Competitive Strategy* (1980). This companion book, five years later, moves the analysis inside the individual firm. Its question is practical: how does a company actually get lower costs than its rivals, or become different in a way buyers will pay for, and how does it hold that position?
 
-The answer is the value chain. Porter breaks a company into the discrete activities it performs to design, make, sell, deliver and support its product, and treats each activity as a possible source of cost or uniqueness. Advantage comes from the value a firm creates for its buyers beyond what that value costs to create.
-
-Published by the Free Press, the book's 15 chapters open with a recap of the five forces and generic strategies, then cover cost, differentiation, technology and choosing competitors; segmentation and substitution; interrelationships among the units of a diversified company; and finally scenarios, defense and attacking a leader.
+Porter starts from a plain economic claim: "Competitive advantage grows fundamentally out of value a firm is able to create for its buyers that exceeds the firm's cost of creating it." To see where that gap opens, a manager has to stop treating the company as one block and take it apart into the things it does. The value chain is the instrument for that, and the same lens then reaches outward, to the choice of rivals, segments and substitutes, and to the links among the units of a diversified company.
 
 ## Key concepts
 
 ### 1. The value chain and the value system · Transcends
 
-Porter divides a firm into nine categories of activity. Five are primary: inbound logistics, operations, outbound logistics, marketing and sales, and service. Four are support activities that run across them: procurement, technology development, human resource management and firm infrastructure. Advantage seldom comes from one activity alone. Linkages within the chain matter, where the way one activity is performed changes the cost or performance of another. Each firm's chain also sits inside a larger value system of supplier, channel and buyer chains, and these vertical linkages are a source of advantage too.
+Porter sorts everything a firm does into nine generic categories. Five primary activities run from bringing in inputs to serving the buyer after the sale. Four support activities, procurement and technology development among them, serve the whole chain. The categories matter less than the connections between them. A choice made in one activity often shifts the cost or the results of another, and coordinating those links is itself a source of advantage. The firm's own chain is also one piece of a wider value system of supplier, channel and buyer chains, and links across those boundaries count too.
 
-*Why it transcends:* AI is adopted activity by activity, not company-wide, so a map of discrete activities is the natural place to ask where it lowers cost or adds value.
+*Why it transcends:* Companies bring AI in one activity at a time, so a map of discrete activities is the natural place to ask where it lowers cost or adds value.
 
 ### 2. Cost drivers and reconfiguring the chain · Evolves
 
-To understand cost, Porter assigns costs and assets to each activity and asks what drives them. He names ten cost drivers: economies of scale, learning, the pattern of capacity utilization, linkages, interrelationships with sister units, integration, timing, discretionary policies, location and institutional factors such as regulation. A firm gains cost advantage by controlling these drivers better than rivals or by reconfiguring the value chain, performing activities differently. Discretionary policies, such as choices about product features, delivery time and process technology, are the driver most directly in management's hands.
+To analyze cost, Porter assigns costs and assets to each activity and then asks what drives them. He identifies ten cost drivers, among them scale, learning, capacity utilization and location, along with the firm's own policy choices about features, service levels, delivery time and process technology. A firm gets ahead on cost in one of two ways: it manages the drivers better than rivals do, or it reconfigures the chain and performs activities in a different way altogether.
 
 *Why it evolves:* The method holds, but AI changes the weights. Learning and scale in data and models can now outrun scale in plants, and some activities fall close to zero marginal cost.
 
 ### 3. Differentiation and buyer value · Evolves
 
-Differentiation, for Porter, means being unique at something buyers value, enough to earn a price premium that exceeds the extra cost of being unique. Uniqueness has drivers much like those of cost, such as policy choices, linkages, timing, location and learning. Buyer value comes from lowering the buyer's cost or raising the buyer's performance, so the analyst studies the buyer's own value chain. Porter separates use criteria, which reflect that value, from signaling criteria such as reputation, advertising, packaging and even price, which buyers use to infer it.
+In Porter's account, a firm is differentiated when it offers something no rival matches that matters enough to buyers that they pay more for it or buy more of it. Uniqueness has drivers of its own, and it has a cost of its own, which the premium has to cover. To find what buyers value, the analyst studies the buyer's own value chain: a supplier creates value by cutting the buyer's costs or by lifting the buyer's performance. Because buyers often cannot measure that value directly, they infer it from signals such as reputation, advertising, packaging and sometimes price itself.
 
-*Why it evolves:* The distinction sharpens when buyers, or software acting for them, compare specifications directly. Signals may count for less, and proven performance for more.
+*Why it evolves:* Signals may count for less when buyers, or software acting for them, compare specifications and results directly, and demonstrated performance may count for more.
 
 ### 4. Technology as a competitive lever · Transcends
 
-Porter places technology throughout the value chain, not only in research labs, and argues that not every technological change is strategically beneficial. Its weight comes from how it changes a firm's cost or differentiation, how long rivals take to match it, and how it reshapes the structure of the industry. A firm chooses which technologies to develop, whether to lead or follow, since being first has costs as well as benefits, and whether to license.
+Porter treats technology as something embedded in every activity of the chain, the research lab among them. A technology matters strategically when it shifts a firm's cost or differentiation, or when it changes the structure of the industry itself. That leads to a set of choices: which technologies to develop, whether to lead or to follow, and whether to license what the firm has built. He also asks whether a technology is evolving in steady steps or in breaks, and how far its path can be forecast.
 
-*Why it transcends:* These questions fit AI investments closely: whether a lead can be sustained, whether it moves cost or uniqueness, and whether it leaves the industry better or worse for everyone in it.
+*Why it transcends:* These are the questions every AI investment raises: does it move cost or uniqueness, can a lead last when rivals can buy similar tools, and does it leave the industry better or worse for everyone in it.
 
 ### 5. Good competitors · Evolves
 
-Porter argues that some rivals help. Good competitors can increase a firm's own competitive advantage, improve the structure of the industry, help develop the market and deter entry. The aim is not maximum share but the right configuration of rivals. That means keeping good competitors viable, taking care not to damage them while battling bad ones, and where possible turning bad competitors into good ones.
+Porter argues that rivals can be assets. Well-chosen ones make a firm stronger, for instance by helping to build the market or by making the industry less inviting to newcomers. So the aim is the best mix of rivals, and a very large share is rarely the best result. That means telling good competitors from bad ones, keeping the good ones viable, taking care not to wound them while fighting the bad ones, and, where possible, pushing bad competitors toward better behavior.
 
 *Why it evolves:* The logic holds, but platform markets and rapid AI entrants make a stable set of well-behaved rivals harder to arrange or count on.
 
 ### 6. Segmentation and substitution · Transcends
 
-Industry segmentation divides an industry along variables such as product variety, type of buyer, channel and geography, then asks which segments are attractive, how they are related, and whether a firm should focus or target broadly. Substitution treats a product that performs the same function from outside the industry as a competitor. Its threat depends on relative value compared with price, the buyer's switching costs and the buyer's propensity to substitute, and Porter traces the path a substitution follows over time.
+Porter splits an industry into segments along several variables, maps how the segments relate to each other, and asks whether a firm should focus on a few or serve many. A focus strategy is only as good as the segment's attractiveness and the firm's ability to defend it. Substitutes get the same careful treatment. A product from outside the industry that does the same job is a competitor, and its threat depends on how much more it offers for its price and what switching would cost the buyer. Porter traces how a substitution spreads over time, and how a firm can either promote one or defend against it.
 
 *Why it transcends:* Substitution is the question AI forces on many products: whether a buyer gets more value for the price, how costly the switch is, and how quickly adoption will climb.
 
 ### 7. Interrelationships and horizontal strategy · Evolves
 
-For diversified companies, Porter argues that the corporate level adds value by exploiting interrelationships among business units. Tangible interrelationships share value activities, at a cost as well as a benefit. Intangible ones transfer management know-how. Competitor interrelationships arise when the same rivals meet a company in several markets. Horizontal strategy is a coordinated set of goals across related units, and a full chapter covers the organizational impediments in its way.
+In a diversified company, Porter argues, the corporate level earns its keep mainly through the links among business units. Tangible links come from sharing activities, which brings savings and also costs of its own that have to be weighed against them. Intangible links come from transferring know-how between businesses that resemble each other. A third kind arises when the same rivals meet the company in several markets. Horizontal strategy is the coordinated plan across related units, and Porter gives real attention to the organizational obstacles that keep units from cooperating.
 
 *Why it evolves:* Shared data and models are now among the most valuable activities to share across units, but the same coordination costs and turf barriers still apply.
 
@@ -98,11 +92,11 @@ For diversified companies, Porter argues that the corporate level adds value by 
 
 *AI analysis*
 
-*Competitive Advantage* reads well today because it works at the level where AI arrives: the single activity. A company does not "adopt AI" all at once. It changes how it handles inbound logistics, service, sales or technology development, and each change moves a cost driver or a driver of uniqueness. The value chain tells a manager where to look, and the chapter on technology asks whether a gain will last.
+*Competitive Advantage* reads well today because it works at the level where AI arrives: the single activity. A company brings AI in piece by piece, changing how it handles inbound logistics, service, sales or technology development, and each change moves a cost driver or a driver of uniqueness. The value chain tells a manager where to look, and Porter's treatment of technology asks whether a gain will last.
 
-What changes is how long an activity-based edge holds. When the tools that reconfigure a chain are available to every competitor, a cost advantage from a better process can be copied quickly. The book's insistence on linkages points to what still protects a lead: a set of activities that is harder to copy as a whole than any one part.
+What changes is how long an activity-based edge holds. When the tools that reconfigure a chain are available to every competitor, a cost advantage from a better process can be copied quickly. The book's insistence on linkages points to what still protects a lead: a set of activities that is harder to copy as a whole than any one part. That also gives Porter's starting claim a sharper edge. Value created above cost is easy to state, and in an AI market the work is in finding which activities still produce it once everyone has the same tools.
 
-The AI reading here is ours, not the book's.
+This section is our own reading.
 
 Verdict: 3 of 7 key concepts transcend and 4 evolve. None expire.
 
@@ -115,9 +109,9 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 See which activities create your advantage and where AI could change them.
 
 ```text
-Michael Porter's "Competitive Advantage" divides a firm into five primary activities (inbound logistics, operations, outbound logistics, marketing and sales, service) and four support activities (procurement, technology development, human resource management, firm infrastructure). Advantage comes from individual activities and the linkages between them, and from links to supplier, channel and buyer value chains.
+Michael Porter's "Competitive Advantage" breaks a firm into a value chain: five primary activities that run from bringing in inputs to serving the buyer after the sale, and four support activities, such as procurement and technology development, that serve the whole chain. Advantage comes from individual activities and from the links between them, including links to supplier, channel and buyer chains.
 
-Ask me four questions about what my business sells, to whom, and how it gets made and delivered. Then map my activities into the nine categories, mark which ones drive my cost or my differentiation, name the most important linkages, and suggest where AI could reconfigure an activity rather than just speed it up.
+Ask me four questions about what my business sells, to whom, and how it gets made and delivered. Then map my activities into the value chain's primary and support categories, mark which ones drive my cost or my differentiation, name the most important links between activities, and suggest where AI could reconfigure an activity, changing how it is done as well as how fast.
 
 [paste a description of your business here]
 ```
@@ -127,9 +121,9 @@ Ask me four questions about what my business sells, to whom, and how it gets mad
 Find what really drives cost in one activity and how to move it.
 
 ```text
-In "Competitive Advantage," Porter names ten cost drivers: economies of scale, learning, pattern of capacity utilization, linkages, interrelationships with sister units, integration, timing, discretionary policies, location, and institutional factors. A firm wins on cost by controlling these drivers better than rivals or by reconfiguring the value chain.
+In "Competitive Advantage," Porter assigns costs to each activity and asks what drives them. His ten cost drivers include scale, learning, capacity utilization, links to other activities, location and the firm's own policy choices. A firm wins on cost by managing these drivers better than rivals or by reconfiguring the value chain so the activity is done differently.
 
-Ask me three questions about the activity, its biggest costs and how competitors handle it. Then rank the drivers that matter most for this activity, compare my position with a typical rival's, and propose two ways to cut cost: one by controlling a driver and one by reconfiguring how the activity is done.
+Ask me three questions about the activity, its biggest costs and how competitors handle it. Then rank the drivers that matter most for this activity, compare my position with a typical rival's, and propose two ways to cut cost: one by managing a driver and one by reconfiguring how the activity is done.
 
 [paste details of the activity and its costs here]
 ```
@@ -139,9 +133,9 @@ Ask me three questions about the activity, its biggest costs and how competitors
 Check whether a planned feature creates buyer value worth paying for.
 
 ```text
-Porter's "Competitive Advantage" defines differentiation as being unique at something buyers value, enough to earn a premium that exceeds the extra cost of uniqueness. Buyer value comes from lowering the buyer's cost or raising the buyer's performance. Use criteria create value; signaling criteria such as reputation and packaging help buyers infer it.
+Porter's "Competitive Advantage" treats differentiation as offering something rivals don't that buyers value enough to pay more or buy more, with a premium that must cover the extra cost of being different. A supplier creates buyer value by lowering the buyer's cost or raising the buyer's performance, and buyers often judge that value through signals such as reputation, packaging and price.
 
-Ask me three questions about my buyers and how they use my product. Then trace how the idea affects the buyer's own activities, say whether it serves a use criterion or a signaling criterion, estimate whether the premium would exceed the cost, and say how easily a rival could copy it.
+Ask me three questions about my buyers and how they use my product. Then trace how the idea affects the buyer's own activities, say whether it creates real value or mainly sends a signal, estimate whether the premium would exceed the cost, and say how easily a rival could copy it.
 
 [paste your differentiation idea here]
 ```
@@ -151,18 +145,18 @@ Ask me three questions about my buyers and how they use my product. Then trace h
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my strategy analyst, grounded in Michael E. Porter's "Competitive Advantage" (1985). Core ideas: a firm is a value chain of discrete activities, five primary and four support, connected by linkages and set inside a larger value system; cost advantage comes from controlling cost drivers or reconfiguring the chain; differentiation means uniqueness buyers value at a premium above its cost, built on use and signaling criteria; technology matters when it changes cost or differentiation in a way rivals cannot quickly match; good competitors, segment choices, the threat of substitutes and interrelationships among business units all shape advantage.
+You are my strategy analyst, grounded in Michael E. Porter's "Competitive Advantage" (1985). Core ideas: advantage comes from creating more value for buyers than it costs to create; a firm is a value chain of discrete activities, five primary and four support, connected by links and set inside a larger value system; cost advantage comes from managing cost drivers or reconfiguring the chain; differentiation means uniqueness buyers value enough to pay a premium above its cost, judged partly through signals; technology matters when it changes cost, differentiation or industry structure; good competitors, segment choices, the threat of substitutes and links among business units all shape advantage.
 
-When I bring you a plan or decision: name the activities it touches, the cost or uniqueness drivers it moves, how sustainable the gain is, and whether it weakens a linkage. Keep a running note in this project of my value chain, my main cost and uniqueness drivers, my substitutes and my key competitors.
+When I bring you a plan or decision: name the activities it touches, the cost or uniqueness drivers it moves, how sustainable the gain is, and whether it weakens a link between activities. Keep a running note in this project of my value chain, my main cost and uniqueness drivers, my substitutes and my key competitors.
 ```
 
 ## Critiques and caveats
 
-Omar Aktouf and colleagues (2005) argue that the value chain treats a firm as the sum of separable parts and leaves out corporate culture, worker morale and team spirit, and, following Jeremy Klein, they call Porter's definition of competitive advantage tautological. The resource-based view, set out by Jay Barney in 1991, places advantage in valuable, rare, hard-to-imitate resources rather than in activities and position. Writers on technology-intensive industries, such as Frank Rothaermel, stress that advantages there are temporary and must be renewed through continued innovation. Our own caveats: the book is long and dense, and much of its corporate strategy material assumes the large diversified firm of the 1980s.
+Omar Aktouf, Miloud Chenoufi and W. David Holford (2005) argue that the value chain analyzes a firm as separate parts and so misses culture, worker morale and team spirit; citing Jeremy Klein, they call Porter's definition of advantage circular. Marvin Lieberman notes that the book never actually defines competitive advantage and describes it instead as low cost, differentiation or a successful focus, and he cites Richard Rumelt's call for a clear definition. Frank Rothaermel, writing on technology-intensive industries alongside Jay Barney's 1991 resource criteria, argues that a lasting advantage there comes only from continued innovation. Our own caveat: much of the corporate material assumes the large diversified firm of the 1980s.
 
 ## Read it or skip it
 
-**Read the full book** if you work on operations, cost or pricing strategy and want the full method for tracing advantage to specific activities, including the chapters on technology and substitution. **Skip it** if you want the gist; Porter's 1987 *Harvard Business Review* article "From Competitive Advantage to Corporate Strategy" covers the value chain and sharing activities across units in far fewer pages.
+**Read the full book** if you work on operations, cost or pricing strategy and want the full method for tracing advantage to specific activities, including its treatment of technology and substitution. **Skip it** if you want only the gist: the publisher's free excerpt of the opening chapter recaps the generic strategies and previews the value chain, and Porter's 1987 *Harvard Business Review* article "From Competitive Advantage to Corporate Strategy" covers sharing activities and transferring skills across business units in far fewer pages.
 
 ## Related books
 
@@ -173,7 +167,7 @@ Omar Aktouf and colleagues (2005) argue that the value chain treats a firm as th
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-11-26 by a separate review pass. The check confirmed the book's structure, value chain categories and cost drivers against the publisher's table of contents and course notes, moved competitor selection into the book's first part, and softened the lists for technology, uniqueness drivers and good competitors to what more than one source supports. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. This pass confirmed the opening quote, the cost drivers, the buyer-value and signaling ideas and the critiques against the publisher's excerpt, the table of contents, course notes and the critics' papers, and it cut or softened the details on management control of policies and the costs of sharing that no listed source confirms. Not a substitute for reading the book.
 
 ## How it made the list
 

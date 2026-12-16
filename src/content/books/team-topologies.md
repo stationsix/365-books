@@ -92,7 +92,7 @@ To split a system among teams, the authors look for fracture planes, natural sea
 
 *AI analysis*
 
-This is our reading, not Skelton and Pais's.
+This section is our own reading.
 
 The book's core idea is cognitive load, and it gains weight as AI tools join teams. A team that uses AI assistants can produce more code, documents and changes, but every output still has to be understood, reviewed and owned by someone. Whether a team can hold its responsibilities in mind is the question to ask first.
 

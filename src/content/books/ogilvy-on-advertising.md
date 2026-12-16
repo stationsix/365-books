@@ -92,7 +92,7 @@ Much of the book is advice for specific formats. In print, avoid headlines in ca
 
 *AI analysis*
 
-This is our reading, not the author's. Ogilvy died in 1999, before today's AI existed, so he could not have had a view on it, and none is credited to him here.
+This section is our own reading. Ogilvy died in 1999, before today's AI existed, so he could not have had a view on it, and none is credited to him here.
 
 The book's core holds up well. AI can draft a thousand headlines in a minute, which makes Ogilvy's demands harder to dodge: study the product until you find a true, specific fact; decide what the product does and who it is for; and check whether the ad sells rather than whether the room liked it. His Ford case is a useful warning for teams that read high engagement as success.
 

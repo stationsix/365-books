@@ -93,7 +93,7 @@ The book describes three phases: making something people want, marketing somethi
 
 *AI analysis*
 
-This is our reading, not the authors'. *Traction* came out in 2014 and 2015, and the sources we used say nothing about the authors' views on AI, so nothing here speaks for them.
+This section is our own reading. *Traction* came out in 2014 and 2015, and the sources we used say nothing about the authors' views on AI, so nothing here speaks for them.
 
 The method holds up better than the catalog. The core claim, that startups die for lack of customers rather than lack of product, has more force when a working prototype can take a weekend: if building is cheap, distribution becomes the hard part. The 50% rule and Bullseye both assume that testing should be cheap and fast, and AI tools make many tests cheaper still, from drafting ad variants to building a small free tool for engineering as marketing.
 

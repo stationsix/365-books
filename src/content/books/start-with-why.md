@@ -73,7 +73,7 @@ Sinek catalogs the familiar levers for driving a sale, from discounts and promot
 
 ### 4. Early adopters and the tipping point · Evolves
 
-Sinek borrows Everett Rogers's law of diffusion of innovations. Mass-market success, he argues, comes only after an idea wins the early adopters and reaches roughly 15 to 18 percent of the market, and early adopters buy on belief, not features. In the talk his cautionary case is TiVo: a superior, well-funded product, he says, sold as a list of features, and a commercial failure.
+Sinek borrows Everett Rogers's law of diffusion of innovations. Mass-market success, he argues, comes only after an idea wins the early adopters and reaches roughly 15 to 18 percent of the market, and early adopters buy on belief more than on features. In the talk his cautionary case is TiVo: a superior, well-funded product, he says, sold as a list of features, and a commercial failure.
 
 *Why it evolves:* Adoption curves still matter, but some AI tools have reached millions of users in weeks, so the early adopters a product must win can arrive, and leave, much faster.
 
@@ -99,13 +99,13 @@ As organizations scale, Sinek argues, the message grows louder about what they m
 
 *AI analysis*
 
-This is our reading, not the author's; the book predates current AI tools, and we don't guess how Sinek views them.
+This section is our own reading; the book predates current AI tools, and we don't guess how Sinek views them.
 
 The book's commercial claim gets more interesting as AI lowers the cost of making things. When competent products, copy and features can be produced quickly by anyone, differentiation on what weakens and the reasons an organization exists carry more weight with customers and employees. The celery test also gains use: AI produces options faster than any team can pursue them, and a clear purpose is a quick way to drop most of them.
 
 The weak spot is the same as in 2009. A stated why is easy to write and easy to fake, and AI makes purpose statements cheaper still. The book's own test, consistency between belief and behavior, is the one that matters, and customers can increasingly check it against what a company does.
 
-The brain-science argument should be read as a metaphor, not science.
+The brain-science argument should be read as a metaphor for how people decide, since the brain model under it has been abandoned.
 
 Verdict: 3 of 7 key concepts transcend, 3 evolve and 1 expires. Still the most widely shared language for leading with purpose, best taken with its evidence discounted.
 

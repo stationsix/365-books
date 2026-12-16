@@ -37,7 +37,7 @@ joe_note: null
 
 ## At a glance
 
-**Most small businesses have an offer problem, not a marketing problem: pick buyers in real pain, then build a package so much more valuable than its price that it cannot be compared with anything else, and price competition stops mattering.**
+**Most small businesses lose on price because they sell the same thing as everyone else. Hormozi's fix is to pick buyers in real pain and build a package worth so much more than its price that nothing compares, so price competition stops mattering.**
 
 Alex Hormozi · 2021 · Marketing and Brand · 7-minute read
 
@@ -91,7 +91,7 @@ Hormozi's finishing moves share one aim: make saying yes feel safer and more rew
 
 *AI analysis*
 
-This is our reading, not the author's. The book says nothing about AI. Hormozi has spoken about it since: the show notes for his Diary of a CEO episode of July 20, 2026 say he argued that handing off your hardest thinking to AI leaves you weaker, and that only reality and reputation remain as advantages AI cannot wear down. What follows is ours.
+This section is our own reading. The book says nothing about AI. Hormozi has spoken about it since: the show notes for his Diary of a CEO episode of July 20, 2026 say he argued that handing off your hardest thinking to AI leaves you weaker, and that only reality and reputation remain as advantages AI cannot wear down. What follows is ours.
 
 The book holds up better than its loud packaging suggests. The value equation and the market-first rule describe how buyers decide, and nothing about AI changes that. What changes is the cost side. Many of the delivery vehicles Hormozi lists, such as templates, checklists, coaching calls and done-for-you work, are now cheap for anyone to produce. That cuts both ways: an owner can stack a much richer offer for the same cost, and a competitor can copy it in weeks. The lasting edge moves toward what AI cannot fake: proof of results, a guarantee the business can afford to honor, and a niche understood deeply.
 
@@ -149,7 +149,7 @@ When I bring a pricing change, a new package or a launch, check it against these
 
 ## Critiques and caveats
 
-The frameworks come from Hormozi's own businesses, not from research. Lucio Buffalmano of The Power Moves doubts that many firms can charge the prices the book urges, and notes that IKEA and Walmart grew large on low prices. Ivana Taylor of Small Business Trends points out that his firm works only with companies above $3 million in sales, a bar most solo owners probably cannot clear, and that the book links to a free companion course as part of a sales funnel. Writer Amy Suto adds that the examples come from gyms, agencies and supplement brands, so readers in other trades must do the translating.
+The frameworks come from Hormozi's own businesses, with little research behind them. Lucio Buffalmano of The Power Moves doubts that many firms can charge the prices the book urges, and notes that IKEA and Walmart grew large on low prices. Ivana Taylor of Small Business Trends points out that his firm works only with companies above $3 million in sales, a bar most solo owners probably cannot clear, and that the book links to a free companion course as part of a sales funnel. Writer Amy Suto adds that the examples come from gyms, agencies and supplement brands, so readers in other trades must do the translating.
 
 ## Read it or skip it
 

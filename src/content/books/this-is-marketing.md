@@ -95,7 +95,7 @@ Advertising is unearned attention, aimed at people already overloaded with ads. 
 
 *AI analysis*
 
-This is our reading, not the author's. Godin has spoken about AI separately: in a Motley Fool podcast interview published in June 2025, he said he uses an AI model to find inconsistencies in long documents and to generate extra ideas but never has it write for him, and that people doing average work for average pay should expect to be replaced. What follows is ours.
+This section is our own reading. Godin has spoken about AI separately: in a Motley Fool podcast interview published in June 2025, he said he uses an AI model to find inconsistencies in long documents and to generate extra ideas but never has it write for him, and that people doing average work for average pay should expect to be replaced. What follows is ours.
 
 The book has aged well because its central claim, that marketing is service to a chosen group, does not depend on any channel. If anything, AI strengthens the argument against mass. Content and ads now cost almost nothing to make, so average work is cheap and everywhere, and the work that stands out is aimed at a group the maker understands deeply.
 

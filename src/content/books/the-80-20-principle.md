@@ -97,7 +97,7 @@ The book's later chapters apply the principle beyond the office. Most happiness,
 
 *AI analysis*
 
-This is our reading, not the author's.
+This section is our own reading.
 
 *The 80/20 Principle* is a book about selection, and AI changes the cost of everything except selection. Cheaper output means more output of uneven value, and more need to ask which small part of it matters. Koch's central claim, that results are lopsided, gets stronger in that world, not weaker: digital markets can concentrate rewards even more than the carpets and catalogs of his examples.
 

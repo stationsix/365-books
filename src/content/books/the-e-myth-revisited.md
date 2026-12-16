@@ -96,7 +96,7 @@ Gerber's program has seven steps, and it starts with the owner's life, not the c
 
 *AI analysis*
 
-This is our reading, not the author's. *The E-Myth Revisited* came out in 1995, and the sources we used say nothing about Gerber's views on AI, so nothing here speaks for him.
+This section is our own reading. *The E-Myth Revisited* came out in 1995, and the sources we used say nothing about Gerber's views on AI, so nothing here speaks for him.
 
 The book's diagnosis holds up well. AI tools make it easier than ever to be a productive technician, which is exactly the trap Gerber describes: more output, same overwhelmed owner. The cure also reads well today. An operations manual that says how every task is done is, in effect, a set of instructions, and instructions are what AI tools need to take work off an owner's plate.
 

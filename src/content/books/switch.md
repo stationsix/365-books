@@ -103,7 +103,7 @@ People blame character when the situation is at fault, the fundamental attributi
 
 *AI analysis*
 
-This is our reading, not the authors'; we don't guess how the Heaths view AI.
+This section is our own reading; we don't guess how the Heaths view AI.
 
 Bringing AI into a team is a textbook *Switch* problem. The Rider usually agrees: the analysis says the tools save time. The Elephant often does not: the change touches pride, habits and fear of looking slow. Much of what looks like resistance to AI tools is unclear direction (use it for what, exactly?), and much of what looks like a people problem is a path problem, such as tools three clicks away from the work.
 

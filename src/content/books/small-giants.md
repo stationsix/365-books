@@ -103,7 +103,7 @@ One of Burlingham's tests was that a company had not grown past the point where 
 
 *AI analysis*
 
-This is our reading, not the author's. *Small Giants* came out in 2005, and the sources we used say nothing about Burlingham's views on AI, so nothing here speaks for him.
+This section is our own reading. *Small Giants* came out in 2005, and the sources we used say nothing about Burlingham's views on AI, so nothing here speaks for him.
 
 The book's central claim ages well. In 2005, staying small usually meant giving up reach and output; the small giants accepted that trade for quality, control and a good place to work. Today a few people with AI tools can serve far more customers than a firm their size once could, so the trade is less painful and the book's choice is open to more founders. What it adds to the stay-small shelf, beside *Rework*, is reporting on many companies in very different trades, from brewing and records storage to construction and precision hinges.
 

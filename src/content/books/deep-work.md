@@ -89,7 +89,7 @@ Shallow work cannot be abolished, so Newport fences it in. He assigns the whole 
 
 *AI analysis*
 
-This is our reading, not the author's.
+This section is our own reading.
 
 *Deep Work* was written against email, instant messaging and social feeds, but its core claim travels well. If AI makes routine knowledge work cheap, the value moves further toward what Newport describes as hard to copy: learning difficult things quickly and producing work of real quality. Attention residue and the training of concentration are about how human minds work, not about any particular gadget.
 

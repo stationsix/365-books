@@ -101,7 +101,7 @@ The final step replaces most oversight with context. Managers explain the strate
 
 *AI analysis*
 
-This is our reading, not the authors'.
+This section is our own reading.
 
 The central bet holds up: if people have the context and the judgment to use it, rules and approvals cost more than they save. Delegating to AI agents rewards what the book teaches managers: state the goal, the stakes and the constraints, then let the work happen. A vague brief fails with software as fast as with people.
 

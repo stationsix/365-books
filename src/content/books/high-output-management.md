@@ -24,7 +24,7 @@ joe_note: null
 
 ## At a glance
 
-**A manager's job is output, not activity: the output of the team and of everyone the manager influences, raised by choosing the few activities with the most leverage.**
+**A manager is judged by output: the output of the team and of everyone the manager influences, raised by choosing the few activities with the most leverage.**
 
 Andrew S. Grove · 1983 · Management, Teams and Culture · 7-minute read
 
@@ -70,7 +70,7 @@ Meetings are the medium of managerial work, Grove argues, so they should be run 
 
 ### 6. Task-relevant maturity · Evolves
 
-How closely to manage someone depends on their task-relevant maturity: their experience and track record with the specific task, not their seniority overall. Low maturity calls for structure and clear instructions. Medium maturity calls for two-way communication and support. High maturity calls for agreed objectives and monitoring, with the manager staying out of the way. The same person can need different styles on different tasks.
+How closely to manage someone depends on their task-relevant maturity: their experience and track record with the specific task, whatever their seniority overall. Low maturity calls for structure and clear instructions. Medium maturity calls for two-way communication and support. High maturity calls for agreed objectives and monitoring, with the manager staying out of the way. The same person can need different styles on different tasks.
 
 *Why it evolves:* AI tools can shorten the climb on routine tasks while making a skilled person's judgment more decisive on hard ones. The idea also gives a manager a useful way to think about how much oversight an AI agent needs on a given task.
 
@@ -113,7 +113,7 @@ Ask me three questions about my role and team. Then sort last week's activities 
 Decide how closely to manage each person on each task.
 
 ```text
-Andrew Grove ("High Output Management") says management style should depend on task-relevant maturity: a person's experience with the specific task, not their seniority. Low maturity needs structure and clear instructions; medium needs two-way communication and support; high needs agreed objectives and light monitoring.
+Andrew Grove ("High Output Management") says management style should depend on task-relevant maturity: a person's experience with the specific task, whatever their seniority. Low maturity needs structure and clear instructions; medium needs two-way communication and support; high needs agreed objectives and light monitoring.
 
 Ask me about each person on my team and the main tasks they own. Then rate their maturity on each task, recommend a style for each, and point out where I'm probably over- or under-managing. Include any tasks I've handed to AI tools and how much oversight each needs.
 ```

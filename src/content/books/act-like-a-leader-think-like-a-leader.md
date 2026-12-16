@@ -87,7 +87,7 @@ Ibarra presents stepping up as a process of trial and error rather than a plan t
 
 *AI analysis*
 
-This is our reading, not the author's; the book predates current AI tools, and we don't guess how she views them.
+This section is our own reading; the book predates current AI tools, and we don't guess how she views them.
 
 The book's sharpest fit with the present is Jacob's problem: roles are being rewritten faster than titles or job descriptions, so the do-it-yourself transition is turning from an occasional event into a common one, and Ibarra's warning that working harder at the old job won't help lands with more force.
 

@@ -11,6 +11,7 @@ Every book file follows this exact structure. The books in `src/content/books/` 
 - Prompts in "Apply it with AI" carry the book's key ideas inside the prompt, ask about the reader's situation first, and end with a [paste ... here] slot when they need the reader's material.
 - Reader-facing text stays tool-neutral ("your AI assistant"), never naming a specific AI product. "Written by Claude (Anthropic)" in the disclosure stays: that is authorship.
 - The site build checks the fixed section headings, 5 to 7 key concepts, and that `tags` match the headings; a mismatch fails the build.
+- No contrast reframes: don't describe a thing by what it isn't ("X, not Y", "not X but Y", "it isn't X, it's Y"). Say what it is. `npm run check` flags each one. (Joe, 2026-12-16: this reads as AI speak.)
 - No em dashes. No invented facts. Every summary passes a separate verification pass before status becomes "verified".
 
 ## Original words (copyright)

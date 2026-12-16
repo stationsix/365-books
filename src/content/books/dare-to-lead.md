@@ -96,7 +96,7 @@ The last skill set is about getting back up after a fall, in three stages. The r
 
 *AI analysis*
 
-This is our reading, not the author's; the book predates current AI tools, and we don't guess Brown's view of them from it.
+This section is our own reading; the book predates current AI tools, and we don't guess Brown's view of them from it.
 
 *Dare to Lead* is about the parts of leadership that stay human because they involve exposure: saying the hard thing, admitting a gap, owning a mistake in front of others. AI changes the texture of that exposure. A leader can now hide behind a polished answer from a tool, which is new armor of an old kind, the knower's. Teams can get feedback from systems without anyone sitting across from them, which makes the clear, kind conversation rarer and more valuable.
 

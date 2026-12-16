@@ -96,7 +96,7 @@ To make people act, the Heaths argue, make them feel something for one person ra
 
 *AI analysis*
 
-This is our reading, not the authors'. We found no documented public statement from Chip or Dan Heath about AI, so none is credited to them here.
+This section is our own reading. We found no documented public statement from Chip or Dan Heath about AI, so none is credited to them here.
 
 The six traits hold up well. The Curse of Knowledge is a problem of not being able to un-know something, and an AI assistant can play the naive listener: asked to read a draft as a newcomer would, it can say where it got lost. That does not cure the curse, since the writer still has to choose the listener, but it makes the test cheap.
 

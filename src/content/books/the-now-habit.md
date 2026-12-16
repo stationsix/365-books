@@ -92,7 +92,7 @@ Fiore borrows from Mihaly Csikszentmihalyi's research on flow to describe the st
 
 *AI analysis*
 
-This is our reading, not the author's; the book was written decades before today's AI assistants.
+This section is our own reading; the book was written decades before today's AI assistants.
 
 Fiore's central claim sits well with AI-era work. If procrastination is about fear of starting and of being judged, then tools that make the work faster do not remove the cause. They may even sharpen it: when a first draft takes seconds, there is less excuse for delay and more pressure on the judgment the person still has to make. An assistant can also become a new place to hide: asking for one more outline instead of doing the hard part is mood repair in a new form.
 

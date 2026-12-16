@@ -97,7 +97,7 @@ Horowitz defines politics as people advancing their careers or agendas by means 
 
 *AI analysis*
 
-This is our reading, not the author's. The book was written before today's AI tools and says nothing about them, so the judgments below are ours alone.
+This section is our own reading. The book was written before today's AI tools and says nothing about them, so the judgments below are ours alone.
 
 The core of the book is the leader's state of mind and honesty, and neither depends on technology. The Struggle, the refusal of silver bullets and telling the team the truth read as clearly now as in 2014. If anything, rapid technical change puts more founders into the Struggle and more companies into wartime.
 

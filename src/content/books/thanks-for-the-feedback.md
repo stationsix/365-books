@@ -99,7 +99,7 @@ Stone and Heen urge people to seek feedback out, and suggest a sharper question 
 
 *AI analysis*
 
-This is our reading, not the authors'; the book predates current AI tools.
+This section is our own reading; the book predates current AI tools.
 
 The book's core claim, that the receiver controls whether feedback does any good, gets stronger as feedback gets cheaper. Comments now arrive all day from writing tools, code reviewers and dashboards as well as people. The skills Stone and Heen teach, asking which kind of feedback this is, understanding it before judging it and keeping a single comment at its actual size, apply to all of it.
 

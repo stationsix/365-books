@@ -103,7 +103,7 @@ Part Three scales the argument up. Teams have an emotional reality of their own,
 
 *AI analysis*
 
-This is our reading, not the authors'. The book was written before current AI tools, and we don't guess how its authors view them.
+This section is our own reading. The book was written before current AI tools, and we don't guess how its authors view them.
 
 The book's bet, that a leader's emotional impact matters more than most leaders think, looks stronger as software takes on more analysis and routine direction. What is left for a human leader is much of what the book describes: setting a mood people can work in, painting a direction, coaching and holding a team together through hard news.
 

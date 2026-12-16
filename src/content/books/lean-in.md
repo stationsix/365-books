@@ -69,7 +69,7 @@ Its starting point is a number that would not move. Women had been half of US co
 
 Sandberg argues that girls learn early that ambition in a woman reads as a flaw: a girl who takes charge gets called bossy, a word rarely aimed at boys. By working age, fewer women than men aim for the top jobs, and fear, including the fear of not being liked, does much of the holding back. Her counter is a poster that hung at Facebook and gives her first chapter its subtitle: "What would you do if you weren't afraid?" Leaning in, for her, means being ambitious in whatever someone chooses to pursue.
 
-*Why it transcends:* An AI assistant can draft the case for a promotion, but it can't supply the wanting; the fear of seeming bossy acts on that decision, not on the wording.
+*Why it transcends:* An AI assistant can draft the case for a promotion, but it can't supply the wanting; the fear of seeming bossy works on that decision, upstream of any wording.
 
 ### 2. Putting yourself forward before you feel ready · Transcends
 
@@ -89,7 +89,7 @@ In a classroom experiment she cites, students read a case about a real entrepren
 
 *Why it evolves:* The double standard can now sit inside tools trained on past reviews and hiring choices, so the systems need checking too.
 
-### 5. Advocates, not just advisers · Evolves
+### 5. Advocates as well as advisers · Evolves
 
 Sandberg argues that treating the hunt for a mentor as the key to success breeds dependence, much like waiting for Prince Charming. Mentors tend to pick protégés by performance and potential, so the surer route is to excel first, then bring a mentor only the questions that can't be answered alone. She separates mentors, who advise, from sponsors, who use their influence to advocate for someone. Many senior men also hesitate to meet one on one with junior women, cutting women off from ties that lead to promotions.
 
@@ -97,13 +97,13 @@ Sandberg argues that treating the hunt for a mentor as the key to success breeds
 
 ### 6. Careers that move sideways · Transcends
 
-Sandberg borrows a metaphor from Fortune's Pattie Sellers: a career is a jungle gym, not a ladder, and "there are many ways to get to the top of a jungle gym." Sideways moves and even steps down can lead somewhere, which suits people who take breaks or change fields. She recommends pairing a long-term dream that need not be realistic with an 18-month plan. Eric Schmidt, then Google's CEO, told her that fast growth was the only criterion that mattered in choosing a job: take a seat on a rocket ship, whatever the seat.
+Sandberg borrows a metaphor from Fortune's Pattie Sellers that swaps the career ladder for a jungle gym: "there are many ways to get to the top of a jungle gym." Sideways moves and even steps down can lead somewhere, which suits people who take breaks or change fields. She recommends pairing a long-term dream that need not be realistic with an 18-month plan. Eric Schmidt, then Google's CEO, told her that fast growth was the only criterion that mattered in choosing a job: take a seat on a rocket ship, whatever the seat.
 
 *Why it transcends:* Careers have only grown less linear since 2013, and a long dream paired with a short plan suits a job market that keeps reshaping roles.
 
 ### 7. An equal partnership at home · Transcends
 
-Sandberg ranks the choice of a life partner, whether to have one and whom, above any other career decision a woman makes. Working mothers still do more than their share at home, and she argues that equality at work depends on equality there: in her equal world, men run half of homes as women run half of companies and countries. She urges women to treat partners as fully capable rather than correcting how they do the work. Doing it all is a myth; the aim is a life that is sustainable and fulfilling, not perfect.
+Sandberg ranks the choice of a life partner, whether to have one and whom, above any other career decision a woman makes. Working mothers still do more than their share at home, and she argues that equality at work depends on equality there: in her equal world, men run half of homes as women run half of companies and countries. She urges women to treat partners as fully capable rather than correcting how they do the work. Doing it all is a myth; the aim is a life that is sustainable and fulfilling, and it need not be perfect.
 
 *Why it transcends:* Software can schedule the school run but not split it; which partner carries the home load still shapes who has room to lead at work.
 
@@ -111,7 +111,7 @@ Sandberg ranks the choice of a life partner, whether to have one and whom, above
 
 *AI analysis*
 
-This is our reading, not the author's. *Lean In* came out in 2013, before current AI tools, and we don't guess Sandberg's view of them from the book.
+This section is our own reading. *Lean In* came out in 2013, before current AI tools, and we don't guess Sandberg's view of them from the book.
 
 The book's strongest parts are about acts only a person can perform: wanting the bigger job, sitting at the table, choosing a partner who shares the load. Tools can draft a raise request, but they can't decide to make the ask; the barrier Sandberg describes was rarely the wording.
 

@@ -98,7 +98,7 @@ Senge argues that teams are the fundamental learning unit: unless teams can lear
 
 *AI analysis*
 
-This is our reading, not Senge's.
+This section is our own reading.
 
 The core claim, that structure drives behavior, fits the AI era well. Automated agents in ordering, pricing or hiring add fast feedback loops and new delays, and can produce the beer game's swings faster.
 

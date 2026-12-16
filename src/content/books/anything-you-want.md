@@ -113,7 +113,7 @@ By 2001 CD Baby had eight employees and Sivers was still fielding every question
 
 *AI analysis*
 
-This is our reading, not the author's. The book came out in 2011 and is not about AI, though Sivers has since written about it on his own site. In a page dated September 28, 2026, he says he never has AI write as him, though he uses language models to answer questions, help with programming and write tests for code he wrote himself (sive.rs/ai). In a December 2024 post he said he is writing down his thinking and worldview for human readers and for the AI models that will take in his words (sive.rs/getme). Beyond those pages, nothing here speaks for him.
+This section is our own reading. The book came out in 2011 and is not about AI, though Sivers has since written about it on his own site. In a page dated September 28, 2026, he says he never has AI write as him, though he uses language models to answer questions, help with programming and write tests for code he wrote himself (sive.rs/ai). In a December 2024 post he said he is writing down his thinking and worldview for human readers and for the AI models that will take in his words (sive.rs/getme). Beyond those pages, nothing here speaks for him.
 
 The book's real subject is restraint, the scarce skill when tools are plentiful. In 1998 Sivers's limits came built in: building took days and money was short. AI removes those brakes, so each idea now works as one chosen on purpose: the perfect-world list says what not to build, the HELL YEAH rule what not to start, exclusion whom not to serve, and the profit-sharing story what not to hand off unchecked. The four that evolve do so because costs changed; the three that transcend are about values, which no tool supplies.
 

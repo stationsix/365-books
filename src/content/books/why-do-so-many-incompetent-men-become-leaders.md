@@ -98,7 +98,7 @@ The final chapter asks the question organizations skip: what did this leader act
 
 *AI analysis*
 
-This is our reading, not the author's. Chamorro-Premuzic has written widely on AI and talent, including a later book, *I, Human* (2023). In a 2019 interview about this book he said AI could help measure leaders' performance more objectively, while human emotional skills would matter most. The analysis below is our own house view.
+This section is our own reading. Chamorro-Premuzic has written widely on AI and talent, including a later book, *I, Human* (2023). In a 2019 interview about this book he said AI could help measure leaders' performance more objectively, while human emotional skills would matter most. The analysis below is our own house view.
 
 The book's core problem gets sharper in the AI era. Confidence, polish and a compelling story are becoming cheap to produce, while the work AI cannot do for a leader, building trust, judging people, holding back an ego, is still hard to see from outside. That widens the gap he describes between what gets someone picked and what makes them good.
 

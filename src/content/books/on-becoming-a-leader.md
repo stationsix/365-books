@@ -57,7 +57,7 @@ Warren Bennis came to leadership studies by an unusual route. He was a decorated
 
 ### 1. Leaders invent themselves · Transcends
 
-The book's founding claim is that leadership is learned, and that the person who does most of the teaching is the leader. Schools, employers and mentors help, but in Bennis's account they can supply skills and examples, not the character and vision that make someone worth following. Those have to be built by the person, which is why he describes leaders as inventing themselves. Other people are sources to learn from, not the makers of a leader. Hardship counts for a lot: what separates his leaders is less what happened to them than what they took from their setbacks.
+The book's founding claim is that leadership is learned, and that the person who does most of the teaching is the leader. Schools, employers and mentors help, but in Bennis's account what they supply is skills and examples. The character and vision that make someone worth following have to be built by the person, which is why he describes leaders as inventing themselves. Other people are sources to learn from; making a leader is the leader's own job. Hardship counts for a lot: what separates his leaders is less what happened to them than what they took from their setbacks.
 
 *Why it transcends:* Character and judgment still have to be built by the person who uses them, and no course or tool can do that work for them.
 
@@ -77,7 +77,7 @@ Bennis names a short set of qualities his leaders share: a guiding vision, passi
 
 Most people, Bennis argues, are shaped by their circumstances, and leaders learn to shape theirs. His cautionary case in the 20th anniversary edition is an executive he calls Ed, a hard-driving company man with strong results and weak people skills, whom Bennis advised against making chief executive. Ed, in his terms, had surrendered to the context. Norman Lear, who built television comedies around real Americans rather than stock characters, stands for the opposite. Mastering the context starts with seeing it clearly, then leans on the inner work the book keeps returning to: an honest inner voice, good mentors and a vision worth committing to. Turbulence becomes a chance to learn.
 
-*Why it evolves:* The context now changes faster, and includes the tools themselves, so mastering it means understanding how new technology reshapes the work, not only the market or the culture.
+*Why it evolves:* The context now changes faster, and includes the tools themselves, so mastering it means understanding how new technology reshapes the work as well as the market and the culture.
 
 ### 5. Managers versus leaders · Expires
 
@@ -87,13 +87,13 @@ The book's best-known passage is a list of twelve contrasts between managing and
 
 ### 6. Trust through constancy and congruity · Transcends
 
-Winning people over, for Bennis, comes down to trust, and trust comes from how a leader behaves over time. He stresses constancy, meaning the leader springs no surprises on the people who follow, and congruity, meaning conduct matches words. Followers judge a leader by patterns, not speeches, and a leader who says one thing and does another loses them however good the vision is.
+Winning people over, for Bennis, comes down to trust, and trust comes from how a leader behaves over time. He stresses constancy, meaning the leader springs no surprises on the people who follow, and congruity, meaning conduct matches words. Followers judge a leader by patterns of conduct, which count for more than any speech, and a leader who says one thing and does another loses them however good the vision is.
 
 *Why it transcends:* Consistency between words and actions is still how people decide whom to trust, whatever channel the words arrive through.
 
 ### 7. Organizations that grow leaders · Evolves
 
-Bennis also looks past the individual to the institutions around them. How much leadership talent shows up, he argues, depends heavily on how the organization responds to it. He faulted the companies of his day for managing small matters and short-term results instead of leading, and argued for moving away from traditional hierarchy toward a flatter structure with capable leaders at every level, not only at the top.
+Bennis also looks past the individual to the institutions around them. How much leadership talent shows up, he argues, depends heavily on how the organization responds to it. He faulted the companies of his day for managing small matters and short-term results instead of leading, and argued for moving away from traditional hierarchy toward a flatter structure with capable leaders at every level.
 
 *Why it evolves:* Leadership spread through an organization is now a common goal, and the open question is how organizations grow leaders when much of the routine work that once trained them is automated.
 
@@ -101,7 +101,7 @@ Bennis also looks past the individual to the institutions around them. How much 
 
 *AI analysis*
 
-This is our reading, not the author's. Bennis died in 2014, before current AI tools, and we don't guess what he would have thought of them.
+This section is our own reading. Bennis died in 2014, before current AI tools, and we don't guess what he would have thought of them.
 
 The book's center holds up well. Its claim that leadership is self-invention, built from self-knowledge, reflection and the lessons of hard experience, is about the parts of leading that a machine cannot do for you. If anything, tools that produce fluent plans and polished messages on demand make Bennis's questions sharper: what do you actually believe, and does your conduct match it?
 

@@ -104,7 +104,7 @@ New practices are fragile, and until new behaviors are rooted in social norms an
 
 *AI analysis*
 
-This is our reading, not the author's; the book predates current AI tools.
+This section is our own reading; the book predates current AI tools.
 
 Many leaders are now running the kind of transformation this book describes: bringing AI into how work gets done. Urgency is rarely missing; the risk is panic, which Kotter's later book *A Sense of Urgency* (2008) calls false urgency. The commonest failure is the one in his fourth and fifth stages: a vision announced in a memo, contradicted by leaders who don't use the tools themselves, and blocked by systems and skills nobody updated.
 

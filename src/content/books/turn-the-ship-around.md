@@ -94,7 +94,7 @@ Marquet distinguishes the two. Empowerment, as most organizations practice it, i
 
 *AI analysis*
 
-This is our reading, not the author's; the book predates current AI tools.
+This section is our own reading; the book predates current AI tools.
 
 Few leadership books map as directly onto working with AI as this one. Marquet's problem was a captain who could not know everything about his own ship, so he redesigned how decisions flowed. Leaders who direct AI agents and fast-moving teams face a similar gap: the information sits closer to the work than to the boss.
 

@@ -91,7 +91,7 @@ Exercise, Pang argues, is a form of rest: knowledge work is physically demanding
 
 *AI analysis*
 
-This is our reading, not the author's; the book was published before today's AI assistants became common.
+This section is our own reading; the book was published before today's AI assistants became common.
 
 *Rest* reads well against the AI-era promise of more output. If assistants draft, summarize and search, the scarce input is the few hours of focused judgment a person can give each day, which is exactly what Pang says to protect. His four hours were never the whole workday; they were the core, with lighter tasks around them, and AI can now take more of that lighter work.
 

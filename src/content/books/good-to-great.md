@@ -114,7 +114,7 @@ However dramatic the result looked from outside, no good-to-great transformation
 
 *AI analysis*
 
-This is our reading, not the author's. The book was written before current AI tools, and we don't guess how Collins views them.
+This section is our own reading. The book was written before current AI tools, and we don't guess how Collins views them.
 
 *Good to Great* is about patience, character and focus, which age better than claims about any one technology. Its technology chapter, published just after the dot-com bust, reads as if aimed at the current rush: adopt what fits your core idea, and don't let fear of being left behind set your direction. A company launching one AI initiative after another, each replacing the last, is running the doom loop at speed.
 

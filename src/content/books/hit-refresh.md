@@ -114,7 +114,7 @@ Nadella frames AI, mixed reality and quantum computing as Microsoft's long-term 
 
 *AI analysis*
 
-This is our reading, not the author's. Unlike most books on this list, *Hit Refresh* discusses AI directly; the sections above report only what sources confirm it says.
+This section is our own reading. Unlike most books on this list, *Hit Refresh* discusses AI directly; the sections above report only what sources confirm it says.
 
 The leadership core holds up well. Empathy, a learning culture and the three principles of clarity, energy and success do not depend on any technology, and the refresh image fits a moment when every organization is sorting what AI should change and what it must keep.
 

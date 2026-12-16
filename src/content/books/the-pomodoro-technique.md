@@ -87,7 +87,7 @@ The 2018 edition adds a section on teams, drawn from Cirillo's years with softwa
 
 *AI analysis*
 
-This is our reading, not the author's; the book was published before today's AI assistants became common.
+This section is our own reading; the book was published before today's AI assistants became common.
 
 The pomodoro is a defense against two old problems: work that expands to fill the time, and attention broken into fragments. AI makes both sharper. Tasks that once took an afternoon can now take minutes, so there is more room for work to sprawl, and an assistant that answers in seconds invites constant switching. A timer that allows one task until the bell is a useful counterweight.
 

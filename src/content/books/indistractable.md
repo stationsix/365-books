@@ -103,7 +103,7 @@ The last three parts widen the frame. At work, Eyal argues that heavy use of tec
 
 *AI analysis*
 
-This is our reading, not the authors'; the book predates today's AI tools.
+This section is our own reading; the book predates today's AI tools.
 
 The book's central move ages well. By locating the root of distraction in uncomfortable feelings rather than in devices, Eyal wrote a model that does not depend on which technology happens to be tempting. AI assistants are a fresh escape route from the discomfort of a hard task: you can ask for a draft the moment a blank page feels bad. The book's test still applies: was this traction, planned with forethought, or a way to avoid the feeling of being stuck?
 

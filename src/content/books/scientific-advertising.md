@@ -87,7 +87,7 @@ Hopkins treats anything that does not produce a traceable sale as waste. Picture
 
 *AI analysis*
 
-This is our reading, not the author's. Hopkins died in 1932, long before AI existed, so he could not have had a view on it, and none is credited to him here.
+This section is our own reading. Hopkins died in 1932, long before AI existed, so he could not have had a view on it, and none is credited to him here.
 
 AI makes Hopkins's method nearly free. A team can generate a thousand headlines and offers and test them against live traffic in a week. That raises the value of his questions: what exactly are we testing, what does each customer cost, and does the ad sell or merely entertain its makers?
 

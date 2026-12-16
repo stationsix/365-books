@@ -86,7 +86,7 @@ The last chapter lists dangers. The first is becoming a prig, a pompous fool who
 
 *AI analysis*
 
-This is our reading, not the author's; the book was written more than a century before today's AI assistants.
+This section is our own reading; the book was written more than a century before today's AI assistants.
 
 Bennett's book is the baseline the panel chose it to be. Small daily starts, protected time outside work, attention treated as a skill, a weekly rhythm with a day off: the modern habit and focus books on this list restate much of it with more data. What is new since 1908 is mostly the competition for the margins. His clerk lost his evenings to cards and pottering; today's reader loses them to feeds designed to hold attention.
 

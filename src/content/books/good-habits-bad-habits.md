@@ -101,7 +101,7 @@ Habits are stubborn as long as their cues stay in place, which makes life change
 
 *AI analysis*
 
-This is our reading, not the author's; the book predates current AI tools.
+This section is our own reading; the book predates current AI tools.
 
 The book's central claim, that behavior follows context more than intention, ages well because AI tools are now a large part of the context. An assistant open in every window is a cue, and a request that takes seconds is a driving force with almost no friction. That helps habits you want and also feeds ones you don't, such as reaching for an answer before thinking a problem through. Wood's lab work suggests a warning here too: in one study, people trained to pick carrots over M&M's in a computer game chose the M&M's much more often once a changed control made them stop and think, so a tool that changes how a task feels can unsettle habits nobody noticed they had.
 

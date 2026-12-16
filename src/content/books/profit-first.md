@@ -108,7 +108,7 @@ Behind the system sits a frank assumption, one Michalowicz states in his own wri
 
 *AI analysis*
 
-This is our reading, not the author's. *Profit First* was first published in 2014 and is not about AI. Michalowicz has written about AI since: in a blog post dated September 9, 2025, he described running his company's books in parallel in an AI accounting tool to see whether it saves time and catches what the old system misses, saying he wants proof rather than assumptions. Beyond that post, nothing here speaks for him.
+This section is our own reading. *Profit First* was first published in 2014 and is not about AI. Michalowicz has written about AI since: in a blog post dated September 9, 2025, he described running his company's books in parallel in an AI accounting tool to see whether it saves time and catches what the old system misses, saying he wants proof rather than assumptions. Beyond that post, nothing here speaks for him.
 
 The book's strongest ideas are psychological, and those hold up. People spend what they can see, give extra weight to what comes first and keep habits that pay off. AI does not change any of that, which is why the formula, the small plates and the 1 percent start transcend.
 

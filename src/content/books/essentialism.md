@@ -92,7 +92,7 @@ Part IV makes the essential easy to do. Because people underestimate tasks even 
 
 *AI analysis*
 
-This is our reading, not the author's.
+This section is our own reading.
 
 *Essentialism* is a book about choosing under abundance, and AI makes abundance the default. When a draft, an analysis or a new project costs minutes, the paradox of success runs faster: more options, more requests, more half-started work. McKeown's tools for deciding what matters, the trade-off question, the 90 percent rule, the essential intent, do not depend on what the work is or who does it, which is why they hold up.
 

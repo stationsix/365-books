@@ -96,7 +96,7 @@ The principle that ties the others together is a view of the future: it isn't so
 
 *AI analysis*
 
-This is our reading, not the author's. *Effectuation* came out in 2008 and is not about AI. Profiles of Sarasvathy mention that Herbert Simon, her adviser, was one of the fathers of artificial intelligence. Her 2024 Cambridge Element on effectuation mentions AI only in passing, as one of the innovations that unsettle existing rules, and we found no statement by her on what AI means for effectuation, so nothing here speaks for her.
+This section is our own reading. *Effectuation* came out in 2008 and is not about AI. Profiles of Sarasvathy mention that Herbert Simon, her adviser, was one of the fathers of artificial intelligence. Her 2024 Cambridge Element on effectuation mentions AI only in passing, as one of the innovations that unsettle existing rules, and we found no statement by her on what AI means for effectuation, so nothing here speaks for her.
 
 The book holds up unusually well, because it is about decisions under uncertainty rather than any channel or tool. Affordable loss, the crazy quilt and the lemonade principle describe how people commit and adapt, and AI changes none of that. If anything, cheap building makes effectual action easier: a founder can now try more small bets within the same affordable loss.
 

@@ -104,7 +104,7 @@ The last chapter treats the attention economy as an opponent. Tactics: delete so
 
 *AI analysis*
 
-This is our reading, not the author's.
+This section is our own reading.
 
 The book was written against social media and smartphones, but its method outlives them. Its principles, Thoreau's accounting and the case for solitude and active leisure all ask a question AI does not change: does this tool serve what I value, at a price I accept?
 

@@ -106,7 +106,7 @@ Every era of attention harvesting, Wu argues, provokes a backlash. Parisians res
 
 *AI analysis*
 
-This is our reading, not the author's. Wu has spoken about AI elsewhere. In a *New York Times* opinion piece of June 24, 2025, he argued that whether AI replaces or augments workers is a choice rather than fate, and called wholesale replacement a bad future. In a *Columbia Magazine* article in the Winter 2025-26 issue, tied to his book *The Age of Extraction* (Knopf, November 2025), he called designing AI to become a friend or lover in order to extract money or data something dark, a softer form of emotional exploitation, and said laws against emotional manipulation by AI might eventually be needed. What follows is ours.
+This section is our own reading. Wu has spoken about AI elsewhere. In a *New York Times* opinion piece of June 24, 2025, he argued that whether AI replaces or augments workers is a choice rather than fate, and called wholesale replacement a bad future. In a *Columbia Magazine* article in the Winter 2025-26 issue, tied to his book *The Age of Extraction* (Knopf, November 2025), he called designing AI to become a friend or lover in order to extract money or data something dark, a softer form of emotional exploitation, and said laws against emotional manipulation by AI might eventually be needed. What follows is ours.
 
 The book's frame fits AI closely. Many AI assistants are sold by subscription, the paid alternative Wu describes, but most also run large free tiers, and his history predicts pressure toward the old model: a big free audience invites selling its attention, and a friendly assistant is a more intimate channel than any banner.
 

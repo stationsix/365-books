@@ -100,9 +100,9 @@ The last part turns the framework into tasks. Write a one-liner, a short answer 
 
 *AI analysis*
 
-This is our reading, not the author's. It does not speak for Miller on AI.
+This section is our own reading. It does not speak for Miller on AI.
 
-One related fact: a November 2024 press release for *Building a StoryBrand 2.0* said the new edition comes with access to StoryBrand AI, an AI marketing tool from the company. That is the company's product announcement, not a view of AI stated in the 2017 book.
+One related fact: a November 2024 press release for *Building a StoryBrand 2.0* said the new edition comes with access to StoryBrand AI, an AI marketing tool from the company. That fact comes from the company's product announcement and is separate from anything the 2017 book says about AI.
 
 Our reading: the core of the book holds well. A message that is clear, puts the customer first and names a real problem is what a busy reader wants, and it is also what an AI system can summarize accurately when a buyer asks it for options. Murky copy gets murkier when compressed. The warning against cleverness matters more as generated text piles up.
 
@@ -116,7 +116,7 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 
 ### 1. Recast your message with the customer as hero
 
-Rewrite your core message so the customer, not your company, is at the center.
+Rewrite your core message to put the customer at the center and your company in the guide's role.
 
 ```text
 In "Building a StoryBrand," Donald Miller argues that customers tune out messages that take effort to understand, and that brands fail when they cast themselves as the hero. The customer is the hero who wants something; the brand is the guide who shows empathy and authority, gives a simple plan and asks for action. Problems come in three layers: external (the practical problem), internal (the frustration it stirs up) and philosophical (the sense that it is unfair anyone should be stuck with it).
@@ -162,7 +162,7 @@ When I bring copy, a page or a pitch, check whether it puts the customer first, 
 
 ## Critiques and caveats
 
-The framework rests on Miller's client experience and story theory, not tested evidence that it lifts sales. The most common complaint is sameness: Laurel Carpenter of Pearl Consulting (2023) warned that many users drop chunks of their script onto their sites unchanged, making the copy formulaic, and that the framework has no element for brand voice. Bryce McNabb questioned on his Storytelligent podcast (2021) whether a business should always cast itself as the guide. Yu-kai Chou warns that the stakes and villain tools can slide into fear-mongering, and that clarity cannot rescue a weak product. Amy Suto found it repetitive and noted that it promotes StoryBrand's courses.
+The framework rests on Miller's client experience and story theory, without tested evidence that it lifts sales. The most common complaint is sameness: Laurel Carpenter of Pearl Consulting (2023) warned that many users drop chunks of their script onto their sites unchanged, making the copy formulaic, and that the framework has no element for brand voice. Bryce McNabb questioned on his Storytelligent podcast (2021) whether a business should always cast itself as the guide. Yu-kai Chou warns that the stakes and villain tools can slide into fear-mongering, and that clarity cannot rescue a weak product. Amy Suto found it repetitive and noted that it promotes StoryBrand's courses.
 
 ## Read it or skip it
 

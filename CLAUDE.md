@@ -16,7 +16,7 @@ Live: https://stationsix.github.io/365-books/ (deploys on every push to `main`).
 - At most 2 short quotes per summary, prompts included, and the "Original words (copyright)" rules in `planning/summary-template.md` apply to every summary. A book counts as verified only after a separate review pass that didn't see the drafting checks its claims; record what it found in `planning/verification/`.
 - Author cap: at most 2 books per author within a theme (not across themes). Overflow goes to an honorable mention if its score merits it; a famous book that misses can get an honorable mention or a placement note (`src/data/placement-notes.json`).
 - Book selection uses the persona panel and rubric described in the batch files; record real decisions in `planning/decisions-log.md`. Each batch also names up to 3 honorable mentions (crowd favorite or specialist's pick; rule in the decisions log), carded in `src/data/honorable-mentions.json`.
-- No em dashes, no stock AI phrasing.
+- No em dashes, no stock AI phrasing. No contrast reframes: don't describe a thing by what it isn't ("X, not Y", "not X but Y", "it isn't X, it's Y"). Say what it is. `npm run check` flags each one.
 - Files keep stable names and are edited in place; git is the history. Only point-in-time records (verification notes) carry a date.
 - Never push to or merge into `main` without Joe's yes: that publishes the site. Pushing a work branch and opening a pull request is fine; leave the merge to Joe.
 - Branches named `cleanup/*` belong to the summary cleanup (`planning/quality/cleanup.md`). The daily batch and the spec build never build on them, count them as their own, or edit `planning/quality/cleanup-tracker.csv`.

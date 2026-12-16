@@ -105,7 +105,7 @@ Borrowing Richard Thaler and Cass Sunstein's idea, Bock describes changing the e
 
 *AI analysis*
 
-This is our reading, not the author's.
+This section is our own reading.
 
 *Work Rules!* is at heart about replacing gut feel with evidence in decisions about people, a method that ages well. AI makes data on hiring, feedback and performance cheap, so Bock's recurring question (does this measure actually predict anything?) matters more. An automated résumé ranker is a new kind of gut feel if no one has tested it against how hires perform.
 

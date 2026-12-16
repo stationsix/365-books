@@ -90,7 +90,7 @@ The last ingredients are about teams. In a kitchen the chef calls an order and t
 
 *AI analysis*
 
-This is our reading, not the author's; the book was published before today's AI assistants became common.
+This section is our own reading; the book was published before today's AI assistants became common.
 
 *Work Clean* fits the AI era better than its kitchen setting suggests. Its central split between immersive and process time maps neatly onto delegation: every task handed to an assistant or agent is a first move that runs while you do something else. A chef who starts the stock before chopping vegetables is doing what a well-organized knowledge worker now does when they set several automated jobs going before settling into focused work.
 

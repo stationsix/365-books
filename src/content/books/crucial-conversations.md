@@ -90,7 +90,7 @@ A good conversation still has to end in a decision, and the authors treat that a
 
 *AI analysis*
 
-This is our reading, not the authors'; the first edition predates current AI tools.
+This section is our own reading; the first edition predates current AI tools.
 
 The core holds. The pool of shared meaning, checking your motive and the path from facts to stories to feelings describe people under pressure in any medium. AI raises the stakes on the first idea: an organization that uses AI to summarize or decide still depends on people saying what they actually know.
 

@@ -93,7 +93,7 @@ The optional sixth component is a trend. A trend buyers already care about can e
 
 *AI analysis*
 
-This is our reading, not the author's. Dunford has spoken about AI separately. In a Business of Software AMA written up in June 2025, she said that claiming to take advantage of AI is not differentiating and that what matters is what it does for the customer. LogRocket's January 2026 write-up of her LaunchPod podcast episode summarizes her view as AI having become table stakes, mattering only when it amplifies an advantage a product already has. What follows is ours.
+This section is our own reading. Dunford has spoken about AI separately. In a Business of Software AMA written up in June 2025, she said that claiming to take advantage of AI is not differentiating and that what matters is what it does for the customer. LogRocket's January 2026 write-up of her LaunchPod podcast episode summarizes her view as AI having become table stakes, mattering only when it amplifies an advantage a product already has. What follows is ours.
 
 The method holds up well because it starts from the buyer's comparison rather than the seller's features. That comparison now often happens inside an AI assistant, which answers with a category and a short list. A product whose alternatives, value and best-fit customers are clear is easier for a model to describe and recommend.
 

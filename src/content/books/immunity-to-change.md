@@ -90,7 +90,7 @@ Groups have immune systems too. Chapter 4 describes overcoming a groupwide immun
 
 *AI analysis*
 
-This is our reading, not the authors'; the book predates current AI tools.
+This section is our own reading; the book predates current AI tools.
 
 *Immunity to Change* may matter more as AI spreads. Many leaders now face goals such as letting a team or an agent take work they used to do themselves, and those goals are adaptive. A leader who says she wants to delegate to AI but keeps redoing its output may be serving a commitment to being the one who knows, backed by an assumption that her value lies in doing the work herself. The map is built for exactly this kind of goal.
 

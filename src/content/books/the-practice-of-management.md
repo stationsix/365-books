@@ -93,7 +93,7 @@ Drucker holds that responsibility should never rest with a single person, whethe
 
 *AI analysis*
 
-This is our reading, not the author's; the book says nothing about AI. Drucker had written about new machines before: after a 1946 visit to the Mississippi Delta, as Rick Wartzman of the Drucker Institute recounts, he reported in *Harper's* on mechanical cotton pickers replacing laborers and argued that the better living standards and the uprooting of millions had to be seen together.
+This section is our own reading; the book says nothing about AI. Drucker had written about new machines before: after a 1946 visit to the Mississippi Delta, as Rick Wartzman of the Drucker Institute recounts, he reported in *Harper's* on mechanical cotton pickers replacing laborers and argued that the better living standards and the uprooting of millions had to be seen together.
 
 The core of the book holds up well because it is about purpose and judgment. A business still exists to create a customer, and "What is our business?" is harder to answer when AI changes what a small team can build. The eight key areas are a useful check against chasing whatever is easiest to measure.
 

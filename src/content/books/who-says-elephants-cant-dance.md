@@ -95,7 +95,7 @@ The book's later chapters and an appendix look ahead to the networked future as 
 
 *AI analysis*
 
-This is our reading, not the author's. Gerstner died in December 2025, and we found no record of his views on AI; we don't guess them.
+This section is our own reading. Gerstner died in December 2025, and we found no record of his views on AI; we don't guess them.
 
 The book's core travels well because it is about organizations rather than technology. A company drowning in plans, decks and vision statements is easier to produce than ever, and Gerstner's insistence on execution, economics and urgency is a useful correction. So is his habit of judging a strategy by whether a customer would pay for it.
 

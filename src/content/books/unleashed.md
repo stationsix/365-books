@@ -97,7 +97,7 @@ Culture, in the book's account, sets a company's rules of engagement: who gets a
 
 *AI analysis*
 
-This is our reading, not the authors'. The book was written before current AI tools, and we don't guess how its authors view them.
+This section is our own reading. The book was written before current AI tools, and we don't guess how its authors view them.
 
 *Unleashed* holds up because its definition of leadership is about other people. If software takes on more of the analysis and drafting, the leader's own output matters less, and the book's question, what can others now do because of you, matters more.
 

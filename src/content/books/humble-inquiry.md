@@ -90,7 +90,7 @@ Schein's last obstacle is inside the asker. He describes a mental cycle of Obser
 
 *AI analysis*
 
-This is our reading, not the author's. The book predates today's AI tools, and we don't guess Schein's view of them; he died in January 2023.
+This section is our own reading. The book predates today's AI tools, and we don't guess Schein's view of them; he died in January 2023.
 
 The core of the book holds. Its argument is about relationships between people who depend on each other, and AI does not remove that dependence. If anything, teams that hand routine work to software rely more on each person's judgment and on hearing what the person closest to the problem has noticed. A leader who tells will still miss the warning from the junior engineer or the night-shift nurse.
 

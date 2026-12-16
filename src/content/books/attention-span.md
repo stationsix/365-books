@@ -100,7 +100,7 @@ Much device use is automatic, so the book's remedy starts with catching yourself
 
 *AI analysis*
 
-This is our reading, not the author's; the book was written before today's AI assistants.
+This section is our own reading; the book was written before today's AI assistants.
 
 The research ages well because it measures behavior, not any one device. AI assistants are another screen to switch to. Supervising an assistant's output is also focus work, so it draws from the same tank.
 

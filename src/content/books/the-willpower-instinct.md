@@ -111,7 +111,7 @@ The chapter titled "Don't Read This Chapter" builds on Daniel Wegner's white-bea
 
 *AI analysis*
 
-This is our reading, not the author's; the book was published before today's AI assistants became common.
+This section is our own reading; the book was published before today's AI assistants became common.
 
 Its chapter on the promise of reward describes what engagement-tuned feeds and apps are built to trigger, at a scale a shop's free samples never reached, and those systems keep adjusting to what holds attention. "I won't" power alone was never a match for that.
 

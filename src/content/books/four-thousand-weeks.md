@@ -113,7 +113,7 @@ Time is worth more when shared, Burkeman argues, so flexible schedules carry a h
 
 *AI analysis*
 
-This is our reading, not the author's. The book appeared in 2021 and is about time, not AI.
+This section is our own reading. The book appeared in 2021 and is about time, not AI.
 
 Its sharpest point for AI-era work is the efficiency trap. Burkeman argued that saving time on a task mostly brings more of the task. AI assistants make drafting, replying and researching far cheaper, and if he is right, the result will be more drafts, more replies and more research, not more free time.
 

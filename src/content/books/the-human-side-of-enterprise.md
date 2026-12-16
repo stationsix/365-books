@@ -90,7 +90,7 @@ In the third part McGregor argues that leadership is not a trait but a relations
 
 *AI analysis*
 
-This is our reading, not McGregor's; he died decades before current AI tools.
+This section is our own reading; he died decades before current AI tools.
 
 The book's central move holds up better than its examples: methods follow from assumptions, and the wrong assumptions produce the behavior they predict. AI monitoring, algorithmic scheduling and automated productivity scores are, in many deployments, Theory X with better instruments: they assume people will shirk unless watched, and they make watching cheap. By McGregor's logic, the predictable result is people who work to the metric and no further.
 

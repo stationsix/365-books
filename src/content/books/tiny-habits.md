@@ -102,7 +102,7 @@ Fogg compares unwanted habits to a knotted rope. "You cannot untangle those knot
 
 *AI analysis*
 
-This is our reading, not the author's; the book predates current AI tools.
+This section is our own reading; the book predates current AI tools.
 
 The book has an unusual vantage point. Fogg's lab studied how technology steers behavior, and some of his students went on to build consumer apps, so B=MAP explains a great deal of what phones and assistants do to us. An AI tool that answers in seconds lowers the ability bar for almost any request, which helps the habits you want and feeds the ones you don't, such as reaching for an answer before thinking.
 

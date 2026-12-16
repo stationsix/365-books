@@ -100,7 +100,7 @@ People do not share information; they share stories, and the information rides a
 
 *AI analysis*
 
-This is our reading, not the author's. Berger has spoken about AI separately: in a November 2019 CMSWire interview, as reported there, he said AI's role in customer experience would mainly be on the brand side, helping companies predict what customers will do and which content they will value, and cautioned that many brands were chasing new technology before working out what it was useful for. What follows is ours.
+This section is our own reading. Berger has spoken about AI separately: in a November 2019 CMSWire interview, as reported there, he said AI's role in customer experience would mainly be on the brand side, helping companies predict what customers will do and which content they will value, and cautioned that many brands were chasing new technology before working out what it was useful for. What follows is ours.
 
 The six principles describe why people share, and that motive has not changed. What has changed is the setting. Content now costs almost nothing to make, and much of it is engineered for the same arousal Berger measured. That makes trust scarcer and raises the value of the offline word of mouth he emphasized.
 

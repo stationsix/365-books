@@ -102,7 +102,7 @@ Leading down means showing the team how its work fits the bigger picture. Leadin
 
 *AI analysis*
 
-This is our reading, not the authors'; the book predates current AI tools.
+This section is our own reading; the book predates current AI tools.
 
 The book's central move, refusing to blame anyone else, matters more as AI does more of the work. "The AI did it" is the newest way to point elsewhere. Extreme ownership answers it the same way: the leader chose the tool, set its task and decided how much to check it, so the outcome is theirs.
 

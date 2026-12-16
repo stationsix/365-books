@@ -90,7 +90,7 @@ Ahrens's last principle is to let the work carry you forward. Reading, note-taki
 
 *AI analysis*
 
-This is our reading, not the author's; the book was published before today's AI assistants became common.
+This section is our own reading; the book was published before today's AI assistants became common.
 
 Much of what made a Zettelkasten hard is now easy. Capture, search, backlinks and summaries are a few clicks away, and an assistant can propose links between notes faster than Luhmann could file a card. If the method were mainly about storage, it would be obsolete.
 

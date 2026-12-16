@@ -103,7 +103,7 @@ Confrontational cultures, including France, Germany, Israel and the Netherlands,
 
 *AI analysis*
 
-This is our reading, not Meyer's; the book predates current AI tools.
+This section is our own reading; the book predates current AI tools.
 
 The frame holds up: the relativity principle, the split between leading and deciding, and the two routes to trust describe people, not channels, and nothing in AI changes them.
 

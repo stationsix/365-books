@@ -111,7 +111,7 @@ New leaders need the support of people over whom they have no direct authority, 
 
 *AI analysis*
 
-This is our reading, not the author's; the 2013 edition predates current AI tools.
+This section is our own reading; the 2013 edition predates current AI tools.
 
 The book holds up because its core is diagnosis and relationships. AI changes the learning phase most: a new leader can read the history of a business in days. That raises a risk Watkins already named. Coming in with "the" answer and the action imperative are easier traps when an AI assistant hands a polished plan in week one, before the leader has heard from the people who carry it out.
 

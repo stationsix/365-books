@@ -98,7 +98,7 @@ The last step moves the company from learning to scaling, toward mainstream cust
 
 *AI analysis*
 
-This is our reading, not the author's. *The Four Steps to the Epiphany* came out in 2005, and nothing here speaks for Blank on AI.
+This section is our own reading. *The Four Steps to the Epiphany* came out in 2005, and nothing here speaks for Blank on AI.
 
 The book's central claim, that a startup is a search for customers and a business model rather than a product launch, ages well. If anything AI sharpens it. Blank wrote about companies that spent heavily on building before learning whether anyone would buy. A team can now build something in days, which removes the old excuse that the product had to be finished first, and leaves the customer search as the main work.
 

@@ -109,7 +109,7 @@ The book ends on culture. OKRs, Doerr says, are no substitute for strong culture
 
 *AI analysis*
 
-This is our reading, not the author's; the book predates current AI tools.
+This section is our own reading; the book predates current AI tools.
 
 The OKR format fits the AI era better than most management tools, because it is a specification. An objective states intent, and key results state checkable evidence. That is close to how a good task is written for an AI agent, and the discipline of writing measurable key results transfers directly. Doerr's warning about paired key results gets sharper: a system that optimizes hard will find any gap in a single metric.
 

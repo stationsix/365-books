@@ -95,7 +95,7 @@ Rather than guard what they know, Jarvis argues, small businesses should teach i
 
 *AI analysis*
 
-This is our reading, not the author's. *Company of One* came out in 2019 and is not about AI. We found no public statement on AI that we could attribute to Jarvis himself. He left social media and removed his online writing in 2020. Fathom's podcast, which he co-hosted, ran an episode on the ethics and privacy of AI on June 4, 2024, but its page credits no view to him by name, and the podcast announced his retirement from Fathom on December 4, 2024. Nothing below speaks for him.
+This section is our own reading. *Company of One* came out in 2019 and is not about AI. We found no public statement on AI that we could attribute to Jarvis himself. He left social media and removed his online writing in 2020. Fathom's podcast, which he co-hosted, ran an episode on the ethics and privacy of AI on June 4, 2024, but its page credits no view to him by name, and the podcast announced his retirement from Fathom on December 4, 2024. Nothing below speaks for him.
 
 Our reading: the book's case has gotten stronger. Its core claim is that one person, or a few, can run a good business, and AI tools extend what a small team can handle in design, writing, code and support. The questions Jarvis asks, why grow, how much is enough, what life the business is for, do not depend on any technology.
 

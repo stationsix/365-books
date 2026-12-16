@@ -99,7 +99,7 @@ The system only works if you trust it, and trust needs regular upkeep. His weekl
 
 *AI analysis*
 
-This is our reading, not the author's.
+This section is our own reading.
 
 *Getting Things Done* is the most tool-friendly book in this theme. Allen himself told *IEEE Spectrum* in 2006 that in 1994 he had drawn up 14 pages describing what software would need to do to help people empty their heads. Much of that is now ordinary: assistants capture, sort, suggest next actions and draft replies. The mechanical half of GTD is the half that is being automated.
 
