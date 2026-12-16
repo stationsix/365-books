@@ -80,3 +80,20 @@ date,run,slug,kind,reading_words,book_describing_words,quotes,sources_listed,sou
 2026-12-15,cleanup-03,the-design-of-everyday-things,gold-control,,,,,,,,,,~115000,,,,,,,,4.57,,control in run b03-ai-snake-oil-s2; -0.29 vs baseline 4.86; within 0.4
 2026-12-15,cleanup-03,competing-against-luck,gold-control,,,,,,,,,,~115000,,,,,,,,4.36,,"control in run b03-alchemy-s2; -0.43 vs baseline 4.79; over 0.4, run thrown out and rescored"
 2026-12-15,cleanup-03,high-output-management,gold-control,,,,,,,,,,~115000,,,,,,,,4.50,,control in run b03-alchemy-s3; -0.14 vs baseline 4.64; within 0.4
+2026-12-15,cleanup-04,atomic-habits,baseline,1406,783,4,39,,,,,,,4.5,5,5,3.5,4.5,3.5,1,3.86,no,published version before cleanup 04
+2026-12-15,cleanup-04,attention-span,baseline,1436,848,3,24,,,,,,,4.5,4,5,4,4,3.5,3,4.00,no,published version before cleanup 04
+2026-12-15,cleanup-04,blitzscaling,baseline,1256,700,2,21,,,,,,,3.5,4,4.5,4.5,4,4.5,1,3.71,no,published version before cleanup 04
+2026-12-15,cleanup-04,blue-ocean-strategy,baseline,1305,768,1,8,,,,,,,4.5,4,4.5,4.5,4.5,5,2,4.14,no,published version before cleanup 04
+2026-12-15,cleanup-04,atomic-habits,rescore,1447,865,2,27,,1,,,~460000,~255000,4.5,5,5,4,5,4.5,5,4.71,yes,first attempt passes; 17 searches
+2026-12-15,cleanup-04,attention-span,rescore,1436,895,2,21,,1,,,~460000,~250000,5,5,5,4,4.5,4.5,5,4.71,yes,first attempt passes; 14 searches
+2026-12-15,cleanup-04,blitzscaling,rescore,1222,686,2,19,,1,,,~460000,~245000,4.5,5,5,4.5,4.5,4.5,5,4.71,yes,"scored 4.57 with accuracy 4 on one unconfirmed claim (Hoffman on systemic risks) and two minor wording points; cut under step 3a, no rescore; 16 searches"
+2026-12-15,cleanup-04,blue-ocean-strategy,rescore,1430,900,1,17,,1,,,~460000,~235000,4.5,5,5,4.5,4.5,5,5,4.79,yes,first attempt passes; 17 searches
+2026-12-15,cleanup-04,deep-work,rescore,1352,808,1,14,,1,,,~440000,~225000,4.5,5,5,4.5,5,5,5,4.79,yes,"retry from cleanup-02; old scores reused from cleanup-02 baseline (3.93); scored 4.71 with accuracy 4 on two unconfirmed details (economists named, beginners line); cut under step 3a, no rescore; 12 searches"
+2026-12-15,cleanup-04,mans-search-for-meaning,rescore,1206,600,2,17,,1,,,~435000,~445000,4.5,5,5,4,4.5,4.5,5,4.64,yes,"retry from cleanup-02; old scores reused (3.86); run s1 thrown out (gold -0.43), run s2 passes 4.64; 17 searches"
+2026-12-15,cleanup-04,high-output-management,gold-control,,,,,,,,,,~115000,,,,,,,,4.71,,control in run b04-atomic-habits-s1; +0.07 vs baseline 4.64; within 0.4
+2026-12-15,cleanup-04,the-design-of-everyday-things,gold-control,,,,,,,,,,~115000,,,,,,,,4.71,,control in run b04-attention-span-s1; -0.15 vs baseline 4.86; within 0.4
+2026-12-15,cleanup-04,competing-against-luck,gold-control,,,,,,,,,,~115000,,,,,,,,4.43,,control in run b04-blitzscaling-s1; -0.36 vs baseline 4.79; within 0.4
+2026-12-15,cleanup-04,high-output-management,gold-control,,,,,,,,,,~115000,,,,,,,,4.57,,control in run b04-blue-ocean-strategy-s1; -0.07 vs baseline 4.64; within 0.4
+2026-12-15,cleanup-04,the-design-of-everyday-things,gold-control,,,,,,,,,,~115000,,,,,,,,4.79,,control in run b04-deep-work-s1; -0.07 vs baseline 4.86; within 0.4
+2026-12-15,cleanup-04,competing-against-luck,gold-control,,,,,,,,,,~115000,,,,,,,,4.36,,control in run b04-mans-search-for-meaning-s1; -0.43 vs baseline 4.79; over 0.4; run thrown out and rescored
+2026-12-15,cleanup-04,high-output-management,gold-control,,,,,,,,,,~115000,,,,,,,,4.57,,control in run b04-mans-search-for-meaning-s2; -0.07 vs baseline 4.64; within 0.4

@@ -19,19 +19,17 @@ sources:
   - "https://stvp.stanford.edu/people/reid-hoffman"
   - "https://fortune.com/2015/09/14/reid-hoffman-stanford-class/"
   - "https://www.reidhoffman.org/cs183c-technology-enabled-blitzscaling-the-visible-secret-of-silicon-valleys-success/"
-  - "https://www.inc.com/tess-townsend/reid-hoffman-three-stages-of-blitzscaling.html"
   - "https://informaconnect.com/superventure-us-west/speakers/chris-yeh"
   - "https://www.strategy-business.com/article/The-Blitzscaling-Basics"
-  - "https://qz.com/1572736/read-blitzscaling-chapter-on-responsible-growth-in-silicon-valley"
   - "https://coda.io/@reidhoffman/reid-hoffman-blitzscaling-toolkit/what-is-blitzscaling-21"
   - "https://fortune.com/2018/10/01/reid-hoffman-blitzscaling-book/"
-  - "https://www.shortform.com/blog/stages-of-company-growth/"
-  - "https://www.shortform.com/blog/reid-hoffman-blitzscaling/"
-  - "https://www.antoinebuteau.com/blitzscaling-book-summary/"
+  - "https://yourstory.com/2018/11/blitzscaling-success-tips-hyper-growth-linkedin-reid-hoffman"
+  - "https://news.greylock.com/blitzscaling-from-startup-to-scaleup-184c7d397a2c"
+  - "https://www.lynda.com/Business-tutorials/Thinking-about-risk/782126/5037873-4.html"
+  - "https://www.gic.com.sg/thinkspace/technology/reid-hoffman-on-blitzscaling/"
   - "https://www.kirkusreviews.com/book-reviews/reid-hoffman/blitzscaling"
   - "https://www.oreilly.com/radar/the-fundamental-problem-with-silicon-valleys-favorite-growth-strategy/"
   - "https://qz.com/1572866/reid-hoffman-and-chris-yeh-defend-their-book-blitzscaling"
-  - "https://time.com/collection-post/6309447/reid-hoffman"
   - "https://businessinsider.in/tech/news/reid-hoffman-backs-blitzscaling-ai-for-the-elevation-of-humanity/amp_articleshow/104091668.cms"
   - "https://www.npr.org/2025/01/31/nx-s1-5168916/linkedins-reid-hoffman-discusses-his-new-book-superagency-on-the-future-of-ai"
   - "https://glasp.co/posts/chris-yeh-blitzscaling-in-the-ai-era-how-ai-reshapes-growth-and-learning-glasp-talk-63"
@@ -48,47 +46,47 @@ Reid Hoffman, Chris Yeh · 2018 · Entrepreneurship · 7-minute read
 
 ## The big idea
 
-Reid Hoffman was an executive vice president at PayPal, co-founded LinkedIn and is a partner at the venture firm Greylock. In fall 2015 he taught a Stanford class, CS183C: Technology-enabled Blitzscaling, with John Lilly, Allen Blue and Chris Yeh, and guest speakers including Sam Altman and Eric Schmidt. The book grew out of that class. Yeh, a startup investor and adviser, had co-written *The Alliance* with Hoffman and Ben Casnocha. Currency published the book in October 2018, with a foreword by Bill Gates.
+Reid Hoffman was an executive vice president at PayPal, co-founded LinkedIn and is a partner at the venture firm Greylock. In the fall of 2015 he taught a Stanford class, CS183C, on technology-enabled blitzscaling, with John Lilly, Allen Blue and Chris Yeh, and guest speakers such as Sam Altman. The book was inspired by that class. Yeh, a startup investor and adviser, had already co-written *The Alliance* with Hoffman and Ben Casnocha. Currency published the book in October 2018, with a foreword by Bill Gates.
 
-Its problem is what to do after product/market fit, when competitors are racing for the same market. The answer: grow faster than feels comfortable, because in many internet markets the first company to scale ends up holding most of the value.
+Its problem is the stretch after product/market fit, when rivals are chasing the same prize. The answer is to grow faster than feels comfortable, because in many internet markets the company that reaches scale first ends up holding most of the value.
 
-The book runs in six parts: what blitzscaling is, business model innovation, strategy, management, the wider landscape (including a chapter on China) and responsible blitzscaling. An appendix collects essays from the class.
+The book reads like a field manual from a venture investor: a growth framework, a long run of company stories from Silicon Valley and China, and a closing section on growing without doing damage.
 
 ## Key concepts
 
 ### 1. Speed over efficiency, under uncertainty · Evolves
 
-The book sorts growth into four types. Classic startup growth favors efficiency while the company learns its market. Classic scaleup growth is efficient growth in a stable market. Fastscaling gives up efficiency for speed when the costs are well understood. Blitzscaling, in the authors' definition, is "prioritizing speed over efficiency in the face of uncertainty", spending heavily on growth before anyone knows whether it will pay off. Successful companies often move through these types in sequence, tracing an S-curve.
+The authors' definition is "prioritizing speed over efficiency in the face of uncertainty." The book sets this beside other kinds of growth, sorted by whether a company favors efficiency or speed and how certain its environment is. Its nearest neighbor, fastscaling, also burns efficiency for speed, but in a setting where the costs are known. Blitzscaling makes that bet before anyone knows whether it will pay off. Google and Facebook, the book argues, moved through these modes in turn, which traces an S-curve of growth.
 
 *Why it evolves:* AI tools let small teams build faster and cheaper, so raw speed of building separates companies less than it did in 2018. More of the race now sits in distribution, learning and decisions.
 
 ### 2. First-scaler advantage · Evolves
 
-The reason to rush is not being first to market but being first to scale. Once a company leads, talent and capital flow toward it: strong people see more impact there, and investors commit more easily as scale reduces uncertainty. Amazon is a model, growing from 151 employees in 1996 to 7,600 in 1999. In a 2018 *Fortune* interview, Hoffman said most startups face actual or prospective competition, and that the first to scale is what matters.
+The prize is not being first to market but being first to scale. Once a company leads, talent and capital start flowing its way: strong people see more impact at the leader, and investors grow more confident as scale shrinks the unknowns. Amazon is the model, growing from 151 employees in 1996 to 7,600 by 1999. In a 2018 *Fortune* interview Hoffman put it plainly: most startups face real or coming competition, and getting to scale first is what counts.
 
 *Why it evolves:* Leads in AI-era markets can be overturned quickly when a cheaper or open rival appears, so a lead lasts only when it rests on something hard to copy, such as network effects.
 
-### 3. Four growth factors and two limiters · Transcends
+### 3. Growth factors and limiters · Transcends
 
-First, check the business model against four growth factors. Judge market size dynamically, since lower costs can make a market much bigger. Distribution often beats product quality. High gross margins generate the cash to fund growth. Network effects, where each new user makes the product more valuable to others, are the ultimate prize. Two things limit growth: lack of product/market fit, and operational scalability, the ability to serve demand without the business breaking.
+Before going fast, a founder should test the business model. The book offers four growth factors that decide whether a business can grow very large, and two limiters that can stop it. Among the factors, network effects are the big prize: every new user makes the product worth more to the rest. High gross margins matter because they throw off the cash that pays for growth. The second limiter, operational scalability, asks whether the company can serve the demand it creates without breaking.
 
 *Why it transcends:* Any fast-growth plan has to pass these tests. The margin test may get sharper, since AI products carry computing costs on every use.
 
-### 4. Family to Nation: the five stages · Transcends
+### 4. From Family to Nation · Transcends
 
-The book tracks a company through five stages by headcount: Family (1 to 9 employees), Tribe (tens), Village (hundreds), City (thousands) and Nation (tens of thousands). The founder's job changes at each: pulling the levers of growth personally, then managing the people who do, then designing an organization that does, then setting goals and strategy, and finally starting new lines of business. The book also names eight key management transitions, such as moving from generalists to specialists. Hoffman told *Fortune* that founders will probably trade out half their management team along the way.
+The book tracks a company through five stages named for human communities, from a Family of fewer than ten people to a Nation of tens of thousands. Each step up changes the founder's job. Early on the founder pulls the levers of growth by hand; then manages the people who pull them, then designs the organization that does, then sets goals and strategy; at the largest stage the founder starts new lines of business. The book also names eight management transitions that come with growth. Hoffman told *Fortune* that founders will probably swap out about half of their management team on the way.
 
 *Why it transcends:* Coordination changes with group size whatever the tools. AI may let a company reach large revenue with fewer people, but each threshold still changes the founder's job.
 
-### 5. Nine counterintuitive rules · Evolves
+### 5. Counterintuitive rules · Evolves
 
-Fast growth breaks normal management advice, so the book offers nine rules that sound wrong. Embrace chaos. Hire the person who fits the current stage rather than the ideal person for later. Tolerate "bad" management, with frequent reorganizations and unclear titles. Launch a product that embarrasses you. Let fires burn: fix what threatens the business and leave small problems alone. Do things that don't scale. Ignore your customers, at least to the extent of keeping support light. Raise too much money. Evolve your culture. Hoffman told *Fortune* that PayPal knew its customer service complaints were growing exponentially, adding that a company that ignores customers forever dies.
+Fast growth breaks normal management advice, so the book offers nine rules that sound wrong on purpose. The spirit is to embrace chaos rather than fight it. Hire the person who can do the job now, not the perfect long-term fit. Let small fires burn so the team can put out the ones that threaten the business. Even customers can wait for a while: Hoffman told *Fortune* that PayPal knew its complaint emails were growing exponentially and lived with it, while warning that a company that ignores customers forever dies.
 
 *Why it evolves:* Several rules were workarounds for scarce people. AI-assisted support makes ignoring customers less necessary, so the judgment moves to which shortcuts still pay off.
 
 ### 6. Responsible blitzscaling · Transcends
 
-The final part admits that speed creates harm. The authors sort risks as known or unknown, and as systemic (able to damage the whole system) or nonsystemic. Responses run along a spectrum: act decisively now, act short-term and defer the permanent fix, note the problem and commit to act later, or let a small fire burn. In 2011, after a guest trashed a host's home, Airbnb first handled it case by case; then Brian Chesky apologized and launched a $50,000 guarantee for hosts. Facebook's 2016 election problems would have stayed localized when it was a niche network for Ivy League students. The distinction is dynamic: a risk can change category as a company grows.
+The closing section admits that speed creates harm and asks founders to sort their risks. The key line is between systemic risks, which could break something larger than the company, such as a payments network, and nonsystemic ones that stay contained. Responses range from decisive action right away, for threats to the business itself, down to letting a small, contained problem go. Airbnb is one case the authors use: after a guest wrecked a host's home, the company began guaranteeing hosts against damage.
 
 *Why it transcends:* Sorting risks by how far damage could spread suits any fast-moving organization, and more so products that reach millions quickly.
 
@@ -96,7 +94,7 @@ The final part admits that speed creates harm. The authors sort risks as known o
 
 *AI analysis*
 
-This is our reading, not the authors'. *Blitzscaling* (2018) is not about AI, but both authors have spoken about it since, reported here as theirs. In a 2023 *TIME* interview, asked whether blitzscaling's principles apply to AI, Hoffman said yes and called AI a scale revolution. In *Superagency* (2025, with Greg Beato), he argued for attention to what could go right with AI. In a January 2026 Glasp interview, Yeh said technological revolutions always produce blitzscaling by creating new markets, and that AI lets smaller teams accomplish more and grow before they raise money or hire.
+This is our reading, not the authors'. *Blitzscaling* (2018) is not about AI, but both authors have spoken about it since, reported here as theirs. In a 2023 *TIME* interview, reported by Business Insider, Hoffman argued that the blitzscaling approach fits AI and that speed to scale decides who wins. In *Superagency* (2025, with Greg Beato), he argued for attention to what could go right with AI. In a January 2026 Glasp interview, Yeh said technological revolutions produce blitzscaling by opening new markets, and that AI lets small teams get further before they raise money or hire.
 
 Our reading: the book's economics hold. Growth factors, product/market fit and the founder's changing role do not depend on any technology, and the risk framework matters more when products spread fast. What shifts is where speed comes from: when anyone can build quickly, the advantage moves to distribution, network effects and capital.
 
@@ -108,12 +106,12 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 
 ### 1. Test whether to blitzscale at all
 
-Check your business against the book's growth factors and limiters before deciding to go fast.
+Check your business against the book's growth tests before deciding to go fast.
 
 ```text
-In "Blitzscaling," Reid Hoffman and Chris Yeh define blitzscaling as prioritizing speed over efficiency under uncertainty. It makes sense only where a market may go to whoever scales first and competitors are racing for it. They test a business on four growth factors (market size judged dynamically, distribution, high gross margins, network effects) and two limiters (lack of product/market fit, operational scalability). Growing fast without product/market fit is not blitzscaling.
+In "Blitzscaling," Reid Hoffman and Chris Yeh argue that choosing speed over efficiency while the payoff is still uncertain makes sense only where a market may go to whoever scales first and rivals are racing for it. Before going fast, they test the business model on growth factors (such as gross margins and network effects) and on limiters, including a lack of product/market fit and an operation that breaks under demand. Growing fast without product/market fit is not blitzscaling.
 
-Ask me 6 questions about my product, customers, competitors, margins and funding. Then score my business on each growth factor and limiter, say whether the market looks winner-take-most, and recommend one of: grow efficiently, fastscale or blitzscale. Explain what would change your answer.
+Ask me 6 questions about my product, customers, competitors, margins and funding. Then judge how my business would hold up under fast growth, say whether the market looks winner-take-most, and recommend one of: grow efficiently, fastscale (speed where costs are known) or blitzscale. Explain what would change your answer.
 
 [paste a short description of your business and current numbers here]
 ```
@@ -123,19 +121,19 @@ Ask me 6 questions about my product, customers, competitors, margins and funding
 Work out which stage the company is in and what the founder should stop doing.
 
 ```text
-"Blitzscaling" describes five stages by headcount: Family (1 to 9), Tribe (tens), Village (hundreds), City (thousands), Nation (tens of thousands). The founder's role shifts from pulling the levers of growth personally, to managing people who do, to designing the organization, to setting goals and strategy, to starting new lines of business. The book advises hiring for the current stage and expects heavy management turnover.
+"Blitzscaling" describes five stages of scale named for human communities, from a Family of under ten people to a Nation of tens of thousands. At each step the founder's job changes: from pulling the growth levers personally, to managing the people who pull them, to designing the organization, and eventually to starting new lines of business. The book advises hiring for the stage you are in now and expects heavy management turnover.
 
 Ask me 5 questions about my team size, growth rate, how decisions get made and where I spend my time. Then name my stage, list three things I should hand off, two roles to hire for the stage I'm in now, and the signs that I'm about to enter the next stage.
 ```
 
 ### 3. Decide which fires to let burn
 
-Sort your current problems with the book's risk framework.
+Sort your current problems with the book's risk thinking.
 
 ```text
-"Blitzscaling" sorts risks as known or unknown and as systemic (could damage the whole business, its users or society) or nonsystemic. Responses run along a spectrum: act decisively now, apply a short-term fix and defer the permanent one, note it and commit to act later, or let a small fire burn. A risk can move from nonsystemic to systemic as the company grows.
+"Blitzscaling" separates systemic risks, which could damage something larger than the company (its users, a market, a network), from nonsystemic ones that stay contained. Systemic risks get attention right away; small contained problems can be left to burn while the team fixes what matters; many sit in between and get a quick patch now and a real fix later.
 
-Ask me 3 questions about my company's size, users and growth plans. Then place each problem below in the framework, assign a response from the spectrum, and flag any that could become systemic at the next stage of growth.
+Ask me 3 questions about my company's size, users and growth plans. Then sort each problem below as systemic or contained, assign a response (act now, patch and defer, or let it burn), and flag any that could become systemic as we grow.
 
 [paste your list of current problems here]
 ```
@@ -145,14 +143,14 @@ Ask me 3 questions about my company's size, users and growth plans. Then place e
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my scaling adviser, grounded in Reid Hoffman and Chris Yeh's "Blitzscaling." Core ideas: blitzscaling means prioritizing speed over efficiency under uncertainty, and it fits only markets where the first to scale tends to win; check the four growth factors (market size, distribution, gross margins, network effects) and two limiters (product/market fit, operational scalability) first; the founder's job changes at each stage from Family to Nation; fast growth calls for counterintuitive rules such as hiring for now, launching early and letting small fires burn; sort risks by whether they are systemic and respond accordingly.
+You are my scaling adviser, grounded in Reid Hoffman and Chris Yeh's "Blitzscaling." Core ideas: blitzscaling means choosing speed over efficiency before the payoff is certain, and it fits only markets where the first to scale tends to win; test the business model on the book's growth factors and limiters first, above all product/market fit, gross margins and network effects; the founder's job changes at each stage from Family to Nation; fast growth calls for counterintuitive rules such as hiring for now, embracing chaos and letting small fires burn; separate systemic risks from contained ones and respond accordingly.
 
-When I bring a plan or decision, ask whether it serves speed or efficiency and whether that trade fits my market, and challenge me if I'm scaling without product/market fit. Keep a running note in this project of my stage, growth factors, open risks and the fires I've chosen to let burn, and revisit them as I grow.
+When I bring a plan or decision, ask whether it serves speed or efficiency and whether that trade fits my market, and challenge me if I'm scaling without product/market fit. Keep a running note in this project of my stage, growth tests, open risks and the fires I've chosen to let burn, and revisit them as I grow.
 ```
 
 ## Critiques and caveats
 
-The sharpest critique came from Tim O'Reilly in March 2019, who called blitzscaling "survivorship bias masquerading as a strategy": for every hypergrowth success, many companies spent heavily and failed. He noted that Uber and Lyft were unprofitable, and that Google, Microsoft and Apple were profitable before going public. *Kirkus* found it zero-sum and objected to the approving account of ignoring customers at PayPal. Hoffman and Yeh replied in Quartz that blitzscaling responds to winner-take-most markets rather than creating them, that it is not for everyone, and that winners have responsibilities beyond shareholder value. The examples are mostly winners, and Hoffman is a venture investor; the book includes an appendix of disclosures.
+The sharpest critique came from Tim O'Reilly in 2019, who called blitzscaling "survivorship bias masquerading as a strategy": for every hypergrowth winner, many companies spent heavily and failed. He noted that Uber and Lyft were unprofitable heading into their public offerings, while Google, Microsoft and Apple were profitable before going public. *Kirkus* called the book zero-sum and objected to its approving account of ignoring customers at PayPal. Hoffman and Yeh answered in Quartz that O'Reilly meant well but was wrong. The examples are mostly winners, told by a venture investor.
 
 ## Read it or skip it
 
@@ -167,7 +165,7 @@ The sharpest critique came from Tim O'Reilly in March 2019, who called blitzscal
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-12 by a separate review pass. The check confirmed the frameworks and both quotes, corrected the Airbnb example and the *Fortune* paraphrases, and replaced a wrong claim that Yeh had said nothing on AI with his dated remarks. Confidence is medium because the book is in copyright and no full text was checked; the content rests on the publisher's page, a library contents record, two published excerpts, interviews, Hoffman's toolkit, reviews and summaries. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-15 by a separate review pass. The check confirmed the frameworks, figures, examples and critiques against the listed sources, corrected the founder's role at each stage and cut an unconfirmed hiring detail. Confidence is medium because the book is in copyright and no full text was checked. Not a substitute for reading the book.
 
 ## How it made the list
 
