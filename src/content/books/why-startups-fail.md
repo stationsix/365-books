@@ -99,7 +99,7 @@ The last pattern belongs to moonshots: ventures that need many unlikely things t
 
 *AI analysis*
 
-This is our reading, not the author's. *Why Startups Fail* came out in 2021, and the sources say nothing about AI, so nothing here speaks for Eisenmann.
+This section is our own reading. *Why Startups Fail* came out in 2021, and the sources say nothing about AI, so nothing here speaks for Eisenmann.
 
 The book's value is that it treats founder advice as a claim to be checked against cases, and that habit ages well. Its patterns describe people, money and markets: wrong partners, misleading early fans, growth that outruns the economics, and too many long shots stacked together. None of that depends on a particular technology.
 

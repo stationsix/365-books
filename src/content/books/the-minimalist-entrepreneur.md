@@ -101,7 +101,7 @@ The last step is the company itself. Define your values early and revisit them o
 
 *AI analysis*
 
-This is our reading, not the author's. *The Minimalist Entrepreneur* came out in 2021. In March 2026 Lavingia released a free set of AI agent skills built on the book, commands for steps such as finding a community, validating an idea and pricing, on his own GitHub account. Beyond that release, the sources we used say nothing about his views on AI, so nothing here speaks for him.
+This section is our own reading. *The Minimalist Entrepreneur* came out in 2021. In March 2026 Lavingia released a free set of AI agent skills built on the book, commands for steps such as finding a community, validating an idea and pricing, on his own GitHub account. Beyond that release, the sources we used say nothing about his views on AI, so nothing here speaks for him.
 
 The book reads like a manual for the kind of company AI tools make easier to start. Its central bet is that one person or a handful of people can build a profitable business with software, the internet and a community, and Gumroad itself ran for a stretch with Lavingia as its only employee. AI pushes that further: the manual-to-product sequence speeds up, and much of what once needed a first hire can be handled by tools.
 

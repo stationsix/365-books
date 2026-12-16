@@ -93,7 +93,7 @@ A chapter covers the limits of the method. Data, the authors say, can be addicti
 
 *AI analysis*
 
-This is our reading, not the authors'. *Lean Analytics* came out in 2013, and nothing here speaks for either author.
+This section is our own reading. *Lean Analytics* came out in 2013, and nothing here speaks for either author.
 
 The book's frame ages well. Knowing your model and stage, choosing one number and setting a target don't depend on any technology, and AI raises their value. When a prototype takes a weekend, the hard part moves from building to learning whether anyone will stay and pay, which is exactly what the Empathy and Stickiness stages measure. Analysis that once needed a data team now takes a plain-language question, so the bottleneck is choosing the right one.
 

@@ -84,7 +84,7 @@ For Seneca, philosophy is not a trick to catch the public or a show but a matter
 
 *AI analysis*
 
-This lens is our reading, not Seneca's. Most of the letters are about attention, fear and character, which change slowly.
+This lens is our own reading. Most of the letters are about attention, fear and character, which change slowly.
 
 Four concepts transcend. Guarding time, rehearsing hardship, cooling anger and living by a daily review are habits of mind that no tool performs on someone's behalf. If anything, abundance makes them harder: more options mean more ways to lose an hour or an argument.
 

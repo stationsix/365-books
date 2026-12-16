@@ -105,7 +105,7 @@ Why do groups freeze? Two forces compete: each member's stake in the outcome and
 
 *AI analysis*
 
-When Bahcall discussed AI in a 2020 interview with Barry Ritholtz, his concern was national security: rival states weaponizing machine learning. Nothing we read applies the Bush-Vail rules to AI tools inside companies, so what follows is our reading, not his view.
+When Bahcall discussed AI in a 2020 interview with Barry Ritholtz, his concern was national security: rival states weaponizing machine learning. Nothing we read applies the Bush-Vail rules to AI tools inside companies, so what follows is our own reading.
 
 The book maps cleanly onto how most firms are handling AI. The pilot team is the loonshot group, the core business is the franchise, and the usual failure is at the transfer, when a prototype meets a division measured on this quarter. Separating the phases while keeping them in contact matches the separate-then-integrate design in *Lead and Disrupt*, reached here through structure and incentives rather than leadership.
 

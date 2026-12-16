@@ -107,7 +107,7 @@ Eyal closes with a method for checking whether a habit has formed. First identif
 
 *AI analysis*
 
-This is our reading, not the authors'. The lens does not speak for Eyal or Hoover, and reports no view of theirs on AI.
+This section is our own reading. The lens does not speak for Eyal or Hoover, and reports no view of theirs on AI.
 
 The Hook Model describes AI assistants and companion apps almost too well. The internal trigger is a question or a lonely moment, the action is a sentence, the reward varies every time, and the memory the assistant builds is investment that loads the next visit. That makes the book more relevant now, and its ethics chapter most of all.
 

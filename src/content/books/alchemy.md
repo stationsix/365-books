@@ -92,7 +92,7 @@ Most choices, in Sutherland's view, aim less at the best option than at avoiding
 
 *AI analysis*
 
-This is our reading, not the author's: *Alchemy* predates today's AI tools, and nothing here guesses at his view of them.
+This section is our own reading: *Alchemy* predates today's AI tools, and nothing here guesses at his view of them.
 
 *Alchemy* reads better in 2026 than in 2019. Its core claim is that optimizing what can be measured destroys value that cannot, and AI makes optimizing what can be measured cheaper than ever. The doorman fallacy describes a real risk when firms automate service roles by spreadsheet, and the psychological moonshot is a reminder that a faster process is not always the one people want.
 

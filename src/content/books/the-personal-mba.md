@@ -107,7 +107,7 @@ The last three chapters treat a business as a system, a self-sustaining set of c
 
 *AI analysis*
 
-This is our reading, not the author's. *The Personal MBA* came out in 2010 and was revised in 2020, and the sources we used say nothing about Kaufman's views on AI, so nothing here speaks for him.
+This section is our own reading. *The Personal MBA* came out in 2010 and was revised in 2020, and the sources we used say nothing about Kaufman's views on AI, so nothing here speaks for him.
 
 A catalog of short, named mental models is easy to carry into a conversation with an AI assistant, and the self-education bet looks stronger when a patient tutor is always available. The core business ideas hold. The five parts, the Iron Law and Gall's Law describe limits that cheap building does not remove, and in some ways exposes: when a product takes a weekend, the market and the bottleneck are what decide the outcome.
 

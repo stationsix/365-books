@@ -92,7 +92,7 @@ The last part treats finishing as its own discipline. Belsky describes the final
 
 *AI analysis*
 
-This is our reading, not the author's. *The Messy Middle* came out in 2018 and is not about AI. Belsky has written about AI since. In his newsletter *Implications* on September 15, 2024, he wrote that he expects AI tools that measure performance and take over repetitive work to raise talent density, leaving individuals and small teams with disproportionately more potential. That is his view of AI and teams in general; he did not frame it as a revision of this book, and nothing below speaks for him.
+This section is our own reading. *The Messy Middle* came out in 2018 and is not about AI. Belsky has written about AI since. In his newsletter *Implications* on September 15, 2024, he wrote that he expects AI tools that measure performance and take over repetitive work to raise talent density, leaving individuals and small teams with disproportionately more potential. That is his view of AI and teams in general; he did not frame it as a revision of this book, and nothing below speaks for him.
 
 Most of the book holds up because it is about endurance, not tactics. The volatile middle, the need for short-term rewards, the fear and ego that distort decisions and the hard final mile are all features of people under pressure. AI can speed up the building, and it may even shorten some middles, but it adds new swings of its own as tools and markets shift under a venture.
 

@@ -104,7 +104,7 @@ Knight is candid about the corners he cut. Asked at his first Onitsuka meeting w
 
 *AI analysis*
 
-This is our reading, not the author's. *Shoe Dog* came out in 2016 and is not about AI, and we found no statement by Knight on the subject. Nothing here speaks for him.
+This section is our own reading. *Shoe Dog* came out in 2016 and is not about AI, and we found no statement by Knight on the subject. Nothing here speaks for him.
 
 The book holds up because it is about the parts of starting a company that tools don't touch. Committing to an idea for years before it pays, running out of cash while growing, choosing people and trusting them: these are as hard now as they were in 1964. If anything, cheaper tools make the cash lesson sharper, since a small company can now grow faster than its bank account.
 

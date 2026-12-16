@@ -96,7 +96,7 @@ Moon calls the brands that escape the herd idea brands: they do not try to compe
 
 *AI analysis*
 
-This is our reading, not the author's. It does not speak for Moon, and we report no view of hers on AI.
+This section is our own reading. It does not speak for Moon, and we report no view of hers on AI.
 
 The diagnosis grows stronger. Generative tools make it cheap to copy a competitor's features and design, which speeds up the herding Moon describes, and competent stops being a difference.
 

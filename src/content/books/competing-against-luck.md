@@ -49,11 +49,11 @@ The book builds the case through stories from companies such as Intuit, Airbnb, 
 
 ### 1. Jobs to be done · Transcends
 
-In the authors' terms, a job is the progress someone wants to make in a specific situation. They chose the word "progress" on purpose, because it signals movement toward a goal rather than a static need. When people buy something, they **hire** it to do that job. If it does the job well, they hire it again next time; if not, they **fire** it and find something else. It echoes Theodore Levitt's old teaching point that customers are after the hole, not the drill.
+In the authors' terms, a job is the progress someone wants to make in a specific situation. They chose the word "progress" on purpose, because it signals movement toward a goal rather than a static need. When people buy something, they **hire** it to do that job. If it does the job well, they hire it again next time; if not, they **fire** it and find something else. It echoes Theodore Levitt's old teaching point that customers are after the hole the drill makes.
 
 *Why it transcends:* The question "what is this hired to do?" doesn't depend on the technology doing the work. It applies as well to an AI agent as to a power drill.
 
-### 2. The circumstance, not the customer · Evolves
+### 2. Start from the circumstance · Evolves
 
 The book's best-known example is the milkshake. In the version reported by Harvard Business School Working Knowledge in 2011, a fast-food chain had asked customers who fit its milkshake-buyer profile how to improve the product, made the changes, and saw no lift in sales. A researcher working with Christensen then spent a day in one restaurant and found that about 40 percent of milkshakes were bought early in the morning by commuters taking them to go. They faced a long, dull drive with one free hand, and they knew they'd be hungry by mid-morning. A thick shake through a thin straw beat a bagel or a doughnut. Parents buying a treat for their children were hiring the same product for a different job. The lesson: customer data is built to show correlation, and the 2016 HBR article that previewed the book warns that this makes firms "masters of description but failures at prediction."
 
@@ -61,7 +61,7 @@ The book's best-known example is the milkshake. In the version reported by Harva
 
 ### 3. Functional, social and emotional dimensions · Transcends
 
-Jobs are not only practical. The HBR article puts it plainly: jobs are "never simply about function." Each has social and emotional sides, which often matter more than the functional one. Parents choosing childcare, the book's excerpt notes, weigh trust and how others will see their home, not just hours and price. Southern New Hampshire University's ads for its online programs, the HBR article reports, spoke to pride and family as much as career advancement.
+Jobs are not only practical. The HBR article puts it plainly: jobs are "never simply about function." Each has social and emotional sides, which often matter more than the functional one. Parents choosing childcare, the book's excerpt notes, weigh trust and how others will see their home. Southern New Hampshire University's ads for its online programs, the HBR article reports, spoke to pride and family as much as career advancement.
 
 *Why it transcends:* People adopting AI tools at work weigh how they will look to colleagues and whether they still feel competent. Those social and emotional jobs often decide adoption more than features do.
 
@@ -73,15 +73,15 @@ The authors give practical places to hunt. Look for **nonconsumption**, people w
 
 ### 5. Design the whole experience and organize around it · Transcends
 
-Knowing the job is not enough. A company has to turn it into a **job spec** and then line up its processes to deliver it every time. Southern New Hampshire University rebuilt its online program around working adults: fast replies, personal advisers and quick financial-aid decisions. The HBR article reports a 34 percent compounded annual growth rate over six years and revenue near $535 million by fiscal 2016. American Girl, the article notes, sells stories, stores and memories, not just dolls, and rivals have failed to dent it. Experiences are harder to copy than products.
+Knowing the job is not enough. A company has to turn it into a **job spec** and then line up its processes to deliver it every time. Southern New Hampshire University rebuilt its online program around working adults: fast replies, personal advisers and quick financial-aid decisions. The HBR article reports a 34 percent compounded annual growth rate over six years and revenue near $535 million by fiscal 2016. American Girl, the article notes, sells stories, stores and memories along with its dolls, and rivals have failed to dent it. Experiences are harder to copy than products.
 
 *Why it transcends:* AI makes features easier to copy than ever. A company that has organized its whole experience around a job has the kind of advantage that copying a feature can't match.
 
-### 6. Measure the job, not the product · Evolves
+### 6. Measure whether the job gets done · Evolves
 
-The authors warn that measures of efficiency are easier to track than measures of whether the job got done. Insight about jobs is fragile, Wharton's review reports, because it comes as stories rather than numbers. The fix is to measure the customer's progress. Amazon, for example, tracks when an order reaches the customer, not when it ships. In a Quartz interview about the book, Christensen argued that customers are unpredictable but the jobs they need done stay stable, which makes innovation more predictable.
+The authors warn that measures of efficiency are easier to track than measures of whether the job got done. Insight about jobs is fragile, Wharton's review reports, because it comes as stories rather than numbers. The fix is to measure the customer's progress. Amazon, for example, measures when an order reaches the customer. In a Quartz interview about the book, Christensen argued that customers are unpredictable but the jobs they need done stay stable, which makes innovation more predictable.
 
-*Why it evolves:* AI products can track task completion, not just usage, so job-level metrics are newly practical. The risk is the same one the book names: optimizing what is easy to count.
+*Why it evolves:* AI products can track whether a task got done as well as how often they are used, so job-level metrics are newly practical. The risk is the same one the book names: optimizing what is easy to count.
 
 ## The AI-era lens
 
@@ -91,9 +91,9 @@ This reading is ours; the book predates today's AI tools and Christensen died in
 
 What holds is the core. Progress, circumstance and the social and emotional sides of a job explain why some AI tools spread inside companies and others sit unused. An open-ended chat box that can do almost anything is hired for almost nothing until people find a specific job for it.
 
-What changes is the evidence. The book's warning about correlation is sharper now, because AI can produce endless confident descriptions of customers, including simulated interviews. At the same time, real behavior is easier to capture, and AI can help sort hundreds of genuine customer interviews. The discipline is to use those tools on real circumstances, not invented ones.
+What changes is the evidence. The book's warning about correlation is sharper now, because AI can produce endless confident descriptions of customers, including simulated interviews. At the same time, real behavior is easier to capture, and AI can help sort hundreds of genuine customer interviews. The discipline is to point those tools at real circumstances and real people.
 
-Verdict: 3 of 6 key concepts transcend and 3 evolve. Read alongside *The Innovator's Dilemma*, it covers the question that book leaves open: not who an AI shift will hurt, but what people will actually hire it for.
+Verdict: 3 of 6 key concepts transcend and 3 evolve. Read alongside *The Innovator's Dilemma*, it covers the question that book leaves open: what people will actually hire the new AI tools to do.
 
 ## Apply it with AI
 
@@ -145,7 +145,7 @@ Whenever I bring you a product idea, feature, metric or customer finding: ask wh
 
 ## Critiques and caveats
 
-Jobs to be done has rival versions, and their founders disagree. Tony Ulwick of Strategyn, whose Outcome-Driven Innovation defines a job as what a customer sets out to get done, argued in 2013 that the milkshake story gets the job wrong: a boring commute is a context, and the job is getting breakfast on the go. Product consultant Cyril Le Roux has written that the two definitions leave many product managers and marketers confused, and that the progress version demands comfort with abstraction; he treats the two as tools for different jobs, not rivals. Theodore Kinni, reviewing the book for strategy+business, found that it feels intuitively right but that putting it to work will take real effort. Our own caveat: the evidence is mostly success stories, which show the idea working but not how often it fails.
+Jobs to be done has rival versions, and their founders disagree. Tony Ulwick of Strategyn, whose Outcome-Driven Innovation defines a job as what a customer sets out to get done, argued in 2013 that the milkshake story gets the job wrong: a boring commute is a context, and the job is getting breakfast on the go. Product consultant Cyril Le Roux has written that the two definitions leave many product managers and marketers confused, and that the progress version demands comfort with abstraction; he treats the two as tools for different jobs. Theodore Kinni, reviewing the book for strategy+business, found that it feels intuitively right but that putting it to work will take real effort. Our own caveat: the evidence is mostly success stories, which show the idea working but not how often it fails.
 
 ## Read it or skip it
 

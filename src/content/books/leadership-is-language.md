@@ -87,7 +87,7 @@ The last two plays close the loop. A prove mindset helps while doing, Marquet sa
 
 *AI analysis*
 
-This is our reading, not the author's; the book predates current AI tools, and we don't guess Marquet's view of them.
+This section is our own reading; the book predates current AI tools, and we don't guess Marquet's view of them.
 
 The book's split between doing and thinking lines up closely with how AI is entering work. Software is taking on more redwork: drafting, sorting, checking, executing defined steps. What stays with people is more of the bluework, deciding what to do next, noticing when a plan has stopped making sense, and learning from what happened. A vocabulary for moving between the two modes is therefore more useful now than when it was written.
 

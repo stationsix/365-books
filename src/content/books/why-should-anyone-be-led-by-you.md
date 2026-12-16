@@ -101,7 +101,7 @@ The book insists that you cannot be a leader without followers: without them, th
 
 *AI analysis*
 
-This is our reading, not the authors'; the book predates current AI tools, and we don't guess how Goffee and Jones view them.
+This section is our own reading; the book predates current AI tools, and we don't guess how Goffee and Jones view them.
 
 The book's central claim, that people follow a real person rather than a role, looks sturdier as more of work is mediated by software. When an AI can draft the memo, the town-hall script and the feedback note, competent words stop telling anyone much about the leader. What remains is what Goffee and Jones describe: which weakness you admit, where you choose to stand in the room, what you notice before anyone says it.
 

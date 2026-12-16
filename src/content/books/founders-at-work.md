@@ -108,7 +108,7 @@ Bhatia's advice from Hotmail is to own the customer base first; money can come l
 
 *AI analysis*
 
-This is our reading, not the author's or the founders'. *Founders at Work* came out in 2007, and the sources we used say nothing about Livingston's views on AI, so nothing here speaks for her or for the people she interviewed.
+This section is our own reading. *Founders at Work* came out in 2007, and the sources we used say nothing about Livingston's views on AI, so nothing here speaks for her or for the people she interviewed.
 
 The book's lasting value is that it records what founders said about the messy first year before the stories were polished. That part ages well. Uncertainty at the start, ideas that change, insiders who say no and the need to keep going are about people and markets, not technology. The interviews also suit a world of small teams: many of these companies began, as the publisher puts it, as friends with an idea.
 

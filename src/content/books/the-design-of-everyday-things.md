@@ -25,7 +25,7 @@ joe_note: null
 
 ## At a glance
 
-**When people struggle with a door, a stove or a piece of software, the fault usually lies with the design, not the user, and good design makes the right action visible and the result of every action clear.**
+**When people struggle with a door, a stove or a piece of software, the fault usually lies with the design. Good design makes the right action visible and the result of every action clear.**
 
 Don Norman · 1988 · Innovation and Technology · 7-minute read
 
@@ -33,7 +33,7 @@ Don Norman · 1988 · Innovation and Technology · 7-minute read
 
 Norman is a cognitive scientist who taught at the University of California, San Diego, and later joined Apple as an Apple Fellow and User Experience Architect, one of the first jobs to carry the phrase "user experience," which he helped popularize. He wrote this book after years of watching intelligent people feel stupid in front of doors that hid which way they opened, stoves whose knobs didn't match their burners, and phones nobody could program.
 
-His thesis is that these failures are not the user's fault. Designers build for machines and for their own expertise, then blame people for the errors their designs invite. Good design starts from how people actually perceive, think and act, and it communicates through the object itself.
+His thesis puts these failures on the design. Designers build for machines and for their own expertise, then blame people for the errors their designs invite. Good design starts from how people actually perceive, think and act, and it communicates through the object itself.
 
 The book first appeared in 1988 as *The Psychology of Everyday Things* and took its current title in 1990. The 2013 revised edition replaced most of the examples, added the idea of signifiers, and added two new chapters on design thinking and on design in business. The tone is curious and good-humored, with plenty of photographs of badly designed things.
 
@@ -87,7 +87,7 @@ The 2013 edition adds a process: observe people, generate ideas, prototype, test
 
 This book was written about doors and stoves, and it turns out to be one of the best guides on the list for designing AI products. Nearly every common complaint about AI tools maps to a concept here: users can't tell what the system can do (signifiers), don't understand how it works (conceptual models), and can't easily judge whether its output is right (the gulf of evaluation).
 
-The biggest shift is in that last idea. Norman's world was mostly about helping people figure out how to act. AI makes acting easy and evaluating hard, so the design effort moves from the controls to the output: showing sources, uncertainty and what the system actually did. The human-centered process also speeds up, but only on the parts that involve making things, not understanding people.
+The biggest shift is in that last idea. Norman's world was mostly about helping people figure out how to act. AI makes acting easy and evaluating hard, so the design effort moves from the controls to the output: showing sources, uncertainty and what the system actually did. The human-centered process also speeds up, but only on the parts that involve making things. Understanding people takes as long as it always did.
 
 Verdict: 4 of 7 key concepts transcend and 3 evolve. Anyone building, buying or rolling out AI tools will find a vocabulary here for why people struggle with them.
 
@@ -139,7 +139,7 @@ Whenever I bring you a product, process, form or AI rollout: start by asking who
 
 ## Critiques and caveats
 
-The book favors usability over aesthetics, and Norman himself later argued in *Emotional Design* (2004) that attractive things work better partly because they make people more tolerant of problems. The concept of affordance, borrowed from psychologist J. J. Gibson, was used loosely enough that Norman had to add signifiers to repair it. Cosma Shalizi, reviewing the original edition, found it meandering, heavy on anecdotes and digressions, and noted that Norman never asks whether designers and businesses will actually take up his principles.
+The book favors usability over aesthetics, and Norman himself later argued in *Emotional Design* (2004) that attractive things work better partly because they make people more tolerant of problems. The concept of affordance, borrowed from psychologist J. J. Gibson, was used loosely enough that Norman had to add signifiers to repair it. Cosma Shalizi, reviewing the original edition, found Norman sometimes meandering though always clear, saw the closing chapter drift into anecdotes and digressions, and noted that Norman never asks whether designers and businesses will actually take up his principles.
 
 ## Read it or skip it
 

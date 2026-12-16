@@ -91,7 +91,7 @@ Coaching comes last because it helps most when the first four conditions are in 
 
 *AI analysis*
 
-This is our reading, not Hackman's; he died in 2013, before current AI tools.
+This section is our own reading; he died in 2013, before current AI tools.
 
 The main argument holds up. It moves attention from the leader's charisma to the design of the team, which is where AI changes the most. Teams now have to decide whether an AI agent doing part of the work counts as a member, who answers for its output, and what authority it has. Hackman's real-team test (task, boundary, authority, stability) suits those decisions.
 

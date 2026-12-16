@@ -96,7 +96,7 @@ The title essay argues that hacking belongs with painting, architecture and writ
 
 *AI analysis*
 
-This is our reading, not the author's. The essays in the book date from the early 2000s and do not discuss AI, and we have not brought in anything Graham has written about it since, so nothing here speaks for him.
+This section is our own reading. The essays in the book date from the early 2000s and do not discuss AI, and we have not brought in anything Graham has written about it since, so nothing here speaks for him.
 
 The economic core holds up best. Wealth is still what people want, users are still the proof, and the case for small teams with leverage is stronger now that one person with good tools can build what once took a company. The Blub paradox reaches beyond programming languages: a founder comfortable with familiar tools may not see what stronger ones make possible, and a rival may.
 

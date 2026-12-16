@@ -104,7 +104,7 @@ Ellis and Brown give retention special weight, citing research from Bain & Compa
 
 *AI analysis*
 
-This is our reading, not the authors'. Ellis has talked about AI's role in growth and experimentation (Lenny's Podcast, September 2024), but this lens does not speak for him or Brown.
+This section is our own reading. Ellis has talked about AI's role in growth and experimentation (Lenny's Podcast, September 2024), but this lens does not speak for him or Brown.
 
 The method holds up better than the term. Its core, a must-have product, one metric tied to customer value, and a team that learns faster than rivals, does not depend on any channel or tool. AI amplifies the part the book worried about most: running enough tests. A small team can now generate hundreds of headlines, landing pages and onboarding flows in an afternoon. That shifts the constraint. When ideas and variants cost almost nothing, the scarce inputs are traffic, clean measurement and the discipline to keep the 99 percent bar instead of declaring victory on noise.
 

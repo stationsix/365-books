@@ -103,7 +103,7 @@ Against an enemy moving many pieces at once, McChrystal concluded that a command
 
 *AI analysis*
 
-This is our reading, not the authors'. The book was written before current AI tools, and we don't guess how its authors view them.
+This section is our own reading. The book was written before current AI tools, and we don't guess how its authors view them.
 
 The book's diagnosis, that speed and interdependence outrun any plan made at the top, reads more strongly now that AI tools add both almost everywhere.
 

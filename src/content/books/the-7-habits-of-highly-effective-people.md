@@ -106,7 +106,7 @@ Covey frames effectiveness as a balance between P, production of the results peo
 
 *AI analysis*
 
-Covey died in 2012, before today's AI assistants, so what follows is our reading, not his view. FranklinCovey, formed in 1997 when his Covey Leadership Center merged with Franklin Quest, now promotes an AI coach for its 7 Habits training (as of November 2026). That is the company's work, not the book's.
+Covey died in 2012, before today's AI assistants, so what follows is our own reading. FranklinCovey, formed in 1997 when his Covey Leadership Center merged with Franklin Quest, now promotes an AI coach for its 7 Habits training (as of November 2026). That is the company's work, not the book's.
 
 The core holds well. The book claims effectiveness starts with paradigms and character, not technique, and AI is mostly technique. A tool can draft the mission statement and the weekly plan, but it cannot decide what a person's ladder should lean against or make them keep a commitment. Sorting worries about automation into what one can influence and what one cannot is a working skill, not a slogan.
 

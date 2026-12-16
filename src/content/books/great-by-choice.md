@@ -106,7 +106,7 @@ A common belief holds that turbulent markets reward whoever moves fastest. The 1
 
 *AI analysis*
 
-This is our reading, not the authors'. The book was written before current AI tools, and we don't guess how Collins or Hansen view them.
+This section is our own reading. The book was written before current AI tools, and we don't guess how Collins or Hansen view them.
 
 Among Collins's books, this one fits a period of fast technological change best, because it studies companies in exactly that kind of turmoil: software, chips, biotech, airlines after deregulation. Its message cuts against the usual rhetoric of disruption: the winners were not the boldest or quickest.
 

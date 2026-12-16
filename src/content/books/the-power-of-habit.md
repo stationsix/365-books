@@ -103,7 +103,7 @@ Target's marketers asked its statistician Andrew Pole to find pregnant shoppers,
 
 *AI analysis*
 
-This is our reading, not the author's; the book predates current AI tools.
+This section is our own reading; the book predates current AI tools.
 
 The habit loop holds up better than most of the book's science. Its plain question, what is the cue and what is the reward, works on new behaviors such as opening an assistant whenever a task feels hard. The golden rule suggests that if the real reward is relief from a stuck feeling, you can keep the relief and change the routine, for instance by writing your own first attempt before asking.
 

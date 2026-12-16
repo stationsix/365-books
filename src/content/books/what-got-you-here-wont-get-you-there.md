@@ -99,7 +99,7 @@ Change sticks only through follow-up, the book argues. The reader goes back to c
 
 *AI analysis*
 
-This is our reading, not the authors'; the book predates current AI tools.
+This section is our own reading; the book predates current AI tools.
 
 The book's habits are about how a person treats other people, and AI changes the setting more than the habits. Some become easier to fall into. Adding too much value, for one, now takes a click, since a leader can hand any team member's draft to a tool and send back a "better" version, which is exactly the move Goldsmith says drains people's commitment.
 

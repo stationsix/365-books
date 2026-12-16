@@ -95,7 +95,7 @@ Two chapters deal with people. "The Short List, or Principles of Selection" mock
 
 *AI analysis*
 
-This is our reading, not the author's; the book was written decades before today's AI assistants.
+This section is our own reading; the book was written decades before today's AI assistants.
 
 The opening line poses the question the panel's Skeptic put to this theme: when AI shrinks a task, does the work expand to fill the time anyway? Parkinson's lady with the postcard suggests it will, unless something takes the freed time away. A report that once took a day might take an hour with an assistant, and the other seven hours can fill with extra drafts, longer reviews and more polish. Every timeboxing method on this list, from the pomodoro to a weekly cadence of commitments, is a defense against that.
 

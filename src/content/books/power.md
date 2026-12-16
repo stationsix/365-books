@@ -100,7 +100,7 @@ The later chapters deal with fights and falls. Laura Esserman, a surgeon at the 
 
 *AI analysis*
 
-This is our reading, not the author's; the book predates current AI tools, and we don't guess how Pfeffer views them.
+This section is our own reading; the book predates current AI tools, and we don't guess how Pfeffer views them.
 
 The book's central claim, that performance is hard to see and so its effect on careers is weaker than people think, could cut two ways. AI could make work more measurable, narrowing the room for impression management. Or, as AI drafts more of what people produce, output could become a weaker signal of who is capable, making relationships, visibility and reputation count even more. Our guess is the second, at least for knowledge work, which makes Pfeffer's advice to be known by the people who decide more relevant, not less.
 

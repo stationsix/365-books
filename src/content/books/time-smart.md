@@ -97,7 +97,7 @@ Small choices add up, but big ones set the frame. Whillans asks readers to look 
 
 *AI analysis*
 
-This is our reading, not the author's; the book was published before today's AI assistants became common.
+This section is our own reading; the book was published before today's AI assistants became common.
 
 *Time Smart* is close to a manual for the AI-era promise that tools will give people their time back. Whillans's research suggests the promise has two weak points. First, saved time does not become happiness on its own: in one of her samples only 2 percent would spend a $40 windfall on saving time, and her time traps show how easily freed hours refill with busyness. Second, technology that saves time can also shred it: an assistant that drafts faster can also generate more messages, tasks and interruptions.
 

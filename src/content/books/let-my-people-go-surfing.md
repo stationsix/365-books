@@ -97,7 +97,7 @@ The company's activism started in the early 1970s, when Chouinard Equipment's 19
 
 *AI analysis*
 
-This is our reading, not Chouinard's. *Let My People Go Surfing* came out in 2005 and was revised in 2016, and it is not about AI. We found no documented statement by Chouinard on AI, and nothing here speaks for him on it.
+This section is our own reading. *Let My People Go Surfing* came out in 2005 and was revised in 2016, and it is not about AI. We found no documented statement by Chouinard on AI, and nothing here speaks for him on it.
 
 The book's strongest ideas are about limits, and limits are exactly what cheap AI tools tempt a founder to ignore. When building a product, a catalog or a marketing campaign takes an afternoon, the pressure to grow faster than the business can bear gets stronger. Chouinard's 1991 lesson, that a company can become dependent on growth it cannot sustain, reads like a warning written for founders who can now scale output almost without friction.
 

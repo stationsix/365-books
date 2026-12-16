@@ -95,7 +95,7 @@ For impulsiveness, Steel's model is Ulysses, who plugged his crew's ears with wa
 
 *AI analysis*
 
-This is our reading, not the author's; the book was written years before today's AI assistants.
+This section is our own reading; the book was written years before today's AI assistants.
 
 Steel's equation is a useful way to think about AI and procrastination, because AI pulls on every term at once. It can raise expectancy, since a blank page is less daunting when a draft is one request away. It can raise value by taking over dull steps. It can shorten delay by producing visible progress quickly. On paper, that should make procrastination rarer.
 

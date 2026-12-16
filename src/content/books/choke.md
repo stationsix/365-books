@@ -100,7 +100,7 @@ The most practical advice is to practice under the conditions you will perform u
 
 *AI analysis*
 
-This is our reading, not the author's; the book predates current AI tools.
+This section is our own reading; the book predates current AI tools.
 
 The book ages well because its two mechanisms, worry crowding working memory and attention disrupting automatic skill, describe people rather than any setting. AI changes where pressure shows up more than how it works. Work handed to tools leaves people with more of the moments Beilock studied: explaining a decision live, defending a recommendation in a meeting. Those moments draw on the same scratch pad she shows worry can consume.
 

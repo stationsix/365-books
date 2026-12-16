@@ -97,7 +97,7 @@ The book's second chapter explains why collective genius needs leadership at all
 
 *AI analysis*
 
-This is our reading, not the authors'. The book was written before current AI tools, and we don't guess how its authors view them.
+This section is our own reading. The book was written before current AI tools, and we don't guess how its authors view them.
 
 The book's main claim looks stronger now. If innovation is collaborative problem solving among people with different expertise, then a leader who hands down the answer wastes most of the group's slices of genius, and a leader who expects an AI tool to hand down the answer makes the same mistake with new equipment.
 

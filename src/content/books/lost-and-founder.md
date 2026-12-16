@@ -110,7 +110,7 @@ Fishkin writes openly about depression during Moz's hardest years, which he had 
 
 *AI analysis*
 
-This is our reading, not the author's. *Lost and Founder* came out in 2018 and is not about AI. Fishkin has spoken about AI since, as a marketer rather than as a startup adviser. In a SparkToro post from May 2025 he argued that tools such as AI chatbots now answer buyers' questions without sending a click, but that people still come to a company's site to buy. In August 2025, reporting on SparkToro data, he said the story of AI replacing search was largely a media narrative and that AI adoption looked to be slowing. Nothing here speaks for him on what AI means for the book.
+This section is our own reading. *Lost and Founder* came out in 2018 and is not about AI. Fishkin has spoken about AI since, as a marketer rather than as a startup adviser. In a SparkToro post from May 2025 he argued that tools such as AI chatbots now answer buyers' questions without sending a click, but that people still come to a company's site to buy. In August 2025, reporting on SparkToro data, he said the story of AI replacing search was largely a media narrative and that AI adoption looked to be slowing. Nothing here speaks for him on what AI means for the book.
 
 Most of the book holds, because it is about money, people and judgment. The venture-capital chapters read as even more relevant now: if a few people with AI tools can build a real product, more founders face Fishkin's question of whether venture money fits the outcome they want. Transparency, focus, honest career paths and the founder's mental health don't change.
 

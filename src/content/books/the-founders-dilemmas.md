@@ -97,7 +97,7 @@ Founders lose the top job far more often than they expect. In Wasserman's data, 
 
 *AI analysis*
 
-This is our reading, not the author's. *The Founder's Dilemmas* came out in 2012, and the sources we used say nothing about Wasserman's views on AI, so nothing here speaks for him.
+This section is our own reading. *The Founder's Dilemmas* came out in 2012, and the sources we used say nothing about Wasserman's views on AI, so nothing here speaks for him.
 
 The book's lasting value is that it replaces founder folklore with counts. Its central claim, that the riskiest decisions are early, common and about people, rests on human habits: picking friends, avoiding awkward talks about equity, wanting both money and control.
 

@@ -101,7 +101,7 @@ The last part argues that purpose lets people push further. Drawing on Tim Noake
 
 *AI analysis*
 
-This is our reading, not the authors'; the book was published before today's AI assistants became common.
+This section is our own reading; the book was published before today's AI assistants became common.
 
 The growth equation reads well against AI. If assistants handle routine work, the person's job shifts to judgment, taste and hard problems, and those still grow only through stress followed by rest. The risk sits in concept 2: the growth comes from struggle, and an assistant offers to end every struggle at once. A just-manageable challenge now needs a rule, such as trying first and asking second, the same restraint the authors ask of tutors and managers.
 

@@ -94,7 +94,7 @@ The closing section admits that speed creates harm and asks founders to sort the
 
 *AI analysis*
 
-This is our reading, not the authors'. *Blitzscaling* (2018) is not about AI, but both authors have spoken about it since, reported here as theirs. In a 2023 *TIME* interview, reported by Business Insider, Hoffman argued that the blitzscaling approach fits AI and that speed to scale decides who wins. In *Superagency* (2025, with Greg Beato), he argued for attention to what could go right with AI. In a January 2026 Glasp interview, Yeh said technological revolutions produce blitzscaling by opening new markets, and that AI lets small teams get further before they raise money or hire.
+This section is our own reading. *Blitzscaling* (2018) is not about AI, but both authors have spoken about it since, reported here as theirs. In a 2023 *TIME* interview, reported by Business Insider, Hoffman argued that the blitzscaling approach fits AI and that speed to scale decides who wins. In *Superagency* (2025, with Greg Beato), he argued for attention to what could go right with AI. In a January 2026 Glasp interview, Yeh said technological revolutions produce blitzscaling by opening new markets, and that AI lets small teams get further before they raise money or hire.
 
 Our reading: the book's economics hold. Growth factors, product/market fit and the founder's changing role do not depend on any technology, and the risk framework matters more when products spread fast. What shifts is where speed comes from: when anyone can build quickly, the advantage moves to distribution, network effects and capital.
 

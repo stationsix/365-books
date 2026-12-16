@@ -101,7 +101,7 @@ Companies break at predictable sizes, Fadell argues, the first around 15 people 
 
 Next to *Inspired*, which goes deep on software discovery, *Build* adds the hardware view: packaging, installation and support calls count as product.
 
-Fadell has spoken about AI in public. At TechCrunch Disrupt in October 2024, TechCrunch reported, he said he had worked on AI for 15 years, called large language models know-it-alls, warned that their hallucinations could be dangerous in settings like medicine, and argued for task-specific models that are open about their errors, with governments requiring that transparency. The lens above is our reading, not his.
+Fadell has spoken about AI in public. At TechCrunch Disrupt in October 2024, TechCrunch reported, he said he had worked on AI for 15 years, called large language models know-it-alls, warned that their hallucinations could be dangerous in settings like medicine, and argued for task-specific models that are open about their errors, with governments requiring that transparency. The lens above is our own reading.
 
 Verdict: 3 of 7 key concepts transcend and 4 evolve.
 

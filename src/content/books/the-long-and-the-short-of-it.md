@@ -100,7 +100,7 @@ The data showed share of voice, a brand's share of all advertising spend in its 
 
 *AI analysis*
 
-This is our reading, not the authors'. Nothing below is credited to Binet or Field.
+This section is our own reading. Nothing below is credited to Binet or Field.
 
 The book's main diagnosis fits the AI era closely. Automated ad buying, attribution tools and generative content make activation faster, cheaper and easier to measure, and algorithms set to chase conversions push money toward people already likely to buy. That is the short-termism Binet and Field warned about, now built into the software. Their remedy, measuring long-term effects on purpose and protecting a brand budget that does not show up next week, matters more as the short-term numbers get louder.
 

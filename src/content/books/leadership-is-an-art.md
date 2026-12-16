@@ -97,7 +97,7 @@ De Pree argues that leadership is not reserved for the person with the title. "R
 
 *AI analysis*
 
-This is our reading, not the author's. De Pree does not address AI, and he died in 2017 before current AI tools were in wide use, so we don't guess what he would have thought of them.
+This section is our own reading. De Pree does not address AI, and he died in 2017 before current AI tools were in wide use, so we don't guess what he would have thought of them.
 
 The book holds up because it was never about technique. Defining reality is a sharper duty when dashboards and generated reports make it easy to mistake a confident summary for the truth; the leader still has to say what is actually happening and own that account. Saying thank you cannot be delegated to a template without losing the point.
 

@@ -98,7 +98,7 @@ Remarkable does not last; a successful Purple Cow slides toward commodity. Godin
 
 *AI analysis*
 
-This is our reading, not the author's. Godin has written about AI on his blog. In a post dated March 1, 2026, he argued that content is slop because of its quality, not because AI made it: slop happens when a marketer who should know better stops trying and puts volume ahead of impact, and the useful question is who approved the work. What follows is ours.
+This section is our own reading. Godin has written about AI on his blog. In a post dated March 1, 2026, he argued that content is slop because of its quality, not because AI made it: slop happens when a marketer who should know better stops trying and puts volume ahead of impact, and the useful question is who approved the work. What follows is ours.
 
 The book's central bet gets stronger. Generative tools make competent, average copy, images and even products cheap and plentiful. The panel's Modernist made the point in scoring it: when average costs nothing to make, remarkable is the only option. An AI assistant asked to recommend a product also often draws on what people have said about it in reviews and discussions, so being worth talking about now feeds the answer a buyer sees.
 

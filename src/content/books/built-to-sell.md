@@ -101,7 +101,7 @@ Before selling, Alex builds a management team and gives it reasons to stay. Ted 
 
 *AI analysis*
 
-This is our reading, not the author's. *Built to Sell* came out in 2010 and 2011 and is not about AI. Warrillow's Built to Sell Radio has since run an episode on how buyers view companies that haven't adopted AI, but the page we read gave a guest's view, not his, so nothing here speaks for him.
+This section is our own reading. *Built to Sell* came out in 2010 and 2011 and is not about AI. Warrillow's Built to Sell Radio has since run an episode on how buyers view companies that haven't adopted AI, but the page we read gave a guest's view, not his, so nothing here speaks for him.
 
 The book's main test holds up well. Can the business run without its owner? AI makes the answer easier to reach in one way: processes that once lived in the founder's head can be written down and partly handed to software, and a small firm can deliver a standard service with fewer people. It also raises the bar. A standard offering that a tool can deliver is one that competitors can offer too, so Warrillow's "valuable" test, the part rivals can't easily copy, carries more of the weight. A buyer may also ask what the company owns that a well-prompted model doesn't.
 

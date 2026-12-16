@@ -110,7 +110,7 @@ Above experiences sit transformations, where a company guides a change in the cu
 
 *AI analysis*
 
-This is our reading, not the authors'. Pine has spoken about AI separately: in a January 2024 Skift Meetings article, as paraphrased there, he said AI could help event planners understand and personalize for each attendee, and he favored using it to augment staff rather than simply to automate them. That remark is Pine's; this summary reports none from Gilmore. What follows is ours.
+This section is our own reading. Pine has spoken about AI separately: in a January 2024 Skift Meetings article, as paraphrased there, he said AI could help event planners understand and personalize for each attendee, and he favored using it to augment staff rather than simply to automate them. That remark is Pine's; this summary reports none from Gilmore. What follows is ours.
 
 The book's central mechanism, that offerings sink toward commodity prices unless they climb, describes what AI is doing to many services. That strengthens the case for staged experiences and for transformations paid by results.
 

@@ -111,7 +111,7 @@ Price by what the customer gains, not by your costs or hours. Offer a small rang
 
 *AI analysis*
 
-This is our reading, not the author's. *The $100 Startup* came out in 2012 and is not about AI. Guillebeau has spoken about AI since on his podcast *Side Hustle School*. In a January 9, 2024 episode answering a listener's question about AI tools, he said they can increase revenue or open new revenue streams, and advised people just starting out not to get overwhelmed or try to do everything. Beyond that episode, nothing here speaks for him.
+This section is our own reading. *The $100 Startup* came out in 2012 and is not about AI. Guillebeau has spoken about AI since on his podcast *Side Hustle School*. In a January 9, 2024 episode answering a listener's question about AI tools, he said they can increase revenue or open new revenue streams, and advised people just starting out not to get overwhelmed or try to do everything. Beyond that episode, nothing here speaks for him.
 
 The book's premise has aged well. Starting for $100 is easier now than in 2012, since a website, a payment page and a first draft of every launch email are close to free. The ideas that hold best are the ones about people, not tools: convergence, giving customers the result they want, pricing on value and staying as small as you like.
 

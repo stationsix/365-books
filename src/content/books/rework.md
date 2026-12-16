@@ -97,7 +97,7 @@ Never hire for a job you haven't tried to do yourself first, the authors say; th
 
 *AI analysis*
 
-This is our reading, not the authors'. *Rework* came out in 2010, and the sources we used say nothing about the authors' views on AI, so nothing here speaks for them.
+This section is our own reading. *Rework* came out in 2010, and the sources we used say nothing about the authors' views on AI, so nothing here speaks for them.
 
 Much of the book reads as if it were written for this moment. Its central bet, that a few capable people with good tools can build a profitable business without investors, is easier to make now than in 2010. Its warnings get sharper too. When building is cheap, the temptation is to build everything, and the book's habits of curating, underdoing rivals and saying no by default become a real advantage.
 

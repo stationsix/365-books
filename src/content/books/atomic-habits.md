@@ -106,7 +106,7 @@ Clear adds two checks to keep habits improving. His Goldilocks Rule says motivat
 
 *AI analysis*
 
-This is our reading, not the author's.
+This section is our own reading.
 
 *Atomic Habits* is about designing the conditions for behavior rather than relying on willpower, and that ages well. Its sharpest AI-era test is that the four laws also describe how attention-capturing products are built: obvious cues, attractive rewards, near-zero effort, instant satisfaction. Clear's inversions double as a guide to defending your attention from software built on the same logic.
 

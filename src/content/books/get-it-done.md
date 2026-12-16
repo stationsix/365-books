@@ -102,7 +102,7 @@ Surrounding yourself with people who care about your goals, Fishbach says, is cr
 
 *AI analysis*
 
-This is our reading, not the author's; the book was published before today's AI assistants became common.
+This section is our own reading; the book was published before today's AI assistants became common.
 
 *Get It Done* is about the gap between knowing what to do and doing it, which AI does not close on its own. A model can draft the plan, but whether a person keeps going through the middle of a project still depends on the things Fishbach studies: whether the goal pulls, whether the work feels rewarding now and whether the people around them back it.
 

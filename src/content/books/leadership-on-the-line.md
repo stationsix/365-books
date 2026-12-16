@@ -104,7 +104,7 @@ The last part turns inward. Its chapter on hungers opens with the observation th
 
 *AI analysis*
 
-This is our reading, not the authors'; the book predates current AI tools.
+This section is our own reading; the book predates current AI tools.
 
 The book's core distinction gets sharper as technology improves. AI is a strong technical tool: it drafts the plan, writes the code, answers the question. When a ready answer costs nothing, it is tempting to treat every problem as technical and skip the slow part, where people change their habits, loyalties and sense of competence. Bringing AI into a team is often an adaptive challenge itself: people resist less the tool than the loss of skills and status that defined them.
 

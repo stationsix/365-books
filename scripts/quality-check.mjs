@@ -79,6 +79,18 @@ const STOCK_PHRASES = [
   'more than ever', 'treasure trove', 'nuanced understanding',
 ];
 
+// Contrast reframes ("X, not Y", "not X but Y", "it isn't X, it's Y"): Joe's word, 2026-12-16,
+// these read as AI speak. State what the thing is instead. Quoted text is skipped.
+const CONTRAST_PATTERNS = [
+  /\b\w+(?: \w+){0,4}, not (?:a |an |the |just |only |merely |by |as |in |on |for |to |about )?\w+/gi,
+  /\bnot (?:just |only |merely |simply |because |about )?[^.;:!?\n,]{1,50},? but (?:also |because |about )?\w+/gi,
+  /\b(?:is|are|was|were|does|do)(?:n't| not) (?:just |only |merely |really |simply |about )?[^.;:!?\n]{1,70}[.;:] (?:it|they|this|that|he|she)(?:'s| is| are| was| were)\b/gi,
+];
+const contrastHits = (text) => {
+  const t = text.replace(/"[^"\n]*"/g, ' ');
+  return CONTRAST_PATTERNS.flatMap((re) => [...t.matchAll(re)].map((m) => m[0]));
+};
+
 // ---------- parsing ----------
 
 function readBook(file) {
@@ -241,6 +253,12 @@ function check(b, compareTexts) {
   const low = b.body.toLowerCase();
   const stock = STOCK_PHRASES.filter((p) => low.includes(p));
   if (stock.length) warns.push(`Stock phrasing to check: ${stock.join(', ')}.`);
+  const glance = ((b.sections['At a glance'] || '').match(/\*\*([\s\S]+?)\*\*/) || [])[1] || '';
+  const glanceHits = contrastHits(glance);
+  if (glanceHits.length) warns.push(`Opening line uses a contrast reframe ("${glanceHits[0]}"). Say what the book argues in plain words; no "X, not Y".`);
+  const contrast = contrastHits(stripCode(b.body.split(/\n## How this summary was made/)[0]));
+  notes.contrastReframes = contrast;
+  if (contrast.length) warns.push(`${contrast.length} contrast reframe(s) ("X, not Y", "not X but Y", "isn't X, it's Y"): ${contrast.slice(0, 4).map((c) => `"${c}"`).join('; ')}${contrast.length > 4 ? '; ...' : ''}. Rewrite each as a plain statement.`);
 
   // Judgment flags for the scorer (wording and structure).
   const readingProse = stripCode(READING_SECTIONS.map((s) => b.sections[s] || '').join('\n'));

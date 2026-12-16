@@ -110,7 +110,7 @@ Walton flew his own plane to scout locations and to visit stores, and he kept do
 
 *AI analysis*
 
-This is our reading, not Walton's or Huey's. Walton died in 1992, and nothing in the book or the sources we used speaks for him on AI.
+This section is our own reading. Walton died in 1992, and nothing in the book or the sources we used speaks for him on AI.
 
 The people chapters age best. Profit sharing, open numbers, listening to the floor and holding costs down are choices about how a company treats its workers and customers, and no tool makes them for you. If anything, they matter more when software does the routine work and the people who remain do the judgment work.
 

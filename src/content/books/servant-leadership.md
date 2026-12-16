@@ -92,7 +92,7 @@ The later essays carry the idea from people to organizations. Greenleaf argues t
 
 *AI analysis*
 
-This is our reading, not the author's. Greenleaf died in 1990, long before current AI tools, and we don't guess what he would have thought of them.
+This section is our own reading. Greenleaf died in 1990, long before current AI tools, and we don't guess what he would have thought of them.
 
 The book's core test travels well. If the measure of leadership is whether the people served grow healthier, wiser, freer and more autonomous, then the question for any leader adopting AI is not only what gets faster but what happens to the people. A tool that takes over the work people learn from can raise output while failing Greenleaf's test.
 

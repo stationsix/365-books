@@ -107,7 +107,7 @@ The 2017 edition's new chapter turns to well-meaning leaders who diminish by acc
 
 *AI analysis*
 
-This is our reading, not the authors'; the book predates current AI tools, and we don't know their view of them.
+This section is our own reading; the book predates current AI tools, and we don't know their view of them.
 
 *Multipliers* measures a leader by how much intelligence they draw out of others, not how much they hold. That measure ages well. When any team member can get a quick answer from a machine, the Know-It-All's edge shrinks, and the leader's value moves to the things the book praises: picking the question, setting the stretch, running an honest debate and handing over ownership.
 

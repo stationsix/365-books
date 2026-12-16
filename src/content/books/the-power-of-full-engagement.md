@@ -94,7 +94,7 @@ The third step is action, and the tool is the ritual: a precise, scheduled behav
 
 *AI analysis*
 
-This is our reading, not the authors'; the book predates current AI tools.
+This section is our own reading; the book predates current AI tools.
 
 The book's core claim ages well. It was written against a digital, always-on pace and a culture hostile to rest, and AI tools can intensify both: work that once paused for a reply now never has to pause. If machines do more of the volume, what people add is the quality of their attention, mood and judgment in a smaller number of moments, which is exactly the energy the book asks you to manage.
 

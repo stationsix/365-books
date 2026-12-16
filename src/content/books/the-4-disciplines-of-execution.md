@@ -94,7 +94,7 @@ The later parts of the book turn the disciplines into a rollout plan. Leaders of
 
 *AI analysis*
 
-This is our reading, not the authors'; the book predates current AI tools.
+This section is our own reading; the book predates current AI tools.
 
 4DX holds up well because its core claim is about people, not information. The whirlwind does not go away when software takes over routine tasks. If anything, faster tools can make the whirlwind spin faster, and Parkinson's old observation that work expands to fill the time available suggests reclaimed hours will not stay empty on their own. A weekly cadence that forces one or two concrete commitments is a direct defense.
 

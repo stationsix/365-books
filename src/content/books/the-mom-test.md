@@ -97,7 +97,7 @@ Fitzpatrick separates two kinds of doubt. Customer risk is about demand: whether
 
 *AI analysis*
 
-This is our reading, not the author's. *The Mom Test* came out in 2013, and the sources say nothing about AI, so nothing here speaks for Fitzpatrick.
+This section is our own reading. *The Mom Test* came out in 2013, and the sources say nothing about AI, so nothing here speaks for Fitzpatrick.
 
 The book's core holds up. People still lie politely, compliments are still worthless as evidence, and a pre-order still means more than a promise. If anything, the book matters more when a prototype takes a weekend, because learning whether anyone wants a product is now the scarce skill, not building it. The cheaper the build, the more of a founder's risk sits in demand.
 

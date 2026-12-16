@@ -88,7 +88,7 @@ Forte sees every creative project as two phases: opening up, when you gather and
 
 *AI analysis*
 
-This is our reading, not the author's; the book was published before today's AI assistants became common.
+This section is our own reading; the book was published before today's AI assistants became common.
 
 Much of the labor this book teaches is now automatic. Capturing a passage, finding a note, summarizing a long article and suggesting connections all take seconds. If the Second Brain were only a store of notes, AI would have replaced it.
 

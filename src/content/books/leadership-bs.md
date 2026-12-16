@@ -98,7 +98,7 @@ The penultimate chapter turns the analysis into career advice. The norm of recip
 
 *AI analysis*
 
-This is our reading, not the author's; the book predates current AI tools, and we don't guess how Pfeffer views them.
+This section is our own reading; the book predates current AI tools, and we don't guess how Pfeffer views them.
 
 The book's core complaint, that the leadership industry rewards entertainment over evidence, fits the AI era uncomfortably well. Inspirational content now costs almost nothing to produce. If Pfeffer is right that people buy what feels good, the supply is about to become endless. The scarce thing is what he asked for: baseline measures, outcomes tracked over time, and leaders held to them.
 

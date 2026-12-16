@@ -95,7 +95,7 @@ The sharpest warning targets a favorite industry habit: putting a successful bra
 
 *AI analysis*
 
-This is our reading, not the author's. Jack Trout died in 2017 and Al Ries in October 2022, and we found no statement from either about AI, so none is credited to them here.
+This section is our own reading. Jack Trout died in 2017 and Al Ries in October 2022, and we found no statement from either about AI, so none is credited to them here.
 
 The book's central problem has moved into a new place. More and more buyers ask an AI assistant which product to use, and the answer comes back as a short list, a ladder with two or three rungs. A brand that owns one clear idea is easy for a model to describe and recommend; a brand whose meaning is blurred across line extensions is hard to summarize. In that sense, owning a clear idea in a model's answers is the same problem Ries and Trout described for the human mind.
 

@@ -97,7 +97,7 @@ Pragmatists need to see competition before they buy, so Moore has a company crea
 
 *AI analysis*
 
-This is our reading, not the author's. Moore has spoken about AI in public: in a February 2024 *Innovation Leader* podcast he described generative AI as a second act of digital transformation and stressed that it depends on large amounts of data. That is his comment on AI adoption, not a view this summary credits to the book.
+This section is our own reading. Moore has spoken about AI in public: in a February 2024 *Innovation Leader* podcast he described generative AI as a second act of digital transformation and stressed that it depends on large amounts of data. That is his comment on AI adoption, not a view this summary credits to the book.
 
 The book reads differently now that many AI products spread first through individual users rather than company purchases. Consumer-style spread can make it look as if the chasm has been skipped. But the book was always about the moment a product must be trusted by people who do not like risk, and that moment arrives when a business tries to put an AI tool into real work. Pragmatic buyers still ask who else in their industry uses it, what happens when it is wrong, and who fixes it. Those are whole-product questions.
 

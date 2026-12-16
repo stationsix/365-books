@@ -105,7 +105,7 @@ Drucker argues that a decision should not be made until there is disagreement. D
 
 *AI analysis*
 
-This is our reading, not the author's; the book says nothing about AI. In a separate 1967 *McKinsey Quarterly* essay, Drucker argued that computers only follow instructions and cannot handle what cannot be quantified, so they demand sharper thinking from managers. Kirkus noted that although Drucker addressed the executive in the age of the computer, most of the book stuck to orthodox concerns.
+This section is our own reading; the book says nothing about AI. In a separate 1967 *McKinsey Quarterly* essay, Drucker argued that computers only follow instructions and cannot handle what cannot be quantified, so they demand sharper thinking from managers. Kirkus noted that although Drucker addressed the executive in the age of the computer, most of the book stuck to orthodox concerns.
 
 That orthodoxy is why it lasts. The book is about judgment, not tools. Its central question, what can I contribute, gets sharper as AI takes on more tasks, because a role defined by its tasks loses ground while one defined by its results does not. The time habits change in method: logging is automatic, but large uninterrupted blocks are under more pressure than in 1967.
 

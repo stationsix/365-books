@@ -44,7 +44,7 @@ joe_note: null
 
 ## At a glance
 
-**A startup is an experiment, not a smaller version of a big company: its real product is learning what customers will actually do, and the winners are the ones who run that loop fastest.**
+**A startup is an experiment with a different job from a big company's: its real product is learning what customers will actually do, and the winners are the ones who run that loop fastest.**
 
 Eric Ries · 2011 · Entrepreneurship · 7-minute read
 
@@ -52,7 +52,7 @@ Eric Ries · 2011 · Entrepreneurship · 7-minute read
 
 Eric Ries learned the method the hard way. After two failed ventures, a student recruiting site he cofounded at Yale and the 3D virtual world There.com, he cofounded IMVU, an avatar-based social network, in 2004 and served as its CTO. Investor Steve Blank made the executives sit in on his Berkeley class on customer development, and Ries combined Blank's method with lean manufacturing and agile software practice. He began blogging about the "lean startup" in 2008, and Crown published the book in September 2011.
 
-The book's starting claim is that most startups fail not for lack of effort but because they carefully build something nobody wants. For Ries, a startup is defined not by size or industry but by making something new without knowing whether anyone will want it. Under that much uncertainty, planning tools built for stable businesses fit poorly, so he offers a management discipline designed for not knowing, one that applies inside large companies as well as garages.
+The book's starting claim is that most startups that fail put in plenty of effort; what sinks them is carefully building something nobody wants. Ries counts any venture making something new without knowing whether anyone will want it as a startup, whatever its size or industry. Under that much uncertainty, planning tools built for stable businesses fit poorly, so he offers a management discipline designed for not knowing, one that applies inside large companies as well as garages.
 
 ## Key concepts
 
@@ -78,11 +78,11 @@ The engine of the method is a feedback loop: a team makes something from an idea
 
 Revenue and profit tell a young startup almost nothing, so Ries proposes a three-stage alternative: measure where the business really stands, run experiments to push those numbers toward what the plan needs, then decide on that evidence whether to stay the course or pivot. He attacks vanity metrics, such as cumulative totals of users, and asks for actionable metrics that show cause and effect, favoring cohort reports that track groups of customers who joined at the same time.
 
-*Why it transcends:* Dashboards are easier than ever to generate, which makes the discipline of asking whether a number shows learning or only flattery more valuable, not less.
+*Why it transcends:* Dashboards are easier than ever to generate, which raises the value of the discipline of asking whether a number shows learning or only flattery.
 
 ### 5. Pivot or persevere · Transcends
 
-Ries treats a pivot as a deliberate change of strategy that keeps the vision but swaps in a new core bet about the product, the strategy or how the business grows, then tests it. He catalogs ten kinds, among them the zoom-in, customer segment and channel pivots. He also measures runway as the number of changes of direction the company can still afford, not months of cash. To keep the decision tied to evidence, he suggests a standing pivot-or-persevere meeting, held every few weeks to every few months.
+Ries treats a pivot as a deliberate change of strategy that keeps the vision but swaps in a new core bet about the product, the strategy or how the business grows, then tests it. He catalogs ten kinds, among them the zoom-in, customer segment and channel pivots. He also redefines runway, usually counted in months of cash, as the number of changes of direction the company can still afford. To keep the decision tied to evidence, he suggests a standing pivot-or-persevere meeting, held every few weeks to every few months.
 
 *Why it transcends:* The hardest call in any venture is when to change direction, and a scheduled, evidence-based moment to make it helps no matter how the product is built.
 
@@ -102,11 +102,11 @@ Ries ties lasting growth to what existing customers do and identifies three engi
 
 *AI analysis*
 
-This is our reading, not the author's. *The Lean Startup* predates today's AI tools, and nothing here suggests what Ries thinks of them.
+This section is our own reading. *The Lean Startup* predates today's AI tools, and nothing here suggests what Ries thinks of them.
 
 The core argument ages well because it was never about the cost of building. It was about the cost of building the wrong thing. AI cuts the cost of building, but it does not tell you whether anyone wants the result. The IMVU story reads as a warning for this moment: a team that can generate a product in a weekend can generate the wrong one just as fast.
 
-What changes is where the bottleneck sits. Ries wanted the whole loop short, and in 2011 building was usually the slow part; now the slow, human parts are measuring real behavior and deciding what it means. Simulated customers and AI-written survey answers are tempting shortcuts, but the book's insistence on observing what people actually do, not what they say or what a model predicts they would say, becomes the more important rule.
+What changes is where the bottleneck sits. Ries wanted the whole loop short, and in 2011 building was usually the slow part; now the slow, human parts are measuring real behavior and deciding what it means. Simulated customers and AI-written survey answers are tempting shortcuts, but they capture only what people say or what a model predicts they would say. That makes the book's insistence on observing what people actually do the more important rule.
 
 Verdict: 4 of 7 key concepts transcend and 3 evolve.
 

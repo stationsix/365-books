@@ -109,7 +109,7 @@ Across the four lives Goodwin keeps returning to self-control. Lincoln wrote ang
 
 *AI analysis*
 
-This is our reading, not the author's. Goodwin does not address AI in this book, and we don't guess what she thinks of it.
+This section is our own reading. Goodwin does not address AI in this book, and we don't guess what she thinks of it.
 
 The book's strongest lessons are about people: ambition that widens into purpose, character formed by hardship, the patience to hold an angry letter. Faster analysis makes none of that easier. Tools that draft a speech on demand make her question sharper: what does the leader actually stand for?
 

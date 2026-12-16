@@ -101,7 +101,7 @@ The book's proposed structure has three layers. The business-system layer runs r
 
 *AI analysis*
 
-This is our reading, not Nonaka and Takeuchi's.
+This section is our own reading.
 
 The central idea holds up well. AI systems learn from explicit knowledge, so they excel at the combination step and are weakest at the tacit end, where the Home Bakery breakthrough happened. A company that hands its explicit knowledge to AI tools still needs people who learn by watching and can put a hunch into a metaphor.
 

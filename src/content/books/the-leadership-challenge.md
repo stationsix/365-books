@@ -100,7 +100,7 @@ The book's model sits on a measurement tool, the Leadership Practices Inventory,
 
 *AI analysis*
 
-This is our reading, not the authors'; the book predates current AI tools, and we don't guess how Kouzes and Posner view them.
+This section is our own reading; the book predates current AI tools, and we don't guess how Kouzes and Posner view them.
 
 The book's central move, defining leadership as behavior that others can observe and rate, wears well. It turns leadership from a mystique into a practice, and practices can be learned and tracked. That fits a period when organizations are rethinking roles and need leaders at every level, not only at the top.
 
