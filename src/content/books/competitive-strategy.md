@@ -43,7 +43,7 @@ Michael E. Porter · 1980 · Strategy · 7-minute read
 
 ## The big idea
 
-Michael Porter trained in aerospace engineering at Princeton, then earned a Harvard MBA and a PhD in business economics; Harvard named him a University Professor in 2000. *Competitive Strategy* carries industrial organization economics, the study of how market structure shapes profits, into the questions managers ask about markets and rivals. An Academy of Management poll of its fellows later ranked it ninth among the most influential management books of the twentieth century, and its publisher reports translations into nineteen languages.
+Michael Porter trained in aerospace engineering at Princeton, then earned a Harvard MBA and a PhD in business economics; Harvard named him a University Professor in 2000. *Competitive Strategy* carries industrial organization economics, the study of how market structure shapes profits, into the questions managers ask about markets and rivals. An Academy of Management poll of its fellows later placed it ninth on its list of the twentieth century's most influential management books, and its publisher reports translations into nineteen languages.
 
 The book opens on a plain premise: "The essence of formulating competitive strategy is relating a company to its environment." For Porter the environment that counts most is the industry, and its structure decides how much profit any firm can keep. The book reads as an analyst's manual, dense with frameworks for sizing up industries and competitors, followed by advice for particular settings, such as emerging or declining industries, and for big commitments like vertical integration and capacity expansion.
 

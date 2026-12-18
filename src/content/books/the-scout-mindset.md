@@ -45,7 +45,7 @@ Julia Galef · 2021 · Mindset for Builders · 7-minute read
 
 Galef hosted the podcast *Rationally Speaking* and co-founded the Center for Applied Rationality. Her starting point is a reframe: people are rarely poor reasoners across the board; they reason quite well toward the conclusions they would like to reach. She calls that posture **soldier mindset**, in which a belief is ground to hold and contrary evidence is an attacker to repel. Against it she sets **scout mindset**, which she defines as "the motivation to see things as they are, not as you wish they were."
 
-Her bolder claim, per the publisher, is that the scout's edge comes from emotional skills and habits that anyone can learn, whatever their intelligence. She also tempered her thesis while writing. She told the science writer Christie Aschwanden in April 2021 that an early draft treated scouting as better in every case, a claim she found she could not defend; the finished book argues for more scouting than our default settings give us.
+Her bolder claim, per the publisher, is that the scout's edge comes from emotional skills and habits that can be learned, and owes nothing to raw intelligence. She also tempered her thesis while writing. She told the science writer Christie Aschwanden in April 2021 that an early draft treated scouting as better in every case, a claim she found she could not defend; the finished book argues for more scouting than our default settings give us.
 
 ## Key concepts
 
@@ -81,7 +81,7 @@ The usual objection is that bold ventures need founders who believe beyond reaso
 
 ### 6. Being wrong as an update · Evolves
 
-Galef wants changing your mind to feel as ordinary as routine maintenance. Thinking in probabilities helps: sliding from 90 to 70 percent is a modest adjustment of degree. She urges treating confusing evidence as a clue rather than a nuisance, and holds up Darwin, who made a habit of writing down contrary facts at once and spent two years on the puzzle of the peacock's tail before it led him to sexual selection. Because surroundings shape how costly an admission feels, she also advises spending time in communities that reward people for owning their mistakes.
+Galef wants changing your mind to feel like routine maintenance and to carry none of the sting of a confession. Thinking in probabilities helps: sliding from 90 to 70 percent is a modest adjustment of degree. She urges treating confusing evidence as a clue rather than a nuisance, and holds up Darwin, who made a habit of writing down contrary facts at once and spent two years on the puzzle of the peacock's tail before it led him to sexual selection. Because surroundings shape how costly an admission feels, she also advises spending time in communities that reward people for owning their mistakes.
 
 *Why it evolves:* AI makes it easy to hear the strongest version of the other side, or to build a new echo chamber that agrees with everything. The habit matters more as both choices get easier.
 

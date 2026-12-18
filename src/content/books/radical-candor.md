@@ -49,7 +49,7 @@ The book applies the same two dimensions to three jobs: guidance, building a tea
 
 ### 1. The Radical Candor grid · Transcends
 
-Scott plots a boss's behavior on two axes. One measures how much you care personally about the people you work with; the other, how willing you are to challenge them directly, even at the risk of upsetting them. Only the corner high on both earns the name Radical Candor. Challenge without care slides into what she calls obnoxious aggression, often sold as brutal honesty. Care without challenge is ruinous empathy. Doing neither is the worst corner: flattery to someone's face and criticism behind their back. Scott insists the grid describes what someone did in a single moment. She asks readers to use it as a guide to their own behavior and warns against turning it into a box for colleagues.
+Scott plots a boss's behavior on two axes. One measures how much you care personally about the people you work with; the other, how willing you are to challenge them directly, even at the risk of upsetting them. Only the corner high on both earns the name Radical Candor. Challenge without care slides into what she calls obnoxious aggression, often sold as brutal honesty. Care without challenge is ruinous empathy. Doing neither is the worst corner: flattery to someone's face and criticism behind their back. Scott insists the grid describes what someone did in a single moment and says nothing about who they are. She asks readers to use it as a guide to their own behavior rather than a box for colleagues.
 
 *Why it transcends:* The two axes describe any working relationship between people, whatever tools sit between them. The vocabulary also gives a team a neutral way to say a piece of feedback missed without calling anyone a jerk.
 
@@ -87,7 +87,7 @@ For results, Scott describes a seven-step cycle that runs from listening to a ne
 
 *AI analysis*
 
-The core of this book is about two people being honest with each other, and AI doesn't change that. The grid, the warning about ruinous empathy and the habit of asking for criticism first hold up because they describe human relationships, which work the same whatever tools a team uses.
+The core of this book is about two people being honest with each other, and AI doesn't change that. The grid, the warning about ruinous empathy and the habit of asking for criticism first hold up because they describe human relationships and depend on no particular tool.
 
 The practices are where change shows. Scott's advice assumes a boss and a report talking face to face. Many teams now work across time zones and in writing, and AI tools can generate feedback that reads well and means little. The book's test still applies: feedback works when the person receiving it can tell you actually care. Scripted candor fails that test whether a person or a model wrote the script.
 

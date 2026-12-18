@@ -49,7 +49,7 @@ The answers lined up. An athlete and a musician described their best hours in ne
 
 From those interviews, Csikszentmihalyi distills a short list of features that keep recurring in optimal experience. The most useful for anyone designing work are three conditions: the person knows exactly what they are trying to do, finds out at once how well it is going, and faces a task that stretches them without overwhelming them. The rest of the list describes how the state feels from the inside, such as worries dropping away and time losing its usual shape. When the features come together, the activity becomes **autotelic**, a term from the Greek for self and goal: worth doing for its own sake, whatever it yields.
 
-*Why it transcends:* The description rests on how human attention works, which no technology or job structure has changed, so it still holds. It may matter more as work fragments into short interrupted tasks that rarely allow full concentration.
+*Why it transcends:* The description rests on how human attention works and is tied to no particular technology or job structure, so it still holds. It may matter more as work fragments into short interrupted tasks that rarely allow full concentration.
 
 ### 2. Matching challenge to skill · Evolves
 

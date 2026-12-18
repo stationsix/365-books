@@ -84,7 +84,7 @@ Catmull argues that many of a company's problems sit where its leaders cannot se
 
 ### 6. Rituals that keep people seeing · Evolves
 
-To keep the studio's sightlines clear, Catmull describes a handful of habits meant to break fixed ways of looking, and two show the pattern. In dailies, colleagues review work in progress every day, so problems surface early and in the open. When a film is done, a postmortem looks back at what went well and what went badly. The largest ritual was Notes Day in March 2013: Pixar halted normal work for a day and gathered more than 1,000 employees to propose how the studio should change, with cutting costs by 10 percent among the goals. Fortune reported early in 2014 that Pixar was seriously working on 21 of the 106 topics discussed.
+To keep the studio's sightlines clear, Catmull describes a handful of habits meant to break fixed ways of looking, and three show the pattern. In dailies, colleagues review work in progress every day, so problems surface early and in the open. When a film is done, a postmortem looks back at what went well and what went badly. The largest ritual was Notes Day in March 2013: Pixar halted normal work for a day and gathered more than 1,000 employees to propose how the studio should change, with cutting costs by 10 percent among the goals. Fortune reported early in 2014 that Pixar was seriously working on 21 of the 106 topics discussed.
 
 *Why it evolves:* The rituals still work, but the material changes. Dailies and postmortems now include output made with AI tools, and someone has to ask what that output hides.
 

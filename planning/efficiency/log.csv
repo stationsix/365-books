@@ -136,3 +136,21 @@ date,run,slug,kind,reading_words,book_describing_words,quotes,sources_listed,sou
 2026-12-16,cleanup-06,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.50,,control in run b06-collective-genius-s2; -0.14 vs baseline 4.64; within 0.4
 2026-12-16,cleanup-06,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.86,,control in run b06-competing-in-the-age-of-ai-s2; 0.00 vs baseline 4.86; within 0.4
 2026-12-16,cleanup-06,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.86,,control in run b06-competing-for-the-future-s2; 0.00 vs baseline 4.86; within 0.4
+2026-12-16,cleanup-07,competitive-strategy,baseline,1271,741,0,16,,,,,,,3.5,4,4.5,4,3.5,4,1,3.50,no,published version before cleanup 07 (run b07-competitive-strategy-s1)
+2026-12-16,cleanup-07,contagious,baseline,1461,804,2,25,,,,,,,4.5,3.5,5,4.5,3.5,4,1,3.71,no,published version before cleanup 07 (run b07-contagious-s1)
+2026-12-16,cleanup-07,continuous-discovery-habits,baseline,1287,757,2,24,,,,,,,4.5,5,5,5,3,5,2,4.21,no,published version before cleanup 07 (run b07-continuous-discovery-habits-s1)
+2026-12-16,cleanup-07,creativity-inc,baseline,1259,752,2,22,,,,,,,4.5,4,5,4.5,3.5,5,1,3.93,no,published version before cleanup 07 (run b07-creativity-inc-s1)
+2026-12-16,cleanup-07,collective-genius,rescore,1415,830,1,17,,1,,,~450000,~240000,4.5,5,5,4.5,4.5,4.5,5,4.71,yes,"retry from cleanup-06; old scores reused (3.71); started from draft2; Big Table timing corrected, unconfirmed details cut before scoring; passes first run"
+2026-12-16,cleanup-07,competing-in-the-age-of-ai,rescore,1363,797,1,12,,1,,,~450000,~240000,4.5,5,5,4.5,4.5,4.5,5,4.71,yes,"retry from cleanup-06; old scores reused (3.71); started from draft2; concepts regrouped by idea (6), unconfirmed details cut; passes first run"
+2026-12-16,cleanup-07,competitive-strategy,rescore,1300,738,1,16,,1,,,~430000,~240000,4.5,5,5,4.5,4.5,5,5,4.79,yes,passes; scorer flagged a 9-word run in the ranking sentence; reworded after scoring (wording only)
+2026-12-16,cleanup-07,creativity-inc,rescore,1357,845,2,19,,1,,,~430000,~240000,4.5,5,5,4.5,4.5,5,5,4.79,yes,"passes; scorer flagged a count (two of the examples, should be three); corrected after scoring"
+2026-12-16,cleanup-07,contagious,rescore,1433,788,1,20,,2,,,~640000,~480000,4.5,4,5,4,4.5,4.5,5,4.50,no,"two strikes: try 1 4.50 failed accuracy and wording (unconfirmed quote; Tom Dickson's title); try 2 4.50 failed accuracy (150 million views and the research firm's name unconfirmed) and lens 4 below old 4.5; restored to published version"
+2026-12-16,cleanup-07,continuous-discovery-habits,rescore,1418,884,1,23,,2,,,~600000,~470000,5,4,5,5,5,4.5,5,4.79,no,"two strikes: try 1 4.79 failed wording 4 (7-word near-match with a Product Talk page); try 2 4.79 failed accuracy (critique point credited to UX researchers; the talk page credits it to product people); restored to published version"
+2026-12-16,cleanup-07,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.64,,control in run b07-collective-genius-s1; 0.00 vs baseline 4.64; within 0.4
+2026-12-16,cleanup-07,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.79,,control in run b07-competing-in-the-age-of-ai-s1; -0.07 vs baseline 4.86; within 0.4
+2026-12-16,cleanup-07,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.93,,control in run b07-competitive-strategy-s1; +0.29 vs baseline 4.64; within 0.4
+2026-12-16,cleanup-07,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.79,,control in run b07-contagious-s1; -0.07 vs baseline 4.86; within 0.4; scorer marked the thermostat example unconfirmed
+2026-12-16,cleanup-07,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.50,,control in run b07-continuous-discovery-habits-s1; -0.14 vs baseline 4.64; within 0.4
+2026-12-16,cleanup-07,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.93,,control in run b07-creativity-inc-s1; +0.07 vs baseline 4.86; within 0.4
+2026-12-16,cleanup-07,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.57,,control in run b07-contagious-s2; -0.07 vs baseline 4.64; within 0.4
+2026-12-16,cleanup-07,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.86,,control in run b07-continuous-discovery-habits-s2; 0.00 vs baseline 4.86; within 0.4
