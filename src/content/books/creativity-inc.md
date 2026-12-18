@@ -24,10 +24,7 @@ sources:
   - "https://stvp.stanford.edu/wp-content/uploads/sites/3/2024/09/the-hungry-beast-and-the-ugly-baby-transcript.pdf"
   - "https://stvp.stanford.edu/wp-content/uploads/sites/3/2024/09/inside-the-braintrust-transcript.pdf"
   - "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/staying-one-step-ahead-at-pixar-an-interview-with-ed-catmull"
-  - "https://medium.com/@tryevolve/33-guiding-principles-for-managing-a-creative-culture-by-pixars-ed-catmull-81b74986f8ee"
-  - "https://www.supersummary.com/creativityinc/part-2-summary/"
-  - "https://www.supersummary.com/creativityinc/part-3-summary/"
-  - "https://www.shortform.com/blog/creative-organizations/"
+  - "https://www.themarginalian.org/2014/05/02/creativity-inc-ed-catmull-book/"
   - "https://slack.com/blog/transformation/leadership-lessons-from-ed-catmulls-creativity-inc"
   - "https://nzherald.co.nz/business/a-tale-of-crisis-and-growth-at-pixar/BEZ3HRMLTJSZNGK3ZOSJNVIE5Y"
   - "https://awards.acm.org/about/2019-turing"
@@ -49,45 +46,45 @@ Ed Catmull · 2014 · Management, Teams and Culture · 7-minute read
 
 ## The big idea
 
-Catmull is a computer scientist who earned his PhD at the University of Utah, co-founded Pixar with Alvy Ray Smith in 1986, with Steve Jobs as majority owner, and served as its president. After Disney bought Pixar in 2006 he also ran Walt Disney Animation Studios. He shared the 2019 Turing Award for foundational work in 3-D computer graphics.
+Catmull is a computer scientist who earned his PhD at the University of Utah. He and Alvy Ray Smith founded Pixar in 1986, with Steve Jobs as majority shareholder, and Catmull became its president. After Disney bought Pixar in 2006, he and John Lasseter also took charge of Disney's own animation studio. He shared the 2019 Turing Award for foundational work in 3-D computer graphics.
 
-The book, written with journalist Amy Wallace, asks how a company that succeeds keeps making original work instead of sliding into the complacency that follows big wins. Catmull's answer is that the enemies of creativity are mostly unseen: fear, hierarchy, bad habits and problems no one at the top can perceive. A manager's job is to find them. He builds the case through Pixar's history, from an unprofitable hardware company to a run of hit films, and closes with a list of principles for managing a creative culture and an afterword on Jobs. An expanded edition followed in 2023.
+The book, written with journalist Amy Wallace, asks how a successful company keeps making original work once big wins start to breed complacency. Catmull's answer is that the forces working against creativity mostly stay out of sight: fear, hierarchy, habit and problems nobody at the top can perceive. Finding them is the manager's job. He builds the case through Pixar's history, from an unprofitable hardware maker to a string of hit films, looks back on Jobs as the studio's early benefactor, and distills the lessons into a set of short management principles. An expanded edition followed in 2023.
 
 ## Key concepts
 
 ### 1. Good people before good ideas · Transcends
 
-Catmull's central claim is that teams matter more than ideas. "If you give a good idea to a mediocre team, they will screw it up," he writes. A brilliant team handed a mediocre idea will fix it, or throw it out and find something better. Ideas are not single flashes of insight; a film takes shape through tens of thousands of decisions, often made by dozens of people. So he urges managers to focus on the dynamics of the group, how people work together and whether they can share many ideas freely, rather than on judging the ideas themselves.
+Catmull's central claim is that the team counts for more than the idea. "If you give a good idea to a mediocre team, they will screw it up," he writes, while a strong team handed a weak idea will repair it or swap it for something better. In his telling a film is the sum of an enormous number of choices made by many hands, so no single idea carries it. That is why he tells managers to watch how a group works together and whether its members trade ideas freely. Early ideas are too unformed to judge, but the health of the team already shows.
 
 *Why it transcends:* When generating ideas gets cheap, the scarce part is the team that can tell which ones are worth finishing and then finish them.
 
 ### 2. Candor and the Braintrust · Transcends
 
-Pixar's main tool for honest feedback is the Braintrust, a group of directors, writers and heads of story that meets every few months to assess each film in progress. It grew out of the five people who led *Toy Story* and was formalized during the rescue of *Toy Story 2*, a film in danger of failing. Catmull is blunt about why it exists: "Because early on, all of our movies suck." The group works because it has no authority. It cannot tell a director what to do; the director decides how to answer its notes, though the underlying problems still have to be solved. At Catmull's insistence, Jobs did not attend; he gave his notes after board screenings instead.
+Pixar's main engine for honest feedback is the Braintrust: directors, writers and story leads with a knack for storytelling who gather every few months to look hard at each film in progress. It began with the close working bond among the five people who led *Toy Story*, and it earned its place helping rescue *Toy Story 2* when that film was in trouble. Catmull is blunt about why it exists: "Because early on, all of our movies suck." The group works because it holds no authority. It cannot order a director to do anything; its notes are suggestions, and the director chooses what to do with them. At Catmull's insistence, Jobs stayed out of these meetings and gave his notes after board screenings instead.
 
 *Why it transcends:* Peers telling the truth about unfinished work, with the owner still in charge, is a human arrangement that no review tool replaces.
 
 ### 3. Make it safe to fail · Evolves
 
-Catmull argues that failure is not a necessary evil but a consequence of doing something new. Managers should not try to prevent risk; their job is to make taking risks safe. He also holds that the cost of preventing errors is often far greater than the cost of fixing them, and that a process designed to stop every mistake slows people down without removing errors. The aim is a great product, not a perfect process. Directors are replaced at Pixar not for making mistakes but when their crews lose confidence in them.
+Catmull treats failure as the unavoidable price of original work and counts what it costs as an investment in later films. Where people fear it, they hold their work back until it looks nearly finished. Leaders cannot remove risk, so he gives them a different job: make risk survivable and make sure the company can bounce back when something goes wrong. He also warns that elaborate safeguards against every possible error often cost more than repairing errors as they turn up. He talks openly about the studio's own meltdowns, since a leader who owns up to mistakes makes it safer for everyone else to try.
 
 *Why it evolves:* When drafts and prototypes cost minutes instead of weeks, trying and fixing gets cheaper still. The work shifts to judging which failures teach something.
 
 ### 4. The Hungry Beast and the Ugly Baby · Evolves
 
-Catmull names two forces in constant tension. The Hungry Beast is production: a large, costly workforce that must be fed new material, and that pushes for speed and schedule. The Ugly Baby is a new idea in its early form, fragile, awkward and easy to kill. New ideas need protection; it is too early to judge them, though a team can still judge how well it is working together. He traces Disney Animation's long slump after *The Lion King* partly to feeding the beast at the expense of quality. The lesson is balance: no single group, whether story, finance or marketing, should win every argument.
+Catmull names two forces that pull against each other. The Hungry Beast is the production side of a creative company: it brings in the revenue, it is also where the costs pile up, and it needs a constant supply of fresh material. He insists the name carries no insult, since the beast pays the bills. The Ugly Baby is a new idea in its first form, awkward, unpolished and easy to kill. At that stage it needs shelter, and judging it is premature. The danger he describes starts with the managers who keep production running, usually the most organized people in the company. They carry its schedules and deadlines back to the early creative work, and the fragile front end takes the damage.
 
 *Why it evolves:* Automated production makes the beast far hungrier and cheaper to feed. Protecting the fragile early idea from a flood of ready-made output becomes a deliberate act.
 
 ### 5. Uncover the hidden · Transcends
 
-Catmull argues that many problems sit where leaders cannot see them, and that people often hold back their real views around those in power. His example is a long, narrow conference table where formal place cards put the most senior people in the middle. It made eye contact hard and reinforced the very hierarchy he wanted gone, and he only saw it later. He concludes that a company's communication structure should not mirror its organizational structure: anyone should be able to talk to anyone. Leaders have to go looking for what is unseen.
+Catmull argues that many of a company's problems sit where its leaders cannot see them, partly because people filter what they say to those with power. His example is Pixar's own meeting table, where place cards marked the most important seats. The arrangement made meetings worse and reinforced the very hierarchy he wanted gone. He admits Pixar had mixed up the lines of who reports to whom with the lines of who may talk to whom, so staff could raise issues only through their supervisors. His remedy is open lines between any two people in the company, whatever their rank, plus leaders who go looking for what stays out of view.
 
 *Why it transcends:* Status and fear still filter what reaches the top. More dashboards do not fix a room where people are afraid to speak.
 
-### 6. Mechanisms that keep people seeing · Evolves
+### 6. Rituals that keep people seeing · Evolves
 
-Catmull describes practices built to counter rigid thinking. Dailies have animators show unfinished work to colleagues every day so problems get solved together. Research trips send crews to see real places; the *Ratatouille* team toured the Paris sewers. Limits make spending visible: leaders used popsicle sticks to stand for person-weeks. Postmortems after each film record what worked and what didn't. Notes Day, held in March 2013 as costs rose and candor slipped, stopped work for a day so staff could suggest how the studio should change.
+To keep the studio's sightlines clear, Catmull describes a handful of habits meant to break fixed ways of looking, and three show the pattern. In dailies, colleagues review work in progress every day, so problems surface early and in the open. When a film is done, a postmortem looks back at what went well and what went badly. The largest ritual was Notes Day in March 2013: Pixar halted normal work for a day and gathered more than 1,000 employees to propose how the studio should change, with cutting costs by 10 percent among the goals. Fortune reported early in 2014 that Pixar was seriously working on 21 of the 106 topics discussed.
 
 *Why it evolves:* The rituals still work, but the material changes. Dailies and postmortems now include output made with AI tools, and someone has to ask what that output hides.
 
@@ -95,7 +92,7 @@ Catmull describes practices built to counter rigid thinking. Dailies have animat
 
 *AI analysis*
 
-*Creativity, Inc.* is a book about people, not tools, and that is why most of it holds. Teams matter more than ideas, peers must be able to tell the truth about unfinished work, and leaders cannot see the problems that matter most. Cheap generation raises its value: when an AI system can produce a hundred first drafts, the scarce skill is a team that can judge, argue and finish.
+*Creativity, Inc.* is a book about how people work together, and that is why most of it holds. Teams matter more than ideas, peers must be able to tell the truth about unfinished work, and leaders cannot see the problems that matter most. Cheap generation raises its value: when an AI system can produce a hundred first drafts, the scarce skill is a team that can judge, argue and finish.
 
 What changes is the balance between Catmull's two forces. The Hungry Beast gets an almost limitless supply of output, and the Ugly Baby faces more competition than ever from polished but ordinary material. Each attempt costs less, so the leader's job shifts from permitting experiments to choosing among them. Pixar's rituals carry over well, as long as teams treat machine output as one more thing to critique candidly.
 
@@ -110,7 +107,7 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Design a candid peer review for a project that is still rough.
 
 ```text
-I just read a summary of Ed Catmull's "Creativity, Inc." Pixar's Braintrust is a group of experienced peers who review work in progress and give candid notes. It has no authority: the project owner decides what to do with the notes, but the problems they raise still have to be solved. Catmull assumes early versions are bad, and the group focuses on problems, not people.
+I just read a summary of Ed Catmull's "Creativity, Inc." Pixar's Braintrust is a group of experienced peers who review work in progress and give candid notes. It has no authority: its notes are suggestions, and the project owner decides what to do with them. Catmull assumes early versions are bad, so the group's job is to find what is wrong with the work while the owner stays in charge.
 
 Ask me 4 questions about my project, how far along it is, who could give useful notes and what makes people hold back around me. Then design a 60-minute review: who to invite, ground rules that protect candor, three questions to put to the group, and how I should respond to notes without defending the work.
 
@@ -132,7 +129,7 @@ Ask me 5 questions about my team's meetings, reporting lines, how bad news reach
 Protect a fragile new idea from delivery pressure.
 
 ```text
-In "Creativity, Inc.," Ed Catmull describes the Hungry Beast (production pressure to keep feeding output and hit schedules) and the Ugly Baby (a new idea in its awkward early form, easy to kill if judged too soon). He argues for balance, so no single group wins every argument, and says the cost of preventing errors often exceeds the cost of fixing them.
+In "Creativity, Inc.," Ed Catmull describes the Hungry Beast (production pressure to keep feeding output and hit schedules) and the Ugly Baby (a new idea in its awkward early form, easy to kill if judged too soon). He warns that production pressure tends to land on the early creative stage and damage it, and that elaborate safeguards against every error often cost more than repairing errors as they turn up.
 
 Ask me 4 questions about the new idea, the deadlines and demands around it, and who is likely to judge it early. Then suggest how to protect the idea for the next month: what to measure instead of its quality, how to keep it from being compared to finished work, and a point at which it should face a real review.
 
@@ -144,18 +141,18 @@ Ask me 4 questions about the new idea, the deadlines and demands around it, and 
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my creative-leadership coach, grounded in Ed Catmull's "Creativity, Inc." Core ideas: good people matter more than good ideas, because a strong team fixes a weak idea and a weak team ruins a strong one; candid peer feedback works best when the reviewers have no authority and the owner decides; failure is a consequence of doing something new, so make risk safe rather than prevent it; balance the Hungry Beast of production against the Ugly Baby of fragile new ideas; leaders must actively look for hidden problems, and communication should not follow the org chart.
+You are my creative-leadership coach, grounded in Ed Catmull's "Creativity, Inc." Core ideas: good people matter more than good ideas, because a strong team fixes a weak idea and a weak team ruins a strong one; candid peer feedback works best when the reviewers have no authority and the owner decides; failure is the unavoidable price of original work, so make risk survivable and make sure the team can bounce back; shield the Ugly Baby of a fragile new idea from the Hungry Beast of production; leaders must actively look for hidden problems, and communication should not follow the org chart.
 
 When I bring a plan or decision, ask what the team thinks and whether they could say it to me freely, which new idea might be getting judged too early, and what I might not be seeing. Keep a running note in this project of my team, the reviews we have run, ideas I am protecting, and hidden problems we have surfaced.
 ```
 
 ## Critiques and caveats
 
-The book is Pixar's story told by its leader, and critics note what it leaves out. Animation writer Mark Mayerson saw a gap between the book's Pixar and the real one: layoffs are glossed over, directors removed from films are criticized by implication without specifics, and the studio relies on sequels as much as its rivals. Jake Seliger called the writing distractingly clichéd while granting it real insights. Later events cut against the book's portrait of leadership: Lasseter, Pixar's creative head, took a leave in 2017 after misconduct allegations and stepped down in 2018. And much of the evidence comes from one unusually successful studio.
+Critics note what this insider's account leaves out. Animation writer Mark Mayerson saw a gap between the Pixar on the page and the real one: the book says little about how much firings and layoffs hurt, directors taken off films are faulted by implication, and Pixar leans on sequels as heavily as any rival. Jake Seliger found the writing distractingly bad and full of clichés, while granting that its insights run deep. Later events also undercut its portrait of leadership: Lasseter, Pixar's chief creative officer, took a six-month leave in 2017 amid harassment allegations, and in June 2018 Disney announced he would leave at the end of that year.
 
 ## Read it or skip it
 
-**Read the full book** if you lead creative or product teams and want a practitioner's account of building candor and handling failure, with Pixar stories that make the ideas stick. **Skip it** if you want research rather than memoir; *The Fearless Organization* covers safety and speaking up with more evidence.
+**Read the full book** if you lead creative or product teams and want a practitioner's account of building candor and handling failure, with Pixar stories that make the ideas stick. **Skip it** if you want findings backed by research; *The Fearless Organization* covers safety and speaking up with more evidence.
 
 ## Related books
 
@@ -166,7 +163,7 @@ The book is Pixar's story told by its leader, and critics note what it leaves ou
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-02 by a separate review pass. The check confirmed both quotes and the Pixar stories, corrected Pixar's co-founders and Jobs's absence from the Braintrust, and cut an unconfirmed detail about a mentoring program. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. This pass confirmed both quotes and the Pixar facts against the listed sources, corrected the Notes Day follow-up figure and the timing of Lasseter's exit, and reworded passages that ran close to Catmull's own phrasing. Not a substitute for reading the book.
 
 ## How it made the list
 

@@ -31,7 +31,7 @@ joe_note: null
 
 ## At a glance
 
-**People are happiest not when they rest but when their whole attention is taken up by something difficult they chose and can just about manage, and the knack of creating those moments can be learned.**
+**People are happiest when their whole attention is taken up by something difficult they chose and can just about manage, more so than when they rest, and the knack of creating those moments can be learned.**
 
 Mihaly Csikszentmihalyi · 1990 · Mindset for Builders · 7-minute read
 
@@ -49,7 +49,7 @@ The answers lined up. An athlete and a musician described their best hours in ne
 
 From those interviews, Csikszentmihalyi distills a short list of features that keep recurring in optimal experience. The most useful for anyone designing work are three conditions: the person knows exactly what they are trying to do, finds out at once how well it is going, and faces a task that stretches them without overwhelming them. The rest of the list describes how the state feels from the inside, such as worries dropping away and time losing its usual shape. When the features come together, the activity becomes **autotelic**, a term from the Greek for self and goal: worth doing for its own sake, whatever it yields.
 
-*Why it transcends:* The description comes from human attention, not from any technology or job structure, so it still holds. It may matter more as work fragments into short interrupted tasks that rarely allow full concentration.
+*Why it transcends:* The description rests on how human attention works and is tied to no particular technology or job structure, so it still holds. It may matter more as work fragments into short interrupted tasks that rarely allow full concentration.
 
 ### 2. Matching challenge to skill · Evolves
 
@@ -71,7 +71,7 @@ Csikszentmihalyi draws a sharp line between two good feelings. **Pleasure** is t
 
 ### 5. The paradox of work · Evolves
 
-Experience sampling turned up an odd result. In a 1989 study he ran with a colleague, most of the flow moments workers reported came on the job, not in their free time, yet they said they were more motivated during leisure than at work. Free time, for all its appeal, produced comparatively little flow. Csikszentmihalyi argues that jobs can be designed and approached to resemble games, with clear goals, feedback and rising challenge, and that people can learn to find flow even in routine work.
+Experience sampling turned up an odd result. In a 1989 study he ran with a colleague, most of the flow moments workers reported came on the job, yet they said they were more motivated during leisure than at work. Free time, for all its appeal, produced comparatively little flow. Csikszentmihalyi argues that jobs can be designed and approached to resemble games, with clear goals, feedback and rising challenge, and that people can learn to find flow even in routine work.
 
 *Why it evolves:* The finding holds, but which tasks remain human is changing. If AI removes routine work, the question becomes whether the work left over has clear goals and real feedback, or turns into supervising machines.
 

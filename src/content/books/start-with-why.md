@@ -47,7 +47,7 @@ Simon Sinek · 2009 · Leadership · 8-minute read
 
 ## The big idea
 
-Simon Sinek studied cultural anthropology at Brandeis and ran his own advertising and marketing firm. Around 2005, by his own account, his life felt empty despite success: he knew what he did and how, but not why. Circles sketched on a napkin grew into his consulting work and a September 2009 talk at TEDxPuget Sound, "How great leaders inspire action," now among the most watched on TED's site. Portfolio published the book that year, and it has sold more than 700,000 copies in the US.
+Simon Sinek studied cultural anthropology at Brandeis and ran his own advertising and marketing firm. Around 2005, by his own account, his life felt empty despite success: he knew what he did and how, but not why. Circles sketched on a napkin grew into his consulting work and a September 2009 talk at TEDxPuget Sound, *How great leaders inspire action*, now among the most watched on TED's site. Portfolio published the book that year, and it has sold more than 700,000 copies in the US.
 
 The book asks why some people and organizations are more innovative, influential and profitable than others with the same resources. Sinek's answer is a pattern he calls the golden circle: the ones who inspire start with purpose. The argument moves from the model and a biological story for why it works, to winning customers and followers, to how organizations keep or lose their why as they grow.
 
