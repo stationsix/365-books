@@ -38,7 +38,7 @@ Marcus Buckingham and Curt Coffman · 1999 · Management, Teams and Culture · 7
 
 ## The big idea
 
-Marcus Buckingham and Curt Coffman, both of the Gallup Organization, built this book on two strands of Gallup research. One surveyed more than a million employees about what the most talented people need from a workplace. The other drew on interviews with more than 80,000 managers, gathered over some 25 years in Fortune 500 companies and small firms alike, and compared excellent managers with average ones on measures such as sales, profit, turnover and customer satisfaction.
+Marcus Buckingham and Curt Coffman, both of the Gallup Organization, built this book on two strands of Gallup research. One surveyed more than a million employees about what the most talented people need from a workplace. The other drew on interviews with more than 80,000 managers, gathered over some 25 years in companies large and small, and compared excellent managers with average ones on measures such as sales, profit, turnover and customer satisfaction.
 
 The result at the center of the book is easy to state. Gifted people do their best work for great managers, and a person's tenure and output depend heavily on the relationship with whoever supervises them directly. Great managers vary widely in style and background, yet the authors found one shared trait, a readiness to break rules that conventional management treats as settled. Each of them works from the strengths a person already has.
 
@@ -157,7 +157,7 @@ The evidence comes from Gallup, which also sells the survey and the consulting b
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This pass confirmed both quotes, the research figures and the four keys against the listed sources, and reworded or cut details they did not support (the mountain image, a mediocre manager's effect and the publisher of the re-release). Confidence is medium because no full text was checked. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This pass confirmed both quotes, the research figures and the four keys against the listed sources, and reworded or cut details they did not support, including a mountain-climbing image, an overstated claim about a mediocre manager's effect and the publisher of the re-release. Confidence is medium because no full text was checked. The scoring pass then cut a mention of Fortune 500 companies, which the Gallup page does not make. Not a substitute for reading the book.
 
 ## How it made the list
 

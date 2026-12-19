@@ -57,13 +57,13 @@ The book opens on the worst day of Willink's deployment. During an operation in 
 
 ### 2. No bad teams, only bad leaders · Transcends
 
-Babin's evidence comes from Hell Week in SEAL training, where crews of seven race heavy inflatable boats. Boat Crew II almost always won; Boat Crew VI almost always came in last. A senior chief had the two crew leaders trade places. In the races that followed, Crew VI won nearly every time, and Crew II stayed competitive without taking first. The same men performed differently under a different leader. The authors conclude that a team's real standard is whatever its leader accepts. Babin put it to a conference audience this way: "It's not what you preach; it's what you tolerate."
+Babin's evidence comes from Hell Week in SEAL training, where crews of seven race heavy inflatable boats. Boat Crew II almost always won; Boat Crew VI almost always came in last. The two crew leaders then traded places. In the races that followed, Crew VI won nearly every time, and Crew II stayed competitive without taking first. The same men performed differently under a different leader. The authors conclude that a team's real standard is whatever its leader accepts. Babin has put it this way: "It's not what you preach; it's what you tolerate."
 
 *Why it transcends:* Whatever a team is made of, it drifts toward the standard its leader actually enforces, whatever the written policy says.
 
 ### 3. Believe, and check the ego · Transcends
 
-A leader can only carry a team toward a mission the leader believes in. When an order from above makes no sense, the leader's job is to ask up the chain until the reasoning is clear, then pass that reasoning down so the team understands the decision too. Ego works against the whole job. The authors trace most of the trouble inside a team back to it, and Willink ties it directly to ownership: a leader has to set ego aside to take the heat for a mistake in front of the team.
+A leader can only carry a team toward a mission the leader believes in. When an order from above makes no sense, the leader's job is to ask up the chain until the reasoning is clear, then pass that reasoning down so the team understands the decision too. Ego works against the whole job. Willink ties it directly to ownership: a leader has to set ego aside to take the heat for a mistake in front of the team.
 
 *Why it transcends:* Belief in the mission and control of the ego are about how people follow people, which no change in tools removes.
 
@@ -173,7 +173,7 @@ The evidence is the authors' own stories, and the business cases come from their
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This review confirmed the authors' service details, the Ramadi and Hell Week stories, both quotes and both critiques against the listed sources, and reworded the ego, simplicity, rooftop and discipline passages to match what those sources say. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This review confirmed the authors' service details, the Ramadi and Hell Week stories, both quotes and both critiques against the listed sources, and reworded the ego, simplicity, rooftop and discipline passages to match what those sources say. The scoring pass then cut three details no listed source confirmed: who had the crew leaders swap, where Babin said the line on tolerance, and a claim that the authors trace most team trouble to ego. Not a substitute for reading the book.
 
 ## How it made the list
 
