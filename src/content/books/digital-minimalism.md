@@ -51,7 +51,7 @@ His thesis is that much of the pull is built in on purpose, because attention pa
 
 ### 1. Choosing tools by what you value · Transcends
 
-Newport defines digital minimalism as a philosophy in which you "focus your online time on a small number of carefully selected and optimized activities that strongly support things you value," and gladly let the rest go. The default he argues against is adopting any tool that offers some possible benefit. Three principles hold the philosophy up, and the first, that clutter is costly, carries the most weight: dozens of small, harmless-looking tools add up to a drain that swamps their benefits. The other two hold that how a tool is used matters as much as whether, and that choosing on purpose is its own reward. His model is the Amish, who weigh each new tool by whether it strengthens or weakens their community.
+Newport defines digital minimalism as a philosophy in which you "focus your online time on a small number of carefully selected and optimized activities that strongly support things you value," and gladly let the rest go. The default he argues against is adopting any tool that offers some possible benefit. Three principles hold the philosophy up. The first is that clutter is costly: dozens of small, harmless-looking tools add up to a drain that outweighs what each one gives. The other two hold that how a tool is used matters as much as whether, and that choosing on purpose is its own reward. His model is the Amish, who weigh each new tool by whether it strengthens or weakens their community.
 
 *Why it transcends:* The test asks only whether a tool serves what you value, so it applies to an AI assistant as readily as to a feed. Because it names no product, it ages best of all the book's ideas.
 
@@ -63,31 +63,31 @@ Newport reads *Walden* as an economics book. Thoreau tracked his spending and wo
 
 ### 3. Attention by design · Evolves
 
-Newport separates features that turned out habit-forming by accident from those built that way because the business sells attention. Two levers matter most. Unpredictable rewards, such as never knowing whether a post drew a response, work like a slot machine. Signals of social approval, such as likes and auto-tagged photos, feed the human need to be accepted. Facebook, he notes, shifted from a place to browse friends' profiles to a stream of likes and tags that invites constant checking. His counter-moves target those levers, such as taking social apps off the phone so that reaching them takes a computer.
+Newport separates features that turned out habit-forming by accident from those built that way because the business sells attention. Two levers matter most. Unpredictable rewards, such as never knowing whether a post drew a response, work like a slot machine. Signals of social approval, such as likes and tags, feed the human need to be accepted. Facebook, he notes, shifted from a place to browse friends' profiles to a stream of likes and tags that invites constant checking. His counter-moves target those levers, such as deleting social media apps from the phone.
 
 *Why it evolves:* The same levers now appear in AI products tuned to keep you chatting, with warmer hooks than a like. The diagnosis holds, while tactics written for feeds need new rules for chat.
 
 ### 4. The 30-day digital declutter · Evolves
 
-The declutter is Newport's way to adopt the philosophy in one sharp break. For a month you drop the optional technologies in your personal life and use the gap to rediscover offline pursuits; afterward a tool comes back only if it earns its place, with rules for its use. He insists on the word declutter, since people who treat the month as a temporary detox tend to slide back. In January 2018, 1,600 readers tried it, and many said the urge to check was gone by the end. They went back to reading, knitting, sports leagues and community groups. Older participants had old hobbies to return to; younger ones often had to experiment.
+The declutter is Newport's way to adopt the philosophy in one sharp break. For a month you drop the optional technologies in your personal life and use the gap to rediscover offline pursuits; afterward a tool comes back only if it earns its place, with rules for its use. He insists on the word declutter, since people who treat the month as a temporary detox tend to slide back. About 1,600 readers tried it, and Newport reports that the discomfort of going without eases partway through the month. Many went back to reading, knitting and sports leagues. The switch came easier to older participants; younger ones, without their screens, often faced an empty stretch first.
 
 *Why it evolves:* The line between optional and essential is harder to draw when one AI assistant drafts work email, plans dinner and keeps you company at night, so the first step takes more judgment.
 
 ### 5. Solitude deprivation · Transcends
 
-Newport takes his idea of solitude from *Lead Yourself First*, by a federal appeals judge and a former Army officer: a state of mind in which nothing from another mind is coming in, wherever you happen to be. Its loss he calls solitude deprivation, a life with almost no unfed time to think. Without solitude, he argues, people lose a way to work through hard problems, steady their emotions, find moral courage and deepen relationships. Psychologist Jean Twenge's *iGen* data, tying rising teenage depression to smartphones, is his warning case. His remedies are modest, such as long walks without the phone.
+Newport takes his idea of solitude from *Lead Yourself First*, by a federal appeals judge and a former Army officer: a state of mind in which nothing from another mind is coming in, wherever you happen to be. Its loss he calls solitude deprivation, a life with almost no unfed time to think. Time alone, he argues, is where people sort out hard problems and their own feelings, find moral courage and come back to relationships stronger. Psychologist Jean Twenge's *iGen* data, tying rising teenage depression to smartphones, is his warning case. His remedies are modest, such as long walks without the phone.
 
 *Why it transcends:* A chat assistant that answers every half-formed thought is one more mind feeding you input, which makes unfed time rarer and its value easier to see.
 
 ### 6. Conversation over connection · Evolves
 
-From Sherry Turkle's *Reclaiming Conversation*, Newport takes a split between conversation, talk carried by voice, face and body language, and connection, the thin contact of likes and comments. Human minds, he argues, developed through face-to-face contact, so a like gives the social brain little, and heavy social media use harms mostly by crowding out real talk. Digital tools belong in a logistical role, arranging a call or a visit. One practice is conversation office hours, a standing time when friends know they can call or come over. He accepts that some weak online ties will fade.
+From Sherry Turkle's *Reclaiming Conversation*, Newport takes a split between conversation, talk carried by voice, face and body language, and connection, the thin contact of likes and comments. For most of human history, he notes, all contact happened face to face, and heavy social media use harms mostly by eating into the time for it. Digital tools belong in a logistical role, arranging a call or a visit. One practice is conversation office hours, a standing time when friends know they can call or come over.
 
 *Why it evolves:* AI companions and machine-drafted messages are thinner still than a like, so the logistics rule now extends to what you let a model write in your name.
 
 ### 7. Demanding leisure · Transcends
 
-A declutter fails, Newport warns, when nothing fills the gap it exposes. Drawing on Aristotle's idea of activity done for its own sake and on Arnold Bennett, who held that free hours are best spent on things that take real mental effort, he argues for leisure that is effortful, skilled and often hands-on, such as woodworking. His practices include learning a new skill each week and confining low-quality browsing to set times so it stops spreading.
+A declutter fails, Newport warns, when nothing fills the gap it exposes. Drawing on Aristotle's praise of activity pursued for its own sake and on Arnold Bennett, who held that free hours are best spent on things that take real mental effort, he argues for leisure that is effortful, skilled and often hands-on, such as woodworking. His practices include learning a new skill each week and keeping social media to a set schedule so it stops spreading.
 
 *Why it transcends:* If AI absorbs more routine work, how people spend free hours matters more, and building a skill with your own hands is a pleasure no tool can take over for you.
 
@@ -138,7 +138,7 @@ Ask me 4 questions about this habit: how often I do it, what I get from it, and 
 Fill the time you free up with something better than scrolling.
 
 ```text
-"Digital Minimalism" by Cal Newport argues that a digital reset fails unless demanding leisure fills the gap: activities that take effort and build a skill, often with your hands. He suggests learning a new skill each week, keeping low-quality browsing to set times, planning leisure by the season and the week, and protecting solitude, meaning time with no input from other minds, such as a walk without your phone.
+"Digital Minimalism" by Cal Newport argues that a digital reset fails unless demanding leisure fills the gap: activities that take effort and build a skill, often with your hands. He suggests learning a new skill each week, keeping social media to a set schedule, and protecting solitude, meaning time with no input from other minds, such as a walk without your phone.
 
 Ask me 5 questions about my free time, skills I would like to build and people I want to see more. Then draft a skill to build, a weekly leisure plan and one solitude habit, and suggest a weekly conversation office hour, a set time when friends know they can call or come over.
 
@@ -157,7 +157,7 @@ When I bring a new app, device, AI tool or habit, ask what value it serves, whet
 
 ## Critiques and caveats
 
-Russ Allbery found the core points sensible but familiar and faulted Newport for refusing to ask why attention became a commodity. Allbery also called Newport too credulous about agreeable studies, noted that Thoreau's mother sometimes cooked and did his laundry, and argued that the advice assumes money and dismisses online friendships. Scott Young, who liked the book more than expected, said its premise is familiar and its addiction case stays mostly under the surface. The harm evidence is also disputed: a 2019 Oxford study by Andrew Przybylski and Amy Orben, drawing on over 300,000 adolescents and parents, linked screen use to at most 0.4 percent of adolescent wellbeing, only slightly more than regularly eating potatoes.
+Russ Allbery found the advice familiar and less novel than *Deep Work*, and faulted Newport for refusing to ask why attention became a commodity. He also called Newport too credulous about agreeable studies, noted that Thoreau got occasional meals and laundry from his mother, and said the advice assumes money and dismisses online friendships. Scott Young, who liked the book more than expected, said its addiction case stays mostly under the surface. The harm evidence is also disputed: a 2019 Oxford study by Andrew Przybylski and Amy Orben, drawing on over 300,000 adolescents and parents, linked screen use to at most 0.4 percent of adolescent wellbeing, only slightly more than regularly eating potatoes.
 
 ## Read it or skip it
 
@@ -173,7 +173,7 @@ Russ Allbery found the core points sensible but familiar and faulted Newport for
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-14 by a separate review pass. The check confirmed the core ideas, the declutter and its 1,600 volunteers, cut examples it could not confirm (financial independence, Appalachian coal miners, Newport's student office hours) and turned an unconfirmed second quote into paraphrase. Confidence is medium because no full text was checked: detail rests on the publisher's page, excerpts printed with the publisher's permission on Goodreads and WBUR, Newport's interviews and blog posts, and reviews and reader notes. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. The review confirmed the core ideas, the 112-app columnist, the 1,600 declutter volunteers and both critiques against the listed sources, and cut details none of them confirmed (the January 2018 date, community groups, auto-tagged photos, fading weak ties, a seasonal leisure plan). Not a substitute for reading the book.
 
 ## How it made the list
 

@@ -30,6 +30,7 @@ sources:
   - "https://coachingvb.com/book-review-do-hard-things-by-steve-magness/"
   - "https://swizec.com/blog/what-i-learned-from-do-hard-things/"
   - "https://www.irunfar.com/where-toughness-comes-from"
+  - "https://smith.queensu.ca/insight/content/research-brief-nasty-coaches-and-the-damage-done.php"
 joe_read: null
 joe_rating: null
 joe_note: null
@@ -45,45 +46,45 @@ Steve Magness · 2022 · Mindset for Builders · 7-minute read
 
 Steve Magness grew up running in the Houston area and ran a 4:01 mile in high school. He went on to coach professional athletes to Olympic and world championship level, consult on mental skills for professional teams including NBA clubs, co-write *Peak Performance* and *The Passion Paradox*, and write the Growth Equation newsletter with Brad Stulberg. HarperOne published *Do Hard Things* on June 21, 2022.
 
-The book is a coach's complaint about the toughness he grew up with. The familiar model of thick skin, no fear, hidden feelings and a coach who yells, Magness argues, leaves people brittle. His own definition is compact: toughness is "navigating discomfort to make the best decision you can."
+The book is a coach's complaint about old-school toughness. The familiar model of thick skin, no fear, hidden feelings and a coach who yells, Magness argues, leaves people brittle. His own definition is compact: toughness is "navigating discomfort to make the best decision you can."
 
-He builds the case in four parts that move from seeing a challenge honestly, to reading the body's signals, to choosing a response under pressure, to finding the meaning that keeps people going. Each part mixes research from psychology and neuroscience with stories from distance running, the military and team sport, and most chapters close with a how-to section.
+He builds the case in four parts that move from seeing a challenge honestly, to reading the body's signals, to choosing a response under pressure, to finding the meaning that keeps people going. Each part mixes research from psychology and neuroscience with stories from sport, business, education and the military.
 
 ## Key concepts
 
 ### 1. Bravado backfires · Transcends
 
-Magness starts by taking apart the old model. Fake toughness, in his account, is the bully, the executive who yells to cover insecurity, the strength coach who works athletes until they break down. It looks strong and breaks under real strain. He points to a study of nearly 200 basketball players and their coaches which linked mental toughness to trust, inclusion, humility and service, and found little use for an autocratic style. Special forces operators he interviewed told him the same thing in their own words: humble confidence carries a person further than swagger. Real toughness, then, means feeling the discomfort fully and still making a sound call.
+Magness starts by taking apart the old model. Fake toughness, in his account, is the bully's act: tantrums and intimidation that put on a show of power while hiding insecurity underneath. It backfires in the military, in sport and in business alike. He points to a study of nearly 200 basketball players and their coaches which linked mental toughness to trust, inclusion, humility and service, and found little use for an autocratic style. A special forces member he spoke with gave the stance a name: humble confidence. In military survival training, he notes, trainees who admit their fears and weaknesses cope better than those who project bravado. Real toughness, then, means feeling the discomfort fully and still making a sound call.
 
 *Why it transcends:* Deadlines, scrutiny and fear of failure land on a software team as hard as on a start line. A definition of toughness built on judgment fits any kind of work.
 
 ### 2. Toughness can be taught · Evolves
 
-The book's sharpest argument is about how toughness gets built. Military selection courses exist to filter: they find out who already clears a bar. Coaches, managers and parents copied the ordeal and treated the filter as the lesson. "Toughness isn't a sorting exercise," Magness writes. The skills come first: reading stress as a challenge, staying with discomfort, noticing the pull to quit and choosing whether to follow it. He rejects sink or swim in favor of deliberate training and patient support, with judgment coming later. The urge to quit is part of the picture too: elite runners he has talked to say they think about quitting in every race.
+The book's sharpest argument is about how toughness gets built. Ordeals like military selection exist to filter: they find out who already clears a bar. Tough-guy coaches, bosses and parents watch the ordeal and take the filter for the lesson. "Toughness isn't a sorting exercise," Magness writes. The skills come first: reading stress as a challenge, staying with discomfort, noticing the pull to quit and choosing whether to follow it. He rejects sink or swim: train first, support people as they progress, and judge them after. The urge to quit is part of the picture too: elite runners he has talked to say they think about quitting in every race.
 
 *Why it evolves:* Many workplaces still onboard by sink or swim, and AI tools now let newcomers skip the struggle that once taught them. When the hard parts can be quietly automated, skill building has to be designed in on purpose.
 
 ### 3. Feelings carry information · Transcends
 
-Magness treats emotions and body sensations as messengers that signal something has changed. The skill is reading them accurately: an experienced athlete learns to tell ordinary fatigue from an injury. The research term for this is interoception, the capacity to sense fine shades in what the body and emotions report. He cites work suggesting that top traders, endurance athletes and soldiers sense what their bodies are telling them more accurately than others do. Experts, in his telling, learn to make sense of a sensation instead of shoving it away, and that lets them stay calm and decide well.
+Magness treats emotions and body sensations as messengers that signal something has changed. The skill is reading them accurately: an experienced athlete learns to tell ordinary fatigue from an injury. The research term for this is interoception, the capacity to sense fine shades in what the body and emotions report. He cites work suggesting that top traders, endurance athletes and soldiers sense what their bodies are telling them more accurately than others do. In his telling, every feeling is a signal from the body, there to be interpreted and used.
 
 *Why it transcends:* Stress at work still shows up first as a tight chest or a racing mind. Reading those signals well is a human skill that no dashboard replaces.
 
 ### 4. Space between feeling and action · Evolves
 
-Reacting means escaping the discomfort as fast as possible. Responding means putting a gap between what you feel, what you think and what you do. Magness cites a University of Wisconsin study in which expert meditators and novices felt a heated probe on the wrist: both rated the pain about the same, yet the novices' threat center lit up and the experts' stayed quiet. Reading a hard moment as a challenge helps open the gap. So does a sense of control: drawing on research into learned helplessness, he argues that people who lose all say over their situation tend to give up, so leaders should give choices.
+Reacting means escaping the discomfort as fast as possible. Responding means pausing long enough that a feeling no longer turns straight into an action. Magness cites a University of Wisconsin study in which expert meditators and novices felt the same painful heat: both rated the pain about the same, yet the novices' threat center fired far more strongly. Reading a hard moment as a challenge makes that pause easier. So does practice in small moments, such as pausing before reaching for the phone.
 
 *Why it evolves:* Constant alerts and instant replies push work toward reaction. The skill of pausing is unchanged, while the pressure against it has grown.
 
 ### 5. Honest appraisal and quiet confidence · Transcends
 
-Overrating what you can handle sets you up to fold. Magness asks for a frank read of the demand and of your own ability, with goals set at a level you can actually meet and comparisons made against suitable peers. Confidence, in this account, rests on evidence: bluster can carry someone through easy tasks and gives way on hard ones. He uses the climber Alex Honnold, who called off a climb when he did not feel ready, as an example of the tough call. Secure people tend to stay quiet about their strength, while insecure people tend to broadcast it.
+Overrating what you can handle sets you up to fold. Magness asks for a frank read of the demand and of your own ability, which gives the mind better information to plan with. Confidence, in this account, needs evidence. Gritting your teeth and pushing on can carry someone through easy tasks and gives way when a challenge truly stretches them. He uses the climber Alex Honnold, who called off a climb when he did not feel ready, as an example of the tough call. Secure people tend to stay quiet about their strength, while insecure people tend to broadcast it.
 
 *Why it transcends:* An honest view of what you and your team can really do is where every sound plan starts, and no tool can make that call about your nerve.
 
 ### 6. Support and meaning keep people going · Evolves
 
-The last part asks what lets people hold up over the long haul. Magness draws on research into basic psychological needs, such as autonomy and belonging, and argues that people persist when those needs are met and when the work means something to them. In a study of almost 700 NBA players he cites, those who played under an abusive coach saw their efficiency drop for the rest of their careers and later picked up more technical fouls. In another, of more than 1,000 office workers, feeling respected and valued by a manager best predicted coping with demanding work. High expectations, in his view, need real support beside them.
+The last part asks what lets people hold up over the long haul. Magness draws on research into basic psychological needs, such as autonomy and belonging, and argues that people persist when those needs are met and when the work means something to them. In a study of NBA players he cites, those who played under an abusive coach saw their efficiency drop for the rest of their careers and picked up more technical fouls over time. In another, of office workers, feeling respected by a manager best predicted coping with demanding work. High expectations, in his view, need real support beside them.
 
 *Why it evolves:* These needs hold, but where people find progress and belonging is shifting as more work runs through tools and remote teammates. Managers have to supply them deliberately.
 
@@ -110,7 +111,7 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Size up a challenge and set a goal you can actually build on.
 
 ```text
-In "Do Hard Things," Steve Magness argues that real toughness starts with an honest appraisal: overrating what you can handle leads to discouragement and quitting. He suggests setting goals you can actually meet, comparing yourself with suitable peers, and building confidence from evidence. Secure confidence is quiet; bluster works only on easy tasks.
+In "Do Hard Things," Steve Magness argues that real toughness starts with an honest appraisal: overrating what you can handle leads to discouragement and quitting. He suggests setting goals you can actually meet and building confidence from evidence. Secure confidence is quiet, and pushing on through gritted teeth works only on easy tasks.
 
 Ask me four questions about the challenge I am facing, what I have done before that resembles it, and what I am afraid of. Then give me a frank appraisal of the demands against my current ability, a modest goal I can hit every week, a stretch goal, and the evidence I should collect to build real confidence.
 
@@ -122,7 +123,7 @@ Ask me four questions about the challenge I am facing, what I have done before t
 Work through a stressful moment without acting on the first impulse.
 
 ```text
-Magness treats emotions as messengers that carry information about what has changed. Name the feeling, read what it is telling you, and put space between what you feel, what you think and what you do. Reading the moment as a challenge helps, and so does finding the part of the situation you control.
+Magness treats emotions as messengers that carry information about what has changed. Name the feeling, read what it is telling you, and pause before the feeling turns into an action. Reading the moment as a challenge helps, and so does finding the part of the situation you control.
 
 Ask me three questions about the situation and what I feel like doing right now. Then help me name the emotions involved, say what information each one might carry, and lay out two or three responses I could choose instead of my first reaction, with the likely result of each.
 
@@ -151,7 +152,7 @@ When I bring you a challenge, setback or urge to quit: ask what I am feeling and
 
 ## Critiques and caveats
 
-The case against fear-based coaching is well made; the harder question is the strength of the book's own evidence. It leans on single studies and stories from sport, the military and Magness's running career. On Goodreads, the reader Gijs Limonard found it heavy on anecdote and light on science, and Mason Frierson read it as advice to lower the bar. The volleyball coach John Forman recommended it in a review on his coaching site but felt some chapters could have been shorter. Much of the core model also appeared earlier: Magness published a version of his toughness definition at the Growth Equation in August 2019. Readers who want the research itself should follow the cited studies back to their sources.
+The case against fear-based coaching is well made; the harder question is the strength of the book's own evidence. It leans on single studies and stories from sport, the military and Magness's running career. On Goodreads, the reader Gijs Limonard found it heavy on anecdote and light on science, and Mason Frierson called its summary of the resilience research shallow and found its advice to lower the bar unconvincing. The volleyball coach John Forman recommended it in a review on his coaching site but felt some chapters could have been shorter. Much of the core model also appeared earlier: Magness published a version of his toughness definition at the Growth Equation in August 2019. Readers who want the research itself should follow the cited studies back to their sources.
 
 ## Read it or skip it
 
@@ -166,7 +167,7 @@ The case against fear-based coaching is well made; the harder question is the st
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-01 by a separate review pass. The check confirmed both quotes, the four pillars and the main studies, corrected the NBA study and the Honnold story, and cut details no source confirmed (the middle school coach line, changing your setting, acting before mood) or credited them to their real source. Confidence is medium: with no publisher excerpt available, chapter details rest on Magness's own book summary for the Next Big Idea Club, his blog, interviews, reviews and third-party summaries. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This pass confirmed both quotes, the author details, the studies and the critiques against the listed pages, corrected the fake-toughness examples, the special forces line and the Goodreads critique, added the Queen's University brief on the NBA study, and cut details no free page confirmed (study sample sizes, the heated probe, learned helplessness, suitable peers, chapter how-to sections). Confidence is medium because no publisher excerpt is available. Not a substitute for reading the book.
 
 ## How it made the list
 

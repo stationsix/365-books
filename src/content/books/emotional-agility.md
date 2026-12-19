@@ -43,7 +43,7 @@ Susan David · 2016 · Mindset for Builders · 7-minute read
 
 ## The big idea
 
-Susan David is a South African psychologist who earned her PhD at the University of Melbourne, did postdoctoral research on emotions at Yale and joined the faculty of Harvard Medical School. She cofounded the Institute of Coaching, a Harvard Medical School and McLean affiliate. Her father died when she was 15, and an English teacher who gave her blank notebooks and told her to write what she felt changed how she met grief; she has called it a revolution.
+Susan David is a South African psychologist who earned her PhD at the University of Melbourne, did postdoctoral research on emotions at Yale and joined the faculty of Harvard Medical School. She cofounded the Institute of Coaching, which is affiliated with Harvard Medical School and McLean Hospital. Her father died when she was 15, and an English teacher who gave her blank notebooks and told her to write what she felt changed how she met grief; she has called it a revolution.
 
 Managers first met the idea in "Emotional Agility," a November 2013 *Harvard Business Review* article with Christina Congleton that drew its practices from acceptance and commitment therapy (ACT). The book followed from Avery in September 2016, reached number one on the *Wall Street Journal* bestseller list and won the Thinkers50 Breakthrough Idea Award.
 
@@ -59,7 +59,7 @@ A hook, in David's account, is a thought, feeling or story that grabs a person a
 
 ### 2. Bottling, brooding and forced positivity · Evolves
 
-David sees two default strategies that fail. Bottlers push a feeling aside to get on with the work, and the feeling tends to leak out somewhere else. Brooders replay it again and again without gaining insight, and brooding can spread when two people do it together. In a 2016 Knowledge at Wharton interview she linked both to a weaker ability to handle stress, stay productive and solve problems. Behind them sits a culture that rewards forced cheer, which she called a tyranny in her TEDWomen 2017 talk. People who want a life free of stress and disappointment, she said there, have the goals of the dead.
+David sees two default strategies that fail. Bottlers push a feeling aside to get on with the work, and the feeling tends to leak out somewhere else. Brooders replay it again and again without gaining insight, and two people can brood together, which David calls co-brooding. In a 2016 Knowledge at Wharton interview she linked both to a weaker ability to handle stress, stay productive and solve problems. Behind them sits a culture that rewards forced cheer, which she called a tyranny in her TEDWomen 2017 talk. People who want a life free of stress and disappointment, she said there, have the goals of the dead.
 
 *Why it evolves:* Feeds still reward the cheerful face, and an always-available chatbot makes brooding easier: you can rehearse the same grievance at midnight with something that never tires of it.
 
@@ -83,9 +83,9 @@ The third movement is to know one's values and let them steer. In the book, valu
 
 ### 6. Moving on: tiny tweaks at the edge · Evolves
 
-The last movement is about change, and David favors small, deliberate tweaks that move a person toward their values over dramatic overhauls. Turning a goal you have to do into one you want to do makes it easier to sustain, and planning an if-then response to the likeliest obstacle helps a new habit survive. The teeter-totter principle asks people to work at the edge of their ability, between complacency and overwhelm; David's word for that balance is whelmed. The book also accepts that some goals are worth giving up when they no longer fit.
+The last movement is about change, and David favors small, deliberate tweaks that move a person toward their values over dramatic overhauls. Turning a goal you have to do into one you want to do makes it easier to sustain, and planning an if-then response to the likeliest obstacle helps a new habit survive. The teeter-totter principle asks people to work at the edge of their ability, with enough challenge to keep from settling into complacency and enough comfort to keep from being overwhelmed.
 
-*Why it evolves:* The edge of competence moves faster when tools change the job every year. Staying whelmed now means choosing the next stretch on purpose before the job chooses it for you.
+*Why it evolves:* The edge of competence moves faster when tools change the job every year. Staying at that edge now means choosing the next stretch on purpose before the job chooses it for you.
 
 ### 7. Agility at work · Evolves
 
@@ -155,7 +155,7 @@ When I bring you a decision or a reaction I am stuck on: ask what I am feeling a
 
 ## Critiques and caveats
 
-The core ideas come from acceptance and commitment therapy, as the HBR article itself says. Theodore Kinni, reviewing the book for *strategy+business* in November 2016, wrote that David makes her case by weaving research together rather than offering definitive proof, and called her social contagion passage on obesity controversial territory. The blogger Ashley Peterson, who recommended the book and found it consistent with ACT, rejected its advice to speak up at work, having seen organizations attack employees who raised concerns. Kinni also notes the book's own limit on job crafting: it helps only when the job suits the person in the first place.
+The core ideas come from acceptance and commitment therapy, as the HBR article itself says. Theodore Kinni, reviewing the book for *strategy+business* in November 2016, wrote that David builds her case from a weave of studies and stops short of definitive proof, and called her social contagion passage on obesity controversial territory. The blogger Ashley Peterson, who recommended the book and found it consistent with ACT, rejected its advice to speak up at work, having seen organizations attack employees who raised concerns. Kinni also puts a condition on job crafting: it helps only when the job already suits the person.
 
 ## Read it or skip it
 
@@ -170,7 +170,7 @@ The core ideas come from acceptance and commitment therapy, as the HBR article i
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-01 by a separate review pass. The check confirmed the biography, publication facts, both quotes, the dated AI remark and the critiques, and softened or replaced chapter details no outside source confirmed (a promotion example, anger as a signal of threatened values, a line on work stress and a reviewer comment on job crafting). Confidence is medium because no substantial publisher excerpt is available, so chapter details rest on the HBR article, David's site, talks and interviews, reviews and reader summaries. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This review confirmed the biography, dates, both quotes and the critiques against the listed sources, and cut two chapter details no free source confirmed (the word "whelmed" and a line on giving up goals). Confidence is medium because no publisher excerpt is available, so chapter details rest on David's site, talks, interviews and reviews. Not a substitute for reading the book.
 
 ## How it made the list
 

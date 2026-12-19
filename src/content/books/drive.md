@@ -23,6 +23,7 @@ sources:
   - "https://www.atlassian.com/blog/innovation/5-questions-about-motivation-with-daniel-pink"
   - "https://ascd.org/el/articles/motivated-to-learn-a-conversation-with-daniel-pink"
   - "https://ribbonfarm.com/2010/01/09/drive-by-dan-pink/"
+  - "https://theforge.defence.gov.au/book-reviews/drive-surprising-truth-about-what-motivates-us-daniel-pink"
   - "https://selfdeterminationtheory.org/SDT/documents/2001_DeciKoestnerRyan.pdf"
   - "https://pmc.ncbi.nlm.nih.gov/articles/PMC2731358"
 joe_read: null
@@ -38,9 +39,9 @@ Daniel H. Pink · 2009 · Management, Teams and Culture · 7-minute read
 
 ## The big idea
 
-Pink spent years in politics, including two as chief speechwriter to Vice President Al Gore, before he turned to writing about work. *Drive* takes aim at the habit of managing people with rewards for good work and penalties for bad.
+Pink spent years in politics, including two as Al Gore's chief speechwriter during his vice presidency, before he turned to writing about work. *Drive* takes aim at the habit of managing people with rewards for good work and penalties for bad.
 
-His frame borrows from software. The first operating system for human behavior ran on survival. Motivation 2.0 ran on reward and punishment and peaked with Frederick Winslow Taylor's scientific management, which treated workers as parts in a machine. Pink says that system has bugs. It can't explain why unpaid volunteers built Wikipedia and outlasted Encarta, the encyclopedia Microsoft paid professionals to write, and it misfires on work that calls for judgment. He calls for an upgrade, Motivation 3.0, that runs on the drive to do things because they interest us.
+His frame borrows from software: he describes human motivation as a series of operating systems. Motivation 2.0 runs on reward and punishment and suited Frederick Winslow Taylor's scientific management, which saw each worker as a component in a machine. Pink says that system has bugs. It can't explain why unpaid volunteers built Wikipedia and beat Encarta, the encyclopedia Microsoft paid professionals to write, and it misfires on work that calls for judgment. He calls for an upgrade, Motivation 3.0, that runs on the drive to do things because they interest us.
 
 The evidence starts with Harry Harlow's 1949 experiment at the University of Wisconsin, in which rhesus monkeys solved a mechanical puzzle for no reward and did worse once Harlow handed out raisins. It runs through the self-determination research of Edward Deci and Richard Ryan and into behavioral economics.
 
@@ -48,19 +49,19 @@ The evidence starts with Harry Harlow's 1949 experiment at the University of Wis
 
 ### 1. Routine tasks and creative tasks · Evolves
 
-Pink splits work into two kinds. Algorithmic work runs on fixed instructions toward one right answer. Heuristic work comes with no recipe, so the worker has to experiment and invent a route. The candle problem, devised by Karl Duncker in 1945, shows why the split matters: people get a candle, tacks and a box of matches and must fix the candle to a wall. In Sam Glucksberg's version, people offered cash for speed took about three and a half minutes longer on average than people who were only timed. When the tacks sat outside the box and the answer was plain, the paid group did better. Pink argues that routine white-collar work is shrinking while complex, creative work grows.
+Pink splits work into two kinds. Algorithmic work runs on fixed instructions toward one right answer. Heuristic work comes with no recipe, so the worker has to experiment and invent a route. The candle problem, devised by Karl Duncker in 1945, shows why the split matters: people get a candle, tacks and a box of matches and must fix the candle to a wall. In Sam Glucksberg's version, people offered cash for speed needed about three and a half minutes more, on average, than people who were only timed. When the tacks sat outside the box and the answer was plain, the paid group did better. Pink argues that routine, rule-based work is easy to outsource or automate, so more of what people are paid for calls for creativity.
 
 *Why it evolves:* The split still guides how to pay and manage. AI now drafts, analyzes and writes code, work Pink would have filed as heuristic, so the boundary between the two kinds keeps moving and has to be redrawn task by task.
 
 ### 2. Why carrots and sticks backfire · Transcends
 
-Pink's main target is the if-then reward: do this and you get that. He catalogs seven deadly flaws of such rewards, among them that they crush creativity and invite cheating. Behavioral economics supplies much of the support. In a study led by Dan Ariely with MIT students, bigger rewards helped on mechanical tasks and hurt once a task needed even basic thinking. Pink keeps a place for rewards. On dull, routine work, if-then rewards can help, especially when a manager explains why the task is needed and lets people do it their own way. On creative work he prefers rewards that arrive unexpectedly, after the job is finished, so they never become the point.
+Pink's main target is the if-then reward: do this and you get that. He catalogs seven deadly flaws of such rewards, among them that they crush creativity and invite cheating. Behavioral economics supplies much of the support. In a study led by Dan Ariely with MIT students, bigger rewards helped on mechanical tasks and hurt once a task needed even basic thinking. Pink keeps a place for rewards. On dull, routine work, if-then rewards can help. On creative work he prefers to give rewards once the job is finished.
 
 *Why it transcends:* People who chase a metric and lose sight of the goal behind it are a lasting problem. AI systems trained against a single score show the same habit, so Pink's warning about narrowed focus now applies to machines as well as people.
 
 ### 3. Type I and Type X · Transcends
 
-Pink sorts behavior into two broad patterns. Type X is fueled mostly by outside rewards such as money and status. Type I is fueled mostly by the satisfaction of the work itself. He compares Type X to coal, cheap and familiar but polluting and finite, and Type I to the sun. Type I people still care about pay. His advice is to pay fairly and well enough that money drops out of the conversation, so attention can go to the work. The idea rests on Deci and Ryan's self-determination theory and echoes Douglas McGregor's Theory X and Theory Y.
+Pink sorts behavior into two broad patterns. Type X is driven mostly by outside rewards. Type I is driven mostly by the satisfaction of the work itself. He compares Type X to coal and Type I to the sun. Type I people still care about pay. His advice is to pay fairly and well enough that money drops out of the conversation, so attention can go to the work. The idea rests on Deci and Ryan's self-determination theory and echoes the Theory X and Theory Y that Douglas McGregor set out.
 
 *Why it transcends:* Once pay is fair, what keeps someone engaged? That question applies to any job, and it gets sharper as tools handle more of the output and a person's remaining contribution is judgment.
 
@@ -72,13 +73,13 @@ The first element of Motivation 3.0 is the urge to steer one's own work. Pink br
 
 ### 5. Mastery · Evolves
 
-The second element is the pull to keep improving at something that counts. Pink ties it to flow, the absorbed state studied by psychologist Mihaly Csikszentmihalyi, and says it grows from Goldilocks tasks, pitched between boredom and frustration. He sets out three laws of mastery. The one that frames the rest is that mastery works like an asymptote: a person can close in on it and never quite arrive, so the reward lies in the climb. The path is slow and often painful, with a lot of work for little visible progress.
+The second element is the pull to keep improving at something that counts. Pink ties it to flow, the absorbed state studied by psychologist Mihaly Csikszentmihalyi, and says it grows from Goldilocks tasks, neither too easy nor too hard. He sets out three laws of mastery. One is that mastery works like an asymptote: a person can close in on it and never quite arrive. Another is that the path hurts, since it takes long effort and persistence.
 
 *Why it evolves:* When an AI tool can turn out competent work in seconds, the struggle that builds mastery is easy to skip. Managers now have to design stretch work on purpose, since the job no longer supplies it by default.
 
 ### 6. Purpose · Transcends
 
-The third element is the longing to serve something beyond oneself. Pink argues that people do better work when they understand why it matters and how it fits a larger picture. He looks for purpose in goals that reach past profit, and also in small signals such as the way people talk about their employer. One check he passes along is Robert Reich's pronoun test: staff who call the company "they" are keeping their distance from it, and staff who say "we" feel part of it.
+The third element is the longing to serve something beyond oneself. Pink argues that people do better work when they understand why it matters and how it fits a larger picture. He looks for purpose in an organization's goals and in small signals such as the way people talk about their employer. One check he passes along is Robert Reich's pronoun test: staff who call the company "they" are keeping their distance from it, and staff who say "we" feel part of it.
 
 *Why it transcends:* People ask what their work is for in every era, and more so as machines take over more of the output.
 
@@ -103,7 +104,7 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Check whether your rewards fit the kind of work your team does.
 
 ```text
-I just read a summary of Daniel H. Pink's "Drive." Pink argues that if-then rewards ("do this, get that") can help on routine, algorithmic tasks but often backfire on creative, heuristic work, where they can crush creativity, invite shortcuts and narrow focus. For creative work he prefers fair base pay plus unexpected rewards given after the work is done.
+I just read a summary of Daniel H. Pink's "Drive." Pink argues that if-then rewards ("do this, get that") can help on routine, algorithmic tasks but often backfire on creative, heuristic work, where they can crush creativity, invite shortcuts and narrow focus. For creative work he prefers fair base pay plus rewards given after the work is done.
 
 Ask me 4 questions about my team's work and how we reward it. Then sort our main tasks into algorithmic and heuristic, flag each reward that may be backfiring, and suggest a replacement I could try this quarter.
 
@@ -135,14 +136,14 @@ Ask me 3 questions about a skill I want to build and how I use AI tools for it n
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my motivation and management coach, grounded in Daniel H. Pink's "Drive." Core ideas: if-then rewards help on routine tasks but often backfire on creative work; pay fairly so money stops being the focus; people are driven by autonomy (Pink's four Ts), mastery (an asymptote you approach through Goldilocks tasks) and purpose (serving something larger than themselves); unexpected rewards given after the work beat contingent bonuses for creative work.
+You are my motivation and management coach, grounded in Daniel H. Pink's "Drive." Core ideas: if-then rewards help on routine tasks but often backfire on creative work; pay fairly so money stops being the focus; people are driven by autonomy (Pink's four Ts), mastery (an asymptote you approach through Goldilocks tasks) and purpose (serving a cause beyond themselves); rewards given after the work beat contingent bonuses for creative work.
 
 When I bring a plan, incentive or decision about my team or my own work: say which kind of work it involves, test it against autonomy, mastery and purpose, and point out any reward that might backfire. Keep a running note in this project of the experiments we try and what happened.
 ```
 
 ## Critiques and caveats
 
-The research Pink builds on is still disputed. Deci, Koestner and Ryan's 1999 meta-analysis of 128 experiments found that expected tangible rewards undermine intrinsic motivation. Judy Cameron, Katherine Banko and W. David Pierce answered in 2001 with their own meta-analysis: harm showed up mainly when rewards were tangible, announced in advance and loosely tied to performance, and rewards tied to a level of performance left motivation steady or raised it. Venkatesh Rao, reviewing the book at Ribbonfarm, wrote that it moves "a little too rapidly from diagnosis to prescription" and called purpose a vaguer, gentler name for goals. Pink does allow that rewards help on routine work, a caveat that is easy to miss.
+The research Pink builds on is still disputed. Deci, Koestner and Ryan's 1999 meta-analysis of 128 experiments found that tangible rewards promised in advance weakened intrinsic motivation. In a 2001 meta-analysis, Judy Cameron, Katherine Banko and W. David Pierce found harm mainly when a tangible reward was promised beforehand and loosely linked to how well people did; rewards for reaching a set standard lifted intrinsic motivation. Venkatesh Rao, reviewing the book at Ribbonfarm, wrote that it moves "a little too rapidly from diagnosis to prescription" and saw purpose as a softer, more abstract kind of goal.
 
 ## Read it or skip it
 
@@ -157,7 +158,7 @@ The research Pink builds on is still disputed. Deci, Koestner and Ryan's 1999 me
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-01 by a separate review pass. The check confirmed the frameworks, studies and examples against excerpts, summaries and reviews, dropped Firefox from the open-source examples, cut an unconfirmed closing recap, and reworded the purpose section and the Ribbonfarm critique to match their sources. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. The review confirmed the studies, examples and critiques against the listed sources, cut details no free source confirmed (Motivation 1.0, the advice on explaining routine tasks, unexpected rewards), corrected the Encarta line and reworded the meta-analysis findings to match the papers. Not a substitute for reading the book.
 
 ## How it made the list
 

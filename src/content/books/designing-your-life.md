@@ -173,7 +173,7 @@ Lee Vinsel, a Virginia Tech scholar of science and technology, wrote in a 2017 M
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. This pass confirmed the authors' backgrounds, examples, quotes and critiques against the listed sources, and corrected how Burnett's AI remarks, the job-search advice and the failure types were described. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This pass confirmed the authors' backgrounds, examples, quotes and critiques against the listed sources, and corrected how Burnett's AI remarks, the job-search advice and the failure types were described. Not a substitute for reading the book.
 
 ## How it made the list
 

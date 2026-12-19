@@ -167,7 +167,7 @@ Rogers raised several criticisms himself, in a section on his field's biases: pr
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. This pass confirmed the biography, the Los Molinas figures, the adopter percentages and each critique against the listed sources, cut unconfirmed edition years, and corrected Beal and Bohlen's affiliation and the wording of the Waisbord critique. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This pass confirmed the biography, the Los Molinas figures, the adopter percentages and each critique against the listed sources, cut unconfirmed edition years, and corrected Beal and Bohlen's affiliation and the wording of the Waisbord critique. Not a substitute for reading the book.
 
 ## How it made the list
 
