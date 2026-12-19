@@ -31,7 +31,7 @@ Don Norman · 1988 · Innovation and Technology · 7-minute read
 
 ## The big idea
 
-Norman is a cognitive scientist who taught at the University of California, San Diego, and later joined Apple as an Apple Fellow and User Experience Architect, one of the first jobs to carry the phrase "user experience," which he helped popularize. He wrote this book after years of watching intelligent people feel stupid in front of doors that hid which way they opened, stoves whose knobs didn't match their burners, and phones nobody could program.
+Norman is a cognitive scientist who taught at the University of California, San Diego, and later joined Apple as an Apple Fellow and User Experience Architect, one of the first jobs to carry the phrase "user experience" in its title. He wrote this book after years of watching intelligent people feel stupid in front of doors that hid which way they opened, stoves whose knobs didn't match their burners, and phones nobody could program.
 
 His thesis puts these failures on the design. Designers build for machines and for their own expertise, then blame people for the errors their designs invite. Good design starts from how people actually perceive, think and act, and it communicates through the object itself.
 
@@ -41,7 +41,7 @@ The book first appeared in 1988 as *The Psychology of Everyday Things* and took 
 
 ### 1. Affordances and signifiers · Evolves
 
-An **affordance** is a relationship between an object and a person: what actions are possible, such as a chair affording sitting. A **signifier** is the cue that tells people where and how to act, such as a flat plate on a door that says push. Norman added signifiers in the 2013 edition because "affordance" had become confusing, especially for screen interfaces. The distinction matters: an action can be possible but invisible.
+An **affordance** is a relationship between an object and a person: what actions are possible, such as a chair affording sitting. A **signifier** is the cue that tells people where and how to act, such as a flat plate on a door that says push. Norman added signifiers in the 2013 edition because "affordance" had become confusing. The distinction matters: an action can be possible but invisible.
 
 *Why it evolves:* AI interfaces are the extreme case. A blank chat box affords almost anything and signifies almost nothing, so users can't tell what the system can do. Designers now need new signifiers for capabilities that live in a model rather than in buttons.
 

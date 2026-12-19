@@ -15,8 +15,6 @@ panel: { operator: 4, professor: 5, skeptic: 4, coach: 4, modernist: 5, advocate
 nominated_by: "Public lists (1 of 6)"
 sources:
   - "https://www.oreilly.com/library/view/leadership-on-the/9781422148020/"
-  - "https://library.bracu.ac.bd/vufind/Record/41207/Description?lng=da"
-  - "https://cod.overdrive.com/media/2527841"
   - "https://www.publishersweekly.com/978-1-57851-437-3"
   - "https://www.hks.harvard.edu/publications/leadership-line-staying-alive-through-dangers-change"
   - "https://www.hks.harvard.edu/publications/survival-guide-leaders"
@@ -34,13 +32,10 @@ sources:
   - "https://sites.baylor.edu/preachersbookshelf/?p=22"
   - "https://www.ctsnet.edu/?p=26729"
   - "https://www.goodreads.com/author_blog_posts/16588550-heifetz-and-linsky-lead-from-technical-to-adaptive-change?tab=book"
-  - "https://www.goodreads.com/work/quotes/203268"
   - "https://andyrowell.net/andy_rowell/2018/07/on-disappointing-people-at-a-rate-they-can-absorb.html"
   - "https://www.christianitytoday.com/2014/01/failing-them-softly"
-  - "https://www.shortform.com/summary/leadership-on-the-line-summary-ronald-heifetz-and-marty-linsky"
-  - "https://www.shortform.com/pdf/leadership-on-the-line-pdf-ronald-heifetz-and-marty-linsky"
-  - "https://www.sumizeit.com/books/leadership-on-the-line"
-  - "https://www.blinkist.com/es/books/leadership-on-the-line-en"
+  - "https://depree.org/manage-your-hungers-part-1"
+  - "https://learn.hms.harvard.edu/insights/all-insights/adaptive-leadership-making-progress-intractable-challenges"
   - "https://edbatista.com/2006/10/heifetz_and_lin.html"
   - "https://journalofleadershiped.org/jole_articles/addressing-complex-challenges-through-adaptive-leadership-a-promising-approach-to-collaborative-problem-solving/"
 joe_read: null
@@ -50,55 +45,53 @@ joe_note: null
 
 ## At a glance
 
-**Real leadership asks people to give up something they value, so it is dangerous; you survive it by seeing the whole pattern, working the politics, handing the hard work back to the people who own the problem, and keeping your self separate from your role.**
+**Leading real change asks people to give something up, so the people who lead it get pushed aside; staying in the game means seeing the whole pattern, owning your share of the mess, handing the hard work back to the people who own it, and keeping your self apart from your role.**
 
 Ronald A. Heifetz and Marty Linsky · 2002 · Leadership · 7-minute read
 
 ## The big idea
 
-Ronald Heifetz trained as a surgeon and then a psychiatrist, is a cellist, and founded the Center for Public Leadership at Harvard Kennedy School. His 1994 book *Leadership Without Easy Answers* laid out the framework now called adaptive leadership. Marty Linsky brought a background in journalism and politics: he wrote for *The Boston Globe*, edited *The Real Paper* and served as Assistant Minority Leader of the Massachusetts House. Both taught at Harvard for decades, and together they co-founded Cambridge Leadership Associates, a consulting practice, in 2002.
+Ronald Heifetz trained in surgery and then psychiatry, studied cello with Gregor Piatigorsky, and was the founder of Harvard Kennedy School's Center for Public Leadership. His 1994 book *Leadership Without Easy Answers* set out the framework now called adaptive leadership. Marty Linsky came from journalism and politics: he wrote for *The Boston Globe*, edited *The Real Paper* and was the Massachusetts House's Assistant Minority Leader. Each taught at Harvard for about four decades; in 2002 they co-founded the consulting firm Cambridge Leadership Associates.
 
-The publisher's description opens with the book's premise: "To lead is to live dangerously." Leading change means challenging what people value, from habits to ways of life, and people push back on whoever brings that challenge. The authors set out to show how someone can lead change without being pushed aside, and the book is about personal survival as much as results. It is written for anyone who leads, whether parent or politician, CEO or community activist.
-
-The book has three parts. The Challenge explains why leading is dangerous and how leaders get taken out. The Response gives five practices: get on the balcony, think politically, orchestrate the conflict, give the work back, and hold steady. Body and Soul turns to the leader's own needs, anchors and heart. A revised second edition appeared in 2017 under the subtitle *Staying Alive through the Dangers of Change*; this summary covers the 2002 original.
+The publisher's description opens with the premise: "To lead is to live dangerously." Whoever questions what people value, and can promise only that something better might follow, draws pushback, and much of it lands on the person instead of the idea. The authors write for anyone who leads, from parents and community activists to politicians and CEOs, and they count staying in the role as part of the job. A second edition in 2017 changed the subtitle to *Staying Alive through the Dangers of Change*; this summary covers the 2002 original.
 
 ## Key concepts
 
 ### 1. Technical problems and adaptive challenges · Transcends
 
-The book's central distinction comes from Heifetz's earlier work. A technical problem can be solved with knowledge that already exists: call the expert, apply the procedure, fund the fix. An adaptive challenge can only be met when the people who have the problem change their own values, beliefs, habits or relationships, and no expert can do that for them. A common mistake, the authors argue, is treating an adaptive challenge as if it were technical. Adaptive work feels like loss, and it can feel like disloyalty to the people and traditions one comes from, so the leader has to name the loss and pace the change. The authors describe exercising leadership as disappointing people at a rate they can absorb.
+The book builds on Heifetz's core distinction. Some problems yield to know-how that already exists: an expert diagnoses them, and a budget line or a new procedure fixes them. Others move only when the people living with the problem learn their way to new habits and let go of some old commitments, and no specialist can do that for them. One of the biggest mistakes in this framework is applying the first kind of fix to the second kind of problem. What people resist is the loss that comes with change. So part of leading, in the book's view, is letting people down in doses they can survive.
 
-*Why it transcends:* AI makes technical answers cheaper than ever, which makes it easier to mistake a hard human change for a problem a tool can solve.
+*Why it transcends:* AI makes technical answers cheap and fast, which raises the odds that a team mistakes a hard human change for something a tool can settle.
 
-### 2. The faces of danger · Transcends
+### 2. Why leaders get taken out · Transcends
 
-When someone pushes an adaptive issue, the people who stand to lose try to get rid of the issue, and the easiest way is to get rid of the person carrying it. The book names four ways this happens: you get marginalized, diverted, attacked or seduced. Each one pushes the difficult issue back out of sight. A personal attack, Linsky explained in an interview about the book, works by making you the subject instead of the issue, so it pays to remember that the attack is about the issue you represent. Seduction can come from your own supporters, whose praise and urging push you further out on thin ice. In Linsky's view, the most consistent reason people get taken out is that they did not see it coming.
+When someone presses an issue that threatens what a group holds dear, the quickest relief for the group is to remove the person carrying it, and the issue goes back out of sight. The book calls these moves the faces of danger and names four. A personal attack turns the messenger into the subject, so Linsky advises remembering that the attack is aimed at the issue you represent. Seduction is subtler: your own faction can urge you further out than the ice will hold, so Linsky advises treating a flood of praise with care. The reason that recurs most often, he says, is that leaders never saw it coming.
 
-*Why it transcends:* The four moves describe how groups protect the status quo, and they work the same way in a chat channel as in a boardroom.
+*Why it transcends:* Groups protect the status quo the same way in a chat thread as in a boardroom; faster channels only speed up the attack and the flattery.
 
-### 3. Get on the balcony · Evolves
+### 3. Stepping back to see the pattern · Evolves
 
-The first practice borrows an image Heifetz used in his earlier book. A leader on the dance floor sees only the dancers nearby; from the balcony the whole pattern shows. The discipline is to step out of the action to see what is really happening, then go back in. From the balcony a leader reads the behavior of people in authority for clues, and listens for the song beneath the words, the real concerns behind what people say. Linsky called it the first rule for survival.
+The balcony image comes from Heifetz's earlier work. On the dance floor a leader sees only the nearest partners; from above, the pattern of the whole room shows. Linsky calls getting up there the first rule for survival, and the discipline is to keep moving between the two: observe, then rejoin the action. One thing to listen for from up there is what Linsky calls the song behind the words, the worries and interests under what people actually say.
 
-*Why it evolves:* Tools can now summarize every meeting and message, which widens the view from the balcony, but reading the song beneath the words still takes a person who knows what is at stake.
+*Why it evolves:* Software can now summarize every meeting and thread, which widens the view from the balcony, yet hearing the song behind the words still takes someone who knows what each person stands to lose.
 
-### 4. Think politically · Transcends
+### 4. You are part of the problem · Transcends
 
-The book asks the reader to build relationships with allies, opponents and the uncommitted alike. Find partners who can share the risk, so you are not facing the attack alone. Stay close to your opposition, since the people with most to lose need the most attention. If you belong to the group you are trying to change, you are part of its problem, so accept responsibility for your share of the mess. In an excerpt the authors published, Leslie Wexner of The Limited is told by a consultant that he is part of the problem, commits to a personal as well as a corporate makeover, and so sways the uncommitted. Acknowledge what people will lose, and model the change yourself, as Rudolph Giuliani did after September 11 by going to Ground Zero again and again.
+Thinking politically starts at home. Anyone who belongs to the group they want to change, especially after years inside it, helped build the situation they now want to fix, and even newcomers bring habits that can block the change they want. The authors' excerpt tells how the consultant Len Schlesinger told Leslie Wexner of The Limited that he was one cause of the company's trouble; Wexner hired a coach and changed himself along with the company. The same honesty applies to losses: name what people are giving up and model the change, as Rudolph Giuliani did after September 11 by going to Ground Zero again and again while urging New Yorkers back to normal life.
 
-*Why it transcends:* Change still runs through people's interests and loyalties, and no amount of analysis replaces knowing who stands to lose and talking to them.
+*Why it transcends:* Change still runs through people's interests and loyalties, and a leader who owns a share of the mess persuades better than any analysis of it.
 
-### 5. Orchestrate the conflict, give the work back, hold steady · Evolves
+### 5. Give the work back, at a pace people can bear · Evolves
 
-Orchestrating the conflict means creating a holding environment, a space safe enough for people to work through hard differences, then controlling the temperature, setting the pace and showing people the future. The aim is to disturb people at a rate they can absorb. Giving the work back means resisting the urge to solve the problem for people: the leader makes interventions as questions or observations, and the people with the problem do the work. Solving it for them, the book warns, gives at best a temporary fix and leaves the leader answerable for the losses that follow. Holding steady means taking the anger and pressure without caving, and keeping attention on the issue.
+Many leaders built their credibility by lifting problems off other people's shoulders. Adaptive challenges ask for a different skill: mobilizing other people's work. In practice that means building a holding environment, a setting safe enough for hard disagreements, and returning the problem to its owners. When the anger comes, the leader takes it without caving and keeps attention on the issue.
 
-*Why it evolves:* An AI assistant will hand anyone a ready answer, so giving the work back now means stopping both the leader and the tool from doing the learning people need to do themselves.
+*Why it evolves:* An AI assistant hands anyone a ready answer, so giving the work back now means keeping both the leader and the tool from doing the learning people need to do themselves.
 
-### 6. Body and soul · Transcends
+### 6. Self and role · Transcends
 
-The last part turns inward. Its chapter on hungers opens with the observation that the cleanest way for an organization to bring you down is to let you bring yourself down. Everyone needs some power and control, affirmation and importance, and intimacy, and leadership inflames these hungers. Summaries cite James Kerasiotes, who ran Boston's Big Dig and hid its cost overruns rather than give up control. To anchor yourself, separate your self from your role, so attacks on the role do not wreck the self, since former CEOs and politicians often find their calls no longer get through once they leave the role. Keep confidants who have no stake in your issue, and do not mistake allies for confidants. Find a sanctuary. The final chapter asks for a sacred heart: "Keeping a sacred heart is about maintaining innocence, curiosity, and compassion as you pursue what is meaningful to you." In their 2002 HBR article "A Survival Guide for Leaders," the authors name three threats to that aliveness: cynicism, arrogance and callousness, each passing as a virtue.
+The book ends with the leader's own survival. An organization's easiest way to bring a leader down, the authors observe, is to let the leader do it, by feeding ordinary human hungers, such as the wish for control or for affirmation, that cause trouble when left unmanaged. Their main defense is to keep a firm hold on the self, which rests on values and lifelong learning, and a looser one on the role, which depends on what others expect. The authors also warn against confusing allies, who share your cause, with confidants, who care about you and have nothing riding on the issue. The closing chapter asks for a sacred heart: "Keeping a sacred heart is about maintaining innocence, curiosity, and compassion as you pursue what is meaningful to you." In their HBR article that year, the authors add that cynicism often passes itself off as realism.
 
-*Why it transcends:* Pressure, isolation and the pull of status are the oldest risks of leading, and they do not change with the tools.
+*Why it transcends:* Pressure, isolation and the pull of status are the oldest risks of leading, and new tools leave them as they were.
 
 ## The AI-era lens
 
@@ -106,11 +99,11 @@ The last part turns inward. Its chapter on hungers opens with the observation th
 
 This section is our own reading; the book predates current AI tools.
 
-The book's core distinction gets sharper as technology improves. AI is a strong technical tool: it drafts the plan, writes the code, answers the question. When a ready answer costs nothing, it is tempting to treat every problem as technical and skip the slow part, where people change their habits, loyalties and sense of competence. Bringing AI into a team is often an adaptive challenge itself: people resist less the tool than the loss of skills and status that defined them.
+The book's core distinction gets sharper as the technology improves. AI is a strong technical tool: it drafts the plan, writes the code, answers the question. When a ready answer costs almost nothing, it is tempting to treat every problem as technical and skip the slow part, where people change their habits, loyalties and sense of competence. Bringing AI into a team is often an adaptive challenge itself, because what people push back on is the loss of the skills and status that defined their work.
 
-Two practices change shape. The balcony gets a wider view, since software can surface patterns across thousands of messages, but it reads the words, not the song beneath them. And giving the work back now has a second meaning: a leader can over-function by solving people's problems, and so can a tool that answers before anyone has struggled with the question.
+Two practices change shape. The balcony gets a wider view, since software can surface patterns across thousands of messages, yet those patterns live in the words people use, and the worries underneath still take a human ear. Giving the work back gains a second meaning: a leader can over-function by solving people's problems, and so can a tool that answers before anyone has wrestled with the question.
 
-The political and personal chapters need no update. Confidants, sanctuary and a sacred heart are as hard to keep with a dashboard as without one.
+The political and personal ideas need no update: owning your share of the mess and keeping a sacred heart are as hard with a dashboard as without one.
 
 Verdict: 4 of 6 key concepts transcend and 2 evolve. None expire.
 
@@ -123,7 +116,7 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Find out whether your problem is technical, adaptive or both.
 
 ```text
-In "Leadership on the Line," Heifetz and Linsky separate technical problems, which existing expertise can solve, from adaptive challenges, which only change when the people involved change their own values, habits, beliefs or relationships. A frequent failure is treating an adaptive challenge as technical. Adaptive work feels like loss, so people resist it.
+In "Leadership on the Line," Heifetz and Linsky separate technical problems, which existing know-how can fix, from adaptive challenges, which move only when the people living with the problem learn new habits and let go of old commitments. A frequent failure is applying a technical fix to an adaptive challenge. People resist the losses that change brings.
 
 Ask me 5 questions about the problem I'm facing, who is involved, and what has already been tried. Then split the problem into its technical parts and its adaptive parts, name what each group of people would have to give up, and tell me where I may be reaching for a technical fix to avoid a harder conversation.
 
@@ -135,19 +128,19 @@ Ask me 5 questions about the problem I'm facing, who is involved, and what has a
 See who stands to lose and plan how to work with them.
 
 ```text
-"Leadership on the Line" tells leaders to think politically: find partners who can share the risk, stay close to the opposition, engage the uncommitted, accept responsibility for your own share of the problem, acknowledge the losses people face, and model the change yourself. It warns that people who stand to lose will try to marginalize, divert, attack or seduce whoever carries the issue.
+"Leadership on the Line" tells leaders to think politically: own their share of the problem, name what people stand to lose, model the change themselves, and build relationships with supporters, opponents and the undecided. It warns that people who stand to lose push back on the person carrying the issue, through what the book calls the faces of danger, including personal attack and seduction by praise.
 
-Ask me 5 questions about the change I want, the people and groups affected, and my own position. Then map each group's stake and likely loss, suggest who could be a partner, say how I should stay close to the opposition, point out my own part in the current situation, and list which of the four dangers I'm most exposed to and why.
+Ask me 5 questions about the change I want, the people and groups affected, and my own position. Then map each group's stake and likely loss, suggest who could share the risk with me, point out my own part in the current situation, and tell me where I'm most exposed to attack or flattery and why.
 ```
 
-### 3. Set the temperature
+### 3. Give the work back
 
 Pace a hard change without losing people or losing the issue.
 
 ```text
-In "Leadership on the Line," Heifetz and Linsky say adaptive change needs a holding environment where people can work through conflict, with the leader controlling the temperature and pace so people are disturbed at a rate they can absorb. The leader should give the work back to the people who own the problem, using questions and observations instead of answers, and hold steady under pressure while keeping attention on the issue.
+In "Leadership on the Line," Heifetz and Linsky say adaptive change needs a holding environment where people can work through conflict. The leader gives the work back to the people who own the problem and holds steady under pressure while keeping attention on the issue.
 
-Ask me 4 questions about how hot the issue is right now, how people are reacting, and what I have been doing myself. Then tell me whether to raise or lower the heat, suggest three questions or observations I could use to give the work back, and name anything I'm currently doing for people that they need to do themselves.
+Ask me 4 questions about how hot the issue is right now, how people are reacting, and what I have been doing myself. Then tell me whether the pressure on the group is too high or too low, suggest three ways I could give the work back, and name anything I'm currently doing for people that they need to do themselves.
 
 [paste notes on the latest meeting or conversation here]
 ```
@@ -157,14 +150,14 @@ Ask me 4 questions about how hot the issue is right now, how people are reacting
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my adaptive leadership coach, grounded in Heifetz and Linsky's "Leadership on the Line." Core ideas: separate technical problems from adaptive challenges, and don't treat adaptive work as technical; people resist loss, so name it and pace the change; expect to be marginalized, diverted, attacked or seduced; get on the balcony to see the pattern and listen for the song beneath the words; think politically, with partners, close contact with opponents and ownership of my own share of the mess; orchestrate the conflict, give the work back and hold steady; manage my hungers, keep my self separate from my role, keep confidants apart from allies, and keep a sacred heart.
+You are my adaptive leadership coach, grounded in Heifetz and Linsky's "Leadership on the Line." Core ideas: tell technical problems from adaptive challenges, and keep technical fixes off adaptive work; people resist loss, so name it and pace the change; expect pushback aimed at the person, from attack to flattery; get on the balcony to see the pattern and listen for the song behind the words; own my share of the mess; give the work back and hold steady; keep my self separate from my role, keep confidants apart from allies, and keep a sacred heart.
 
 When I bring a plan or a hard situation, help me get on the balcony first: ask what is technical and what is adaptive, who stands to lose, and whether I'm doing work that belongs to others. Keep a running note in this project of the adaptive challenges I'm working on, the key people and their stakes, the dangers I've noticed, and how I'm looking after myself.
 ```
 
 ## Critiques and caveats
 
-The book rests on stories and the authors' long experience teaching and consulting, not on research testing its practices. Reviews of the adaptive leadership literature, citing Peter Northouse and John Dugan, note that very little empirical research shows the approach working, and that its strategies can be too wide-ranging and abstract to apply. Dugan raises sharper concerns: a holding environment may not be safe in practice, since people who resist can pay socially or economically for their views, and the process can drift into steering people toward goals the leader already chose. Many examples come from politics and public life, and Publishers Weekly described the book as aimed more at troubleshooting than at being a standard how-to handbook.
+The adaptive leadership model the book carries has thin evidence behind it. Tenneisha Nelson and Vicki Squires, reviewing that model in the *Journal of Leadership Education*, cite Peter Northouse on how little empirical research shows it working and on strategies that can be too broad and abstract to apply. They also cite John Dugan's concern that a holding environment may be unsafe in practice, since people who resist can pay socially or economically for their views, and that the process can drift into steering people toward goals the leader already chose. *Publishers Weekly* called the book more a troubleshooting guide than a how-to handbook.
 
 ## Read it or skip it
 
@@ -179,7 +172,7 @@ The book rests on stories and the authors' long experience teaching and consulti
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-09 by a separate review pass. The check confirmed both quotes, the structure, the four dangers and the five practices, and corrected the seduction danger to the book's account (supporters pushing a leader too far), the line on disappointing people to its published wording, the Wexner and "taken out" points to the authors' own words, and the HBR article credit for cynicism, arrogance and callousness. Confidence is medium because the book is in copyright and no full text was checked: detail rests on the publisher's description and table of contents, library and Harvard Kennedy School records, the publisher's chapter previews, the authors' excerpt and Linsky's interview on HBS Working Knowledge, the "Sacred Heart" excerpt reprinted in *In Trust*, reviews, third-party summaries and readers' published highlights. The quote on the sacred heart comes from that authorized excerpt, and the opening line is from the publisher's description. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-19 by a separate review pass. The review confirmed both quotes, the authors' careers, the faces of danger, the Wexner and Giuliani examples and the critiques against the listed sources, and corrected "song beneath the words" to Linsky's published "song behind the words" while cutting temperature and seduction details no listed source confirms. Confidence is medium because no full text of the book was checked. The scoring pass then cut four details it could not confirm in a listed source (controlling the temperature and pace, interventions as questions or observations, unreturned calls after leaving office, and staying close to those the change threatens) and matched the Publishers Weekly line to the review. Not a substitute for reading the book.
 
 ## How it made the list
 

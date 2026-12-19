@@ -86,7 +86,7 @@ Grove describes the management-by-objectives system Intel used: a few objectives
 
 This book survives the AI era better than almost any management text, because Grove never defined management as supervision. He defined it as output and leverage, and both concepts get sharper when software can do part of the work. The manager's question becomes: which of my activities still raise the group's output most, now that some of what I used to do is automated?
 
-What changes is the mix. Information gathering, status reporting and routine monitoring, which filled much of a 1980s manager's week, are the activities AI absorbs first. Teaching, deciding, setting objectives and judging how much to trust someone with a task are left, and these are close to what Grove already treated as high-leverage work, with training at the top.
+What changes is the mix. Information gathering, status reporting and routine monitoring, which filled much of a 1980s manager's week, are the activities AI absorbs first. Teaching, deciding, setting objectives and judging how much to trust someone with a task are left, and these are close to what Grove already treated as high-leverage work; he counted training among the highest-leverage things a manager can do.
 
 The production frame also holds. AI-assisted work still flows through a limiting step, still needs paired indicators to avoid gaming, and still benefits from catching defects at the cheapest stage.
 
@@ -142,7 +142,7 @@ When I bring you a plan, meeting or people decision: ask what it does to my grou
 
 ## Critiques and caveats
 
-The book's evidence is Grove's own experience at one fast-growing semiconductor company, and its examples come from manufacturing and 1980s office life. The production metaphor fits repeatable work better than creative or exploratory work, where the "output" is hard to count and indicators can mislead. Grove's management style was famously confrontational, and the book's tone can read as cold to managers who lead mainly through relationships. Its discussion of motivation leans on Maslow's hierarchy, which later research has not supported in its strict form.
+The book's evidence is Grove's own experience at one fast-growing semiconductor company, and its examples come from manufacturing and 1980s office life. The production metaphor fits repeatable work better than creative or exploratory work, where the "output" is hard to count and indicators can mislead. Grove's management style was famously confrontational, and the book's tone can read as cold to managers who lead mainly through relationships. Its discussion of motivation leans on Maslow's hierarchy of needs.
 
 ## Read it or skip it
 
