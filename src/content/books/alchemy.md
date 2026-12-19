@@ -56,7 +56,7 @@ The book is an adman's case, built from three decades of campaigns, against trea
 
 Sutherland's first rule is that a good idea's opposite may work just as well. In physics, one right answer makes its opposite wrong; with people, both can succeed. Red Bull sells well despite its taste. In a test of Christian Aid's door-to-door envelopes, the one sensible change, a Gift Aid form that would add 25 percent to the value of each gift, cut the amount raised by more than 30 percent, while illogical tweaks such as better paper raised it by about 14 percent. When every rival reasons alike, he notes, they all end up in the same place. His answer is to fund odd experiments, much as a sizeable share of a hive's bees ignore the dance that points to known food and wander off instead, a habit that looks wasteful until the known sources run out.
 
-*Why it transcends:* AI can analyze customer data at any scale, which makes it more tempting, not less, to assume the logical answer is the only one. When every competitor runs the same optimization, the rogue-bee budget is how a firm finds the answer its rivals ruled out.
+*Why it transcends:* AI can analyze customer data at any scale, which makes it even more tempting to assume the logical answer is the only one. When every competitor runs the same optimization, the rogue-bee budget is how a firm finds the answer its rivals ruled out.
 
 ### 2. The doorman fallacy · Transcends
 
@@ -64,15 +64,15 @@ Sutherland's sharpest warning starts at a hotel entrance. A consultant decides t
 
 *Why it transcends:* This is the clearest warning in the book for anyone deciding which roles to hand to AI: the task list an agent can match is rarely the whole job.
 
-### 3. Change how it feels, not what it is · Transcends
+### 3. Change how it feels · Transcends
 
-Perception, not objective reality, decides success in many fields, Sutherland argues, and perception is usually far cheaper to change. Uber's map does not bring the car any sooner, but it removes the anxiety of not knowing. He calls such fixes psychological moonshots: a large improvement in experience bought for little money. Framing counts as well. The Patagonian toothfish became far more appealing once renamed Chilean sea bass, and when Cadbury changed the shape of Dairy Milk, some customers were sure the unchanged recipe tasted different.
+Sutherland argues that in many fields perception decides success, whatever the objective reality, and perception is usually far cheaper to change. Uber's map leaves the car's arrival time unchanged and removes the anxiety of not knowing. He calls such fixes psychological moonshots: a large improvement in experience bought for little money. Framing counts as well. The Patagonian toothfish became far more appealing once renamed Chilean sea bass, and when Cadbury changed the shape of Dairy Milk, some customers were sure the unchanged recipe tasted different.
 
 *Why it transcends:* Attention to waiting, uncertainty and framing is cheap, testable and as useful for an AI feature that takes twenty seconds to answer as it was for a taxi app.
 
 ### 4. Belief changes the experience · Transcends
 
-Placebos, in Sutherland's account, are a tool the mind uses on itself, not a lapse of reason. Drawing on the psychologist Nicholas Humphrey, he suggests the body holds back its full healing effort until it is convinced that conditions for recovery are good, and a placebo does the convincing. Red Bull, on this reading, is a commercial placebo, with a great placebo's traits: a high price, an odd taste and a small dose. A 2017 study by Yann Cornil, Pierre Chandon and Aradhna Krishna shows the mechanism: 154 young men drank the same cocktail, and those told it contained Red Bull felt drunker, took more risks in a gambling game and felt more confident about approaching women. What people believe about a product changes what they get from it.
+Placebos, in Sutherland's account, are a tool the mind uses on itself. He does not count them as a lapse of reason. Drawing on the psychologist Nicholas Humphrey, he suggests the body holds back its full healing effort until it is convinced that conditions for recovery are good, and a placebo does the convincing. Red Bull, on this reading, is a commercial placebo, with a great placebo's traits: a high price, an odd taste and a small dose. A 2017 study by Yann Cornil, Pierre Chandon and Aradhna Krishna shows the mechanism: 154 young men drank the same cocktail, and those told it contained Red Bull felt drunker, took more risks in a gambling game and felt more confident about approaching women. What people believe about a product changes what they get from it.
 
 *Why it transcends:* Expectation still shapes experience. Products that use AI will be judged partly by the cues around them, such as visible effort, a human sign-off or a price that implies care, and not only by their output.
 
@@ -152,7 +152,7 @@ When I bring a plan, campaign or cost cut, first ask what the people involved ar
 
 ## Critiques and caveats
 
-Many critics enjoyed the book but doubted its evidence. On Goodreads, Phil Deutsch calls the cases just-so stories that make no claim that could be proven false, K.J. Charles says it argues against straw-man economists and objects to its openness to homeopathy as a placebo, and jasmine sun finds it padded to about three times the length its material needs. David Dodd, reviewing it for CustomerThink in 2022, rejects the framing: once behavioral science shows how people decide, applying it is the logical move, not magic. The Rational Walk (2020) adds a limit: branding's power seems to have faded somewhat, as store brands win share and phone reviews make unknown options easier to judge.
+Many critics enjoyed the book but doubted its evidence. On Goodreads, Phil Deutsch calls the cases just-so stories that make no claim that could be proven false, K.J. Charles says it argues against straw-man economists and objects to its openness to homeopathy as a placebo, and jasmine sun finds it padded to about three times the length its material needs. David Dodd, reviewing it for CustomerThink in 2022, rejects the magic framing: once behavioral science shows how people decide, applying it is the logical move. The Rational Walk (2020) adds a limit: branding's power seems to have faded somewhat, as store brands win share and phone reviews make unknown options easier to judge.
 
 ## Read it or skip it
 

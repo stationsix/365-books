@@ -196,3 +196,22 @@ date,run,slug,kind,reading_words,book_describing_words,quotes,sources_listed,sou
 2026-12-18,cleanup-09,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.86,,control in run b09-drive-s1; +0.22 vs baseline 4.64; within 0.4
 2026-12-18,cleanup-09,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.71,,control in run b09-emotional-agility-s1; -0.15 vs baseline 4.86; within 0.4; scorer marked the Emotional Design year unconfirmed
 2026-12-18,cleanup-09,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.50,,control in run b09-emotional-agility-s2; -0.14 vs baseline 4.64; within 0.4
+2026-12-18,cleanup-10,emotional-intelligence,baseline,1353,777,2,38,,,,,,,3.5,4,4.5,4,4,4.5,1,3.64,no,published version before cleanup 10 (run b10-emotional-intelligence-s1)
+2026-12-18,cleanup-10,everybody-writes,baseline,1426,801,2,26,,,,,,,4.5,4,4.5,4.5,3.5,4.5,1,3.86,no,published version before cleanup 10 (run b10-everybody-writes-s1)
+2026-12-18,cleanup-10,extreme-ownership,baseline,1513,922,2,23,,,,,,,4.5,3.5,5,4.5,4,4.5,2,4.00,no,published version before cleanup 10 (run b10-extreme-ownership-s1)
+2026-12-18,cleanup-10,first-break-all-the-rules,baseline,1286,726,2,14,,,,,,,4,5,5,4.5,4,4.5,2.5,4.21,no,published version before cleanup 10 (run b10-first-break-all-the-rules-s1)
+2026-12-18,cleanup-10,four-thousand-weeks,baseline,1487,934,0,32,,,,,,,4.5,3.5,5,4.5,3.5,4,1,3.71,no,published version before cleanup 10 (run b10-four-thousand-weeks-s1)
+2026-12-18,cleanup-10,emotional-agility,rescore,1404,794,2,16,,1,,,~450000,~240000,4.5,5,5,4.5,4.5,5,5,4.79,yes,"retry from cleanup-09; old scores reused (3.93); started from draft2 with the job-crafting caveat credited to the book; passes first run"
+2026-12-18,cleanup-10,everybody-writes,rescore,1451,828,2,24,,2,,,~600000,~470000,4.5,5,5,5,4.5,4.5,5,4.79,yes,"try 1 4.71 failed accuracy (chapter count credited to a reviewer's passing remark; the publisher lists 91); try 2 cut the count, 4.79"
+2026-12-18,cleanup-10,extreme-ownership,rescore,1401,815,2,16,,1,,,~450000,~240000,4.5,5,5,4.5,4.5,5,5,4.79,yes,"scored 4.64 with accuracy 4 on three unconfirmed details (who had the crew leaders swap; where Babin said the tolerance line; ego as the source of most team trouble); cut under step 3a, no rescore"
+2026-12-18,cleanup-10,first-break-all-the-rules,rescore,1316,763,2,11,,1,,,~450000,~240000,4.5,5,5,4.5,4.5,4.5,5,4.71,yes,"scored 4.57 with accuracy 4 on one unconfirmed detail (Fortune 500 companies); cut under step 3a, no rescore; disclosure note corrected"
+2026-12-18,cleanup-10,four-thousand-weeks,rescore,1358,837,0,24,,1,,,~450000,~240000,4.5,5,5,4.5,5,5,5,4.86,yes,passes first run
+2026-12-18,cleanup-10,emotional-intelligence,rescore,1445,865,2,23,,2,,,~600000,~470000,4.5,4,5,3.5,4.5,5,5,4.50,no,"two strikes: try 1 4.36 failed accuracy (infant empathy unconfirmed) and wording 4 (near-matches; chapter titles as headings); try 2 4.50 failed accuracy (four details unconfirmed) and lens 3.5; restored to published version"
+2026-12-18,cleanup-10,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.79,,control in run b10-emotional-agility-s1; -0.07 vs baseline 4.86; within 0.4
+2026-12-18,cleanup-10,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.79,,control in run b10-emotional-intelligence-s1; +0.15 vs baseline 4.64; within 0.4
+2026-12-18,cleanup-10,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.79,,control in run b10-everybody-writes-s1; -0.07 vs baseline 4.86; within 0.4
+2026-12-18,cleanup-10,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.71,,control in run b10-extreme-ownership-s1; +0.07 vs baseline 4.64; within 0.4
+2026-12-18,cleanup-10,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.93,,control in run b10-first-break-all-the-rules-s1; +0.07 vs baseline 4.86; within 0.4
+2026-12-18,cleanup-10,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.86,,control in run b10-four-thousand-weeks-s1; +0.22 vs baseline 4.64; within 0.4
+2026-12-18,cleanup-10,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.71,,control in run b10-everybody-writes-s2; +0.07 vs baseline 4.64; within 0.4
+2026-12-18,cleanup-10,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.79,,control in run b10-emotional-intelligence-s2; -0.07 vs baseline 4.86; within 0.4; scorer marked the conceptual-model gloss too close to a listed source

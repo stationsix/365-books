@@ -16,6 +16,8 @@ nominated_by: "Wildcard: Mindset Coach"
 sources:
   - "https://www.penguinrandomhouse.com/books/318298/emotional-agility-by-susan-david/9781592409495/"
   - "https://susandavid.com/book/"
+  - "https://susandavid.com/newsletter/the-enormous-power-of-tiny-tweaks"
+  - "https://www.susandavid.com/resource/job-crafting/"
   - "https://contextualscience.org/publications/emotional_agility"
   - "https://www.ted.com/talks/susan_david_the_gift_and_power_of_emotional_courage/transcript"
   - "https://singjupost.com/the-gift-power-of-emotional-courage-susan-david-full-transcript"
@@ -23,15 +25,10 @@ sources:
   - "https://www.strategy-business.com/article/How-to-Get-Off-the-Hook"
   - "https://greatergood.berkeley.edu/article/item/what_to_do_when_you_feel_stuck_in_negative_emotions"
   - "https://kellercenter.hankamer.baylor.edu/news/story/2017/insider-emotional-agility"
-  - "https://www.mindtools.com/a9dk5od/emotional-agility"
-  - "https://readingraphics.com/book-summary-emotional-agility/"
-  - "https://www.supersummary.com/emotional-agility/summary/"
+  - "https://www.psychologytoday.com/us/blog/from-functioning-to-flourishing/201809/do-you-need-more-emotional-agility"
   - "https://mentalhealthathome.org/2018/04/06/book-review-emotional-agility/"
   - "https://en.wikipedia.org/wiki/Susan_David"
   - "https://mdhs.unimelb.edu.au/engage/alumni/alumni/alumni-profiles/psychology/psychology-dr-susan-david"
-  - "https://eiconsortium.org/members/david.htm"
-  - "https://www.goodreads.com/work/quotes/47250966-emotional-agility"
-  - "https://www.thehopefullinstitute.com/wp-content/uploads/2020/07/THI-BookSummary-07-EmotionalAgility.pdf"
   - "https://www.unleash.ai/strategy-and-leadership/interview/leaders-are-leaning-on-strategy-to-survive-uncertainty-harvard-psychologist-susan-david-says-they-ve-got-it-backwards"
 joe_read: null
 joe_rating: null
@@ -40,73 +37,73 @@ joe_note: null
 
 ## At a glance
 
-**Hard thoughts and feelings are not the enemy and not the boss; the skill is to notice them, name them, step back from them and then act on what you value, one small change at a time.**
+**Hard thoughts and feelings are information: notice them, name them precisely, step back far enough to see them, then act on what you value through small, steady changes.**
 
 Susan David · 2016 · Mindset for Builders · 7-minute read
 
 ## The big idea
 
-Susan David is a South African-born psychologist with a PhD from the University of Melbourne and postdoctoral research on emotions at Yale. She is on the faculty of Harvard Medical School and cofounded the Institute of Coaching at McLean Hospital. Her father died when she was 15; an English teacher who handed out notebooks and told the class to write what they felt was, she says, nothing short of a revolution for her.
+Susan David grew up in South Africa, earned her PhD in psychology at the University of Melbourne and studied emotions as a postdoctoral fellow at Yale. She teaches at Harvard Medical School and cofounded its affiliated Institute of Coaching. Her father died when she was 15, and an English teacher who gave her blank notebooks and asked her to write what she felt changed how she met grief; she has called it a revolution.
 
-The idea first reached managers in "Emotional Agility," a November 2013 *Harvard Business Review* article with Christina Congleton that drew on acceptance and commitment therapy (ACT). The book followed from Avery in September 2016, became a number one *Wall Street Journal* bestseller and won the Thinkers50 Breakthrough Idea Award.
+Managers first met the idea in "Emotional Agility," a November 2013 *Harvard Business Review* article she cowrote, which adapted its practices from acceptance and commitment therapy (ACT). The book followed in 2016 and won the Thinkers50 Breakthrough Idea Award.
 
-David's claim is that people do not get stuck because they have difficult feelings but because of how they handle them: suppressing them, stewing in them, or obeying them on autopilot. The book names the hooks that catch people, then lays out four movements (showing up, stepping out, walking your why, moving on) before applying them to work and to raising children.
+David's case is that the trouble lies in the handling of difficult feelings: pushing them down, replaying them, or letting them steer on autopilot. Her alternative is a way of holding thoughts and feelings loosely, facing them with curiosity and then choosing what to do by one's values, set out as four movements that run from facing a feeling to changing a habit.
 
 ## Key concepts
 
 ### 1. Getting hooked · Transcends
 
-A hook, in David's terms, is a thought, feeling or story that catches a person and takes over their behavior. The book names four common hooks: blaming thoughts for behavior, as if a feeling left no choice; monkey mind, the chatter of regret, worry and self-judgment; outgrown ideas, old beliefs such as always choking under pressure that keep running long after they stopped fitting; and wrongheaded righteousness, the need to be right even when it costs the goal. Getting unhooked starts with noticing the hook.
+A hook, in David's account, is a thought, feeling or story that grabs a person and starts running their behavior. She names a handful of common ones. Monkey mind is a spiral of regret over what already happened, worry over what might come and harsh judgment of oneself. Outgrown ideas are old beliefs that keep steering a person long after they stopped being true. Getting free starts with simply noticing that a hook has caught you.
 
-*Why it transcends:* The stories people tell themselves after a rejection or a failed launch run on the same machinery they always have. No tool notices them for you.
+*Why it transcends:* The stories people tell themselves after a rejection or a failed launch run on the same machinery they always have. Noticing them is a skill each person has to practice for themselves.
 
-### 2. Bottling, brooding and the tyranny of positivity · Evolves
+### 2. Bottling, brooding and forced positivity · Evolves
 
-David describes two failing strategies. Bottlers push feelings aside and soldier on, but suppressed emotions tend to leak out later, sometimes as outbursts. Brooders rehash a hurt over and over, which relives the pain without solving anything, and brooding can spread when people do it together. Both, she told Knowledge at Wharton, are linked to a weaker ability to handle stress and solve problems. Behind both she sees a culture that prizes forced cheer; in her 2017 TEDWomen talk she called that pressure a tyranny. Wanting never to feel stress or disappointment, she says there, is having dead people's goals.
+David sees two default strategies that fail. Bottlers push a feeling aside to get on with the work, yet a thought someone tries to suppress tends to boomerang back, she told Knowledge at Wharton. Brooders replay it again and again without gaining insight, and two people can brood together, which David calls co-brooding. In that 2016 interview she linked both to a weaker ability to handle stress, stay productive and solve problems. Behind them sits a culture that rewards forced cheer, which she called a tyranny in her TEDWomen 2017 talk. Wanting a life free of stress and disappointment, she said there, amounts to having the goals of the dead.
 
 *Why it evolves:* Feeds still reward the cheerful face, and an always-available chatbot makes brooding easier: you can rehearse the same grievance at midnight with something that never tires of it.
 
 ### 3. Showing up: name it precisely · Transcends
 
-The first movement is to face thoughts and feelings with curiosity and kindness rather than fighting them or covering them with positive thinking. Self-compassion is central: the book argues that kind self-talk does not lower standards and helps people recover from failure. So is precision. "Stressed" covers too much; separating disappointment from frustration, or sadness from loneliness or boredom, points to what is actually wrong and what to do about it.
+The first movement is to turn toward thoughts and feelings with curiosity and kindness instead of suppressing them or papering over them. Self-compassion is part of that turn. Precision matters because a broad label hides the real problem. "Stressed" can cover frustration or hopelessness, and David argues that a specific label helps a person see what is causing the feeling and decide what to do about it.
 
-*Why it transcends:* Labeling a feeling accurately is still the first step to doing anything useful about it, and it is a skill no one else can practice on your behalf.
+*Why it transcends:* An AI assistant can suggest a dozen emotion words in a second. Testing which one fits still takes the person who feels it, and that accurate label remains the first step to acting on the feeling.
 
-### 4. Stepping out: emotions are data · Evolves
+### 4. Stepping out: feelings as information · Evolves
 
-The second movement puts space between the thinker and the thought. Her site sums up the book's line: "emotions are data, not directives." Techniques include saying "I'm having the thought that I'm a bad mother" instead of "I'm a bad mother," talking to oneself in the third person, and writing about a hard experience to make sense of it rather than to vent. Negative emotions also carry information about what a person values: loneliness, for example, can point to a need for closer relationships.
+The second movement opens a gap between the thinker and the thought. David's site sums up the stance as "emotions are data, not directives." One technique is to restate a thought so that it begins by noting that you are having it, which turns a verdict about yourself into an event you can watch. Feelings also point to values. Loneliness can signal a need to make time for relationships, and in her TED talk David calls rage at the news a signpost to what a person cares about.
 
-*Why it evolves:* Writing things out now often means writing to an AI assistant. That can help create distance, or it can hand the interpretation to a tool that tends to agree with you; the stepping back still has to be yours.
+*Why it evolves:* Stepping back now often happens in a chat window. Writing a feeling out to an AI assistant can create distance, or it can hand the interpretation to a tool that tends to agree with you, so the reading of the signal has to stay yours.
 
 ### 5. Walking your why · Transcends
 
-The third movement is to know one's values and use them to guide choices. Values, in the book, are freely chosen rather than imposed, and ongoing, a broad guide rather than a one-time goal that can be finished. David warns about social contagion, the drift toward other people's choices without noticing, and argues that difficult moments are choice points, forks where a person can act on their values or drift. Courage here is not the absence of fear but acting while afraid.
+The third movement is to know one's values and let them steer. In the book, values are chosen freely by the person who holds them, and they work as an ongoing direction that is never finished. Hard moments are choice points, forks where a person can move toward those values or stay stuck. David warns about social contagion and says that keeping values in view protects people from it and from much of the mindless comparison they slip into. In her TED talk she describes courage as fear that keeps walking.
 
-*Why it transcends:* When options multiply and every peer seems to be doing something new, a clear sense of what you value is what keeps choices from being made by comparison.
+*Why it transcends:* When options multiply and every peer seems to be trying something new, a clear sense of what you value keeps your choices from being made by comparison.
 
-### 6. Moving on: tiny tweaks and the teeter-totter · Evolves
+### 6. Moving on: tiny tweaks at the edge · Evolves
 
-The last movement is about change. The tiny tweaks principle favors small, deliberate adjustments over dramatic overhauls, in three areas: mindset (drawing on Carol Dweck's growth mindset), motivation and habits. Turning "have-to" goals, imposed by others, into "want-to" goals that reflect one's own choices makes them easier to sustain. Habits stick better with "if-then" plans that anticipate obstacles. The teeter-totter principle asks people to work at the edge of their ability, neither bored nor overwhelmed; David's word for that balance is "whelmed." The book also allows quitting: persistence matters, but a goal that no longer fits one's values can be let go.
+The last movement is about change, and David favors small, deliberate tweaks that move a person toward their values over dramatic overhauls. Turning a goal you have to do into one you want to do makes it easier to sustain, and planning an if-then response to the likeliest obstacle helps a new habit survive. The teeter-totter principle asks people to work at the edge of their ability, with enough challenge to keep from settling into complacency and enough comfort to keep from being overwhelmed.
 
-*Why it evolves:* The edge of competence moves faster when tools change the job every year. Staying whelmed now means picking the next stretch on purpose, not waiting for one.
+*Why it evolves:* The edge of competence moves faster when tools change the job every year. Staying at that edge now means choosing the next stretch on purpose before the job chooses it for you.
 
 ### 7. Agility at work · Evolves
 
-The HBR article set out four practices for leaders: recognize your patterns, label thoughts and emotions, accept them, and act on your values. The book's work chapter argues that hooks are common at work and that people can make the most of the job they have now. Its main tool is job crafting: creatively reshaping one's work to make it more fulfilling, such as asking to sit in on a strategy meeting when a role has gone stale. The book also encourages speaking up about problems despite fear of disapproval.
+The HBR article turned the idea into a short set of practices for leaders, beginning with recognizing one's own patterns and ending with acting on one's values. The book carries the idea into everyday jobs. One tool it offers is job crafting: deliberately reshaping parts of a current role so it fits better, which David says can make a dead-end role a launchpad. The book sets one limit, as Theodore Kinni's review reports it: crafting helps as long as the job is not entirely wrong for the person to begin with. It also urges people to speak up about problems at work.
 
-*Why it evolves:* Many jobs are being reshaped by AI whether people craft them or not. The practice of deciding which parts of the work to keep, grow or hand off fits that moment well.
+*Why it evolves:* Many jobs are being reshaped by AI whether people craft them or not. Deciding which parts of the work to keep, grow or hand off is job crafting under time pressure.
 
 ## The AI-era lens
 
 *AI analysis*
 
-The book predates today's AI tools. In a November 2026 interview with UNLEASH, David said: "Everyone's talking about the AI revolution; the real revolution is the human skills revolution." The rest of this lens is our reading of *Emotional Agility*, not hers.
+The book predates today's AI tools. In a November 2026 interview with UNLEASH, David said: "Everyone's talking about the AI revolution; the real revolution is the human skills revolution." Everything else in this section is our own reading of *Emotional Agility*.
 
-The book's core holds up well. AI raises the volume of hooks at work: fear of being replaced, envy of peers who seem faster, the old story of not being good enough with a new trigger. Naming those feelings precisely and treating them as information rather than orders is a practical way through a change no one controls.
+The core holds up well. AI raises the volume of hooks at work: fear of being replaced, envy of peers who seem faster, the old story of not being good enough with a new trigger. Naming those feelings precisely and treating them as information gives people a practical way through a change no one controls.
 
-What shifts is the setting. Brooding and bottling now have an always-on partner in chat tools that will listen forever or help polish a cheerful front. Job crafting and tiny tweaks become routine, because the work keeps moving.
+The setting is what shifts. Brooding and bottling now have an always-on partner in chat tools that will listen forever or help polish a cheerful front. Tiny tweaks and job crafting become routine, because the work keeps moving under people's feet.
 
-Verdict: 3 of 7 key concepts transcend and 4 evolve. A clear, humane guide to a skill that change makes more necessary, not less.
+Verdict: 3 of 7 key concepts transcend and 4 evolve. A clear, humane guide to a skill that rapid change makes more necessary.
 
 ## Apply it with AI
 
@@ -117,9 +114,9 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Work out what thought or story is driving a reaction you are stuck on.
 
 ```text
-In "Emotional Agility," Susan David argues that people get "hooked" by thoughts and stories that take over their behavior. Four common hooks: blaming thoughts for behavior, monkey mind (chatter of regret, worry and self-judgment), outgrown ideas from the past, and the need to be right. People then tend to bottle (suppress) or brood (replay) instead of dealing with the feeling.
+In "Emotional Agility," Susan David argues that people get hooked by thoughts and stories that take over their behavior, such as monkey mind (a spiral of regret, worry and self-judgment) or outgrown beliefs about themselves. Hooked people tend to bottle (push the feeling aside) or brood (replay it without insight).
 
-Ask me four questions about the situation, what I felt and what I did next. Then tell me which hook seems to be at work, whether I am bottling or brooding, and rewrite my main thought in the form "I'm having the thought that..." Do not reassure me or tell me to stay positive.
+Ask me four questions about the situation, what I felt and what I did next. Then tell me which hook seems to be at work, whether I am bottling or brooding, and rewrite my main thought so it starts by noting that it is a thought I am having. Skip reassurance and positive spin.
 
 [paste a short description of the situation here]
 ```
@@ -129,7 +126,7 @@ Ask me four questions about the situation, what I felt and what I did next. Then
 Turn a vague "stressed" into something you can act on.
 
 ```text
-Susan David argues that precise emotional labels help people solve problems: "stressed" can hide anger, disappointment, loneliness or fear, and each points to something different. Emotions are data, not directives; they often point to what a person values.
+Susan David argues that precise emotional labels help people solve problems: "stressed" can hide frustration or hopelessness, and each points somewhere different. Feelings carry information about what a person values; they are signals to read before deciding what to do.
 
 Ask me three questions about what is weighing on me and when it shows up most. Then offer three to five more precise words for what I might be feeling, say what value each one might point to, and suggest one small action for the label that fits best.
 ```
@@ -139,9 +136,9 @@ Ask me three questions about what is weighing on me and when it shows up most. T
 Make one small, values-based change to how you work.
 
 ```text
-David's tiny tweaks principle favors small changes to mindset, motivation and habits over big overhauls. "Want-to" goals that reflect my own values last longer than "have-to" goals set by others. The teeter-totter principle says to work at the edge of my ability, neither bored nor overwhelmed. Job crafting means creatively reshaping my work to make it more fulfilling.
+David's tiny tweaks principle favors small changes toward my values over big overhauls. Goals I want to pursue last longer than goals I feel I have to pursue. If-then plans help a habit survive obstacles. The teeter-totter principle says to work at the edge of my ability, between complacent and overwhelmed. Job crafting means deliberately reshaping parts of my current role so it fits better.
 
-Ask me four questions about my role, what I value and where I feel bored or swamped. Then name my top two values in plain words, reframe one "have-to" task as a "want-to," and propose one tiny tweak with an if-then plan for the most likely obstacle.
+Ask me four questions about my role, what I value and where I feel bored or swamped. Then name my top two values in plain words, reframe one have-to task as a want-to, and propose one tiny tweak with an if-then plan for the most likely obstacle.
 
 [paste a short description of your role or current goals here]
 ```
@@ -151,14 +148,14 @@ Ask me four questions about my role, what I value and where I feel bored or swam
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my emotional agility coach, grounded in Susan David's "Emotional Agility." Core ideas: hard thoughts and feelings are normal and carry information, but they are data, not directives; people get hooked by self-stories and then bottle or brood; show up to feelings with curiosity, self-compassion and precise labels; step out by noticing thoughts as thoughts; walk your why by acting on freely chosen values rather than other people's; move on through tiny tweaks to mindset, motivation and habits, aiming for the edge of your ability.
+You are my emotional agility coach, grounded in Susan David's "Emotional Agility." Core ideas: hard thoughts and feelings are normal and carry information, which I read before choosing how to act; people get hooked by self-stories and then bottle or brood; show up to feelings with curiosity, self-compassion and precise labels; step out by noticing thoughts as thoughts; walk your why by acting on values I chose myself; move on through tiny tweaks, aiming for the edge of my ability.
 
-When I bring you a decision or a reaction I am stuck on: ask what I am feeling and help me name it precisely, point out any hook, ask which value is at stake, and help me choose one small next step. Do not cheer me up or tell me to think positive; push back if I am brooding in circles with you. Keep a running note in this project of my values, the hooks that recur and the tweaks I have tried.
+When I bring you a decision or a reaction I am stuck on: ask what I am feeling and help me name it precisely, point out any hook, ask which value is at stake, and help me choose one small next step. Skip the cheerleading and positive spin; push back if I am brooding in circles with you. Keep a running note in this project of my values, the hooks that recur and the tweaks I have tried.
 ```
 
 ## Critiques and caveats
 
-The core ideas are not new: the HBR article and reviewers trace them to acceptance and commitment therapy. Theodore Kinni, reviewing the book for *strategy+business* in November 2016, wrote that David supports her claims by weaving together research rather than offering definitive proof, and questioned a passage on social contagion that cites obesity risk. The blogger Ashley Peterson, who liked the book, doubted its advice to speak up at work, given workplaces that punish people who raise concerns. Job crafting assumes room to reshape the job, and will not fix a job that is simply wrong for the person. And the book is a self-help guide to everyday stuckness, not a treatment for clinical depression or anxiety.
+The core practices come from acceptance and commitment therapy, as the HBR article itself says. Theodore Kinni, reviewing the book for *strategy+business* in November 2016, wrote that David builds her case by stitching studies together and stops short of definitive proof. He also flagged her line that obesity risk rises with each obese person one meets, likening it to a sentence that drew public anger at the author of *The Secret*. The blogger Ashley Peterson, who recommended the book and found it close to ACT, rejected its advice to speak up at work, having seen organizations attack employees who raised concerns.
 
 ## Read it or skip it
 
@@ -173,7 +170,7 @@ The core ideas are not new: the HBR article and reviewers trace them to acceptan
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-01 by a separate review pass. The check confirmed the biography, publication facts, both quotes, the dated AI remark and the critiques, and softened or replaced chapter details no outside source confirmed (a promotion example, anger as a signal of threatened values, a line on work stress and a reviewer comment on job crafting). Confidence is medium because no substantial publisher excerpt is available, so chapter details rest on the HBR article, David's site, talks and interviews, reviews and reader summaries. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This pass confirmed the biography, dates, both quotes and the critiques against the listed sources, and reworded or tied to a named source four chapter details (monkey mind, bottling, social contagion and the limit on job crafting). Confidence is medium because no publisher excerpt is available, so chapter details rest on David's site, talks, interviews and reviews. Not a substitute for reading the book.
 
 ## How it made the list
 

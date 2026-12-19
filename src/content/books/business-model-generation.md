@@ -54,7 +54,7 @@ The book was made the way it recommends making things. Followers paid a subscrip
 
 The canvas fits a whole business model onto one sheet divided into nine boxes. The right half faces the market: the customers the business serves and how it reaches and keeps them. The left half holds what the business needs in order to deliver. The value proposition sits in the middle, joining the two, and the money runs along the bottom, where costs and revenue follow from every box above them. The format's real job is to make the boxes agree. A premium promise sold through a bargain channel, or a revenue stream that no customer group will pay, becomes a visible mismatch instead of a hidden one.
 
-*Why it transcends:* AI can fill in a canvas in seconds, which makes the shared map more useful, not less. The hard part was always agreeing on what goes in each box and seeing where the boxes contradict each other.
+*Why it transcends:* AI can fill in a canvas in seconds, which makes the shared map even more useful. The hard part was always agreeing on what goes in each box and seeing where the boxes contradict each other.
 
 ### 2. Unbundling and the long tail · Evolves
 
@@ -76,7 +76,7 @@ The authors want managers to work the way designers do, and they open the design
 
 ### 5. Strategy through the canvas · Evolves
 
-The canvas also works as a lens on strategy. The book surrounds it with a scan of the outside forces that press on a model, such as industry rivals and key trends, and it runs a strengths, weaknesses, opportunities and threats review block by block rather than for the company as a whole. Competitors appear in that outer ring, not as a box on the canvas, which keeps the model itself about how value is made and paid for.
+The canvas also works as a lens on strategy. The book surrounds it with a scan of the outside forces that press on a model, such as industry rivals and key trends, and it runs a strengths, weaknesses, opportunities and threats review block by block rather than for the company as a whole. Competitors appear in that outer ring and get no box on the canvas, which keeps the model itself about how value is made and paid for.
 
 *Why it evolves:* AI is now one of the strongest forces in the environment scan, often reshaping cost structures and channels at once. The scan needs repeating more often.
 
@@ -84,13 +84,13 @@ The canvas also works as a lens on strategy. The book surrounds it with a scan o
 
 The book ends with a generic, adaptable process in five phases. It opens by mobilizing people around the case for change and closes with managing the model continuously once it is running. The design attitude carries through: test assumptions early, keep options open, and expect the model to need adjusting after launch.
 
-*Why it transcends:* The phases describe how an organization changes, not a particular technology. Ongoing management matters more now that models age faster.
+*Why it transcends:* The phases describe how an organization changes and are tied to no particular technology. Ongoing management matters more now that models age faster.
 
 ## The AI-era lens
 
 *AI analysis*
 
-*Business Model Generation* holds up well because it is a thinking tool, not a forecast. The canvas asks a team to agree on nine plain questions and to see how the answers depend on each other. AI makes it easy to produce a canvas, dozens of variants and a list of matching patterns, so the bottleneck shifts to judging which model a company can actually run and defend.
+*Business Model Generation* holds up well because it is a thinking tool that makes no forecasts. The canvas asks a team to agree on nine plain questions and to see how the answers depend on each other. AI makes it easy to produce a canvas, dozens of variants and a list of matching patterns, so the bottleneck shifts to judging which model a company can actually run and defend.
 
 What changes is the economics behind several patterns. Free offers and long-tail catalogs relied on near-zero marginal cost, and AI-powered products often do not have that. Platforms and open models get stronger as capabilities become easier to rent, which also makes them easier for rivals to copy.
 
