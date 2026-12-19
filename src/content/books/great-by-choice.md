@@ -14,29 +14,20 @@ tags: { transcends: 4, evolves: 3, expires: 0 }
 panel: { operator: 4, professor: 3, skeptic: 3, coach: 3, modernist: 4, advocate: 4, rubric: 3.75, panel: 3.50, final: 3.63 }
 nominated_by: "Wildcard: Modernist"
 sources:
-  - "https://libcat.library.tamu.edu/Record/in00002731395"
-  - "https://catalog.dmpl.org/Record/204653"
   - "https://search.centrecountylibrary.org/Record/325965/TOC"
   - "https://www.ischool.berkeley.edu/news/2011/great-choice-new-book-professor-morten-hansen-debuts-2-best-seller-list"
+  - "https://www.mortenhansen.com/?p=84"
+  - "https://bobbypowers.com/review-great-by-choice/"
   - "https://fortune.com/2011/09/30/jim-collins-in-his-own-words/"
   - "https://knowledge.wharton.upenn.edu/article/great-by-choice-jim-collins-and-morten-t-hansen-on-excelling-in-uncertain-times-part-two/"
   - "https://www.industryweek.com/leadership/companies-executives/article/21964761/great-companies-innovate-just-enough-and-get-the-biggest-bang-for-their-luck"
+  - "https://www.forbes.com/sites/danschawbel/2011/10/27/jim-collins-on-great-by-choice/"
   - "https://www.entrepreneur.com/leadership/jim-collins-on-creative-discipline-paranoia-and-other/224568"
+  - "https://kenschenck.blogspot.com/2016/08/monday-review-great-by-choice-5.html"
   - "https://jimcollins.com/concepts/twenty-mile-march.html"
   - "https://jimcollins.com/concepts/fire-bullets-then-cannonballs.html"
   - "https://jimcollins.com/concepts/productive-paranoia.html"
   - "https://jimcollins.com/concepts/return-on-luck.html"
-  - "https://www.shortform.com/blog/jim-collins-great-by-choice/"
-  - "https://www.shortform.com/blog/bullets-before-cannonballs/"
-  - "https://www.shortform.com/blog/productive-paranoia/"
-  - "https://www.supersummary.com/great-by-choice/summary/"
-  - "https://www.mortenhansen.com/?p=84"
-  - "https://www.forbes.com/sites/danschawbel/2011/10/27/jim-collins-on-great-by-choice/"
-  - "https://www.shortform.com/blog/leadership-myths/"
-  - "https://www.shortform.com/blog/luck-in-business/"
-  - "https://www.goodreads.com/notes/12675109-great-by-choice/153898607-matthew-ackerman?page=1"
-  - "https://www.goodreads.com/notes/12675109-great-by-choice/153898607-matthew-ackerman?page=2"
-  - "https://www.goodreads.com/notes/12675109-great-by-choice/153898607-matthew-ackerman?page=5"
   - "https://www.history.com/articles/the-treacherous-race-to-the-south-pole"
   - "https://www.fool.com.au/2019/01/18/great-by-choice-why-do-some-companies-thrive-while-others-dont/"
   - "https://fortune.com/2011/08/10/apple-re-overtakes-exxon-mobil/"
@@ -48,59 +39,59 @@ joe_note: null
 
 ## At a glance
 
-**In chaotic industries the winners were not bolder, more innovative or luckier than their rivals; they kept a steady pace in good years and bad, tested ideas small before betting big, held deep reserves against disaster and made more of the luck everyone gets.**
+**In chaotic industries the companies that pulled far ahead kept a steady pace in good years and bad, tested ideas small before betting big, held deep reserves against disaster and made more of the luck everyone gets.**
 
 Jim Collins and Morten T. Hansen · 2011 · Leadership · 7-minute read
 
 ## The big idea
 
-Jim Collins, author of *Good to Great*, teamed up with Morten T. Hansen, a professor at the University of California, Berkeley, to ask a question sharpened by the shocks of the early 2000s: why do some companies thrive in uncertainty, even chaos, and others don't? Their team, more than twenty researchers over nine years from 2002, screened 20,400 companies and found seven "10X" cases: young or small companies that went on to beat their industry index by at least ten times over 15 years or more, in turbulent industries. Each was paired with a comparison company that had the same chances and did far worse: Amgen and Genentech, Biomet and Kirschner, Intel and AMD, Microsoft and Apple, Progressive and Safeco, Southwest Airlines and Pacific Southwest Airlines (PSA), and Stryker and United States Surgical (USSC).
+Jim Collins, author of *Good to Great*, and Morten T. Hansen, a professor at the University of California, Berkeley, began studying turbulence in 2002. Their question: why do some companies thrive in uncertainty, even chaos, while others in the same conditions falter? More than twenty researchers spent nine years on it. They found seven "10X" cases: firms in volatile industries that beat their industry index at least ten times over 15 years or more. Each was set against a comparison company with the same chances and far worse results: Amgen and Genentech, Biomet and Kirschner, Intel and AMD, Microsoft and Apple, Progressive and Safeco, Southwest Airlines and Pacific Southwest Airlines (PSA), and Stryker and United States Surgical (USSC).
 
-The book's central parable is the race for the South Pole. In 1911 Roald Amundsen and Robert Falcon Scott raced for the South Pole in the same conditions. Amundsen, who prepared methodically, relied on proven sled dogs and carried large supply margins; he reached the Pole on December 14 and came home safely. Scott, relying partly on ponies and untested motor sledges with thin margins, arrived 34 days later, and his party died on the way back. The 10X leaders behaved like Amundsen.
+The running parable is the race to the South Pole. Roald Amundsen and Robert Falcon Scott faced the same ice. Amundsen relied on skis and sled dogs, stocked large supply buffers and stuck to proven methods; he reached the Pole on December 14, 1911, and brought every man home. Scott leaned on ponies and motor sledges that soon failed, arrived 34 days later and died with his party on the return. The 10X leaders behaved like Amundsen.
 
 ## Key concepts
 
 ### 1. The 10Xer: discipline, evidence and paranoia · Transcends
 
-The 10X leaders were not bolder, more risk-seeking or better at predicting the future than their counterparts, and their backgrounds followed no consistent pattern. What set them apart was a triad of behaviors. Fanatic discipline means consistency of action, even against the herd; Progressive's Peter Lewis, for example, published monthly financial statements rather than play the game of managing analysts' expectations. Empirical creativity means making bold moves from direct evidence rather than from conventional wisdom or the opinion of authorities. Productive paranoia means turning constant worry about what could go wrong into preparation. All three rest on what the authors call Level 5 ambition, a drive aimed at a cause bigger than the leader: Biomet's Dane Miller held no stock options himself while making sure his employees had them.
+The leaders of the 10X companies were no more visionary, risk-loving or creative than their rivals, and no luckier. Three behaviors set them apart. Fanatic discipline kept them on the same pace whatever the conditions. Empirical creativity mixed creativity with discipline: moves that looked daring rested on evidence the company had gathered first. Productive paranoia meant expecting abrupt, violent shifts and building defenses well before they arrived. All three served what Collins calls Level 5 ambition: a fierce drive spent on the company or a larger purpose, with the leader's ego channeled into it.
 
-*Why it transcends:* Steadiness, a habit of checking evidence and a sober view of risk are worth more, not less, when tools and markets change monthly.
+*Why it transcends:* Steadiness, a habit of checking evidence and a sober view of risk gain value when tools and markets change monthly.
 
 ### 2. The 20 Mile March · Transcends
 
-Picture walking across the country by covering 20 miles every day, whatever the weather. The 10X companies set demanding performance markers and hit them year after year, with both a lower bound (hit it even in bad times) and an upper bound (don't overreach in good times). When John Brown became Stryker's CEO in 1977 he set 20 percent annual net income growth as "the law," and the company hit it more than 90 percent of the time while choosing not to grow faster. Southwest stayed profitable for nearly three decades in a brutal industry by holding back expansion. Intel built its march around Moore's Law. A march can be non-financial, but it only works if it is met every year.
+The book's image is two hikers crossing the country from San Diego to Maine. One covers 20 miles every day, in sun or storm. The other walks 40 or 50 miles on fine days and sits out the bad ones. The steady walker arrives far ahead. The 10X companies set a demanding mark of this kind early and hit it period after period, stopping short of overshooting in boom years and refusing to miss it in bad ones. Intel's march was Moore's Law. A march only works if it is met every time. It also gives a team something concrete it controls while markets, customers and technology swing.
 
-*Why it transcends:* Self-imposed consistency gives a team something it controls when the outside world does not; that matters more in a hype cycle.
+*Why it transcends:* Self-imposed consistency gives a team a measure it owns when the outside world is noisy, and a hype cycle makes that more valuable.
 
 ### 3. Fire bullets, then cannonballs · Evolves
 
-The 10X companies were not reliably more innovative than their comparisons; they were "innovative enough" to clear their industry's threshold, which is high in biotech and low in airlines, and then scaled what worked. The method: fire bullets (cheap, low-risk, low-distraction experiments) to find out what works, then fire a cannonball, a concentrated big bet, once the evidence is in. Amgen tried about a dozen applications, from a hepatitis B vaccine to a dye for blue jeans, before putting its weight behind EPO, which became the first billion-dollar bioengineered product. Its returns far outstripped Genentech's even though Genentech was the more prolific inventor. PSA, by contrast, bought into hotels and rental cars without testing first. In the authors' words: "Calibrated cannonballs correlate with outsized results; uncalibrated cannonballs correlate with disaster."
+The 10X companies were seldom the most inventive in their fields. Each industry has a threshold of innovation needed to stay in the game, high in biotech and low in airlines, and the winners cleared it and then scaled what worked. Genentech out-invented Amgen, yet Amgen was the 10X company. The method: fire bullets, cheap and safe trials that barely pull focus, to learn what works, then fire a cannonball, a concentrated bet, once the evidence is in. Collins's own example is Apple's iPod, under 3 percent of Apple's sales in 2002, and the 99-cent music store that proved the idea before the big push. In the authors' words: "Calibrated cannonballs correlate with outsized results; uncalibrated cannonballs correlate with disaster."
 
-*Why it evolves:* AI makes bullets far cheaper and faster to fire, so the scarce skill shifts to reading the results honestly and deciding when the evidence justifies the cannonball.
+*Why it evolves:* AI makes bullets far cheaper and faster to fire, so the scarce skill shifts to reading the results honestly and judging when the evidence has earned the cannonball.
 
 ### 4. Leading above the Death Line · Transcends
 
-Productive paranoia shows up in three habits. First, reserves: the 10X companies held 3 to 10 times the typical ratio of cash to assets, starting early. Bill Gates wanted Microsoft to hold enough cash to run a full year without revenue, and Southwest went into September 2001 with about $1 billion in cash and stayed profitable. Second, bounded risk: avoid Death Line risks, the kind that could kill or cripple the enterprise. The authors cite the 1996 Everest disaster: filmmaker David Breashears, who had stocked extra oxygen and supplies for more than one summit attempt, turned back from a crowded mountain, while climbers who pushed on late were caught in the dark, some running out of bottled oxygen, and several died in the storm. Third, zoom out, then zoom in: when conditions change, first ask how much time there is before the risk profile changes, then execute the response in detail. As the authors put it, "The only mistakes you can learn from are the ones you survive."
+The 10X companies kept three to ten times the cash-to-assets ratio of their comparisons, a habit that started early. They also bounded risk, chasing big goals while refusing any bet whose loss could destroy the company or badly wound it, the zone below what the authors call the Death Line. As the authors put it, "The only mistakes you can learn from are the ones you survive."
 
-*Why it transcends:* Survival first is timeless advice, and fast-moving technology makes ruin-level bets easier to place.
+*Why it transcends:* Survival first is old advice, and fast-moving technology makes ruin-level bets easier to place by accident.
 
 ### 5. SMaC: a recipe that rarely changes · Evolves
 
-The companies in the study ran on SMaC recipes: Specific, Methodical and Consistent operating practices that turn strategy into a replicable formula. Southwest's Howard Putnam wrote one as a ten-point list, including flying only Boeing 737s and staying out of food service. The surprise was how little the 10X companies changed their recipes: Southwest altered about a fifth of its list over the decades, while PSA, which invented the low-fare model Southwest copied, changed about 60 percent of its own. The authors call the right pattern consistency with amendments, like a constitution: rare changes, carefully chosen, sometimes large.
+SMaC stands for specific, methodical and consistent: a short list of concrete operating rules that turns strategy into routine. Southwest's Howard Putnam wrote a ten-point list that included flying only 737s and serving no food. Over the next 30 years Southwest changed about a fifth of it. PSA, which had invented the low-fare model Southwest copied, changed about 60 percent of its own. The authors name the right pattern "consistency with amendments": rare, deliberate changes.
 
-*Why it evolves:* Stable recipes still beat constant reinvention, but when AI shifts the cost of whole tasks, a recipe needs more frequent and deliberate review than the book's examples suggest.
+*Why it evolves:* Stable recipes still win, but when AI shifts the cost of whole tasks, a recipe needs more frequent and deliberate review than the book's examples suggest.
 
 ### 6. Return on luck · Transcends
 
-The authors coded 230 significant luck events across the histories and found that the 10X companies were not luckier: they did not get more good luck, less bad luck or better timing. What differed was the return on luck, what each company did with the luck it got. Bill Gates had real luck, but thousands of people knew BASIC and had computer access in the mid-1970s; he was the one who dropped everything to get BASIC for the Altair ready to ship first. Good luck alone, the authors argue, cannot make a great company, while one catastrophic piece of bad luck can end the journey, which is why reserves matter.
+The team coded 230 significant luck events across nearly 7,000 years of combined company history. The 10X companies got about as much good and bad luck as their comparisons. They got more out of it. Bill Gates was lucky, but BASIC was widely known by 1975 and thousands of people could have written it for the Altair; he was the one who left college and moved to Albuquerque to do it. Good luck alone cannot make a company great, while one big stroke of bad luck can end it, which is why the reserves matter.
 
-*Why it transcends:* Every era hands out windfalls and shocks; the question of what you will do with yours doesn't age.
+*Why it transcends:* Every era hands out windfalls and shocks, and the question of what you do with yours doesn't age.
 
-### 7. Speed is a choice, not a virtue · Evolves
+### 7. Zoom out, then zoom in · Evolves
 
-A common belief holds that turbulent markets reward whoever moves fastest. The 10X leaders were not consistently faster; they figured out when to go fast and when not to, slowing down when time allowed and moving with full force when it did not. Their companies also changed less in reaction to a changing world than the comparison companies did, against the belief that radical change outside demands radical change inside. In Collins's shorthand, the rule is to go slow when possible and fast when necessary.
+The researchers tracked 115 time-sensitive events. The 10X leaders spotted threats early, yet did not necessarily react fast. When something changed, their first question was how much time remained before the risk profile shifted; then they zoomed in to execute in detail. Collins's rule of thumb: take your time whenever the clock allows, and move hard the moment it doesn't.
 
-*Why it evolves:* AI compresses the time to act, which tempts leaders to treat every decision as urgent; the discipline of asking how much time a decision really has is harder to keep.
+*Why it evolves:* AI compresses the time to act and tempts leaders to treat every decision as urgent, so the habit of asking how much time a decision really has grows harder to keep and more valuable.
 
 ## The AI-era lens
 
@@ -108,11 +99,11 @@ A common belief holds that turbulent markets reward whoever moves fastest. The 1
 
 This section is our own reading. The book was written before current AI tools, and we don't guess how Collins or Hansen view them.
 
-Among Collins's books, this one fits a period of fast technological change best, because it studies companies in exactly that kind of turmoil: software, chips, biotech, airlines after deregulation. Its message cuts against the usual rhetoric of disruption: the winners were not the boldest or quickest.
+Among Collins's books, this one fits a period of fast technological change best, because it studies companies inside exactly that kind of turmoil: software, chips, biotech, airlines after deregulation. Its findings push back on the usual talk of disruption, which prizes boldness and speed above everything.
 
-For AI adoption that reads as a practical playbook. Run many cheap pilots, judge them on evidence, and only then commit large budgets. Keep a performance march the team controls rather than chasing every announcement. Treat any dependency that could cripple the business, a single vendor, an unreviewed automated decision, as Death Line risk.
+For AI adoption that reads as a practical playbook. Run many cheap pilots, judge them on evidence, and commit large budgets only after that. Keep a performance march the team controls and let most announcements pass. Treat any dependency that could cripple the business, a single vendor or an unreviewed automated decision, as Death Line risk, and ask the zoom-out question before reacting to each new release.
 
-What changes is the cost and speed of the bullets and the pace at which a SMaC recipe can go stale.
+What changes is the cost and speed of the bullets and the pace at which a SMaC recipe can go stale. The judgment the book asks for, about evidence, time and survival, stays with people.
 
 Verdict: 4 of 7 key concepts transcend and 3 evolve. None expire.
 
@@ -125,9 +116,9 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Set a performance marker your team hits in good years and bad.
 
 ```text
-In "Great by Choice," Jim Collins and Morten T. Hansen found that companies that thrived in chaos used a 20 Mile March: a demanding performance marker hit year after year, with a lower bound to reach even in hard times and an upper bound so they didn't overreach in good times. A good march is mostly within your control, has a time frame that is neither too short nor too long, is set by the team itself, and can be non-financial. Stryker's was 20 percent annual net income growth; Intel's was Moore's Law.
+In "Great by Choice," Jim Collins and Morten T. Hansen found that companies that thrived in chaos kept a 20 Mile March: a demanding performance mark hit every period, never skipped in a bad year and never overshot in a good one, which gives the team something concrete it controls while the market swings. Intel's march was Moore's Law.
 
-Ask me 5 questions about my team or business: what we control, what we measure now, what a bad year looks like, and where we have overreached before. Then propose two candidate marches with a lower and an upper bound for each, explain what would make each one fail, and suggest how we would review a missed year.
+Ask me 5 questions about my team or business: what we control, what we measure now, what a bad year looks like, and where we have overreached before. Then propose two candidate marches with a floor and a ceiling for each, explain what would make each one fail, and suggest how we would review a missed period.
 
 [paste a short description of your team, goals and recent results here]
 ```
@@ -137,7 +128,7 @@ Ask me 5 questions about my team or business: what we control, what we measure n
 Check whether a big bet has been earned by evidence.
 
 ```text
-"Great by Choice" says winners fire bullets before cannonballs: small, cheap, low-risk, low-distraction experiments to learn what works, then one concentrated big bet once the evidence is in. Calibrated cannonballs (backed by evidence) correlate with outsized results; uncalibrated ones correlate with disaster. Leaders should also avoid Death Line risks that could kill or cripple the enterprise.
+"Great by Choice" says winners fire bullets before cannonballs: cheap, safe experiments that barely pull focus, to learn what works, then one concentrated bet once the evidence is in. Big bets backed by evidence tend to pay off hugely; big bets made without it tend to end in disaster. Leaders also keep every bet above the Death Line, the point where a loss could destroy or badly wound the company.
 
 Ask me 4 questions about the bet I'm considering, what evidence I have and what it would cost if it failed. Then tell me whether it is calibrated, list three bullets I could fire first with their cost and time, define what result would justify the cannonball, and flag any Death Line risk.
 
@@ -149,7 +140,7 @@ Ask me 4 questions about the bet I'm considering, what evidence I have and what 
 Find the shocks you are not ready for, and your return on luck.
 
 ```text
-In "Great by Choice," leaders who thrived in turbulence practiced productive paranoia: they kept large reserves (3 to 10 times the typical cash ratio), bounded their risks, and when conditions changed they zoomed out to ask how much time they had before acting, then zoomed in to execute. The authors found winners were not luckier; they got a higher return on the luck everyone gets.
+In "Great by Choice," leaders who thrived in turbulence practiced productive paranoia: they held far more cash than their rivals (three to ten times the cash-to-assets ratio), bounded their risks, and when conditions changed they zoomed out to ask how much time they had before the risk shifted, then zoomed in to execute. The authors found winners had about the same luck as their rivals and got a higher return on it.
 
 Ask me 5 questions about our reserves, our biggest dependencies, the worst events of the past few years and the lucky breaks we had. Then list the three scenarios most likely to put us near the Death Line, the buffer each would need, one recent piece of luck we under-used, and a short plan for zooming out the next time something unexpected happens.
 
@@ -161,14 +152,14 @@ Ask me 5 questions about our reserves, our biggest dependencies, the worst event
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my leadership advisor for uncertain times, grounded in Jim Collins and Morten T. Hansen's "Great by Choice." Core ideas: 10X leaders combine fanatic discipline, empirical creativity and productive paranoia, driven by ambition for a cause beyond themselves; a 20 Mile March sets a performance marker with a lower and an upper bound and is hit year after year; fire bullets (cheap experiments) before cannonballs (big bets); stay above the Death Line by keeping reserves, bounding risk and zooming out before zooming in; a SMaC recipe (specific, methodical, consistent) changes rarely and deliberately; winners were not luckier, they got a higher return on luck. Treat the book's company stories as history from one study, not proof.
+You are my leadership advisor for uncertain times, grounded in Jim Collins and Morten T. Hansen's "Great by Choice." Core ideas: 10X leaders combine fanatic discipline, empirical creativity and productive paranoia, driven by ambition for a cause beyond themselves; a 20 Mile March sets a performance mark with a floor and a ceiling and is hit every period; fire bullets (cheap experiments) before cannonballs (big bets); stay above the Death Line by keeping reserves and bounding risk; zoom out to ask how much time you have, then zoom in; a SMaC recipe (specific, methodical, consistent) changes rarely and deliberately; winners had about the same luck as rivals and got a higher return on it. Treat the book's company stories as history from one study, useful as patterns and short of proof.
 
 When I bring a plan or decision, ask whether it fits our march and our recipe, whether the bet has been calibrated by smaller tests, and whether it carries any Death Line risk, before discussing tactics. Keep a running note in this project of our march and whether we hit it, our SMaC recipe and every change to it, bullets fired and what they showed, our reserves, and luck events and what we did with them.
 ```
 
 ## Critiques and caveats
 
-The book uses the same matched-pair method as *Good to Great*, so the general worry raised by Phil Rosenzweig in *The Halo Effect* applies: choosing companies by their outcome and then looking back for causes can mistake the glow of success for its source. The authors answer in part by tracing each company's history through thousands of historical documents and by coding events such as luck and innovation, but seven pairs is a small sample, a point one reviewer at The Motley Fool pressed directly, and the patterns are associations, not experiments. Comparison companies were also judged on one era: Apple, Microsoft's foil in the study, became the world's most valuable listed company in August 2011, two months before the book came out. The study ends in 2002, so its lessons describe how these firms behaved then, not a guarantee of how they or their imitators will fare.
+The book reuses the matched-pair method of *Good to Great*, so Phil Rosenzweig's critique of that book in *The Halo Effect* carries over: pick companies because they succeeded, study them through hindsight, and you may record the glow of success in place of its cause. The authors did code discrete events, 230 for luck alone, which adds structure. Anirban Mahanti, reviewing the book for The Motley Fool Australia, still called the small sample of seven pairs the key criticism, found the match-ups dated, and noted how hard it is to judge a return on luck while events unfold. Apple, Microsoft's foil, became the world's most valuable public company in August 2011, two months before the book appeared.
 
 ## Read it or skip it
 
@@ -183,7 +174,7 @@ The book uses the same matched-pair method as *Good to Great*, so the general wo
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-10 by a separate review pass. The check confirmed the study design, the seven pairs and the main company figures, and corrected or softened details that no source supported, among them the Everest account, Dane Miller's stock options and the claim that the book opens with the polar race. Confidence is medium because the book is in copyright and no full text was checked; both quotes appear on the concept pages of Collins's website. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This pass confirmed the study design, the seven pairs, the polar race, the luck, recipe and cash figures and both quotes against the listed pages, and cut or reworded details no listed page supported (the 10X firms as young or small, acting sooner, the paranoia and creativity glosses). Confidence is medium because the book is in copyright and no full text was checked. The scoring pass then cut five details it could not confirm in a listed source: the 20,400 companies screened, Southwest's cash at the 2001 attacks, the 1978 deregulation date, the study-wide recipe-change percentages and the three criteria for a luck event. Not a substitute for reading the book.
 
 ## How it made the list
 
@@ -194,6 +185,6 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Skeptic | 3 | Better than its predecessor on luck, still a success study that picks winners after the fact. |
 | The Mindset Coach | 3 | Discipline and calm under pressure, though more about companies than about the leader's inner work. |
 | The Modernist | 4 | Built for turbulence: a counterweight to "move fast" just when AI tempts everyone to rush. |
-| The Reader's Advocate | 4 | Vivid stories, from the South Pole to Everest, with a clear structure and little jargon. |
+| The Reader's Advocate | 4 | Vivid stories, from the South Pole to the airline price wars, with a clear structure and little jargon. |
 
 **Final score 3.63** (rubric 3.75, panel 3.50), ranked 25th of 65 Leadership candidates. A Modernist wildcard, it took Collins's second slot because it tests leadership in chaotic industries and leans less on hindsight than his earlier books; *How the Mighty Fall* has an honorable mention card and *Built to Last* is an alternate. At 3.625 unrounded it sits just behind *Dare to Lead* (3.65) and just ahead of *Why Do So Many Incompetent Men Become Leaders?* (3.617).
