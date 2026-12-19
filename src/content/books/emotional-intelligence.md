@@ -30,7 +30,6 @@ sources:
   - "https://www.edweek.org/education/opinion-beyond-iq/1995/09"
   - "https://www.ascd.org/el/articles/on-emotional-intelligence-a-conversation-with-daniel-goleman"
   - "https://www.goodreads.com/author_blog_posts/6412254-daniel-goleman-don-t-get-mad-get-even-keeled?tab=book"
-  - "https://chettourhorizonsforteaching.blogspot.com/2010/08/emotional-intelligence-and-teaching.html"
   - "https://everydaygyaan.substack.com/p/emotional-intelligence"
   - "https://couplesinstitute.com/?p=11801"
   - "https://store.hbr.org/product/what-makes-a-leader/R0401H"
@@ -53,13 +52,13 @@ Daniel Goleman · 1995 · Mindset for Builders · 7-minute read
 
 Goleman, a Harvard-trained psychologist who covered behavior and the brain for *The New York Times*, set out to explain why people with high IQs often flounder while people of modest IQ do surprisingly well. His answer is a different way of being smart, built from self-awareness, self-discipline and empathy, and he argues that these skills can be learned at any age.
 
-He took the term **emotional intelligence** from the psychologists Peter Salovey and John Mayer, whose 1990 paper described a group of skills for reading feelings accurately, regulating them in oneself and others, and putting them to work in thinking. Goleman widened the idea for a general reader and carried it from the brain into marriage, work, health and the classroom. In October 1995 *Time* ran a long story on it, "The EQ Factor." His workplace books came later: *Working with Emotional Intelligence* (1998), the 1998 HBR article "What Makes a Leader?" and *Primal Leadership*, written with Richard Boyatzis and Annie McKee.
+He took the term **emotional intelligence** from the psychologists Peter Salovey and John Mayer, whose 1990 paper described a group of skills for reading feelings accurately, regulating them in oneself and others, and putting them to work in thinking. Goleman widened the idea for a general reader and carried it from the brain into marriage, work, parenting and the classroom. In October 1995 *Time* ran a long story on it, "The EQ Factor." His workplace books came later: *Working with Emotional Intelligence* (1998), the 1998 HBR article "What Makes a Leader?" and *Primal Leadership*, written with Richard Boyatzis and Annie McKee.
 
 ## Key concepts
 
 ### 1. A second kind of smart · Evolves
 
-Goleman treats emotional intelligence as a separate capacity that governs how well people use everything else they have, raw intellect included. He sorts it into five domains, running from knowing one's own feelings to handling relationships, and argues that this mix shapes how a life turns out far more than test scores suggest. In a 1996 interview with *Educational Leadership*, he summed up the research he drew on: "IQ contributes, at best, about 20 percent to the factors that determine life success." In the same conversation he said both kinds of intelligence count, each in its own way.
+Goleman treats emotional intelligence as a set of abilities apart from IQ that does much to decide how far a person gets in life. He sorts it into five domains, running from knowing one's own feelings to handling relationships, and argues that IQ and achievement tests predict success less well than people assume. In a 1996 interview with *Educational Leadership*, he summed up the research he drew on: "IQ contributes, at best, about 20 percent to the factors that determine life success." In the same conversation he said both kinds of intelligence count, each in its own way.
 
 *Why it evolves:* The case for skills beyond raw intellect gets stronger as software handles more analysis, but the precise claims about how much each kind of smart counts have not held up well.
 
@@ -77,13 +76,13 @@ Self-awareness comes first among the five domains. Goleman means the habit of ca
 
 ### 4. The master aptitude · Evolves
 
-Goleman argues that emotions can sharpen or wreck thinking. Some anxiety works as rehearsal for a real danger; past a point it jams the mind, as with a salesperson so afraid of failing that the calls never get made. His headline evidence is the Stanford marshmallow study: four-year-olds offered a second treat if they waited were followed into adolescence, and those who held out were described as more dependable and better adjusted. *Time*'s story on the book put their SAT advantage at an average of 210 points. Martin Seligman's work at Metropolitan Life adds optimism: new sales hires who failed the company's screening test but scored as strong optimists outsold pessimists by 21 percent in their first year and 57 percent in their second.
+Goleman argues that emotions can sharpen or wreck thinking. Some anxiety works as rehearsal for a real danger; past a point it jams the mind, as with a salesperson so afraid of failing that the calls never get made. His headline evidence is the marshmallow study: four-year-olds offered a second treat if they waited were followed into adolescence, and those who held out were described as more dependable and better adjusted. *Time*'s story on the book put their SAT advantage at an average of 210 points. Martin Seligman's work at Metropolitan Life adds optimism: new sales hires who failed the company's screening test but scored as strong optimists outsold pessimists by 21 percent in their first year and 57 percent in their second.
 
 *Why it evolves:* Self-control and optimism still matter, but the marshmallow evidence has shrunk under later study (see the critiques).
 
 ### 5. Empathy and the social arts · Transcends
 
-Empathy, in Goleman's account, is inborn and then shaped by experience: babies a few months old grow upset when another baby cries. Most emotional signals travel through tone, gesture and expression, and Robert Rosenthal at Harvard built a test of how well people read them; high scorers did better at work and in relationships, and high-scoring children were more popular. The social arts build on that reading. The book's best-loved story shows a conflict calmed: on a Tokyo train, Goleman's friend Terry Dobson, an American studying aikido, was ready to fight a drunk laborer, until an elderly man drew the drunk into a warm chat about sake and his garden and the rage drained away.
+Empathy, in Goleman's account, is inborn and then shaped by experience: babies a few months old grow upset when another baby cries. Most emotional signals travel through tone, gesture and expression, and Robert Rosenthal built a test of how well people read them; high scorers did better at work and in relationships, and high-scoring children were more popular. The social arts build on that reading. The book's best-loved story shows a conflict calmed: on a Tokyo train, Terry Dobson, an American studying aikido, was ready to fight a drunk laborer, until an elderly man drew the drunk into a warm chat about sake and his garden and the rage drained away.
 
 *Why it transcends:* AI can draft a message in a warm tone, but reading the room and handling a hard conversation still happen between people.
 
@@ -95,7 +94,7 @@ Goleman carries the same skills into management, where they show up most plainly
 
 ### 7. Schooling the emotions · Evolves
 
-The book ends on children. Goleman points to grim trends of the time, including steep rises in youth violence and youth suicide, and argues that schools should build emotional skills into ordinary teaching for every student, with remedial help as only one part. The brain circuits that govern how people act on feelings keep maturing into the teenage years, he notes, which makes childhood a window for learning them. His showcase is Self Science at the Nueva Learning Center, a class where feelings themselves are the subject, and he cites pilot programs in New York City and Oakland that teach conflict resolution and impulse control.
+The book ends on children. Goleman points to grim trends of the time, including steep rises in youth violence and youth suicide, and argues that schools should build emotional skills into ordinary teaching for every student. The brain circuits that govern how people act on feelings keep maturing into the teenage years, he notes, which makes childhood a window for learning them. His showcase is a Nueva Learning Center class called Self Science, where feelings themselves are the subject, and he cites pilot programs in New York City and Oakland that teach conflict resolution and impulse control.
 
 *Why it evolves:* Social and emotional learning has spread widely since 1995. The open question now is how these skills are taught to people who spend much of their day talking to machines.
 
@@ -177,7 +176,7 @@ Salovey and Mayer felt Goleman stretched their idea. "The claims made for emotio
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-11-28 by a separate review pass, which corrected the Tokyo train story (an elderly passenger, not Dobson, calmed the man) and cut details no second source supported, including the 67 percent figure. Confidence is medium because most chapter detail comes from publisher material, reviews and study-guide summaries rather than the full text. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-19 by a separate review pass. This pass confirmed the figures, stories and critiques against the listed pages and cut details none of them supported, including an unsourced Stanford label, Rosenthal's university and a claim that Dobson was Goleman's friend. Confidence is medium because the detail comes from publisher material, reviews, press coverage and Goleman's own articles, without the full text. Not a substitute for reading the book.
 
 ## How it made the list
 

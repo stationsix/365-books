@@ -51,7 +51,7 @@ Ann Handley · 2014 · Marketing and Brand · 7-minute read
 
 ## The big idea
 
-Ann Handley co-founded ClickZ, one of the first sources of online marketing news and commentary, and is a partner and Chief Content Officer at MarketingProfs. She had already co-written *Content Rules* (Wiley, 2010) with C.C. Chapman, a guide to making blogs, podcasts, videos and other marketing content. *Everybody Writes*, published by Wiley in September 2014, turns from the content to the writing itself.
+Ann Handley co-founded ClickZ, an early news site for people doing marketing online, and is a partner and Chief Content Officer at MarketingProfs. She had already co-written *Content Rules* (Wiley, 2010) with C.C. Chapman, a guide to making blogs, podcasts, videos and other marketing content. *Everybody Writes*, published by Wiley in September 2014, turns from the content to the writing itself.
 
 Her starting point is that writing has stopped being a specialist's job. Web pages, emails and social posts are all writing, so anyone who makes them is a writer, and the words a business puts out work as its currency. Writing well, she argues, comes from practice, from a dependable process and from caring more about the reader than about yourself.
 
@@ -61,13 +61,13 @@ The book is built as many short, self-contained chapters, about 95 in the revise
 
 ### 1. Writing as a daily habit · Transcends
 
-Handley pushes back on the belief that writing well belongs to a lucky, gifted few. Her answer is practice: "The key to being a better writer is to write." Readers already write every day in messages and posts, she points out, so the job is to turn that into deliberate exercise. She suggests a daily goal counted in words produced, with each writer picking the number, because hours spent at the desk say little about progress. She also dismisses writer's block, which she sees as anxiety about where to start, and passes on John McPhee's trick of opening a draft with "Dear Mother" to take the fear out of the empty page.
+Handley pushes back on the belief that writing well belongs to a lucky, gifted few. Her answer is practice: "The key to being a better writer is to write." Readers already write every day in messages and posts, she points out, so the job is to turn that into deliberate exercise. She suggests setting that daily goal as a word count, leaving time spent at the desk out of the measure. She also dismisses writer's block, which she sees as anxiety about where to start, and passes on John McPhee's trick of opening a draft with "Dear Mother" to take the fear out of the empty page.
 
 *Why it transcends:* An AI assistant can produce words on demand, but knowing what you think, and being able to say it, still comes only from doing the work yourself, often.
 
 ### 2. The Writing GPS and the ugly first draft · Evolves
 
-Writing feels uncertain and overwhelming, Handley argues, so writers need a road map. Hers is the Writing GPS, 17 steps grouped into three stages called Go, Push and Shine, which move from preparation through drafting and rewriting to polish and publishing. She marks seven steps as the minimum, treats the rest as extra polish, and says the order is loose. Two ideas carry it. Before drafting, the writer keeps asking "so what?" on the reader's behalf until the real problem surfaces. Then comes The Ugly First Draft, or TUFD: a deliberately rough draft, since many people admired as good writers draft badly and win on the rewrite. Rewriting happens in separate passes, one of them spent reading as a single reader would.
+Writing is full of uncertainty, Handley argues, so writers need a road map. Hers is the Writing GPS, 17 steps grouped into three stages called Go, Push and Shine, which move from preparation through drafting and rewriting to polish and publishing. She marks seven steps as the minimum, treats the rest as extra polish, and says the order is loose. Two ideas carry it. Before drafting, the writer keeps asking "so what?" on the reader's behalf until the real problem surfaces. Then comes The Ugly First Draft, or TUFD: a deliberately rough draft, since many people admired as good writers draft badly and win on the rewrite. Rewriting happens in separate passes, one of them spent reading as a single reader would.
 
 *Why it evolves:* A model can produce a rough first draft in seconds, which removes the blank page but also skips the thinking that drafting forces. The process holds; the choice now is which steps a writer keeps for themselves.
 
@@ -105,7 +105,7 @@ Handley closes with advice for the specific things marketers write, such as emai
 
 *AI analysis*
 
-This section is our own reading. Handley has spoken about AI in public. In an April 7, 2023 post on her site, "What Does AI Mean for Writers?", she called AI a tool, a guest that writers invite into their work while they stay the host, and told them to check its work and do their own research. In a July 2025 interview with the *Chief Word Officer* newsletter, as reported there, she said she does not start with AI, begins in a notebook and revises herself, sometimes uses AI later as a sounding board, and warned that people are outsourcing their thinking. The 2022 edition's Writing GPS already included a step to run the draft through an AI editing tool before a human editor. What follows is ours.
+This section is our own reading. Handley has spoken about AI in public. In an April 7, 2023 post on her site, "What Does AI Mean for Writers?", she called AI a tool, a guest that writers invite into their work while they stay the host, and told them to check its work and do their own research. In a July 2025 interview with the *Chief Word Officer* newsletter, as reported there, she said she does not start with AI, begins in a notebook and revises herself, sometimes uses AI later as a sounding board, and warned that people are outsourcing their thinking. The 2022 edition's Writing GPS already included a step where an AI editing app reviews the draft before a human editor does. What follows is ours.
 
 The title has become literally true: with an AI assistant, everybody now produces text. That makes the book's real subject, judgment, more valuable. Knowing the reader, what you want to say, which words are padding and which claims need checking is work a model cannot do for you, and the book teaches it plainly. The format rules and tools list are what age.
 
@@ -179,7 +179,7 @@ The book is a practitioner's craft guide, and its rules rest on Handley's own ex
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-14 by a separate review pass. The check confirmed the book's rules and the author's dated AI remarks against the publisher's chapter previews, her own writing and interviews, cut an unsourced line on search rankings, and tied each edition difference to the two editions' tables of contents. It follows the 2022 second edition and notes where the 2014 first edition differed. Confidence is medium because the book is in copyright and no full text was checked: the content rests on the publisher's tables of contents and chapter previews for both editions, the author's own site and an article adapted from the book, an interview, reviews and published summaries. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This review confirmed the quotes, examples, edition differences, dates and critiques against the publisher's chapter previews and the listed articles and reviews, cut an unconfirmed detail about how writers set their word count goal, and reworded two lines that followed source wording too closely. Confidence is medium because no full text of the book was checked. Not a substitute for reading the book.
 
 ## How it made the list
 

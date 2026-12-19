@@ -53,13 +53,13 @@ David's case is that the trouble lies in the handling of difficult feelings: pus
 
 ### 1. Getting hooked · Transcends
 
-A hook, in David's account, is a thought, feeling or story that grabs a person and starts running their behavior. She names a handful of common ones. Monkey mind is the spiral of regret and worry that replays the past and rehearses the future. Outgrown ideas are old beliefs about oneself that keep operating long after they stopped being true. Getting free starts with simply noticing that a hook has caught you.
+A hook, in David's account, is a thought, feeling or story that grabs a person and starts running their behavior. She names a handful of common ones. Monkey mind is a spiral of regret over what already happened, worry over what might come and harsh judgment of oneself. Outgrown ideas are old beliefs that keep steering a person long after they stopped being true. Getting free starts with simply noticing that a hook has caught you.
 
 *Why it transcends:* The stories people tell themselves after a rejection or a failed launch run on the same machinery they always have. Noticing them is a skill each person has to practice for themselves.
 
 ### 2. Bottling, brooding and forced positivity · Evolves
 
-David sees two default strategies that fail. Bottlers push a feeling aside to get on with the work, and the feeling tends to resurface later, sometimes in harmful ways. Brooders replay it again and again without gaining insight, and two people can brood together, which David calls co-brooding. In a 2016 Knowledge at Wharton interview she linked both to a weaker ability to handle stress, stay productive and solve problems. Behind them sits a culture that rewards forced cheer, which she called a tyranny in her TEDWomen 2017 talk. Wanting a life free of stress and disappointment, she said there, amounts to having the goals of the dead.
+David sees two default strategies that fail. Bottlers push a feeling aside to get on with the work, yet a thought someone tries to suppress tends to boomerang back, she told Knowledge at Wharton. Brooders replay it again and again without gaining insight, and two people can brood together, which David calls co-brooding. In that 2016 interview she linked both to a weaker ability to handle stress, stay productive and solve problems. Behind them sits a culture that rewards forced cheer, which she called a tyranny in her TEDWomen 2017 talk. Wanting a life free of stress and disappointment, she said there, amounts to having the goals of the dead.
 
 *Why it evolves:* Feeds still reward the cheerful face, and an always-available chatbot makes brooding easier: you can rehearse the same grievance at midnight with something that never tires of it.
 
@@ -77,7 +77,7 @@ The second movement opens a gap between the thinker and the thought. David's sit
 
 ### 5. Walking your why · Transcends
 
-The third movement is to know one's values and let them steer. In the book, values are chosen freely by the person who holds them, and they work as an ongoing direction that is never finished. Hard moments are choice points, forks where a person can move toward those values or stay stuck. David warns about social contagion, the quiet drift into choices copied from the people around you, and says clear values protect against it. In her TED talk she describes courage as fear that keeps walking.
+The third movement is to know one's values and let them steer. In the book, values are chosen freely by the person who holds them, and they work as an ongoing direction that is never finished. Hard moments are choice points, forks where a person can move toward those values or stay stuck. David warns about social contagion and says that keeping values in view protects people from it and from much of the mindless comparison they slip into. In her TED talk she describes courage as fear that keeps walking.
 
 *Why it transcends:* When options multiply and every peer seems to be trying something new, a clear sense of what you value keeps your choices from being made by comparison.
 
@@ -89,7 +89,7 @@ The last movement is about change, and David favors small, deliberate tweaks tha
 
 ### 7. Agility at work · Evolves
 
-The HBR article turned the idea into a short set of practices for leaders, beginning with recognizing one's own patterns and ending with acting on one's values. The book carries the idea into everyday jobs, where people get hooked as easily as anywhere. Its main tool is job crafting: deliberately reshaping parts of a current role so it fits better, which David says can make a dead-end role a launchpad. The book sets one limit: crafting helps as long as the role is a reasonable fit to begin with. It also urges people to speak up about problems at work.
+The HBR article turned the idea into a short set of practices for leaders, beginning with recognizing one's own patterns and ending with acting on one's values. The book carries the idea into everyday jobs. One tool it offers is job crafting: deliberately reshaping parts of a current role so it fits better, which David says can make a dead-end role a launchpad. The book sets one limit, as Theodore Kinni's review reports it: crafting helps as long as the job is not entirely wrong for the person to begin with. It also urges people to speak up about problems at work.
 
 *Why it evolves:* Many jobs are being reshaped by AI whether people craft them or not. Deciding which parts of the work to keep, grow or hand off is job crafting under time pressure.
 
@@ -136,7 +136,7 @@ Ask me three questions about what is weighing on me and when it shows up most. T
 Make one small, values-based change to how you work.
 
 ```text
-David's tiny tweaks principle favors small changes toward my values over big overhauls. Goals I want to pursue last longer than goals I feel I have to pursue. If-then plans help a habit survive obstacles. The teeter-totter principle says to work at the edge of my ability, between bored and overwhelmed. Job crafting means deliberately reshaping parts of my current role so it fits better.
+David's tiny tweaks principle favors small changes toward my values over big overhauls. Goals I want to pursue last longer than goals I feel I have to pursue. If-then plans help a habit survive obstacles. The teeter-totter principle says to work at the edge of my ability, between complacent and overwhelmed. Job crafting means deliberately reshaping parts of my current role so it fits better.
 
 Ask me four questions about my role, what I value and where I feel bored or swamped. Then name my top two values in plain words, reframe one have-to task as a want-to, and propose one tiny tweak with an if-then plan for the most likely obstacle.
 
@@ -170,7 +170,7 @@ The core practices come from acceptance and commitment therapy, as the HBR artic
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This review confirmed the biography, dates, both quotes and the critiques against the listed sources, and cut two chapter details no free source confirmed (the word "whelmed" and a line on giving up goals). Confidence is medium because no publisher excerpt is available, so chapter details rest on David's site, talks, interviews and reviews. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This pass confirmed the biography, dates, both quotes and the critiques against the listed sources, and reworded or tied to a named source four chapter details (monkey mind, bottling, social contagion and the limit on job crafting). Confidence is medium because no publisher excerpt is available, so chapter details rest on David's site, talks, interviews and reviews. Not a substitute for reading the book.
 
 ## How it made the list
 
