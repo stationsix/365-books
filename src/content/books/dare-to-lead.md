@@ -44,39 +44,39 @@ Brené Brown · 2018 · Leadership · 7-minute read
 
 ## The big idea
 
-Brené Brown spent two decades researching shame, vulnerability and resilience before *Dare to Lead*, published by Random House on October 9, 2018, carried that work into offices and teams. The book rests on a seven-year study of leaders and courage. Her team interviewed 150 leaders around the world and asked what had to change about how people lead, and the answers kept pointing the same way: leaders with more courage, working in cultures that reward it. The leaders then named the habits standing in the way, from dodging hard conversations and honest feedback to plenty of shame and blame with little accountability. Brown built tools aimed at those problems, tried them with MBA and executive MBA students at Rice, Kellogg and Wharton, and reports testing them in more than 50 organizations with about 10,000 people.
+Brené Brown spent two decades researching courage, vulnerability, shame and empathy before *Dare to Lead*, published by Random House on October 9, 2018, carried that work into offices and teams. The book rests on a seven-year study of leaders and courage. Her team interviewed 150 leaders around the world and asked what had to change about how people lead, and the answers kept pointing the same way: leaders with more courage, working in cultures that reward it. The leaders then named the habits standing in the way, from dodging hard conversations and honest feedback to plenty of shame and blame with little accountability. Brown built tools aimed at those problems, tried them with MBA and executive MBA students at Rice, Kellogg and Wharton, and reports that about 10,000 people across more than 50 organizations have since used the approach.
 
-In Brown's usage, leading belongs to whoever chooses to notice what a person or a process could become and puts in the work to develop it, title or no title. More than half the book goes to the first skill set, rumbling with vulnerability.
+In Brown's usage, leading belongs to whoever chooses to notice what a person or a process could become and has the nerve to develop it, title or no title. More than half the book goes to the first skill set, rumbling with vulnerability.
 
 ## Key concepts
 
 ### 1. Courage is a set of teachable skills · Transcends
 
-Brown's central claim is that courage shows up as behavior, so it can be taught, watched and measured like any other skill. She splits it into four skill sets and puts vulnerability first, arguing that a leader's capacity for daring is capped by their capacity for vulnerability. One scene carries the point. As Darren Cronshaw, an Australian Army chaplain, recounts in his review for The Forge, Brown asked several hundred Special Forces soldiers to name an act of courage that involved no vulnerability. The room went silent until one soldier said that courage always means managing a huge amount of vulnerability.
+Brown's central claim is that courage shows up as behavior, so it can be taught, watched and measured like any other skill. She splits it into four skill sets and puts vulnerability first, arguing that a leader's capacity for daring is capped by their capacity for vulnerability. One scene carries the point. As Darren Cronshaw, an Australian Army chaplain, recounts in a review for The Forge, Brown asked several hundred Special Forces soldiers to name an act of courage that involved no vulnerability. The room went silent until one soldier answered that courage always comes with a heavy load of vulnerability to manage.
 
 *Why it transcends:* Hard calls, admitting mistakes and saying the unpopular thing remain human acts that no tool takes on for a leader.
 
 ### 2. Armored versus daring leadership · Evolves
 
-Fear comes with any hard job. What damages teams, Brown told SHRM in 2019, is armor: the self-protective moves people make when they are afraid. The book sets armored habits against daring ones in pairs, and three show the pattern. The knower who has to be right faces the learner who wants to get it right. Tapping out of hard conversations faces investing in the skills to have them. Managing through shame and blame faces leading with empathy, accountability and learning. Her glossary files perfectionism under armor too, fed by shame and the fear of failing.
+What blocks brave leadership, Brown told SHRM in 2019, is armor: the self-protective moves people make when they are afraid. The book sets armored habits against daring ones in pairs, and three show the pattern. The knower who has to be right faces the learner who cares about reaching the right answer. Ducking hard conversations faces investing in the skills to have them. Managing through shame and blame faces leading with empathy, accountability and learning. Her glossary files perfectionism under armor too, fed by shame and the fear of failing.
 
 *Why it evolves:* The knower armor gets easier to wear when an assistant can supply a confident answer to anything, so admitting a gap and offering to find out asks more of a leader than it did.
 
 ### 3. Rumbling and "clear is kind" · Transcends
 
-A rumble, in Brown's vocabulary, is a hard conversation both people commit to: they agree to stay open, curious and generous, and to keep at the problem until it is worked through. Her leaders put avoiding tough conversations, honest feedback included, at the top of their list of barriers. Her answer is a line she first heard in a 12-step meeting about twenty years earlier: "Clear is kind. Unclear is unkind." On her blog she lists the unkind versions: soothing people with half-truths, holding someone to expectations never spelled out, and discussing colleagues behind their backs. Two team tools serve clarity. "Paint done" asks whoever hands over a task to explain why it matters and how the result will be used. "Turn and Learn" has everyone reveal an estimate or view at the same moment, so the most senior voice cannot pull the room along.
+A rumble, in Brown's vocabulary, is a hard conversation both people commit to: they agree to stay open, curious and generous, and to keep at the problem until it is worked through. Her leaders put avoiding tough conversations, honest feedback included, at the top of their list of barriers. Her answer is a line she first heard in a 12-step meeting about twenty years earlier: "Clear is kind. Unclear is unkind." On her blog she lists the unkind versions: soothing people with half-truths, holding someone to expectations never spelled out, and discussing colleagues behind their backs. Two team tools serve clarity. "Paint done" asks whoever hands over a task to explain why it matters and how the result will be used. "Turn and Learn" has everyone reveal an estimate or view at the same moment, so early or influential answers cannot sway the rest.
 
 *Why it transcends:* Vague expectations cost the same whether work is done by people or with software, and clarity still has to come from the person who owns the call.
 
 ### 4. Living into two values · Transcends
 
-Organizational values, Brown argues, rarely turn into behavior; she told SHRM that a company is better off with no values than with values nobody puts into practice. Her exercise starts from a long list and asks each person to keep only two. On her podcast in January 2022 she explained the limit: the people she studied who were clearest about their values named one or two, and none named four or eight. For each value, a person describes what it looks like in action and which slippery behaviors fall outside it. Teams can then run the exercise together and compare what they find.
+Organizational values, Brown argues, have to be turned into behaviors; she told SHRM that a company is better off with no values than with values nobody puts into practice. Her exercise starts from a long list and asks each person to keep only two. On her podcast in January 2022 she explained the limit: the people she studied who were clearest about their values named one or two, and none named four or eight. For each value, a person describes what it looks like in action and which slippery behaviors fall outside it. In a team version, colleagues each write down something they have seen a teammate do that fits that person's values.
 
 *Why it transcends:* When options multiply, a short list of behaviors a person or team will not trade away gets more useful as a filter for decisions.
 
 ### 5. BRAVING trust · Evolves
 
-Brown makes trust something people can discuss by breaking it into seven behaviors, spelled by the acronym BRAVING. Two of them show the approach. Reliability is plain follow-through on what you said you would do. The vault means keeping confidences that belong to someone else. A free BRAVING Inventory on her site turns the seven into a worksheet for a pair or a team. Her research also turned up a surprise she shared with SHRM: the behavior that builds the most trust is asking for help, because people tend to trust those who seek it.
+Brown makes trust something people can discuss by breaking it into seven behaviors, spelled by the acronym BRAVING. Two of them show the approach. Reliability is plain follow-through on what you said you would do. The vault means keeping confidences that belong to someone else. Her site offers a free BRAVING Inventory built on the seven. Her research also turned up a surprise she shared with SHRM: the behavior that builds the most trust is asking for help.
 
 *Why it evolves:* The vault now includes what people paste into tools, and reliability includes whether a leader checks what a machine produced before passing it on.
 
@@ -121,7 +121,7 @@ Ask me 4 questions about the person, what I need from them and what I have been 
 Find the self-protective habits getting in the way of how you lead.
 
 ```text
-Brené Brown's "Dare to Lead" calls the self-protective moves people make when afraid "armor" and pairs armored habits with daring ones: the knower who has to be right against the learner who wants to get it right; tapping out of hard conversations against building the skills for them; shame and blame against empathy, accountability and learning. Perfectionism counts as armor too, rooted in shame and a dread of failing.
+Brené Brown's "Dare to Lead" calls the self-protective moves people make when afraid "armor" and pairs armored habits with daring ones: the knower who has to be right against the learner who cares about reaching the right answer; ducking hard conversations against building the skills for them; shame and blame against empathy, accountability and learning. Perfectionism counts as armor too, rooted in shame and a dread of failing.
 
 Ask me 5 questions about a recent week at work: a decision, a disagreement, a mistake and how I responded. Then name the two pieces of armor you see most clearly, what each may be costing my team, and one daring behavior to try instead next week.
 ```
@@ -150,7 +150,7 @@ When I bring a plan, a conflict or a setback, ask what I am protecting myself fr
 
 ## Critiques and caveats
 
-Brown builds theory from interviews through grounded theory, as the methods appendix on her site explains, and the study's scale and tool tests are reported by Brown herself. Even the data count moves: Shannon Hamm, an Illinois principal reviewing the book for *Education Review* in 2020, puts the data at more than 400,000 pieces, while Brown spoke of over 500,000 on her podcast in 2022. Hamm also asked how systems change when district leaders reject this style of leadership. Ben Baran (2024) asks whether Brown's earlier shame model has been validated with quantitative measures. And Kerry Roberts Gibson, Dana Harari and Jennifer Carson Marr (2018) found that higher-status people who disclosed a weakness lost status and influence; peers did not.
+Brown builds theory from interviews through grounded theory, as the methods appendix to *Daring Greatly* on her site explains, and the study's scale and tool tests are reported by Brown herself. Even the data count moves: Shannon Hamm, an Illinois principal reviewing the book for *Education Review* in 2020, puts the data at more than 400,000 pieces, while Brown spoke of over 500,000 on her podcast in 2022. Hamm also asked how a school system can change when the district office doesn't share this view of leading. Ben Baran (2024) asks whether Brown's earlier shame model has been validated with quantitative measures. And Kerry Roberts Gibson, Dana Harari and Jennifer Carson Marr (2018) found that higher-status people who disclosed a weakness lost status and influence; peers did not.
 
 ## Read it or skip it
 
@@ -165,7 +165,7 @@ Brown builds theory from interviews through grounded theory, as the methods appe
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-09 by a separate review pass. The check confirmed the research figures, tools and definitions against Brown's own excerpts, glossary, workbook and podcasts, cut a line it could only find as a magazine subheading, and corrected the Special Forces scene, the "paint done" tool and the stages of learning to rise. Confidence is medium because the book is in copyright and no full text was checked: detail rests on library and publisher records, Brown's own site, glossary, podcast episodes and an adapted excerpt, a magazine excerpt, published reviews, summaries and a reader's highlights. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. The review confirmed the study figures, tools, values exercise, trust finding and critiques against Brown's site, glossary and podcasts, the Rotman excerpt, SHRM and two published reviews, and corrected her research topics, the SHRM armor line and the Turn and Learn purpose. Not a substitute for reading the book.
 
 ## How it made the list
 

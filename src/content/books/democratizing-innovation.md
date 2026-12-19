@@ -40,7 +40,7 @@ Eric von Hippel · 2005 · Innovation and Technology · 7-minute read
 
 ## The big idea
 
-Eric von Hippel, born in 1941, is a professor at the MIT Sloan School of Management. He coined the term lead user in 1986, and his earlier book, *The Sources of Innovation* (1988), first made the case that users often innovate ahead of manufacturers.
+Eric von Hippel, born in 1941, teaches at MIT's Sloan School of Management and introduced the term lead user in 1986, and his earlier book, *The Sources of Innovation* (1988), first made the case that users often innovate ahead of manufacturers.
 
 This book gathers that research into one argument. It sorts innovators by how they profit: a user gains by putting a product to work, a manufacturer by selling it. Users, von Hippel finds, are steadily gaining the means to innovate for themselves, thanks to cheaper design tools and to what other users share. He argues that this is good for society and that firms and governments should change how they work to make room for it.
 
@@ -50,19 +50,19 @@ MIT Press published the book in 2005 and released a free electronic version unde
 
 ### 1. Users as innovators · Transcends
 
-The book's starting fact is that many users build or modify the products they use. Studies it collects, in fields from circuit board design software and surgical equipment to extreme sports gear, put that share between 10 percent and nearly 40 percent. The opening case is a group of Hawaiian windsurfers who added footstraps to their boards so they could jump and land under control; others in the group soon built their own. The motive is simple. "Users that innovate can develop exactly what they want, rather than relying on manufacturers to act as their (often very imperfect) agents."
+The book's starting fact is that many users build or modify the products they use. Studies it collects, in fields from circuit board design software and surgical equipment to extreme sports gear, put that share between 10 percent and nearly 40 percent. The opening case is a group of Hawaiian windsurfers who added footstraps to their boards so they could jump and land under control; within a day or two, footstraps showed up on other boards in the group. The motive is simple. "Users that innovate can develop exactly what they want, rather than relying on manufacturers to act as their (often very imperfect) agents."
 
 *Why it transcends:* People who feel a problem every day still see it first and care most about fixing it, whatever tools they use.
 
 ### 2. Lead users · Transcends
 
-Lead users are the people or firms who run into a market's coming needs well before the mainstream does, and who stand to gain so much from a fix that they often build one. The book reports that the stronger both traits are, the more commercially appealing a user's innovation tends to be. Its lead user method has small teams choose a trend, then hunt for these users in the target market and in analogous fields that face a harsher form of the same need, as aircraft braking did before antilock brakes reached cars. Pyramiding, asking each expert to point to someone further ahead, speeds the search. At 3M, lead user projects were forecast to bring in about eight times the sales of conventional ones.
+Lead users are the people or firms who run into a market's coming needs well before the mainstream does, and who expect enough benefit from a fix that they may build one themselves. The book reports that the stronger both traits are, the more commercially appealing a user's innovation tends to be. Its lead user method has small teams choose a trend, then hunt for these users in the target market and in analogous fields that face a harsher form of the same need, as aircraft braking did before antilock brakes reached cars. Pyramiding, asking each expert to point to someone further ahead, speeds the search. At 3M, lead user projects were forecast to bring in about eight times the sales of conventional ones.
 
 *Why it transcends:* The edge of any market, including AI tools, is where mainstream needs show up first.
 
 ### 3. Custom needs and the innovate-or-buy decision · Evolves
 
-Needs vary far more than market segments suggest. In a study of security features for the Apache web server, user needs showed essentially no clustering, and skilled users who customized their software were more satisfied than those who left it alone. That variety explains why users often build instead of buying. A manufacturer serving a custom need is an imperfect agent: it leans toward solutions that suit its own skills and equipment, and neither side can spell out the whole job in a contract before trying prototypes. Among the 34 innovations studied in stressed-skin panels for houses, builders who used the panels developed 82 percent, at an average cost of $153 each.
+Needs vary far more than market segments suggest. In a study of security features for the Apache web server, user needs proved highly varied, and webmasters who customized their software were more satisfied than those who left it alone. That variety explains why users often build instead of buying. A manufacturer serving a custom need is an imperfect agent: it leans toward solutions that suit its own skills and equipment, and since users can't say fully what they want until they have tried prototypes, no contract can settle the job in advance. Among the 34 innovations studied in stressed-skin panels for houses, builders who used the panels developed 82 percent, at an average cost of $153 each.
 
 *Why it evolves:* AI assistants cut the cost of building a custom fix, which should push more users toward building, though the agency problem returns whenever the assistant's defaults differ from what the user wants.
 
@@ -74,19 +74,19 @@ Information is sticky when moving it to someone else, in a form they can use, ca
 
 ### 5. Free revealing and innovation communities · Transcends
 
-User-innovators often hand their work to anyone who wants it and keep no claim on it, which the book calls free revealing. Library staff who modified their search software shared 56 percent of the changes. Secrets leak and patents cost too much for most users, while sharing brings reputation and improvements from others. Shared work gathers in innovation communities, loose webs of people or firms passing designs and advice to one another. Open source software is the main case. A physical one is kitesurfers who swapped kite designs as CAD files and had local sail lofts cut the cloth.
+User-innovators often hand their work to anyone who wants it and keep no claim on it, which the book calls free revealing. Libraries that modified their search software shared 56 percent of the changes. Secrets leak and patents cost too much for most users, while sharing brings reputation and improvements from others. Shared work gathers in innovation communities, loose webs of people or firms passing designs and advice to one another. Open source software is the main case. A physical one is kitesurfers who swapped kite designs as CAD files and had local sail lofts cut the cloth.
 
 *Why it transcends:* Open model weights, shared prompts and public code repositories run on the same logic of private effort and free sharing.
 
 ### 6. Toolkits for user innovation · Evolves
 
-The book proposes that manufacturers stop guessing at custom needs and give users a toolkit. The firm splits the work: users take the design tasks that depend on knowing the need, and the firm keeps the production tasks that depend on knowing the solution. Von Hippel sets out a handful of requirements for a toolkit that works, starting with letting users run full rounds of trial and error on their own. In custom chips, toolkits cut development time by two thirds or more, and more than $15 billion of toolkit-designed custom chips were sold in 2000. Toolkits fit best where many users' varied needs can share one standard solution approach, and they give up some peak performance.
+The book proposes that manufacturers stop guessing at custom needs and give users a toolkit. The firm splits the work: users take the design tasks that depend on knowing the need, and the firm keeps the production tasks that depend on knowing the solution. Von Hippel sets out a handful of requirements for a toolkit that works, starting with letting users run full rounds of trial and error on their own. In custom chips, toolkits cut development time by two thirds or more, and more than $15 billion of toolkit-designed custom chips were sold in 2000. Toolkits fit best where many users' varied needs can share one standard solution approach, and they are a poor fit when a product must reach the highest possible performance.
 
 *Why it evolves:* Julian De Freitas and colleagues, in a 2026 paper, describe generative AI acting as a toolkit that puts solution knowledge in users' hands, extending von Hippel's toolkit research. The solution space is far larger, and so is the need for checks.
 
 ### 7. Policy for an information commons · Evolves
 
-Modeling by Henkel and von Hippel suggests that social welfare is likely higher when users and manufacturers both innovate than when manufacturers innovate alone. Patents and trade secrets protect small user-innovators poorly, so the book warns about patent thickets and about laws such as the DMCA's anti-circumvention rules, which can stop users from modifying what they own. Among its proposals are better government data on user innovation and R&D subsidies that reward innovators who share their results.
+Modeling by Henkel and von Hippel suggests that social welfare is likely higher when users and manufacturers both innovate than when manufacturers innovate alone. Patents and trade secrets protect small user-innovators poorly, so the book warns about patent thickets and about laws such as the DMCA's anti-circumvention rules, which can stop users from modifying what they own. Among its proposals are better data on user innovation and R&D subsidies that reward innovators who share their results.
 
 *Why it evolves:* Fights over who may modify and share AI models make this argument more pressing, though the laws have moved on since 2005.
 
@@ -111,7 +111,7 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Locate the people already solving tomorrow's version of your customers' problem.
 
 ```text
-In "Democratizing Innovation," Eric von Hippel argues that lead users meet a market's coming needs before the mainstream and gain enough from a fix that they often build one, so their solutions preview what the market will want. Teams find them by pyramiding (asking each expert to point to someone further ahead) and by searching analogous fields that face a harsher version of the same need.
+In "Democratizing Innovation," Eric von Hippel argues that lead users meet a market's coming needs before the mainstream and expect enough benefit from a fix that they may build one, so their solutions preview what the market will want. Teams find them by pyramiding (asking each expert to point to someone further ahead) and by searching analogous fields that face a harsher version of the same need.
 
 Ask me four questions about my product, the trend I think matters and who uses the product hardest. Then name the trend precisely, describe what a lead user would look like in my market and in two analogous fields, list where I could find them, and draft three pyramiding questions to ask the first people I contact.
 
@@ -168,7 +168,7 @@ The book flags its own limits. The 3M comparison was quasi-experimental, rested 
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from the full text of the book, freely available from MIT under a Creative Commons license, plus the sources listed above, then checked on 2026-11-28 by a separate review pass. It confirmed the figures and quotes in the full text and corrected wording on the De Freitas paper, two critiques and manufacturer agency. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. That pass checked the figures, studies, definitions and the one quote against von Hippel's free chapters and the listed critiques, and corrected details on the windsurfers, lead users, the Apache study, contracts, library data, policy and toolkit limits. Not a substitute for reading the book.
 
 ## How it made the list
 

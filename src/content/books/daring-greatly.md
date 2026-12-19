@@ -47,7 +47,7 @@ Brené Brown · 2012 · Mindset for Builders · 7-minute read
 
 ## The big idea
 
-Brené Brown is a research professor at the University of Houston and a licensed social worker who built her career studying shame. Her method is grounded theory: she coded 1,280 interviews by hand and let categories emerge from what people told her. In June 2010 her TEDxHouston talk, "The power of vulnerability," described how her own findings sent her to a therapist in what she called a breakdown; TED now counts more than 70 million plays. *Daring Greatly* followed in September 2012, drawing on twelve years of that research, and became a number one *New York Times* bestseller.
+Brené Brown holds a research professorship at the University of Houston and is a social worker by training who built her career studying shame. Her method is grounded theory: she coded interviews with 1,280 participants by hand and let categories emerge from what people told her. In June 2010 her TEDxHouston talk, "The power of vulnerability," described how her own findings sent her to a therapist in what she called a breakdown; TED now counts more than 70 million plays. *Daring Greatly* followed in September 2012, drawing on twelve years of that research, and became a number one *New York Times* bestseller.
 
 The title comes from Theodore Roosevelt's April 1910 speech at the Sorbonne, which praises the person in the arena "who at the worst, if he fails, at least fails while daring greatly." Brown's argument starts from a hard premise: nobody gets to opt out of feeling exposed, so the real choice is how to meet it. "Vulnerability is the core, the heart, the center, of meaningful human experiences," she writes. Love, belonging, joy, empathy and creativity all start there.
 
@@ -55,13 +55,13 @@ The title comes from Theodore Roosevelt's April 1910 speech at the Sorbonne, whi
 
 ### 1. Vulnerability as the measure of courage · Transcends
 
-For Brown, vulnerability is what a person feels whenever the outcome is uncertain and they can be seen: asking for help, pitching an idea, owning a mistake. The book takes apart the common myths around it, chief among them the cultural belief that feeling exposed is a sign of weakness. Courage, in her account, is showing up anyway. Trust works the same way. She pictures it as a jar of marbles that people earn from one another over time, which is why it cannot be demanded up front.
+For Brown, vulnerability is what a person feels whenever the outcome is uncertain and they can be seen: asking for help, pitching an idea, owning a mistake. The book takes apart the common myths around it, chief among them the cultural belief that feeling exposed is a sign of weakness. Courage, in her account, is showing up anyway. She ties that courage to trust through the image of marble jar friends: people who have earned trust bit by bit, the way marbles slowly fill a jar.
 
 *Why it transcends:* Shipping a product or admitting a forecast was wrong still means being seen while the result is in doubt. No tool removes that exposure, and trust on a team still accumulates in small human gestures.
 
 ### 2. Shame, guilt and shame resilience · Transcends
 
-The book's central distinction is about focus. Guilt points at behavior: a person did something wrong, and the discomfort can push them to repair it. Shame points at the self: the belief that one is flawed and so unworthy of connection. In her 2012 TED talk on shame, Brown reports that shame tracks closely with addiction, depression, violence and bullying, while guilt runs the other way, and that shame thrives on secrecy, silence and judgment, with empathy as its antidote. She finds it lands differently by gender: for women, the demand to do everything flawlessly; for men, the fear of looking weak. Shame resilience is her name for the skill of noticing shame as it happens and talking it through with someone who answers with empathy.
+The book's central distinction is about focus. Guilt points at behavior: a person did something wrong, and the discomfort can push them to repair it. Shame points at the self: a painful sense that who one is makes one undeserving of connection. In her 2012 TED talk on shame, Brown reports that shame tracks closely with addiction, depression, violence and bullying, while guilt runs the other way, and that shame thrives on secrecy, silence and judgment, with empathy as its antidote. She finds it lands differently by gender: for women, the demand to do everything flawlessly; for men, the fear of looking weak. Shame resilience is her name for the skill of noticing shame as it happens and talking it through with someone who answers with empathy.
 
 *Why it transcends:* People still decide whether to raise a problem based on whether they expect to be blamed for an act or judged as a person. That calculation shapes how errors surface on any team.
 
@@ -85,7 +85,7 @@ Disengagement, in Brown's account, grows in the space between aspirational value
 
 ### 6. Disruptive engagement: shame at work · Evolves
 
-This is the book's business case. Brown argues that schools and workplaces need rehumanizing, because shame quietly drains engagement. Shame at work shows up as blame, gossip and favoritism, and once it rises far enough, people disengage to protect themselves and stop contributing. She cites the tech chief executive Kevin Surace, who named the fear of offering an idea and being laughed at as the biggest barrier to innovation. Her practical tool is the Engaged Feedback Checklist, a set of readiness tests for hard conversations that begins with being willing to sit beside the other person instead of across the table.
+This is the book's business case. Brown argues that schools and workplaces need rehumanizing, because shame quietly drains engagement. Shame at work shows up as blame, gossip and favoritism, and once it rises far enough, people disengage to protect themselves and stop contributing. She cites the chief executive Kevin Surace, who named the fear of offering an idea and being laughed at as the biggest barrier to innovation. Her practical tool is the Engaged Feedback Checklist, a set of readiness tests for hard conversations that begins with being willing to sit beside the other person instead of across the table.
 
 *Why it evolves:* Feedback now arrives from dashboards and AI reviewers as well as managers. The checklist assumes a person beside you, and that seat has to be protected on purpose.
 
@@ -93,7 +93,7 @@ This is the book's business case. Brown argues that schools and workplaces need 
 
 *AI analysis*
 
-Brown has spoken about AI since the book. In 2024 she hosted an eight-part podcast series, "Living Beyond Human Scale," on how social media, AI and other fast-moving technology are changing people, with guests including Esther Perel, Amy Webb and Joy Buolamwini. On Fortune's *Leadership Next* podcast in October 2025, discussing *Strong Ground*, she named the idea that human skills will keep people relevant as her least favorite AI platitude, because people are currently poor at those skills. She also said that when her team checked an AI-drafted literature review, about 70 percent of the entries did not exist. The rest of this lens is our own reading of *Daring Greatly*.
+Brown has spoken about AI since the book. In 2024 she hosted an eight-part podcast series, "Living Beyond Human Scale," on how social media, AI and other fast-moving technology are changing people, with guests including Esther Perel, Amy Webb and Joy Buolamwini. On Fortune's *Leadership Next* podcast in October 2025, discussing *Strong Ground*, she named the idea that human skills will keep people relevant as her least favorite AI platitude, because people are currently poor at those skills. She also said that when her team checked a literature review produced with AI, about 70 percent of the entries did not exist. The rest of this lens is our own reading of *Daring Greatly*.
 
 AI shifts what people feel exposed about: being outpaced, being judged for using a tool or for skipping it, admitting a gap in front of a system that answers instantly. Those are new triggers for an old pattern. The book's practical value rises with them, because a team that can admit a missed model error without shame catches problems that a blaming team buries.
 
@@ -118,7 +118,7 @@ Ask me five questions about how my team handles mistakes, ideas and meetings. Th
 Get ready to give hard feedback without shaming.
 
 ```text
-Brené Brown's Engaged Feedback Checklist, from "Daring Greatly," tests whether I am ready to give feedback as a partner: sitting beside the person with the problem in front of us both, staying curious about what I don't know, owning my part, and holding them accountable without shame or blame.
+Brené Brown's Engaged Feedback Checklist, from "Daring Greatly," tests whether I am ready to give feedback as a partner: sitting beside the person with the problem set out where we can both see it, staying curious about what I don't know, owning my part, and holding them accountable without shame or blame.
 
 Ask me four questions about the person, the issue and my own part in it. Then tell me where I am not ready yet, draft an opening for the conversation that separates the behavior from the person, and list two questions I should ask them.
 
@@ -142,7 +142,7 @@ Ask me three questions about my team's stated values and how people get recogniz
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my courage-at-work coach, grounded in Brené Brown's "Daring Greatly." Core ideas: vulnerability (uncertainty, risk and emotional exposure) is the price of courage; trust is built one small gesture at a time, like marbles in a jar; guilt says "I did something bad," shame says "I am bad," and shame drives hiding and disengagement; scarcity and comparison feed a sense of never enough; armor such as numbing and foreboding joy blocks connection; disengagement grows in the gap between stated and practiced values; feedback works best given side by side, without shame or blame.
+You are my courage-at-work coach, grounded in Brené Brown's "Daring Greatly." Core ideas: vulnerability, the exposure that comes whenever an outcome is uncertain and you can be seen, is the price of courage; trust is built one small gesture at a time, like marbles in a jar; guilt says "I did something bad," shame says "I am bad," and shame drives hiding and disengagement; scarcity and comparison feed a sense of never enough; armor such as numbing and foreboding joy blocks connection; disengagement grows in the gap between stated and practiced values; feedback works best given side by side, without shame or blame.
 
 When I bring you a decision, a conflict or a piece of feedback: ask what I am afraid of, check whether I am reacting from shame or guilt, point out any armor I am wearing, and help me plan the smallest honest step. Push back if I am oversharing before trust is built. Keep a running note in this project of the risks I take, the feedback conversations I have and the values gaps I find.
 ```
@@ -164,7 +164,7 @@ The model comes from coded interviews, a method that builds categories from part
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-11-30 by a separate review pass. The check confirmed the bio, publication, quotes and chapter concepts, and corrected the critics' claims, the shame signs at work, the Surace description and several unconfirmed details, which were cut or softened. Confidence is medium because the publisher excerpt covers only the introduction, so chapter details rest on reading guides, reader notes, summaries and Brown's own site and talks. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. This review confirmed the bio, research method, quotes, AI comments and critiques against the listed sources, reworded a borrowed definition of shame, and cut unconfirmed details about trust and Kevin Surace. Confidence is medium because the free excerpt covers only the introduction, so chapter details rest on Brown's own site and talks and a reading guide. Not a substitute for reading the book.
 
 ## How it made the list
 
