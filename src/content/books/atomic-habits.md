@@ -48,7 +48,7 @@ joe_note: null
 
 ## At a glance
 
-**Results come from systems, not goals: tiny habits compound, and you build them by making the good ones obvious, attractive, easy and satisfying, and the bad ones the opposite.**
+**Results come from daily systems, and goals only set direction: tiny habits compound, and you build them by making the good ones obvious, attractive, easy and satisfying, and the bad ones the opposite.**
 
 James Clear · 2018 · Habits, Focus and Performance · 7-minute read
 
@@ -66,7 +66,7 @@ Clear's lead example is British Cycling. Dave Brailsford, hired as performance d
 
 *Why it transcends:* Patience through the stretch where effort shows no result is the oldest lesson in learning anything. Faster tools shorten many tasks, but not the time practice takes to show.
 
-### 2. Systems, not goals · Transcends
+### 2. Goals set direction, systems get results · Transcends
 
 A goal, in Clear's account, names the result; a system is the daily process that produces it. He finds several faults with leaning on goals. The sharpest is that winners and losers usually want the same thing, so the goal can't be what separated them. Another is that reaching a goal tends to end the effort, like a runner who stops training once the race is over. His summary line: "You do not rise to the level of your goals. You fall to the level of your systems." Goals set direction; the process deserves the attention.
 
@@ -78,15 +78,15 @@ Clear describes three layers where change can happen: outcomes, processes and id
 
 *Why it transcends:* Who you believe you are shapes what you keep doing. That is a point about people, and no change in tools touches it.
 
-### 4. Design the cue, not the willpower · Evolves
+### 4. Design the cue so willpower matters less · Evolves
 
 Plenty of people who think they lack motivation, Clear argues, are really missing a decision about when and where they will act. His remedy is the implementation intention, a plan that fixes the behavior, the time and the place in advance. Habit stacking, an idea he credits to BJ Fogg, hooks the new habit onto an existing routine so the old habit becomes the cue. Surroundings, he holds, often outweigh motivation. In a study by Anne Thorndike at Massachusetts General Hospital, adding water beside the registers and around the cafeteria cut soda sales by 11.4 percent over three months while bottled water sales rose 25.8 percent. Breaking a habit runs the other way: take its cue out of sight.
 
-*Why it evolves:* The cues around most knowledge workers now live on screens that someone else designed to be obvious and attractive, so designing your own environment means taking back notifications and defaults, not just moving the fruit bowl.
+*Why it evolves:* The cues around most knowledge workers now live on screens that someone else designed to be obvious and attractive, so designing your own environment means taking back notifications and defaults as well as moving the fruit bowl.
 
 ### 5. Make it easy: the two-minute rule · Evolves
 
-Clear treats effort as the main thing between intention and action, so his third law is about cutting friction. Its best-known tool is the two-minute rule: shrink any new habit until starting it takes under two minutes. A marathon plan begins with lacing up running shoes; a reading goal begins with one page. The aim is to get good at showing up, because a habit has to exist before anyone can refine it: standardize first, optimize later. And a new habit is measured by how often it has been repeated, not by how many days have passed.
+Clear treats effort as the main thing between intention and action, so his third law is about cutting friction. Its best-known tool is the two-minute rule: shrink any new habit until starting it takes under two minutes. A marathon plan begins with lacing up running shoes; a reading goal begins with one page. The aim is to get good at showing up, because a habit has to exist before anyone can refine it: standardize first, optimize later. And a new habit is measured in repetitions, however many days they take to add up.
 
 *Why it evolves:* AI tools remove friction from many tasks, which helps, but they also make it easy to skip the practice that builds a skill. Deciding which friction to keep is now part of the method.
 

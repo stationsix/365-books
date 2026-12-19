@@ -35,9 +35,8 @@ sources:
   - "https://businessofsoftware.org/talks/speakers/teresa-torres"
   - "https://audioboom.com/posts/8060847-teresa-torres-continuous-discovery-habits/transcript"
   - "https://evansamek.substack.com/p/summary-continuous-discovery-habits"
-  - "https://supersummary.com/continuous-discovery-habits/part-3-summary"
-  - "https://www.shortform.com/summary/continuous-discovery-habits-summary-teresa-torres"
   - "https://www.goodreads.com/book/show/58046715"
+  - "https://conffab.com/?p=11258"
 joe_read: null
 joe_rating: null
 joe_note: null
@@ -51,45 +50,45 @@ Teresa Torres · 2021 · Innovation and Technology · 7-minute read
 
 ## The big idea
 
-Teresa Torres studied symbolic systems at Stanford and later earned a master's in learning and organizational change at Northwestern. She held product and design roles at HighWire Press and Become.com, was CEO of Affinity Circles, an online community provider for university alumni associations, and led product and design at AfterCollege. Burned out after several early-stage startups, she turned to coaching product teams, then to teaching through the Product Talk Academy.
+Teresa Torres spent years leading product and design work at young web startups, ending at AfterCollege. Burnt out after what she recalls as her fourth early-stage startup, she turned to coaching product teams. She has since coached hundreds of them, and more than 18,000 people have taken her discovery courses at the Product Talk Academy.
 
-The book, published in 2021 by her own company, Product Talk, distills about eight years of that coaching into what she calls a product trio's guide to a structured and sustainable approach to discovery. It is meant to help teams bring customer input into their daily product decisions. Part one defines continuous discovery and sets out a common framework. Part two works through the habits: outcomes, interviewing, mapping opportunities, generating solutions, testing assumptions and measuring impact. Part three is about starting small. Chapters come with exercises and anti-patterns, and footnotes point to the research behind them.
+Her company, Product Talk, published the book in 2021. It packs roughly eight years of coaching into a working method for product trios: a steady, repeatable way to feed what customers say and do into the small product decisions a team makes every week. The method starts from an outcome, finds customer opportunities through interviews, and tests the assumptions behind candidate solutions, with one visual map holding it together. The book flags common anti-patterns along the way, footnotes point to the research behind the advice, and the closing chapters turn to sharing the work with stakeholders and starting small.
 
 ## Key concepts
 
-### 1. Weekly touchpoints, by the trio · Transcends
+### 1. Weekly contact, led by the trio · Transcends
 
-The book defines continuous discovery as "weekly touch points with customers by the team building the product," running small research activities toward a desired outcome. Two parts of that matter. First, the cadence: weekly, not a big study before each project. Second, who does it: the product trio, typically a product manager, a designer and a software engineer, who together decide what the wider team builds. The trio interviews customers together rather than relying on someone else's research summary. The goal is that the people making product decisions have recent customer input whenever a decision comes up.
+Torres defines continuous discovery as "weekly touch points with customers by the team building the product," and each round of small research is meant to move the team toward an outcome it has chosen. Two choices in that definition carry the book. The rhythm is weekly, so research becomes a standing habit that runs alongside the work. And the people who decide what to build do the research themselves. That group is the product trio, usually one product manager, one designer and one software engineer, who lead discovery for a larger team that then builds what they choose. The payoff is that whenever a decision comes up, the deciders have heard from a customer recently.
 
 *Why it transcends:* AI can summarize what customers said, but a trio that hears customers every week builds judgment no summary hands over.
 
 ### 2. Outcomes over outputs · Transcends
 
-The third chapter starts discovery with an outcome rather than a feature list. Torres separates business outcomes, company results such as revenue or retention, from product outcomes, customer behaviors a team can directly influence that drive business results. Traction metrics, usage of one feature, are a narrower third kind. Outputs, the features and projects on a roadmap, are not outcomes. The outcome should come from a two-way negotiation between leaders and the trio, not simply handed down, and the chapter lists anti-patterns such as pursuing too many outcomes at once or treating outputs as outcomes.
+Discovery starts from an outcome, and the book sorts outcomes by what a team can move. Business outcomes, such as better retention or lower churn, track the health of the company. Product outcomes, such as higher engagement, track what customers do with the product, and the book argues trios should be assigned these. Traction metrics, which count adoption of a single feature, are the narrowest, and a team handed one tends to slide back into counting what it shipped. Outputs are the features and projects themselves, which most teams are used to treating as the measure of success. In her account, leaders and the trio negotiate the outcome in both directions, and she flags pitfalls such as chasing several outcomes at once or treating a shipped feature as the outcome.
 
 *Why it transcends:* When AI makes shipping features nearly free, counting features delivered says even less about whether anything improved.
 
 ### 3. The opportunity solution tree · Evolves
 
-The book's central tool is a visual map Torres first described on her blog in 2016. The desired outcome sits at the root. Below it are opportunities: customer needs, pain points and desires, framed from the customer's side and found through research. Solutions hang off the opportunities they address, and assumption tests hang off the solutions. The tree keeps the trio aligned, makes it obvious when a pet idea connects to no real customer need, and gives stakeholders a way to see the team's reasoning. The book adds rules for structuring it, such as framing each opportunity as a customer need, not a solution in disguise.
+The book's central tool is a visual map Torres first sketched on her blog in 2016. A desired outcome sits at the root. Under it hang opportunities: problems customers run into, and things they want, as research reveals them. Each solution hangs under the opportunity it serves, so a pet idea that connects to no customer need has nowhere to go. Under each solution sit the tests of its riskiest assumptions. The tree gives the trio a shared picture of the paths toward its outcome, makes its reasoning visible, and gives others something concrete to critique.
 
 *Why it evolves:* AI can draft a tree from interview notes in seconds, which is the catch. The thinking happens in building the map, so a generated tree risks skipping it.
 
 ### 4. Story-based interviewing · Transcends
 
-The fifth chapter covers continuous interviewing. People are poor at describing what they generally do or predicting what they will do, so the book has teams collect specific stories about past behavior: tell me about the last time you did this, what happened first, what happened next. The interviewer steers back to the specific instance whenever the participant drifts into generalities. After each interview the trio fills in a one-page interview snapshot capturing who it was, a memorable quote, the opportunities heard and other insights. To make the weekly cadence realistic, the book has teams automate recruiting so that interviewing is easier than not interviewing.
+People summarize their own habits badly and predict their own future with too much optimism, so the book's interviews collect stories about specific past moments. An interviewer asks about the most recent time the person did the thing in question and lets them do most of the talking. When the participant drifts into generalities, the interviewer waits for a pause and gently steers back to that one instance. Right after each interview the trio fills in an interview snapshot, a one-page record with a memorable quote, the opportunities heard and a quick sketch of the story. To keep the weekly rhythm going, the book suggests automating recruiting, for example by building the invitation into the product itself.
 
 *Why it transcends:* Synthetic customers can answer questions, but they have no last time. A real person's specific story stays the raw material.
 
-### 5. Compare and contrast, not whether or not · Transcends
+### 5. Compare options side by side · Transcends
 
-A theme across the book is to stop asking whether one idea is good. Torres has argued since a 2017 Product Talk post that "good" is a relative trait, so asking whether one idea is good is the weaker question. Asking which of several options looks best is the stronger one. The book applies this at each level of the tree: compare sibling opportunities on factors like sizing, market, company and customer fit, then generate several solutions for the chosen opportunity and test them side by side, typically three at a time.
+Torres has argued since a 2017 Product Talk post that asking whether one idea is good treats "good" as an absolute, when it only has meaning in comparison. The stronger question asks which of several options looks best. The book applies this at each level of the tree. Sibling opportunities are weighed against the same outcome on factors such as how many customers they touch and how much those customers care, knowing the factors will often point different ways and the choice can be reversed later. For the chosen opportunity, the trio generates many ideas, narrows them to three, and tests assumptions across all three so the ideas can be compared.
 
 *Why it transcends:* AI makes generating options cheap, which removes the excuse for falling in love with the first one.
 
-### 6. Test assumptions, not ideas · Evolves
+### 6. Test assumptions before whole ideas · Evolves
 
-Rather than build a whole solution to see if it works, the book has teams break each idea into the assumptions it rests on: desirability, viability, feasibility, usability and ethical assumptions. Story mapping and pre-mortems help surface them. The team then picks the riskiest, least-supported ones and designs small, fast tests for those, setting in advance what result would count as passing. Tests should simulate the real experience and observe what people do, not ask them what they would do. Later chapters turn to measuring impact once something ships and to showing stakeholders the team's work.
+Building a full solution to see if it works is slow and costly, so the book has teams break each idea into the assumptions it depends on, sorted into categories such as desirability, feasibility and ethics. Story mapping each step of the experience and running a pre-mortem help surface them. The team then picks the assumptions the idea leans on most heavily that also have the weakest support, decides upfront what result would count as success, and runs small tests that simulate a moment and watch what people actually do. Once something ships, the book has teams instrument only what they need and track whether the desired outcome moves, so discovery and delivery keep feeding each other.
 
 *Why it evolves:* When an AI tool can build a working version in an afternoon, the line between testing an assumption and shipping the idea blurs. Choosing which assumption to test first still decides what a team learns.
 
@@ -97,11 +96,11 @@ Rather than build a whole solution to see if it works, the book has teams break 
 
 *AI analysis*
 
-*Continuous Discovery Habits* was written for teams where building was the slow, costly part, so the method protects engineering time by testing ideas first. AI shifts that balance. When a prototype takes an hour, ceremonies built around scarce build time compress, and the scarce input becomes recent, specific evidence from real customers. That is the book's core, which is why the panel ranked it above *Sprint*.
+*Continuous Discovery Habits* was written for teams where building was the slow, costly part, so the method protects engineering time by testing ideas first. AI shifts that balance. When a prototype takes an hour, rituals built around scarce build time compress, and the scarce input becomes recent, specific evidence from real customers. That evidence is the book's core.
 
-What holds: weekly contact, outcomes, story-based interviews and comparing options. What changes: assumption tests and real releases converge, and AI can draft trees, snapshots and syntheses, which helps only if the team does the thinking first.
+What holds: weekly contact, outcomes, story-based interviews and comparing options. What changes: assumption tests and real releases converge, and AI can draft trees, snapshots and syntheses, which helps only if the team has done its own thinking first.
 
-Torres has written about this directly. In a June 2024 Product Talk article, she argued that generative AI cannot replace interviewing real humans as long as products are built for real humans, warned that letting AI write the first draft lets it dominate the conversation, and said she uses AI daily but wants teams to work out what they think before asking it. That is her later view, not the book's.
+Torres has written about this directly. In a June 2024 Product Talk article she argued that teams building for people still need to interview people, cautioned that handing AI the first draft hands it the conversation, and said she uses these tools daily but works out her own view before bringing them in. That article came three years after the book.
 
 Verdict: 4 of 6 key concepts transcend and 2 evolve.
 
@@ -114,21 +113,21 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Find the product outcome a requested feature is supposed to move.
 
 ```text
-In "Continuous Discovery Habits," Teresa Torres separates business outcomes (company results like revenue or retention), product outcomes (customer behaviors a product team can directly influence that lead to business results) and outputs (features and projects). Teams should start from a product outcome, agreed in a two-way negotiation with leaders, not from a feature list.
+In "Continuous Discovery Habits," Teresa Torres sorts goals into business outcomes (company results such as retention or churn), product outcomes (changes in what customers do with the product, which a product trio can move) and outputs (features and projects). Teams should start from a product outcome that they and their leaders have settled on together; a feature list is an output.
 
-Ask me four questions about the feature, who asked for it and what problem they think it solves. Then name the business outcome behind it, propose two or three product outcomes my team could move, say which one you would pick and why, and list the anti-patterns I should watch for, such as treating the output as the outcome.
+Ask me four questions about the feature, who asked for it and what problem they think it solves. Then name the business outcome behind it, propose two or three product outcomes my team could move, say which one you would pick and why, and flag pitfalls to watch for, such as treating the output as the outcome.
 
 [paste the feature request and any context here]
 ```
 
 ### 2. Plan a story-based interview
 
-Write an interview guide that collects specific past stories, not opinions.
+Write an interview guide that collects specific past stories.
 
 ```text
-"Continuous Discovery Habits" says people are poor at describing what they generally do or predicting what they will do, so interviews should collect specific stories about past behavior: "Tell me about the last time you...", "What happened first?", "What happened next?" The interviewer steers back to the specific instance when the participant generalizes. After each interview, the team fills in a one-page snapshot: who it was, a memorable quote, opportunities heard (needs, pain points, desires) and insights.
+"Continuous Discovery Habits" says people describe their general habits poorly and predict their own behavior too optimistically, so interviews should collect the story of one specific recent instance, let the participant do most of the talking, and gently steer back to that instance when they generalize. After each interview, the team fills in a one-page interview snapshot with a memorable quote, the opportunities heard (needs, pain points, desires) and a sketch of the story.
 
-Ask me three questions about my product, my desired outcome and who I can reach. Then write the opening story prompt, five follow-up prompts, three ways to steer back from generalities, and a blank snapshot template I can fill in after the call.
+Ask me three questions about my product, my desired outcome and who I can reach. Then write the opening story question, five follow-up prompts that move the story forward, three ways to steer back from generalities, and a blank snapshot I can fill in after the call.
 
 [paste a description of your product and customers here]
 ```
@@ -138,9 +137,9 @@ Ask me three questions about my product, my desired outcome and who I can reach.
 Break solution ideas into assumptions and design small tests for the riskiest ones.
 
 ```text
-Teresa Torres's "Continuous Discovery Habits" says to test assumptions, not whole ideas. Break each solution into its desirability, viability, feasibility, usability and ethical assumptions; pick the ones that matter most and have the least evidence; then design small tests that simulate the experience and watch what people do, with the passing result set in advance. Compare several solutions at once rather than asking whether one idea is good.
+Teresa Torres's "Continuous Discovery Habits" says to test the assumptions behind an idea before building the whole thing. Break each solution into the assumptions it depends on, across categories such as desirability and feasibility; pick the ones that are critical yet have the least evidence; then design small tests that simulate a moment and watch what people do, with the passing result set in advance. Work on three solutions at once and ask which looks best.
 
-Ask me three questions about the opportunity these ideas address and what we already know. Then list the key assumptions for each idea by type, rank the three riskiest overall, and for each propose a test we could run this week, what we would measure and what result would count as passing.
+Ask me three questions about the opportunity these ideas address and what we already know. Then list the key assumptions for each idea by category, rank the three riskiest overall, and for each propose a test we could run this week, what we would measure and what result would count as passing.
 
 [paste two or three solution ideas here]
 ```
@@ -150,18 +149,18 @@ Ask me three questions about the opportunity these ideas address and what we alr
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my discovery coach, grounded in Teresa Torres's "Continuous Discovery Habits." Core ideas: the product trio (product manager, designer, engineer) should have weekly touchpoints with customers and run small research activities toward a desired outcome; start from a product outcome, not outputs; map the work on an opportunity solution tree (outcome, then customer opportunities, then solutions, then assumption tests); interview for specific past stories and capture each in a snapshot; compare and contrast several options instead of asking whether one is good; test the riskiest assumptions, not whole ideas.
+You are my discovery coach, grounded in Teresa Torres's "Continuous Discovery Habits." Core ideas: the product trio (product manager, designer, engineer) talks to customers every week and runs small pieces of research aimed at a chosen outcome; work starts from a product outcome agreed with leaders; the work is mapped on an opportunity solution tree (outcome, then customer opportunities, then solutions, then assumption tests); interviews collect specific past stories, each captured in a snapshot; several options are compared side by side; teams test the riskiest assumptions before building whole ideas.
 
 When I bring you a plan or decision: ask which outcome it serves, which opportunity it addresses, when we last heard from a customer about it, what alternatives we compared and which assumption is riskiest. Push back when I jump to a solution or let you do the first draft of my thinking. Keep a running note in this project of our outcome, the opportunity solution tree, interview snapshots, assumption tests and what we learned.
 ```
 
 ## Critiques and caveats
 
-Readers on Goodreads mostly rate the book highly, but critical reviewers call it repetitive or dry, say it gives familiar product practices new names, and find the opportunity solution tree impractical. One argues it assumes plenty of customers a team can readily interview each week, and offers little help in coming up with new product ideas. Our own caveats: the evidence is Torres's coaching experience plus research footnotes, not studies of teams using the method, and it assumes leaders who will assign outcomes rather than features. Next to *Inspired*, it is narrower but more hands-on.
+Erietta Sapounakis, who heads UX and product design in streaming media, weighed the method's critics in a talk at UX Australia 2025. UX researchers argue that handing weekly interviews to product managers devalues specialist research skill and leans on small samples picked for convenience. Some product people doubt that watching customers yields breakthrough ideas. Teams that have practiced it find the weekly pace tiring, and critics add that the opportunity solution tree grows bloated. She suggests the worry about spreading research beyond researchers may be overstated and advises starting with a small pilot. Our own caveat: the evidence for the method is Torres's coaching plus research footnotes, with no studies of teams using it.
 
 ## Read it or skip it
 
-**Read the full book** if you are on a product team, especially a product manager, designer or engineer in a trio, and want a weekly routine with exercises you can use right away. **Skip it** if you want the broader case for empowered product teams: *Inspired* covers that, and the concepts above carry this book's method.
+**Read the full book** if you are on a product team, especially a product manager, designer or engineer in a trio, and want a weekly routine with exercises you can use right away. **Skip it** if you want the broader case for empowered product teams: *Inspired* covers that, and this page gives the outline of this book's method.
 
 ## Related books
 
@@ -171,7 +170,7 @@ Readers on Goodreads mostly rate the book highly, but critical reviewers call it
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-11-28 by a separate review pass. The check confirmed the definition quote, bio and chapter structure, and softened a few details (product outcomes as leading indicators, the compare-and-contrast reasoning, two reader critiques) that no source supported as written. Medium confidence: chapter titles and topics are confirmed from Product Talk's book club guides and the author's writing, but some chapter details rest on detailed reviews and her blog posts rather than the book's text. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This pass confirmed the bio, the definition quote, the chapter details and the named conference critique against the listed pages, and corrected how that critique attributes its points and which one the speaker calls overstated. Medium confidence: chapter details rest on Product Talk's reading guides, the author's articles and a reader's chapter notes rather than the book's text. Not a substitute for reading the book.
 
 ## How it made the list
 
@@ -180,7 +179,7 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Operator | 5 | A weekly routine with templates and exercises a product trio can start on Monday. |
 | The Professor | 3 | Well footnoted to decision research, but the evidence for the method is coaching experience. |
 | The Skeptic | 3 | Sensible practice with new names, and it assumes reachable customers and supportive leaders. |
-| The Mindset Coach | 2 | Habits in the title, but it is about team routines, not personal growth. |
+| The Mindset Coach | 2 | Habits in the title, but the habits are team routines, with little on personal growth. |
 | The Modernist | 4 | When building is cheap, weekly contact with real customers is the scarce input. |
 | The Reader's Advocate | 4 | Clear and practical, with exercises in every chapter, though some find it dry. |
 

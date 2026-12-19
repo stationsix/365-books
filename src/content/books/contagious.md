@@ -25,20 +25,15 @@ sources:
   - "https://pmc.ncbi.nlm.nih.gov/articles/PMC2449328"
   - "https://www.goodreads.com/author_blog_posts/6488128-what-triggers-word-of-mouth"
   - "https://executiveeducation.wharton.upenn.edu/wp-content/uploads/2018/03/1304-Crafting-Contagious.pdf"
-  - "https://www.samuelthomasdavies.com/book-summaries/business/contagious"
-  - "https://www.goodreads.com/work/quotes/21525361"
   - "https://www.kirkusreviews.com/book-reviews/jonah-berger/contagious/"
   - "https://www.city-journal.org/article/the-message-is-the-message"
   - "https://nautil.us/what-the-tipping-point-missed-about-the-spread-of-ideas-234538"
   - "https://www.microsoft.com/en-us/research/?p=215390"
   - "https://www.cmswire.com/digital-experience/jonah-berger-make-marketing-part-of-the-experience-not-an-interruption"
   - "https://www.fastcompany.com/3006196/exclusive-excerpt-jonah-bergers-disruptive-new-book-contagious-please"
-  - "https://www.supersummary.com/contagious-jonah-berger/introduction-chapter-1-summary"
-  - "https://supersummary.com/contagious-jonah-berger/chapters-4-5-summary"
-  - "https://www.supersummary.com/contagious-jonah-berger/chapter-6-epilogue-summary"
   - "https://www.advisorperspectives.com/articles/2013/03/26/contagious-why-things-catch-on"
-  - "https://www.gsb.stanford.edu/index%2ephp/node/364376"
   - "https://ideas.repec.org/a/inm/ormnsc/v62y2016i1p180-196.html"
+  - "https://jonahberger.com/fuzzy-math-what-makes-something-seem-like-a-good-deal/"
 joe_read: null
 joe_rating: null
 joe_note: null
@@ -52,55 +47,55 @@ Jonah Berger · 2013 · Marketing and Brand · 7-minute read
 
 ## The big idea
 
-Jonah Berger earned his PhD at Stanford's business school in 2007, where his adviser was Chip Heath, co-author of *Made to Stick*. By the time Simon & Schuster published *Contagious* in March 2013, he was an assistant professor of marketing at Wharton who had spent about a decade studying why some articles, products and ideas get shared. The book became a *New York Times* bestseller.
+Jonah Berger earned his PhD at Stanford's business school in 2007, where Chip Heath, co-author of *Made to Stick*, was his adviser. When Simon & Schuster published *Contagious* in March 2013, Berger was a marketing professor at Wharton with about a decade of research on why some articles, products and ideas get passed along. The book became a *New York Times* bestseller.
 
-Heath studies what makes people remember an idea; Berger studies what makes them pass it on. His starting claim is that word of mouth is the primary factor behind 20 to 50 percent of purchasing decisions, and that most of it happens face to face; he cites Keller Fay Group research finding that only 7 percent happens online. His second claim is that sharing is not luck. As he puts it, "Virality isn't born, it's made."
+Heath asks what makes an idea memorable; Berger asks what makes people hand it on. He opens with the stakes. By the research he cites, word of mouth is the main influence on somewhere between a fifth and a half of purchase decisions, and he puts the online share of it at only about 7 percent. His second claim is that sharing can be engineered: in his account, an idea catches on because of qualities that can be built into it.
 
-The book argues against the idea, popularized by Malcolm Gladwell, that a few special people make things spread. Berger puts the weight on the message instead, and organizes his research into six principles with the acronym STEPPS, one chapter each.
+That sets him against the view, popularized by Malcolm Gladwell, that a handful of well-connected people make things spread. Berger puts the weight on the message and the product, and he sorts his research into six principles under the acronym STEPPS.
 
 ## Key concepts
 
 ### 1. Social Currency · Evolves
 
-People share things that make them look good: smart, in the know, or ahead of the crowd. Berger's example is Barclay Prime, a Philadelphia restaurant that sold a $100 cheesesteak made with Kobe beef, shaved black truffles and butter-poached lobster, served with champagne, and got people talking about the restaurant. He offers three ways to mint social currency: find what is remarkable inside a product, use game mechanics, as frequent-flyer programs do, that let people show their standing, and make people feel like insiders through scarcity and exclusivity. A New York bar with no sign, entered through a phone booth in a hot dog shop, shows the last one.
+People pass on whatever lets them come across well: clever, informed, early. Berger's example is a $100 cheesesteak of Kobe beef and lobster, which got people talking about the restaurant that served it. He describes a few ways to create this kind of currency, among them finding what is genuinely remarkable inside a product and giving people the feeling of being let in on a secret. Please Don't Tell, a New York bar whose entrance is a phone booth, shows the second: knowing the way in is itself worth telling.
 
 *Why it evolves:* Looking good is still a reason to share, but sharing now happens on feeds that reward content over conversation, and a remark about something a model can produce for anyone carries less status than a remark about something hard to get.
 
 ### 2. Triggers · Transcends
 
-People talk about what is top of mind, and cues in the environment decide what that is. Berger calls triggers the workhorse of word of mouth. Rebecca Black's much-mocked song "Friday" drew search spikes every Friday. Mars bar sales rose in 1997 when NASA's Pathfinder mission put Mars in the news. In Berger's own study with Marc Meredith and S. Christian Wheeler, Arizona voters in the 2000 election who voted in schools were slightly more likely to back a school-funding tax than those who voted elsewhere. For brands the lesson is to link the product to a frequent cue. Hershey's paired Kit Kat with coffee, and in a 2014 essay Berger reports that sales were up almost 40 percent twelve months later.
+What people talk about depends on what is top of mind, and the cues around them decide that. Searches for Rebecca Black's much-mocked song "Friday" spiked every Friday. Sales of Mars bars hit a peak in mid-1997 as NASA's Pathfinder mission reached the planet. In Berger's own study with Marc Meredith and S. Christian Wheeler, Arizona voters in the 2000 election who cast ballots in schools were slightly more likely to back an education funding measure than those who voted elsewhere. For brands the lesson is to tie the product to a cue people meet often. Hershey's linked Kit Kat to coffee, and in a 2014 essay Berger reports that a year on, sales had risen nearly 40 percent.
 
-*Why it transcends:* Attention still follows the cues around us, and owning a common, recurring moment remains one of the cheapest ways to be remembered.
+*Why it transcends:* People now ask an AI assistant for suggestions, and the questions they think to ask start from whatever is on their mind; a cue met every day is what brings a brand into the question at all.
 
 ### 3. Emotion · Transcends
 
-When people care, they share, Berger argues, but not all feelings count equally. In a 2012 *Journal of Marketing Research* paper with Katherine Milkman, he studied nearly 7,000 *New York Times* articles from three months in 2008, about 20 percent of which made the most-emailed list. Positive articles were shared more than negative ones, but the stronger pattern was arousal: articles that sparked awe, anger or anxiety were more likely to make the list, while sad ones were less likely. Lab experiments backed this up. Berger's advice is to focus on feelings that fire people up rather than calm them down.
+Feeling moves people to share, Berger argues, and some feelings move them far more than others. In a *Journal of Marketing Research* paper with Katherine Milkman, he tracked nearly 7,000 *New York Times* articles from three months of 2008; about a fifth made the most-emailed list. Positive pieces were shared more than negative ones, and arousal mattered more still: articles that stirred awe, anger or anxiety were more likely to make the list, and sad ones less likely. Lab experiments pointed the same way. His advice is to aim for feelings that fire people up.
 
 *Why it transcends:* High-arousal emotion still drives sharing; the risk the AI era adds is that anger and anxiety are now cheap to manufacture at scale.
 
 ### 4. Public · Evolves
 
-People imitate what they can see, so products that advertise themselves spread. Berger's line: "If something is built to show, it's built to grow." Apple's white headphones made it easy to see who owned an iPod, and Movember turns a private donation into a mustache everyone notices. He calls the traces that behavior leaves behind behavioral residue, as with Hotmail's line at the bottom of every email inviting recipients to get a free account. Visibility cuts both ways: he cites research suggesting some anti-drug ads may have raised drug use by making it look common.
+People copy what they can see, so a product that shows itself spreads. Berger's slogan for it, as given to *Fast Company*: "Built to show, built to grow." Apple's white headphones made people carrying its music players easy to spot, and Movember turns a private donation into a mustache everyone notices.
 
-*Why it evolves:* Much of what people now use is invisible, such as an AI tool, an app or a subscription, so the residue has to be designed in, as Hotmail did, rather than worn.
+*Why it evolves:* Much of what people now use is invisible, such as an AI tool, an app or a subscription, so the visible sign has to be built into what the product leaves behind, such as a shared file or a line at the foot of each message.
 
 ### 5. Practical Value · Evolves
 
-People share useful information to help others. Berger's example is Ken Craig, an 86-year-old whose short video on cleanly husking corn spread widely. Deals spread when they look good, and framing matters: putting the word "sale" beside a price can lift sales, and his Rule of 100 says to show discounts on items under $100 as a percentage and on items over $100 as a dollar amount, whichever looks bigger. Vanguard's MoneyWhys newsletter, which shares practical financial tips, is his model for a brand.
+People pass along useful information to help each other. Berger's example is Ken Craig, an 86-year-old whose short video showing a trick for clearing the silk off an ear of corn spread widely. Deals travel too when they look like deals, so framing matters. His Rule of 100 says to show a discount on an item under $100 as a percentage and on a pricier item as a dollar figure, whichever number looks bigger. Vanguard's MoneyWhys newsletter is his brand model: readers pass its money tips along to help friends, with no thought of advertising for Vanguard.
 
 *Why it evolves:* Deal framing still works, but simple tips and how-tos are increasingly answered directly by an AI assistant, so the useful content people still forward tends to be specific, local or hard-won.
 
 ### 6. Stories as Trojan horses · Transcends
 
-People do not share information; they share stories, and the information rides along inside. Berger calls stories Trojan horses and adds a warning: the brand has to be integral to the story, or the story spreads without it. His counterexample is a GoldenPalace.com stunt at the Olympics, which created buzz without leaving the message behind. Blendtec's "Will It Blend?" videos are the model of valuable virality: Berger says a marketing director with a $50 budget filmed the company's president, Tom Dickson, blending things like an iPhone, and that the videos drew over 150 million views and lifted sales 700 percent. No one can tell the story without showing how powerful the blender is.
+Berger calls stories Trojan horses: people trade narratives, and a product or idea can travel inside one. The catch is that the brand has to be part of the plot, or the story spreads without it. Blendtec is the model case. A new marketing hire, George Wright, spent a $50 budget on a lab coat and things to destroy, among them golf balls and marbles, and Blendtec's chief executive blended them on camera; a later episode fed an iPhone to the blender. The "Will It Blend?" series passed 150 million views, sales rose 700 percent, and nobody can retell one without showing how tough the blender is.
 
-*Why it transcends:* Narrative remains how people pass things on, and the test of whether the product is essential to the story is as useful for a short video as for a dinner conversation.
+*Why it transcends:* Generated video makes stunts almost free to produce, so feeds fill with spectacle that names no product. Asking whether a one-sentence retelling still needs the brand, which follows from Berger's point, is a quick filter for any AI-drafted script before it ships.
 
 ## The AI-era lens
 
 *AI analysis*
 
-This section is our own reading. Berger has spoken about AI separately: in a November 2019 CMSWire interview, as reported there, he said AI's role in customer experience would mainly be on the brand side, helping companies predict what customers will do and which content they will value, and cautioned that many brands were chasing new technology before working out what it was useful for. What follows is ours.
+This section is our own reading. For the record, Berger has spoken about AI elsewhere: in a November 2019 CMSWire interview he said AI would matter more to brands than to customers, helping companies anticipate what customers will do and which content they will find most useful, and he warned that many brands were chasing AI, AR and VR before working out what to use them for.
 
 The six principles describe why people share, and that motive has not changed. What has changed is the setting. Content now costs almost nothing to make, and much of it is engineered for the same arousal Berger measured. That makes trust scarcer and raises the value of the offline word of mouth he emphasized.
 
@@ -117,7 +112,7 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Score a product, campaign or idea against the six principles and find the weakest.
 
 ```text
-In "Contagious," Jonah Berger argues that things spread through word of mouth for six reasons, STEPPS: Social currency (sharing it makes people look good), Triggers (everyday cues bring it to mind), Emotion (high-arousal feelings like awe, amusement or anger drive sharing; sadness does not), Public (visible things get imitated), Practical value (useful things get passed on), and Stories (the idea rides inside a narrative).
+In "Contagious," Jonah Berger argues that things spread by word of mouth for six reasons, which he abbreviates STEPPS: Social currency (passing it on makes the sharer look good), Triggers (everyday cues bring it to mind), Emotion (high-arousal feelings like awe, amusement or anger spur sharing; sadness damps it), Public (people imitate what they can see), Practical value (useful things get passed on to help others), and Stories (the idea travels inside a narrative).
 
 Ask me 4 questions about my audience, what I want them to share and where they talk. Then rate my idea 1 to 5 on each principle with one line of evidence each, name the two weakest, and suggest two concrete changes for each. Do not invent customer data.
 
@@ -129,19 +124,19 @@ Ask me 4 questions about my audience, what I want them to share and where they t
 Link a product to a cue people meet often, so it comes to mind without an ad.
 
 ```text
-"Contagious" by Jonah Berger says triggers are the workhorse of word of mouth: people talk about what is top of mind, and frequent cues in the environment decide that. Hershey's paired Kit Kat with coffee, a cue that comes up every day. A good trigger is frequent, already linked to the context where people buy or use the product, and the link is repeated.
+"Contagious" by Jonah Berger says what people talk about depends on what is top of mind, and everyday cues decide that. Hershey's tied Kit Kat to coffee, a cue many people meet every day, and sales rose.
 
-Ask me 5 questions about when, where and with whom my customers use or think about my product. Then propose five possible triggers, rate each on how often it occurs and how natural the link is, and draft a short line that ties the best one to my product.
+Ask me 5 questions about when, where and with whom my customers use or think about my product. Then propose five possible cues, rate each on how often my customers meet it and how natural the link to my product feels, and draft a short line that ties the best one to my product.
 
 [paste a description of my product and customers here]
 ```
 
 ### 3. Build the brand into the story
 
-Check that a story or piece of content carries the brand, not just attention.
+Check that a story or piece of content carries the brand along with the attention.
 
 ```text
-In "Contagious," Jonah Berger calls stories Trojan horses: people share narratives, and information rides inside. He warns that virality only pays when the brand is integral to the story. Blendtec's "Will It Blend?" videos work because no one can describe them without showing the blender's power, while a stunt that gets buzz without the brand is wasted.
+In "Contagious," Jonah Berger calls stories Trojan horses: people share narratives, and a product can travel inside one. The brand has to be part of the plot, or the story spreads without it. Blendtec's "Will It Blend?" videos work because no one can describe them without showing the blender's power. A stunt that gets people talking while leaving the brand out earns the brand nothing.
 
 Ask me 3 questions about the message I need people to take away. Then read my story or content and say whether someone retelling it in one sentence would mention my brand and that message. If not, suggest two rewrites that make the product essential to the plot, without adding claims I cannot back up.
 
@@ -153,18 +148,18 @@ Ask me 3 questions about the message I need people to take away. Then read my st
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my word-of-mouth adviser, grounded in Jonah Berger's "Contagious." Core ideas: things catch on because people talk, and most talk happens offline; people share what makes them look good (social currency); cues in the environment keep ideas top of mind (triggers); high-arousal emotions like awe, amusement and anger drive sharing while sadness does not; visible behavior gets imitated, so design in public signals and behavioral residue; useful information and well-framed deals get passed on; stories carry ideas, but only if the brand is essential to the story.
+You are my word-of-mouth adviser, grounded in Jonah Berger's "Contagious." Core ideas: things catch on because people talk, and most talk happens offline; people share what flatters the sharer (social currency); everyday cues keep ideas top of mind (triggers); high-arousal emotions like awe, amusement and anger spur sharing while sadness damps it; people imitate what they can see, so build visible signs of use into the product; useful information and well-framed deals get passed on; stories carry ideas, and the brand has to be essential to the story.
 
 When I bring a launch, campaign, post or product change, ask who I want talking and where, then check it against the six principles, starting with the weakest. Flag any tactic that relies on manufactured outrage or fear. Keep a running note in this project of my triggers, the stories that have worked and the results I report.
 ```
 
 ## Critiques and caveats
 
-Amos Zeeberg, writing in *Nautilus* in September 2013, called many of the book's examples just-so explanations built on post-hoc reasoning, noted that plenty of songs with dances went nowhere while "Gangnam Style" took off, and argued that network structure matters more than Berger allows. Later research supports part of that worry: a study of about a billion sharing events on Twitter by Sharad Goel, Duncan Watts and colleagues, published in *Management Science* in 2016, found that popularity was driven mainly by the size of the largest single broadcast, not long chains of person-to-person sharing. Berger himself told *Fast Company* that seeding a message widely always helps and that he cannot guarantee a hit. Laura Vanderkam in *City Journal* (2013) liked the research but tired of the anecdotes and acronyms. Its strongest evidence is Berger's own studies; many cases are chosen to fit.
+Amos Zeeberg, writing in *Nautilus* in September 2013, called many of the cases just-so stories resting on post-hoc reasoning, and argued that the path an idea takes through a network also shapes whether it spreads. A 2016 *Management Science* study of about a billion Twitter sharing events, by Sharad Goel, Duncan Watts and colleagues, backs part of that: popularity tracked the single largest broadcast. Berger told *Fast Company* that seeding more people always helps and that he cannot guarantee a hit. Laura Vanderkam in *City Journal* (2013) found the anecdotes wore thin but valued what the book shows about why some marketing succeeds and some fails.
 
 ## Read it or skip it
 
-**Read the full book** if you market a product, cause or idea and want a short, research-backed checklist for getting people to talk about it, told through quick cases. **Skip it** if you already know STEPPS and want to know how to make an idea memorable rather than shareable; *Made to Stick* by Chip Heath and Dan Heath covers that, and *How Brands Grow* by Byron Sharp makes the case for broad reach over buzz.
+**Read the full book** if you market a product, cause or idea and want a short, research-backed checklist for getting people to talk about it, told through quick cases. **Skip it** if you already know STEPPS, or if your real problem is making an idea memorable; *Made to Stick* by Chip Heath and Dan Heath covers that, and *How Brands Grow* by Byron Sharp makes the case for broad reach over buzz.
 
 ## Related books
 
@@ -176,7 +171,7 @@ Amos Zeeberg, writing in *Nautilus* in September 2013, called many of the book's
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-14 by a separate review pass. The check confirmed the studies, figures and both quotes, and softened or cut details no source tied to the book (how few people order the cheesesteak, badges and levels, Vanguard's newsletter being built to be forwarded, a "sale" label working at an unchanged price). Confidence is medium because the book is in copyright and no full text was checked: the content rests on Berger's own published research and essays, his university's coverage, interviews from 2013, reader highlights, reviews and published summaries. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. The pass confirmed the studies, figures, cases, the one quote and the critiques against the listed sources, corrected George Wright's role at Blendtec to a new marketing hire, tied Kit Kat to coffee as the sources do, and cut an unsupported line comparing reminded and interesting products. The scoring pass then cut the steakhouse's name and a line on anti-drug ads, which no listed source confirmed. Not a substitute for reading the book.
 
 ## How it made the list
 

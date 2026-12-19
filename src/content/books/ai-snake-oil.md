@@ -72,7 +72,7 @@ Even an accurate forecast can drive a bad choice. A pneumonia model learned from
 
 ### 4. The limits to prediction · Transcends
 
-To show that more data would not fix this, the authors lean on the Fragile Families Challenge, a Princeton-led study. There, 160 teams used thousands of data points on more than 4,000 families to predict six outcomes at age 15, such as a child's grades or a household's eviction. The best entries were still not very accurate, and plain models often did as well as elaborate ones. The book reads this as a sign that part of a person's future cannot be known in advance, not merely that it went unmeasured.
+To show that more data would not fix this, the authors lean on the Fragile Families Challenge, a Princeton-led study. There, 160 teams used thousands of data points on more than 4,000 families to predict six outcomes at age 15, such as a child's grades or a household's eviction. The best entries were still not very accurate, and plain models often did as well as elaborate ones. The book reads this as a sign that part of a person's future cannot be known in advance, even with fuller data.
 
 *Why it transcends:* The point does not depend on model size: much of a life turns on luck and choices no dataset records.
 

@@ -55,9 +55,9 @@ Ibarra contrasts two models of change. The conventional one, which she calls "pl
 
 *Why it transcends:* AI is changing what many roles involve faster than anyone can write the job descriptions, so thinking hard about a title tells less than ever about the work behind it. Trying the work stays the reliable test.
 
-### 2. A pull, not just a push · Transcends
+### 2. Push needs a pull · Transcends
 
-Borrowing the psychologist Hazel Markus's idea of possible selves, Ibarra pictures each person as carrying a set of imagined futures: some attractive, some dutiful, some dreaded. A career changer is not digging out one buried true self but weighing several candidates, some sharp and some hazy. Her 2004 companion paper adds a practical point: unhappiness with the current job, on its own, tends to freeze people. What gets them moving is an alternative real enough to see and want. The work is less about analyzing the dissatisfaction than about making one or two futures concrete.
+Borrowing the psychologist Hazel Markus's idea of possible selves, Ibarra pictures each person as carrying a set of imagined futures: some attractive, some dutiful, some dreaded. A career changer weighs several candidates, some sharp and some hazy. Ibarra sets aside the picture of digging out one buried true self. Her 2004 companion paper adds a practical point: unhappiness with the current job, on its own, tends to freeze people. What gets them moving is an alternative real enough to see and want. The work is less about analyzing the dissatisfaction than about making one or two futures concrete.
 
 *Why it transcends:* The trigger can be boredom, ambition or a role that automation has hollowed out. In each case a vague wish to leave does less than a pictured alternative someone can test.
 
@@ -73,7 +73,7 @@ The second practice, shifting connections, starts from an awkward finding. The p
 
 *Why it evolves:* An AI assistant can help someone map an unfamiliar field and rehearse first conversations, but it cannot vouch for them. The person who opens the door is still someone in the new field who has seen their work.
 
-### 5. The messy middle is a stage, not a failure · Evolves
+### 5. The messy middle is a normal stage · Evolves
 
 Between the old role and the new one lies a long, unsettled stretch. A 2004 working paper by Ibarra describes it as a time when identity is plural and tentative, when someone has started to go without yet having gone. The HBR article puts most transitions at about three years, and the companion paper puts major ones at three to five. The danger that paper names is foreclosure: ending the discomfort early by retreating to the old role or grabbing the wrong next job. Ibarra treats the stretch as part of the process, something to work through rather than cut short.
 
