@@ -63,7 +63,7 @@ People pass on whatever lets them come across well: clever, informed, early. Ber
 
 ### 2. Triggers · Transcends
 
-What people talk about depends on what is top of mind, and the cues around them decide that. Berger argues that a product people are reminded of often gets more talk than one that is merely interesting. Searches for Rebecca Black's much-mocked song "Friday" spiked every Friday. Sales of Mars bars hit a peak in mid-1997 as NASA's Pathfinder mission reached the planet. In Berger's own study with Marc Meredith and S. Christian Wheeler, Arizona voters in the 2000 election who cast ballots in schools were slightly more likely to back an education funding measure than those who voted elsewhere. For brands the lesson is to tie the product to a cue people meet often. Hershey's linked Kit Kat to coffee breaks, and in a 2014 essay Berger reports that a year on, sales had risen nearly 40 percent.
+What people talk about depends on what is top of mind, and the cues around them decide that. Searches for Rebecca Black's much-mocked song "Friday" spiked every Friday. Sales of Mars bars hit a peak in mid-1997 as NASA's Pathfinder mission reached the planet. In Berger's own study with Marc Meredith and S. Christian Wheeler, Arizona voters in the 2000 election who cast ballots in schools were slightly more likely to back an education funding measure than those who voted elsewhere. For brands the lesson is to tie the product to a cue people meet often. Hershey's linked Kit Kat to coffee, and in a 2014 essay Berger reports that a year on, sales had risen nearly 40 percent.
 
 *Why it transcends:* People now ask an AI assistant for suggestions, and the questions they think to ask start from whatever is on their mind; a cue met every day is what brings a brand into the question at all.
 
@@ -87,9 +87,9 @@ People pass along useful information to help each other. Berger's example is Ken
 
 ### 6. Stories as Trojan horses · Transcends
 
-Berger calls stories Trojan horses: people trade narratives, and a product or idea can travel inside one. The catch is that the brand has to be part of the plot, or the story spreads without it. Blendtec is the model case. Its marketing director, George Wright, spent a $50 budget on a lab coat and things to destroy, among them golf balls and marbles, and Blendtec's chief executive blended them on camera; a later episode fed an iPhone to the blender. The "Will It Blend?" series passed 150 million views, sales rose 700 percent, and nobody can retell one without showing how tough the blender is.
+Berger calls stories Trojan horses: people trade narratives, and a product or idea can travel inside one. The catch is that the brand has to be part of the plot, or the story spreads without it. Blendtec is the model case. A new marketing hire, George Wright, spent a $50 budget on a lab coat and things to destroy, among them golf balls and marbles, and Blendtec's chief executive blended them on camera; a later episode fed an iPhone to the blender. The "Will It Blend?" series passed 150 million views, sales rose 700 percent, and nobody can retell one without showing how tough the blender is.
 
-*Why it transcends:* Generated video makes stunts almost free to produce, so feeds fill with spectacle that names no product. Berger's test, whether a one-sentence retelling still needs the brand, is a quick filter for any AI-drafted script before it ships.
+*Why it transcends:* Generated video makes stunts almost free to produce, so feeds fill with spectacle that names no product. Asking whether a one-sentence retelling still needs the brand, which follows from Berger's point, is a quick filter for any AI-drafted script before it ships.
 
 ## The AI-era lens
 
@@ -124,7 +124,7 @@ Ask me 4 questions about my audience, what I want them to share and where they t
 Link a product to a cue people meet often, so it comes to mind without an ad.
 
 ```text
-"Contagious" by Jonah Berger says what people talk about depends on what is top of mind, and everyday cues decide that. Hershey's tied Kit Kat to coffee breaks, a moment that comes up every day, and sales rose.
+"Contagious" by Jonah Berger says what people talk about depends on what is top of mind, and everyday cues decide that. Hershey's tied Kit Kat to coffee, a cue many people meet every day, and sales rose.
 
 Ask me 5 questions about when, where and with whom my customers use or think about my product. Then propose five possible cues, rate each on how often my customers meet it and how natural the link to my product feels, and draft a short line that ties the best one to my product.
 
@@ -171,7 +171,7 @@ Amos Zeeberg, writing in *Nautilus* in September 2013, called many of the cases 
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. The pass confirmed the studies, figures, cases, both quotes and the critiques against the listed sources, and cut an Olympic stunt example and a few details no listed source confirmed. Confidence is medium because no full text of the book was checked. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. The pass confirmed the studies, figures, cases, the one quote and the critiques against the listed sources, corrected George Wright's role at Blendtec to a new marketing hire, tied Kit Kat to coffee as the sources do, and cut an unsupported line comparing reminded and interesting products. Not a substitute for reading the book.
 
 ## How it made the list
 

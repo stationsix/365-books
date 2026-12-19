@@ -50,7 +50,7 @@ Teresa Torres · 2021 · Innovation and Technology · 7-minute read
 
 ## The big idea
 
-Teresa Torres spent years running product and design at early-stage internet companies, the last of them AfterCollege. Burnt out after what she recalls as her fourth early-stage startup, she turned to coaching product teams. She has since coached hundreds of them and taught discovery skills to more than 18,000 people through the Product Talk Academy.
+Teresa Torres spent years leading product and design work at young web startups, ending at AfterCollege. Burnt out after what she recalls as her fourth early-stage startup, she turned to coaching product teams. She has since coached hundreds of them, and more than 18,000 people have taken her discovery courses at the Product Talk Academy.
 
 Her company, Product Talk, published the book in 2021. It packs roughly eight years of coaching into a working method for product trios: a steady, repeatable way to feed what customers say and do into the small product decisions a team makes every week. The method starts from an outcome, finds customer opportunities through interviews, and tests the assumptions behind candidate solutions, with one visual map holding it together. The book flags common anti-patterns along the way, footnotes point to the research behind the advice, and the closing chapters turn to sharing the work with stakeholders and starting small.
 
@@ -58,13 +58,13 @@ Her company, Product Talk, published the book in 2021. It packs roughly eight ye
 
 ### 1. Weekly contact, led by the trio · Transcends
 
-Torres defines continuous discovery as "weekly touch points with customers by the team building the product," and each of those conversations is meant to move the team toward an outcome it has chosen. Two choices in that definition carry the book. The rhythm is weekly, so research becomes a standing habit that runs alongside the work. And the people who decide what to build do the research themselves. That group is the product trio, usually one product manager, one designer and one software engineer, who lead discovery for a larger team that then builds what they choose. The trio interviews customers together and hears from them firsthand. The payoff is that whenever a decision comes up, the deciders have heard from a customer recently.
+Torres defines continuous discovery as "weekly touch points with customers by the team building the product," and each round of small research is meant to move the team toward an outcome it has chosen. Two choices in that definition carry the book. The rhythm is weekly, so research becomes a standing habit that runs alongside the work. And the people who decide what to build do the research themselves. That group is the product trio, usually one product manager, one designer and one software engineer, who lead discovery for a larger team that then builds what they choose. The trio interviews customers together and hears from them firsthand. The payoff is that whenever a decision comes up, the deciders have heard from a customer recently.
 
 *Why it transcends:* AI can summarize what customers said, but a trio that hears customers every week builds judgment no summary hands over.
 
 ### 2. Outcomes over outputs · Transcends
 
-Discovery starts from an outcome, and the book sorts outcomes by what a team can move. Business outcomes, such as better retention or lower churn, track the health of the company. Product outcomes, such as higher engagement, track what customers do with the product, and the book argues trios should be assigned these. Traction metrics, which count adoption of a single feature, are the narrowest, and a team handed one tends to slide back into counting what it shipped. Outputs are the features and projects themselves, which most teams have been trained to report. In her account, leaders and the trio settle on the outcome together, with each side able to push back, and she flags pitfalls such as chasing several outcomes at once or treating a shipped feature as the outcome.
+Discovery starts from an outcome, and the book sorts outcomes by what a team can move. Business outcomes, such as better retention or lower churn, track the health of the company. Product outcomes, such as higher engagement, track what customers do with the product, and the book argues trios should be assigned these. Traction metrics, which count adoption of a single feature, are the narrowest, and a team handed one tends to slide back into counting what it shipped. Outputs are the features and projects themselves, which most teams are used to treating as the measure of success. In her account, leaders and the trio negotiate the outcome in both directions, and she flags pitfalls such as chasing several outcomes at once or treating a shipped feature as the outcome.
 
 *Why it transcends:* When AI makes shipping features nearly free, counting features delivered says even less about whether anything improved.
 
@@ -82,7 +82,7 @@ People summarize their own habits badly and predict their own future with too mu
 
 ### 5. Compare options side by side · Transcends
 
-Torres has argued since a 2017 Product Talk post that asking whether one idea is good treats "good" as an absolute, when it only has meaning in comparison. The stronger question asks which of several options looks best. The book applies this at each level of the tree. Sibling opportunities are weighed against the same outcome on factors such as how many customers they touch and how much those customers care, knowing the factors will rarely agree and the choice can be reversed later. For the chosen opportunity, the trio generates many ideas, narrows them to three, and tests assumptions behind all three at the same time.
+Torres has argued since a 2017 Product Talk post that asking whether one idea is good treats "good" as an absolute, when it only has meaning in comparison. The stronger question asks which of several options looks best. The book applies this at each level of the tree. Sibling opportunities are weighed against the same outcome on factors such as how many customers they touch and how much those customers care, knowing the factors will often point different ways and the choice can be reversed later. For the chosen opportunity, the trio generates many ideas, narrows them to three, and tests assumptions across all three so the ideas can be compared.
 
 *Why it transcends:* AI makes generating options cheap, which removes the excuse for falling in love with the first one.
 
@@ -156,7 +156,7 @@ When I bring you a plan or decision: ask which outcome it serves, which opportun
 
 ## Critiques and caveats
 
-Erietta Sapounakis, who heads UX and product design in streaming media, weighed the method's critics in a talk at UX Australia 2025. UX researchers argue that handing weekly interviews to product managers devalues specialist research skill and leans on small samples picked for convenience. Some product people doubt that watching customers yields breakthrough ideas, and teams that have practiced it report fatigue and an opportunity solution tree that grows bloated. She judges some of these points overstated and suggests starting small. Our own caveat: the evidence for the method is Torres's coaching plus research footnotes, with no studies of teams using it.
+Erietta Sapounakis, who heads UX and product design in streaming media, weighed the method's critics in a talk at UX Australia 2025. UX researchers argue that handing weekly interviews to product managers devalues specialist research skill and leans on small samples picked for convenience. Some product people doubt that watching customers yields breakthrough ideas. Teams that have practiced it find the weekly pace tiring, and critics add that the opportunity solution tree grows bloated. She suggests the worry about spreading research beyond researchers may be overstated and advises starting with a small pilot. Our own caveat: the evidence for the method is Torres's coaching plus research footnotes, with no studies of teams using it.
 
 ## Read it or skip it
 
@@ -170,7 +170,7 @@ Erietta Sapounakis, who heads UX and product design in streaming media, weighed 
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. This pass confirmed the bio, the definition quote and the chapter details against the listed pages, cut a detail about research reports no source supported, and replaced reader-review critiques with a named conference talk. Medium confidence: chapter details rest on Product Talk's reading guides, the author's articles and a reader's chapter notes rather than the book's text. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. This pass confirmed the bio, the definition quote, the chapter details and the named conference critique against the listed pages, and corrected how that critique attributes its points and which one the speaker calls overstated. Medium confidence: chapter details rest on Product Talk's reading guides, the author's articles and a reader's chapter notes rather than the book's text. Not a substitute for reading the book.
 
 ## How it made the list
 
@@ -179,7 +179,7 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Operator | 5 | A weekly routine with templates and exercises a product trio can start on Monday. |
 | The Professor | 3 | Well footnoted to decision research, but the evidence for the method is coaching experience. |
 | The Skeptic | 3 | Sensible practice with new names, and it assumes reachable customers and supportive leaders. |
-| The Mindset Coach | 2 | Habits in the title, but it is about team routines, not personal growth. |
+| The Mindset Coach | 2 | Habits in the title, but the habits are team routines, with little on personal growth. |
 | The Modernist | 4 | When building is cheap, weekly contact with real customers is the scarce input. |
 | The Reader's Advocate | 4 | Clear and practical, with exercises in every chapter, though some find it dry. |
 

@@ -40,9 +40,9 @@ Kerry Patterson, Joseph Grenny, Ron McMillan, Al Switzler · 2002 · Management,
 
 ## The big idea
 
-The four authors founded VitalSmarts, a training firm in Provo, Utah, that renamed itself Crucial Learning in 2021. Patterson and Switzler had taught in Brigham Young University's young master's program in organizational behavior in the 1970s; McMillan and Grenny had been colleagues at the Covey Leadership Center. The book grew out of the firm's Path of Dialogue course, which it ran company-wide at a Lockheed Martin division in 1997, while the company was competing for the Joint Strike Fighter contract.
+The four authors founded VitalSmarts, a training firm in Provo, Utah, that renamed itself Crucial Learning in 2021. Patterson and Switzler had taught in Brigham Young University's organizational behavior master's program in its early years, the 1970s; McMillan and Grenny had been colleagues at the Covey Leadership Center. The book grew out of the firm's Path of Dialogue course, which it ran company-wide at Lockheed Martin in 1997, while the company was competing for the Joint Strike Fighter contract.
 
-Their subject is the moment a talk turns crucial: a lot rides on the outcome, the people involved see the issue differently, and feelings are running high. These are the talks people most often handle badly, at work and at home, and the authors treat handling them well as a learnable set of skills. Each skill builds on the one before: get your own motives straight, keep the other person feeling safe, question the story in your head, speak and listen with care, then turn the talk into a decision.
+Their subject is the moment a talk turns crucial: a lot rides on the outcome, the people involved see the issue differently, and feelings are running high. Under that strain people tend to fall back on their habitual style, at work and at home, and the authors treat handling these talks well as a learnable set of skills. The skills run in order: get your own motives straight, keep the other person feeling safe, question the story in your head, speak and listen with care, then turn the talk into a decision.
 
 A second edition followed in 2011 and a third in 2021, which added Emily Gregory as a co-author.
 
@@ -50,7 +50,7 @@ A second edition followed in 2011 and a third in 2021, which added Emily Gregory
 
 ### 1. The pool of shared meaning · Transcends
 
-Everyone walks into a hard talk carrying their own facts, opinions, feelings and theories. In the book's picture, dialogue is what lets all of that flow into one common pool, and the fuller the pool, the better the group's decision and the more willingly people carry it out. Under pressure, people slide toward one of two failures. Silence is holding meaning back. Violence is trying to push others toward your view by controlling, labeling or attacking them. Both shrink the pool, and both feel justified in the moment.
+Everyone walks into a hard talk carrying their own facts, opinions, feelings and theories. In the book's picture, dialogue is what lets all of that flow into one common pool, and the fuller the pool, the better the group's decision. Under pressure, people slide toward one of two failures. Silence is holding meaning back on purpose. Violence is any attempt to force your view on others, through tactics such as control, name-calling or attack.
 
 *Why it transcends:* Any group that decides together, with or without software, decides only as well as the information people are willing to share. Every other skill in the book serves this one.
 
@@ -62,25 +62,25 @@ The first skill is to look at your own motives before you open your mouth. The a
 
 ### 3. Learn to Look and Make It Safe · Evolves
 
-People drift into silence or verbal violence when they feel threatened, so the authors ask readers to watch the conversation itself as well as its topic, and to catch the early signs that it has turned crucial. When safety slips, the move is to step out of the topic for a moment and rebuild it. Two conditions matter: the other person has to believe you care about their concerns (mutual purpose) and that you care about them as a person (mutual respect). One tool for this is contrasting: you say plainly what you do not intend, then what you do intend, so a predictable misreading never takes hold.
+People drift into silence or verbal violence when they feel threatened, so the authors ask readers to watch the conversation itself as well as its topic, and to catch the early signs that it has turned crucial. When safety slips, the move is to step out of the topic for a moment and rebuild it. Two conditions matter: the other person has to trust that you are working toward their goals as well as your own (mutual purpose) and that you hold them in regard (mutual respect). One tool for this is contrasting: you say plainly what you do not intend, then what you do intend, so a predictable misreading never takes hold.
 
 *Why it evolves:* The warning signs the authors describe are often visible in a face or a voice. In chat threads and email they are easier to miss, so readers have to look harder or move the conversation to a call.
 
 ### 4. Master My Stories · Transcends
 
-Between what we see and hear and what we feel sits a story: our own reading of why the other person did what they did. The authors call the whole sequence the Path to Action, and because the story drives the feeling, questioning the story is how a person regains control of the emotion. Under stress people reach for self-serving "clever stories," such as the villain story that pins all the blame on the other side. The remedy is to sort observable facts from interpretation and "tell the rest of the story", including asking why a reasonable, decent person might act as they did.
+Between what we see and hear and what we feel sits a story: our own reading of why the other person did what they did. The authors call the whole sequence the Path to Action, and because the story drives the feeling, questioning the story is how a person regains control of the emotion. Under stress people reach for self-serving "clever stories," such as the villain story, which inflates the other person's guilt. The remedy is to sort observable facts from interpretation and "tell the rest of the story", including asking why a reasonable, decent person might act as they did.
 
 *Why it transcends:* People will always fill gaps in information with guesses about motive. The less contact a team has, the more gaps there are to fill.
 
 ### 5. STATE My Path and Explore Others' Paths · Evolves
 
-Once your own story is under control, you still have to say it. STATE is the book's five-part sequence for sharing a risky view: it begins with the observable facts, moves only then to your interpretation, and offers that interpretation as a working theory that others are invited to challenge. Facts come first because they are the least likely to provoke. The partner skill is listening, and the authors bundle four listening moves under the acronym AMPP for drawing out someone who has gone quiet or turned heated, so their meaning reaches the pool too.
+Once your own story is under control, you still have to say it. STATE is the book's five-part sequence for sharing a risky view: it begins with the observable facts, moves only then to your interpretation, and offers that interpretation as a working theory that others are invited to challenge. The partner skill is listening, and the authors bundle four listening moves under the acronym AMPP for drawing out someone who has gone quiet or turned heated, so their meaning reaches the pool too.
 
 *Why it evolves:* These sequences now often run in writing, where an AI tool can help a reader sort facts from story in a draft. The tentative tone and genuine curiosity still have to come from the sender.
 
 ### 6. Move to Action · Evolves
 
-A good conversation still has to end somewhere, and the authors treat that ending as a skill of its own. Groups should settle up front how the decision will be made, on a range from one person deciding alone to everyone agreeing, so nobody leaves surprised by who had the final say. Then they close with a concrete plan that names an owner for each task, a deadline and a way to check back.
+A good conversation still has to end somewhere, and the authors treat that ending as a skill of its own. Groups should settle up front how the decision will be made, on a range from one person deciding alone to everyone agreeing. Then they close with a concrete plan that names an owner for each task, a deadline and a way to check back.
 
 *Why it evolves:* Meeting notes and task tools can now record commitments automatically. Agreeing on how a decision gets made is still a conversation people have to have.
 
@@ -105,7 +105,7 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Plan a high-stakes talk before you have it.
 
 ```text
-I just read a summary of "Crucial Conversations" by Patterson, Grenny, McMillan and Switzler. A talk turns crucial when a lot rides on it, people disagree and feelings run high. The authors say to start with heart (get clear on what I really want, including for the relationship, and refuse the false choice between honesty and keeping the peace), keep it safe by showing I care about the other person's concerns and about them, and use STATE to share my view: lead with facts, then offer my interpretation as a theory they can challenge.
+I just read a summary of "Crucial Conversations" by Patterson, Grenny, McMillan and Switzler. A talk turns crucial when a lot rides on it, people disagree and feelings run high. The authors say to start with heart (get clear on what I really want, including for the relationship, and refuse the false choice between honesty and keeping the peace), keep it safe by showing I'm working toward the other person's goals too and that I respect them, and use STATE to share my view: lead with facts, then offer my interpretation as a theory they can challenge.
 
 Ask me four questions about the person, the issue, what is at stake and our history. Then help me write: what I really want, a contrasting statement for my opening (what I don't intend, then what I do), my facts kept separate from my story, and a question that invites their view. Flag anything that sounds like silence or violence.
 
@@ -148,7 +148,7 @@ When I bring a conversation I'm dreading or one that went badly: ask what I want
 
 ## Critiques and caveats
 
-Much of the research behind the method comes from the authors' own firm: *Silence Kills*, a study of communication problems in health care commissioned by the American Association of Critical-Care Nurses, was conducted by VitalSmarts. Tracy Z. Maleeff, reviewing the second edition for Palo Alto Networks' Cybersecurity Canon in 2018, found the methods could help but objected to the book's repeated pointers to the authors' websites and official coaches, and judged the method closer to a lifestyle change than a skill learned from reading. She also concluded that the tools take a good deal of practice before they work in a real exchange.
+The research offered in support of the method includes work by the authors' own firm: *Silence Kills*, a study of communication problems in health care commissioned by the American Association of Critical-Care Nurses, was conducted by VitalSmarts. Tracy Z. Maleeff, reviewing the second edition for Palo Alto Networks' Cybersecurity Canon in 2018, found the methods could help but objected to the book's repeated pointers to the authors' websites and official coaches, and judged the method closer to a lifestyle change than a skill learned from reading. She also found the techniques needed time and practice before a reader could use them well.
 
 ## Read it or skip it
 
@@ -163,7 +163,7 @@ Much of the research behind the method comes from the authors' own firm: *Silenc
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-01 by a separate review pass. The check confirmed the models and tools against Crucial Learning's own glossary and skill pages, dated the Lockheed Martin course to 1997, noted the Fool's Choice's earlier name, and credited the Cybersecurity Canon review to the second edition. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. The pass confirmed the founders' history, the course at Lockheed Martin, the tools and the critique against the listed Crucial Learning, BYU Magazine, AHRQ and Cybersecurity Canon pages, and cut details none of them confirm. Not a substitute for reading the book.
 
 ## How it made the list
 
