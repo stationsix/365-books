@@ -13,28 +13,21 @@ tags: { transcends: 4, evolves: 3, expires: 0 }
 panel: { operator: 5, professor: 5, skeptic: 3, coach: 3, modernist: 4, advocate: 4, rubric: 4.25, panel: 4.00, final: 4.13 }
 nominated_by: "Public lists (4 of 6)"
 sources:
-  - "https://lib.ecu.edu/catalog-preview/catalog/1557675"
-  - "https://www.publishersweekly.com/9780875847474"
-  - "https://www.oreilly.com/library/view/-/9781422186442/"
-  - "https://www.barnesandnoble.com/w/leading-change-with-a-new-preface-by-the-author-john-p-kotter/1108940646"
   - "https://www.kotterinc.com/book/leading-change/"
   - "https://kotterinc.com/8-step-process-for-leading-change/"
   - "https://en.wikipedia.org/wiki/John_Kotter"
-  - "https://web-docs.stern.nyu.edu/executive/Leading%20Change_Kotter.pdf"
+  - "https://hbr.org/1995/05/leading-change-why-transformation-efforts-fail-2"
+  - "https://library.vdot.virginia.gov/guides/hbr-top-25/change-management"
+  - "https://psnet.ahrq.gov/issue/leading-change-why-transformation-efforts-fail"
+  - "https://www.publishersweekly.com/9780875847474"
+  - "https://www.oreilly.com/library/view/-/9781422186442/"
+  - "https://www.barnesandnoble.com/w/leading-change-with-a-new-preface-by-the-author-john-p-kotter/1108940646"
   - "https://www.library.hbs.edu/working-knowledge/john-kotters-plan-to-accelerate-your-business"
-  - "https://www.goodreads.com/notes/20342757-leading-change/81756432-jennifer-bryant?page=1"
-  - "https://www.goodreads.com/notes/20342757-leading-change/6834477-dan?page=2"
-  - "https://www.goodreads.com/notes/20342757-leading-change/6834477-dan?page=3"
+  - "https://www.library.hbs.edu/working-knowledge/book-excerpt-a-sense-of-urgency"
   - "https://www.goodreads.com/work/quotes/50134"
-  - "https://www.slideshare.net/slideshow/leading-change-242978415/242978415"
+  - "https://www.consultclarity.org/post/leading-change-quotes-john-kotter"
   - "https://porchlightbooks.com/blogs/news/definition-of-management-and-leadership"
   - "https://medium.com/yoursproductly/31-leadership-and-life-long-learning-f32b6ced2594"
-  - "https://www.library.hbs.edu/working-knowledge/book-excerpt-a-sense-of-urgency"
-  - "https://www.consultclarity.org/post/leading-change-quotes-john-kotter"
-  - "https://www.supersummary.com/leading-change/part-1-summary"
-  - "https://www.supersummary.com/leading-change/summary"
-  - "https://www.supersummary.com/leading-change/part-3-summary"
-  - "https://www.shortform.com/blog/?p=54586"
   - "https://research.brighton.ac.uk/en/publications/do-70-per-cent-of-all-organizational-change-initiatives-really-fa/"
   - "https://www.emeraldinsight.com/doi/abs/10.1108/02621711211253231"
 joe_read: null
@@ -44,61 +37,59 @@ joe_note: null
 
 ## At a glance
 
-**Most attempts to transform an organization fail through a handful of predictable errors, and avoiding them takes leadership more than management: a sequence of eight stages that runs from building urgency to anchoring the new ways in the culture.**
+**Most attempts to transform an organization break down at a few predictable points, and getting past them takes leadership more than management, applied in a deliberate sequence from building urgency to rooting new habits in the culture.**
 
 John P. Kotter · 1996 · Leadership · 7-minute read
 
 ## The big idea
 
-John P. Kotter began teaching at Harvard Business School in 1972 and is now its Konosuke Matsushita Professor of Leadership, Emeritus. In 1995 he published "Leading Change: Why Transformation Efforts Fail" in *Harvard Business Review*. Drawing on more than 100 companies he had watched try to remake themselves, the article found that a few efforts succeeded, a few failed utterly, and most fell somewhere in between, tilted toward the lower end. It named eight errors behind the failures. The book, published by Harvard Business School Press in 1996, turns those errors into a positive program.
+John P. Kotter started teaching at Harvard Business School in 1972 and is now its Konosuke Matsushita Professor of Leadership, Emeritus. In 1995 he published "Leading Change: Why Transformation Efforts Fail" in *Harvard Business Review*, drawing on more than 100 companies he had watched try to remake themselves under banners such as total quality management and reengineering. A handful succeeded, a handful collapsed, and the bulk landed in a muddy middle, closer to failure than to success. The article traced the misses to eight recurring errors.
 
-Kotter's argument is that the pressure to change keeps rising. Advances in technology and faster globalization push organizations to adapt if they want to stay competitive, yet most are far better at running what they already do than at changing it. What change needs is leadership, and in Kotter's view most organizations have too little of it.
-
-The book's three parts cover why firms fail, a chapter for each of the eight stages, and the organization of the future with leadership and lifelong learning. A 2012 edition adds a new preface to the same twelve chapters; this summary covers the 1996 text.
+The 1996 book turns that diagnosis into a program a leader can work through on purpose: an eight-stage process for large change. Kotter writes as a seasoned field observer, practical and plain. He treats large, uncomfortable change as the normal state of business and argues that it depends on leadership, a skill he thinks organizations need far more of. A 2012 edition from Harvard Business Review Press adds a new preface; this summary follows the original argument.
 
 ## Key concepts
 
-### 1. Why transformations fail · Transcends
+### 1. Change fails at predictable points · Transcends
 
-The opening chapter lists eight errors. Organizations allow too much complacency, fail to build a sufficiently powerful guiding coalition, underestimate the power of vision, undercommunicate the vision, let obstacles block it, fail to create short-term wins, declare victory too soon, and neglect to anchor the changes in the culture. By far the biggest mistake, Kotter writes, is to plunge ahead without establishing a high enough sense of urgency. The book's remedy for each error is one of its eight stages.
+Kotter's diagnosis comes before his remedy. Failed transformations, in his account, stumble over the same few obstacles, and he names eight errors that recur. They follow the order of the effort itself. The first is moving ahead before enough people feel any need to change; one of the last is celebrating success before the new ways have taken hold. Because each error lines up with one stage of the process, the list of failures doubles as the plan.
 
-*Why it transcends:* The list describes how organizations fail at change, not how a particular technology works, and every item on it is still easy to commit.
+*Why it transcends:* The errors describe how people inside an organization react to change, and each one is as easy to make in an AI rollout today as in a 1990s reengineering effort.
 
-### 2. Leading, not managing · Transcends
+### 2. Leadership drives change · Transcends
 
-Kotter draws a sharp line. Management makes a system work and helps people do what they already know how to do. Leadership creates organizations in the first place or adapts them to changing conditions. Both matter, but he warns against an overmanaged, underled corporate culture. Kotter's estimate is blunt: "successful transformation is 70 to 90 percent leadership and only 10 to 30 percent management." The final chapter argues that leadership keeps growing over a career through lifelong learning, and that the people who keep growing share habits of risk taking, humble self-reflection, asking for others' opinions, careful listening and openness to new ideas.
+Kotter separates two jobs. Management keeps the current operation reliable and predictable. Leadership is the work of building an organization or reshaping it when conditions shift, by setting a direction and bringing people with it. Both matter, but a transformation draws mostly on the second, and Kotter puts a number on it: "successful transformation is 70 to 90 percent leadership and only 10 to 30 percent management." Because change keeps arriving, he ends the book with lifelong learning, arguing that leaders keep growing through a few mental habits, among them taking risks and looking honestly at their own failures.
 
-*Why it transcends:* Tools now take over more of the managing, which leaves the leading, setting direction and bringing people along, as an even larger share of the job.
+*Why it transcends:* Software now handles more of the tracking and reporting that management covers, so a larger share of a leader's real work is the direction setting and persuasion Kotter calls leadership.
 
-### 3. Eight stages, in order · Evolves
+### 3. The sequence matters · Evolves
 
-The heart of the book is the eight-stage process: establish a sense of urgency, create the guiding coalition, develop a vision and strategy, communicate the change vision, empower employees for broad-based action, generate short-term wins, consolidate gains and produce more change, and anchor new approaches in the culture. Kotter insists on the sequence. His 1995 article warned that skipping steps creates only the illusion of speed.
+The remedy is the eight-stage process, the book's best-known tool. It runs from creating a sense of urgency to anchoring new practices in the culture, and Kotter treats the order as essential. Each stage builds what the next one needs: the early stages create pressure and a leading team, the middle ones spread the vision and clear the way, and the late ones bank results and keep the effort going. His 1995 article warned that jumping ahead only makes an effort look fast, and the results disappoint.
 
-*Why it evolves:* Kotter's own firm now says he evolved the linear eight steps into the eight accelerators of his 2014 book *Accelerate*, so the sequence is best read as a checklist of what must happen, not a strict timetable.
+*Why it evolves:* Kotter's own firm says he later turned the linear eight steps into the eight accelerators of *Accelerate* (2014), with much of the work carried by a volunteer network. For fast AI rollouts, the stages work best as conditions that all have to hold, checked again as the work moves.
 
-### 4. Urgency and a guiding coalition · Transcends
+### 4. Urgency first, then a guiding team · Transcends
 
-The book traces complacency to sources such as no visible crisis, low performance standards, visible signs of plenty and too much happy talk from senior management. Raising urgency can mean sending more performance data to more employees, forcing honest discussion of bad news and, when complacency runs high, even creating a crisis by allowing a financial loss. Enough urgency, in the book's terms, is a state where complacency is virtually absent. In the 1995 article Kotter suggested that a change effort needs about 75 percent of a company's management honestly convinced that business as usual is unacceptable. The change also needs a guiding coalition with position power, broad expertise, high credibility and both leadership and management skills, especially the former. The article put it at three to five people in the first year, growing to 20 to 50 in a big company.
+Complacency is the first thing a leader has to break, and Kotter traces much of it to past success: people who have been winning see little reason to act. Urgency means a shared, felt need to move now. The *Publishers Weekly* review singled out his point that a higher sense of urgency should stop well short of constant panic, anxiety or fear. Next comes a guiding coalition: a committed group with enough power and credibility to steer it.
 
-*Why it transcends:* Urgency and a trusted team at the top are about people's beliefs and loyalties, and no amount of data or tooling substitutes for them.
+*Why it transcends:* Urgency and a trusted team at the top rest on what people believe and whom they trust, and dashboards or tools do nothing to create either one.
 
-### 5. A vision people can grasp, shown in deeds · Evolves
+### 5. A vision told in five minutes, shown in deeds · Evolves
 
-Without a sensible vision, Kotter argues, a transformation can dissolve into confusing, incompatible and time-consuming projects. A good vision is imaginable, desirable, feasible, focused, flexible and communicable. His rule of thumb: if you cannot describe the vision driving a change in five minutes or less and get a reaction that shows understanding and interest, you are in trouble. The 1995 article named undercommunicating the vision by a factor of ten as one of the errors. Above all, behavior has to match the message: "Communication comes in both words and deeds. The latter is generally the most powerful form."
+A vision gives the effort a direction people can picture. Kotter's test is brisk: a leader should be able to explain the vision behind a change in about five minutes and find that the listener both understands it and wants to hear more. If that test fails, the vision needs more work. It then has to be repeated far more often than leaders expect, since in Kotter's view organizations badly undercommunicate where a change is headed and why. Most of all, leaders have to live it: "Communication comes in both words and deeds. The latter is generally the most powerful form."
 
-*Why it evolves:* Producing messages is now nearly free, which raises the value of the part Kotter put first, the deeds that show leaders mean it.
+*Why it evolves:* Messages now cost almost nothing to produce, so their volume proves little. The scarce signal is a leader visibly changing their own work, the kind of deed Kotter ranked highest.
 
-### 6. Clear the path, win early, keep going · Evolves
+### 6. Clear the path and bank early wins · Evolves
 
-Empowering people means removing what blocks them: structures, missing skills and training, systems, and bosses who stand in the way. Kotter tells leaders to confront blockers early, since one well-placed blocker can stop an entire effort. Then the coalition plans short-term wins that are visible, unambiguous and clearly related to the change. Without them, Kotter argues, too many employees give up or join the resistance. His article said most people won't keep going without compelling evidence within 12 to 24 months. Finally, leaders must not declare victory too soon, which the article called potentially catastrophic: the seventh stage uses the gains to produce more change.
+Broad action depends on removing whatever makes the new way hard to follow. Kotter is pointed about leaders who avoid confronting those barriers, because dodging them quietly takes power away from the people the change depends on. Planned short-term wins then carry the effort through its long middle by giving people proof that the change is working; without that proof, he warns, many people drift away or start working against the change. The risk on the far side is declaring victory too soon. In the firm's current wording, the credibility those early wins earn is then put to work improving systems, structures and policies.
 
-*Why it evolves:* AI tools can shorten the time to a first visible win, but they also add new systems and skills gaps that block people, so the obstacle hunt now includes the tools themselves.
+*Why it evolves:* AI tools can shorten the time to a first visible result, and they also bring new systems and skills gaps that block people, so the search for barriers now includes the tools themselves.
 
-### 7. Anchor it in the culture · Transcends
+### 7. Culture changes last · Transcends
 
-New practices are fragile, and until new behaviors are rooted in social norms and shared values, they are always subject to slipping back. Cultural change comes at the end of a transformation, not the beginning, so the stage depends on results, needs a lot of talk about why performance improved, may require turnover, and makes succession decisions crucial. His article put the time for a change to sink into a culture at five to ten years.
+Kotter places culture at the end of the process. New behavior stays fragile until it becomes part of shared norms, and in his account culture moves only once a different way of working has proved itself over a stretch of time. So the final stage depends on results. Kotter's firm describes it today as tying the new behaviors to the organization's success out loud and keeping them going until they outweigh the old habits, while checking that management practices back the new ways up.
 
-*Why it transcends:* Culture still changes through what people see work and who gets promoted, and that pace is set by people, not tools.
+*Why it transcends:* Culture still moves at the pace of what people see working and who gets rewarded for it, and that pace is set by people.
 
 ## The AI-era lens
 
@@ -106,11 +97,11 @@ New practices are fragile, and until new behaviors are rooted in social norms an
 
 This section is our own reading; the book predates current AI tools.
 
-Many leaders are now running the kind of transformation this book describes: bringing AI into how work gets done. Urgency is rarely missing; the risk is panic, which Kotter's later book *A Sense of Urgency* (2008) calls false urgency. The commonest failure is the one in his fourth and fifth stages: a vision announced in a memo, contradicted by leaders who don't use the tools themselves, and blocked by systems and skills nobody updated.
+Many leaders are now running the kind of transformation this book describes: bringing AI into how work gets done. Urgency is rarely missing. The risk is panic: the fear, blame and frantic but unproductive activity that Kotter's later book *A Sense of Urgency* (2008) calls false urgency. The commonest failure sits in the vision and barrier stages: a plan announced in a memo, undercut by leaders who never use the tools themselves, and stalled by systems and skills nobody updated.
 
-Two ideas change shape. Communication is cheap to produce now, so a leader can flood a company with messages and still undercommunicate in the sense that matters, through deeds. And the strict sequence looks slow now; Kotter's later work runs change through a volunteer network beside the normal hierarchy.
+Two ideas change shape. Communication costs almost nothing to produce now, so a leader can flood a company with messages and still undercommunicate in the way that counts, through visible behavior. And a strict sequence looks slow against tools that change every quarter. Kotter's later work runs change through a volunteer network beside the normal hierarchy, which suits AI experiments that start in one team and spread.
 
-Leading versus managing gains weight: as software takes over planning, tracking and reporting, what is left for people is the part Kotter called leadership.
+The split between leading and managing gains weight. As software takes over planning, tracking and reporting, what stays with people is the part Kotter called leadership.
 
 Verdict: 4 of 7 key concepts transcend and 3 evolve. None expire.
 
@@ -123,9 +114,9 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Find the gaps in a change you are planning or already running.
 
 ```text
-In "Leading Change," John Kotter lists eight errors that sink transformations: too much complacency, a guiding coalition that is too weak, no clear vision, undercommunicating the vision, letting obstacles block it, no short-term wins, declaring victory too soon, and not anchoring the change in the culture. He says the first, lack of urgency, is the most common.
+In "Leading Change," John Kotter argues that transformations fail at predictable points, which he names as eight errors. The errors follow the order of a change effort, so this prompt groups them in three phases: getting started (for example, too little urgency), spreading the change (for example, a vision that leaders talk about far too rarely) and making it last (for example, declaring victory too soon). Too little urgency is the first error on his list.
 
-Ask me 5 questions about the change I'm leading, who supports it, and how far along it is. Then rate my plan against each of the eight errors as low, medium or high risk, explain each rating in one or two sentences, and tell me which single error to fix first.
+Ask me 5 questions about the change I'm leading, who supports it, and how far along it is. Then rate my plan's risk in each of the three phases as low, medium or high, explain each rating in one or two sentences, name the specific error I am closest to making, and tell me the one thing to fix first.
 
 [paste your change plan or a description of the change here]
 ```
@@ -135,9 +126,9 @@ Ask me 5 questions about the change I'm leading, who supports it, and how far al
 Turn a vague change goal into a vision people can grasp and see in action.
 
 ```text
-"Leading Change" says a good change vision is desirable, feasible and simple enough to explain in five minutes or less with a reaction that shows understanding and interest. Kotter adds that communication comes in words and deeds, and deeds are the most powerful form; leaders whose behavior contradicts the vision undermine it.
+"Leading Change" says a good change vision is simple enough to explain in about five minutes, so the listener understands it and wants to know more. Kotter adds that what leaders do sends the message more strongly than what they say, and that leaders whose behavior contradicts the vision undermine it.
 
-Ask me 4 questions about what is changing, why, and what it means for the people affected. Then draft a vision I could say aloud in under five minutes, list three deeds I and other leaders could do in the next month that would show we mean it, and point out anything in our current behavior that contradicts the message.
+Ask me 4 questions about what is changing, why, and what it means for the people affected. Then draft a vision I could say aloud in under five minutes, list three things I and other leaders could do in the next month that would show we mean it, and point out anything in our current behavior that contradicts the message.
 
 [paste your current vision statement or notes here]
 ```
@@ -147,9 +138,9 @@ Ask me 4 questions about what is changing, why, and what it means for the people
 Pick early results that build momentum without declaring victory.
 
 ```text
-In "Leading Change," Kotter says transformations need short-term wins that are visible, unambiguous and clearly related to the change, because without them too many people give up or join the resistance. He warns against declaring victory too soon: early gains should be used to produce more change, and new approaches are fragile until they are rooted in the culture.
+In "Leading Change," Kotter says a transformation needs planned short-term wins that people can see and connect to the change, because without proof many people give up or turn against it. He warns against declaring victory too soon: the credibility from early gains should be used to push for more change, and new habits stay fragile until they are part of the culture.
 
-Ask me 4 questions about the change, its timeline, and who is skeptical of it. Then suggest three short-term wins I could plan for in the next six months, say how to make each one visible, and describe what I should do after each win so it builds momentum instead of ending the effort.
+Ask me 4 questions about the change, its timeline, and who is skeptical of it. Then suggest three short-term wins I could plan for in the next six months, say how to make each one visible, and describe what I should do after each win so it carries the effort forward.
 ```
 
 ### Project starter
@@ -157,14 +148,14 @@ Ask me 4 questions about the change, its timeline, and who is skeptical of it. T
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my change leadership coach, grounded in John P. Kotter's "Leading Change." Core ideas: most transformations fail through eight predictable errors, starting with complacency; change takes far more leadership than management; work through eight stages (urgency, guiding coalition, vision and strategy, communicating the vision, empowering broad-based action, short-term wins, consolidating gains, anchoring in the culture) and don't skip the early ones; communicate the vision through deeds as much as words; remove structural, skills, systems and supervisor obstacles; don't declare victory too soon; culture changes last, after results.
+You are my change leadership coach, grounded in John P. Kotter's "Leading Change." Core ideas: transformations fail at predictable points, and too little urgency is the first; change draws far more on leadership than on management; the eight-stage process moves in order from building urgency and a guiding team to rooting new habits in the culture, and skipping ahead only looks faster; leaders communicate the vision mostly through what they do; barriers have to be confronted and early wins planned; culture changes last, after results.
 
-When I bring a plan or a problem, ask which stage the change is in and which of the eight errors I risk, before giving advice. Keep a running note in this project of the change I'm leading, the guiding coalition, the vision in one paragraph, the obstacles I've found, the wins so far, and the signs that the change is or isn't sticking.
+When I bring a plan or a problem, ask which stage the change is in and which error I risk, before giving advice. Keep a running note in this project of the change I'm leading, the guiding coalition, the vision in one paragraph, the barriers I've found, the wins so far, and the signs that the change is or isn't sticking.
 ```
 
 ## Critiques and caveats
 
-The eight stages rest on Kotter's observation of companies, not on controlled research. A 2012 review in the *Journal of Management Development* by Steven Appelbaum and colleagues found some support in the literature for most individual steps but no formal studies of the model as a whole, and credited its popularity more to its usable format than to scientific consensus, though it found no evidence against the model. The often-repeated claim that 70 percent of organizational change initiatives fail was examined by Mark Hughes in the *Journal of Change Management* in 2011; he reviewed five published instances of it and found no valid and reliable empirical evidence. Kotter's 1995 article made a softer claim, that most efforts fall somewhere in between success and failure.
+The eight stages rest on Kotter's observation of companies more than on controlled research. A 2012 review in the *Journal of Management Development* by S. H. Appelbaum and colleagues found support in the change literature for most individual steps, found no formal studies of the model as a whole, and credited its popularity to its practical format more than to scientific consensus. The often-repeated claim that 70 percent of change initiatives fail was examined by Mark Hughes in the *Journal of Change Management* in 2011; he reviewed five published instances of it and found no sound empirical evidence behind the figure. Kotter's own 1995 article made a softer claim: most efforts landed between success and failure, nearer the low end.
 
 ## Read it or skip it
 
@@ -179,7 +170,7 @@ The eight stages rest on Kotter's observation of companies, not on controlled re
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-09 by a separate review pass. The check confirmed the eight errors and stages, the management and leadership distinction, both quotes and the critiques, kept the 1995 article's figures credited to the article, and corrected the short-term win and vision criteria and the ways to raise urgency, crediting the contrast between urgency and panic to Kotter's later *A Sense of Urgency*. Confidence is medium because the book is in copyright and no full text was checked: detail rests on library and publisher records and tables of contents, Kotter Inc. pages, Kotter's 1995 *HBR* article, an HBS Working Knowledge article on *Accelerate*, the *Publishers Weekly* review, readers' published highlights, third-party summaries and the research papers named above. Both quotes are confirmed in readers' published highlights and the Goodreads quotes page for the book. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-19 by a separate review pass. This pass confirmed both quotes, the 1995 article's findings, the leadership and management split, the later accelerators and the two research critiques against the listed sources, and cut an unconfirmed factor-of-ten figure. Confidence is medium because no full text of the book was checked. The scoring pass then cut one detail it could not confirm in a listed source: that no single leader can carry a transformation alone. Not a substitute for reading the book.
 
 ## How it made the list
 
