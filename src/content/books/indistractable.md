@@ -27,11 +27,7 @@ sources:
   - "https://bigthink.com/my-classes/becoming-indistractable/becoming-indistractable-6/"
   - "https://cd-www.rotman.utoronto.ca/Connect/Rotman-MAG/IdeaExchange/Page1/Spring2020-Eyal"
   - "https://blog.dropbox.com/topics/work-culture/distraction-starts-with-us"
-  - "https://www.goodreads.com/notes/45748989-indistractable/80166502-morgan-m"
-  - "https://www.goodreads.com/notes/45748989-indistractable/93988211-sameer-ajmani"
   - "https://grahammann.net/book-notes/indistractable-nir-eyal"
-  - "https://samuelthomasdavies.com/book-summaries/business/indistractable"
-  - "https://www.shortform.com/blog/how-to-be-indistractable/"
   - "https://www.scienceofpeople.com/indistractable/"
   - "https://pipedot.org/4SSDR"
   - "https://fortune.com/2020/01/21/a-tale-of-two-books-how-app-makers-hooked-us-and-how-we-might-resist/"
@@ -49,55 +45,55 @@ Nir Eyal with Julie Li · 2019 · Habits, Focus and Performance · 7-minute read
 
 ## The big idea
 
-Nir Eyal worked at Boston Consulting Group, earned a Stanford MBA and taught at Stanford's business school and design school. His first book, *Hooked* (2014), taught product teams how to build habit-forming products. *Indistractable* (BenBella, 2019) turns to the other side of the screen; it is credited to Eyal with Julie Li, his business partner and wife.
+Nir Eyal worked at Boston Consulting Group, earned a Stanford MBA and later lectured at Stanford's business school and its design school. His first book, *Hooked* (2014), showed product teams how to build habit-forming products. *Indistractable* (BenBella, 2019), written with Julie Li, his business partner and wife, looks at the same pull from the user's side of the screen.
 
-It opens with a confession. His daughter asked what superpower he would choose, and he missed the moment because something on his phone had grabbed his attention. He tried cutting technology out, with an old-school cell phone, a print newspaper and an offline word processor, and each time swapped one distraction for another.
+It opens on a scene with his daughter. She asked him a question about superpowers while his attention was on his phone, and by the time he looked up she was gone. His first fixes cut technology out: a basic cell phone, a printed newspaper, a word processor with no internet. Each time, some other diversion filled the gap.
 
-The thesis is that being indistractable means striving to do what you say you will do, and that this is a skill to learn, since removing technology alone doesn't work. The book sets out a four-part model (master internal triggers, make time for traction, hack back external triggers, prevent distraction with pacts), then applies it to workplaces, children and relationships.
+From there Eyal builds his case. Distraction, he argues, begins inside the person, so the remedy is a skill anyone can practice: following through on the plans you make for your own time. He frames that skill as a four-step model that starts with the feelings behind distraction and ends with commitments made in advance, then carries it into offices and into raising children.
 
 ## Key concepts
 
-### 1. Traction versus distraction · Transcends
+### 1. Traction and distraction · Transcends
 
-Eyal places every action on a line. Traction, from the Latin *trahere*, to draw or pull, is any action that moves you toward what you want. Distraction is any action that pulls you away. Both start with a trigger, either internal (hunger, cold, loneliness) or external (a notification, a colleague, a television in the room). The activity alone doesn't decide which side it falls on: what matters is whether it matches what you planned. You can't call something a distraction until you know what it pulled you away from.
+Eyal sorts every action by where it points. Traction (the word comes from the Latin *trahere*, to draw or pull) covers whatever brings you closer to the life you intend. Distraction covers whatever drags you off course. Both are set off by triggers, some from inside the body, like a growling stomach, and some from outside, like the ping of a new email. The label depends on intent. An hour on a feed that you scheduled for fun counts as traction, because the book treats planned leisure as time well used. So a distraction can only be named against a plan: without a track, nothing can pull you off it.
 
-*Why it transcends:* The test is about intent, not about any device, so it applies just as well to a chat with an AI assistant as to a scroll through a feed.
+*Why it transcends:* The test asks about intent and ignores the device, so it covers a chat with an AI assistant as easily as a scroll through a feed.
 
-### 2. Distraction is pain relief · Transcends
+### 2. Distraction as a way out of discomfort · Transcends
 
-Part 1 argues that the root cause of distraction is internal. People reach for a phone, a snack or a new tab to escape an uncomfortable feeling such as boredom, loneliness, uncertainty or stress. Even pleasure-seeking, in Eyal's telling, is driven by the desire to be free of the pain of wanting. His shorthand is "time management is pain management." He names four reasons satisfaction never lasts long (boredom, negativity bias, rumination and hedonic adaptation), so the urge to escape will always return.
+The book's central claim is that the urge to look away begins with a feeling. People open a new tab or grab a snack to escape boredom, loneliness, uncertainty or stress. Even chasing pleasure, in this telling, is one more bid to get out of an unpleasant state. Hence Eyal's line that "time management is pain management." Since uncomfortable feelings arrive all day long, blaming the phone treats a symptom and leaves the cause in place. Any lasting cure starts with how a person responds to the feeling itself.
 
-*Why it transcends:* Every new tool offers a new escape route, but the discomfort people are escaping from doesn't change.
+*Why it transcends:* Every new tool opens a new exit from discomfort, while the discomfort itself stays the same, so this diagnosis outlasts any product.
 
-### 3. Reimagine the trigger, the task and yourself · Transcends
+### 3. Working with the urge · Transcends
 
-Since the urge can't be removed, the book teaches how to handle it. Notice the feeling before the distraction, write it down and look at it with curiosity rather than contempt, especially in liminal moments, the transitions between activities. Suppressing an urge makes it stronger, so "surf the urge" instead, and use a ten-minute rule: you may give in, but only after ten minutes. Turn dull tasks into play. Watch your self-talk too: Eyal argues that willpower is not a tank that runs dry but something that ebbs and flows with mood, and that labels like "easily distracted" become self-fulfilling.
+Since the feelings will keep coming, the book teaches ways to meet them. One is to catch the sensation just before the slip, jot it down and study it calmly, without self-blame, watching closely at liminal moments, the small transitions between one activity and the next. Another, urge surfing, means noticing a craving and riding it out until it fades. A ten-minute rule lets you give in, but only after a short wait. Dull tasks can become a kind of game when you give them unusually close attention. Eyal also argues that willpower gives out mainly for people who believe it must, and warns that calling yourself easily distracted makes the label come true.
 
-*Why it transcends:* These are skills for working with your own attention, and nothing about them depends on what is on the screen.
+*Why it transcends:* These are skills for handling your own attention, and they work the same whether the pull comes from a feed, a game or an assistant offering to finish your work.
 
-### 4. Turn your values into time · Evolves
+### 4. Pacts made in advance · Transcends
 
-Part 2 replaces the to-do list with timeboxing: a weekly calendar template that gives every part of the day a purpose. It covers three domains in order: time for yourself (exercise, rest, reflection), time for relationships (family, partner, friends), and time for work. Planned leisure counts; on Eyal's site, time you've planned to waste is not wasted time. Then you review the template each week, about fifteen minutes, as a small experiment. At work, he recommends a schedule sync: share the timeboxed week with your manager and agree on priorities together, so interruptions can be judged against a plan both of you accepted.
+For impulses that slip past those skills, the book adds precommitment: settling a choice now so that a weaker moment later has nothing left to decide. Eyal's motto for it is "the antidote to impulsiveness is forethought." The simplest version, the effort pact, adds friction around the unwanted habit, as when an app blocks distracting websites. He also describes price pacts, which put money at stake, and identity pacts, which tie behavior to a self-image a person has chosen. Pacts are the fourth and last step of the model.
 
-*Why it evolves:* AI tools can now fill a calendar in seconds, so the hard part is no longer making the schedule but deciding which values it should serve.
+*Why it transcends:* Deciding while calm works against any temptation, including the pull to hand a hard problem to a machine before you have thought it through.
 
-### 5. Hack back external triggers · Evolves
+### 5. Time planned around values · Evolves
 
-Part 3 goes through the outside prompts one by one, applying a single question: is this trigger serving me, or am I serving it? Signal when you don't want to be interrupted. Send fewer emails to get fewer back, and reply in scheduled blocks. Check group chat at set times and don't think out loud there. No agenda, no meeting. Move distracting apps off the phone, switch off notifications and save articles to read at a set time.
+The book swaps the to-do list for timeboxing, a weekly calendar template in which every block has a purpose. Eyal suggests sorting what matters to you into three life domains, with time for yourself, for your relationships and for your work, so that each one gets hours on the calendar. Leisure on the calendar counts. A weekly review of about fifteen minutes compares the last calendar with what happened and adjusts the next. At work, a schedule sync shares the timeboxed week with a manager so both agree on priorities, which gives every later interruption a plan to be weighed against.
 
-*Why it evolves:* The question holds, but the tactics were written for email, chat and feeds; AI agents and assistants that message you first are a new class of trigger the checklist doesn't cover.
+*Why it evolves:* AI tools can fill a calendar in seconds, so the scarce part becomes deciding which values the calendar should serve and defending those blocks.
 
-### 6. Pacts made in advance · Transcends
+### 6. Outside triggers on trial · Evolves
 
-Part 4 adds precommitment: removing a future choice to beat a present impulse. "The antidote to impulsiveness is forethought." Eyal describes three kinds. Effort pacts make the unwanted behavior harder, for example with a website blocker. Price pacts put money on the line. Identity pacts are a precommitment to a self-image, such as calling yourself indistractable. He stresses that pacts come last, after the first three steps.
+Each outside prompt has to answer to one test: whether it helps you do what you planned or puts you to work for it. The book runs email, group chat, meetings and the phone through that test, and the tactics follow from it. Sending less email brings less back, for instance, and an article that catches your eye can wait for a reading slot already on the calendar.
 
-*Why it transcends:* Committing in advance, while you are calm, works against any temptation, including the temptation to hand a hard task to a machine before thinking it through.
+*Why it evolves:* The test holds, but the tactics were built for email, chat and feeds. Assistants and agents that message you first are a new kind of trigger the book's tactics don't address.
 
-### 7. Indistractable workplaces and homes · Evolves
+### 7. Distraction as a symptom of culture · Evolves
 
-The last three parts widen the frame. At work, Eyal argues that heavy use of technology signals a dysfunctional culture rather than causing one. A healthy culture needs psychological safety, a place to discuss distraction openly, and leaders who model focus. His example is Harvard professor Leslie Perlow's work at Boston Consulting Group, where one team's trial of a predictable night off, and its open talk about what got in the way, spread across the firm. For children, he draws on self-determination theory: kids who lack autonomy, competence and relatedness offline go looking for them online.
+Eyal widens the frame to offices and homes. At work, he argues, constant pinging and checking point to a sick culture, and treating the gadgets alone leaves the illness untouched. Healthy teams need psychological safety and a place to talk openly about what gets in the way. His main case is Harvard researcher Leslie Perlow's work at Boston Consulting Group, where one team's trial of a predictable night off each week, and its frank talk about obstacles, spread through the firm. With children, he draws on self-determination theory: kids whose needs for autonomy, competence and relatedness go unmet offline will look for them online.
 
-*Why it evolves:* The diagnosis fits workplaces where AI raises the pace and the expectation of instant replies, but the norms each team needs will have to be renegotiated for tools that never stop.
+*Why it evolves:* Where AI raises the pace and the expectation of instant replies, the diagnosis fits closely, and each team will need to renegotiate its norms for tools that never sleep.
 
 ## The AI-era lens
 
@@ -105,9 +101,9 @@ The last three parts widen the frame. At work, Eyal argues that heavy use of tec
 
 This section is our own reading; the book predates today's AI tools.
 
-The book's central move ages well. By locating the root of distraction in uncomfortable feelings rather than in devices, Eyal wrote a model that does not depend on which technology happens to be tempting. AI assistants are a fresh escape route from the discomfort of a hard task: you can ask for a draft the moment a blank page feels bad. The book's test still applies: was this traction, planned with forethought, or a way to avoid the feeling of being stuck?
+The book's central move ages well. Because it places the start of distraction in uncomfortable feelings, its model holds whichever technology happens to be tempting. AI assistants offer a fresh exit from the discomfort of a hard task: the moment a blank page feels bad, you can ask for a draft. The traction test still applies. Was that request planned with forethought, or a way to dodge the feeling of being stuck?
 
-What changes is the outside layer. Part 3 assumes the triggers are email, chat, meetings and feeds. Assistants that summarize, nudge and message on their own add triggers that look like help, which makes Eyal's test, whether the trigger serves you or you serve it, harder to apply and more needed. The workplace argument also gains weight: if AI raises expectations of instant output, the cultural fixes Eyal points to matter more than any personal pact.
+What changes is the outside layer. The book's tactics assume the triggers are email, chat, meetings and feeds. Assistants that summarize, nudge and message on their own add triggers that look like help, which makes the question of who serves whom harder to answer and more necessary to ask. The workplace argument also gains weight: if AI raises expectations of instant output, team norms will matter more than any personal pact.
 
 Verdict: 4 of 7 key concepts transcend and 3 evolve. None expire.
 
@@ -120,7 +116,7 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Trace your distractions back to the feelings behind them.
 
 ```text
-"Indistractable" by Nir Eyal argues that most distraction is an escape from discomfort: boredom, loneliness, uncertainty, stress. Traction is any action that moves you toward what you planned; distraction pulls you away. The fix is to notice the feeling before the distraction, write it down, examine it with curiosity, watch transition moments, and use a ten-minute rule (you may give in, but only after ten minutes).
+"Indistractable" by Nir Eyal argues that most distraction is an escape from discomfort: boredom, loneliness, uncertainty, stress. Traction is anything that brings you closer to what you planned; distraction is anything that drags you off it. The fix is to notice the feeling just before the slip, jot it down, study it with interest, watch the transitions between activities, and use a ten-minute rule (you may give in, but only after ten minutes).
 
 Ask me 5 questions about when I get distracted, what I reach for and what I was supposed to be doing. Then name the internal triggers you see behind my distractions, the transition moments where I slip, and one experiment with the ten-minute rule for this week.
 
@@ -132,7 +128,7 @@ Ask me 5 questions about when I get distracted, what I reach for and what I was 
 Turn what you value into a calendar template.
 
 ```text
-In "Indistractable," Nir Eyal replaces to-do lists with timeboxing: a weekly template that gives each block a purpose across three domains, in order: yourself (rest, exercise, thinking), relationships (family, partner, friends) and work. Planned leisure counts as traction. You review the template for about 15 minutes each week, and at work you sync it with your manager to agree priorities.
+In "Indistractable," Nir Eyal replaces to-do lists with timeboxing: a weekly template that gives each block a purpose across three life domains: yourself (rest, exercise, thinking), your relationships (family, partner, friends) and your work. Planned leisure counts as traction. You review the template for about 15 minutes each week, and at work you hold a schedule sync with your manager to agree priorities.
 
 Ask me 5 questions about my values, my commitments at home and at work, and where my weeks currently go. Then draft a weekly timebox template, flag anything important that has no time at all, and write a short note I can use for a schedule sync with my manager.
 
@@ -144,7 +140,7 @@ Ask me 5 questions about my values, my commitments at home and at work, and wher
 Decide which prompts to cut and which commitments to lock in.
 
 ```text
-"Indistractable" asks of every external trigger: is this serving me, or am I serving it? It suggests replying to email in scheduled blocks, checking group chat at set times, "no agenda, no meeting," and turning off notifications. For distractions that remain, it uses pacts made in advance: effort pacts (make the behavior harder), price pacts (put money on it) and identity pacts (see yourself as someone who doesn't do it). Pacts come after dealing with the feelings behind distraction.
+"Indistractable" tests every external trigger by asking whether it helps me do what I planned or puts me to work for it. Its tactics include sending less email to get less back, replying at set times, checking group chat at set times, and switching off notifications. For distractions that remain, it uses pacts made in advance: effort pacts (add friction to the habit), price pacts (put money at stake) and identity pacts (act from a self-image). Pacts come after dealing with the feelings behind distraction.
 
 Ask me 4 questions about the apps, alerts, meetings and people that interrupt me most. Then sort each trigger into keep, change or remove, and suggest one effort pact, one price pact and one identity pact that fit my situation.
 
@@ -156,18 +152,18 @@ Ask me 4 questions about the apps, alerts, meetings and people that interrupt me
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my focus coach, grounded in Nir Eyal and Julie Li's "Indistractable." Core ideas: traction moves me toward what I planned and distraction pulls me away, so I can only judge a distraction against my plan; most distraction is an escape from discomfort, so I should notice and examine the feeling first; timebox my week across myself, relationships and work, and review it weekly; ask of every external trigger whether it serves me or I serve it; use effort, price and identity pacts made in advance, after the other steps; distraction at work is often a symptom of culture, not just personal weakness.
+You are my focus coach, grounded in Nir Eyal and Julie Li's "Indistractable." Core ideas: traction brings me closer to what I planned and distraction drags me off it, so I can only judge a distraction against my plan; most distraction is an escape from discomfort, so I should notice and study the feeling first; timebox my week across myself, my relationships and my work, and review it weekly; test every external trigger by whether it helps my plan or puts me to work for it; use effort, price and identity pacts made in advance, after the other steps; distraction at work often points to a team's culture as well as to my own habits.
 
 When I bring a plan, a bad day or a new tool, ask what I intended, what feeling came before any distraction, and whether a trigger or pact needs changing. Keep a running note in this project of my common internal triggers, my timebox template and which pacts have held.
 ```
 
 ## Critiques and caveats
 
-The sharpest criticism is about responsibility. In *The Guardian*, James Williams argued that the book lets tech companies off the hook, asking people to muster superhuman self-regulation against an all-out war for their attention waged by others. Designer Per Axbom made a similar case: the book puts the burden on individuals, says little about company accountability, and assumes time and support many people lack. In *Fortune*, Clay Chandler read it as offering remedies for the design spells *Hooked* helped popularize, and reported a complaint that its definition of distraction goes in circles. Eyal has answered, in a Dropbox interview, that people are not puppets on a string and that the pull of today's products can be overcome with forethought. On evidence, the book synthesizes others' research rather than reporting new studies, and Graham Mann's chapter notes rate it 5 out of 10, finding little new content and doubting it warranted a full book.
+The sharpest criticism is about responsibility. In *The Guardian*, James Williams argued that the book lets the tech industry off the hook, asking readers for heroic self-control against a fierce contest for their attention. Designer Per Axbom made a related case: the book loads responsibility onto individuals, says little about company accountability, and overlooks readers short on time, health or support. *Fortune*'s Clay Chandler reported a complaint that its definition of distraction runs in circles. Eyal's answer, in a Dropbox interview, is that people are not puppets and that forethought can overcome today's products. Graham Mann's book notes rate it 5 out of 10, finding little new content and doubting it needed a full book.
 
 ## Read it or skip it
 
-**Read the full book** if you know what you should be doing but keep drifting, and you want a model that starts with your own urges before your settings. **Skip it** if your trouble is mainly an employer's always-on culture rather than your own habits; the workplace chapters are short, and *Deep Work* makes the case for protected focus at greater depth.
+**Read the full book** if you know what you should be doing but keep drifting, and you want a model that starts with your own urges before your settings. **Skip it** if you already timebox your week and block your worst distractions; Graham Mann suggests skimming it alongside *Digital Minimalism* for the tactics, and *Deep Work* makes a longer case for protected focus.
 
 ## Related books
 
@@ -179,7 +175,7 @@ The sharpest criticism is about responsibility. In *The Guardian*, James William
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-06 by a separate review pass. The check confirmed both quotes in reader highlights of the book and corrected details of the opening story, the time domains, the pact examples and the *Fortune* critique. Confidence is medium because no full text was checked: detail rests on the publisher's opening excerpt, Eyal's own adapted articles, interviews and course, Publishers Weekly's review, chapter notes and reader highlights, and published critiques. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-19 by a separate review pass. This pass confirmed both quotes in Eyal's own interviews and in book notes, and corrected the *Fortune* critique, the willpower claim and the pact examples to match the listed sources. Not a substitute for reading the book.
 
 ## How it made the list
 
