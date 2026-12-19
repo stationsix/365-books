@@ -57,7 +57,7 @@ That sets him against the view, popularized by Malcolm Gladwell, that a handful 
 
 ### 1. Social Currency · Evolves
 
-People pass on whatever lets them come across well: clever, informed, early. Berger's example is Barclay Prime, a Philadelphia steakhouse that put a $100 cheesesteak of Kobe beef and lobster on the menu, and the sandwich got people talking about the restaurant. He describes a few ways to create this kind of currency, among them finding what is genuinely remarkable inside a product and giving people the feeling of being let in on a secret. Please Don't Tell, a New York bar whose entrance is a phone booth, shows the second: knowing the way in is itself worth telling.
+People pass on whatever lets them come across well: clever, informed, early. Berger's example is a $100 cheesesteak of Kobe beef and lobster, which got people talking about the restaurant that served it. He describes a few ways to create this kind of currency, among them finding what is genuinely remarkable inside a product and giving people the feeling of being let in on a secret. Please Don't Tell, a New York bar whose entrance is a phone booth, shows the second: knowing the way in is itself worth telling.
 
 *Why it evolves:* Looking good is still a reason to share, but sharing now happens on feeds that reward content over conversation, and a remark about something a model can produce for anyone carries less status than a remark about something hard to get.
 
@@ -75,7 +75,7 @@ Feeling moves people to share, Berger argues, and some feelings move them far mo
 
 ### 4. Public · Evolves
 
-People copy what they can see, so a product that shows itself spreads. Berger's slogan for it, as given to *Fast Company*: "Built to show, built to grow." Apple's white headphones made people carrying its music players easy to spot, and Movember turns a private donation into a mustache everyone notices. Visibility cuts both ways: Berger cites research suggesting some anti-drug ads may have raised drug use by making it look common.
+People copy what they can see, so a product that shows itself spreads. Berger's slogan for it, as given to *Fast Company*: "Built to show, built to grow." Apple's white headphones made people carrying its music players easy to spot, and Movember turns a private donation into a mustache everyone notices.
 
 *Why it evolves:* Much of what people now use is invisible, such as an AI tool, an app or a subscription, so the visible sign has to be built into what the product leaves behind, such as a shared file or a line at the foot of each message.
 
@@ -171,7 +171,7 @@ Amos Zeeberg, writing in *Nautilus* in September 2013, called many of the cases 
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. The pass confirmed the studies, figures, cases, the one quote and the critiques against the listed sources, corrected George Wright's role at Blendtec to a new marketing hire, tied Kit Kat to coffee as the sources do, and cut an unsupported line comparing reminded and interesting products. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. The pass confirmed the studies, figures, cases, the one quote and the critiques against the listed sources, corrected George Wright's role at Blendtec to a new marketing hire, tied Kit Kat to coffee as the sources do, and cut an unsupported line comparing reminded and interesting products. The scoring pass then cut the steakhouse's name and a line on anti-drug ads, which no listed source confirmed. Not a substitute for reading the book.
 
 ## How it made the list
 

@@ -40,7 +40,7 @@ Kerry Patterson, Joseph Grenny, Ron McMillan, Al Switzler · 2002 · Management,
 
 ## The big idea
 
-The four authors founded VitalSmarts, a training firm in Provo, Utah, that renamed itself Crucial Learning in 2021. Patterson and Switzler had taught in Brigham Young University's organizational behavior master's program in its early years, the 1970s; McMillan and Grenny had been colleagues at the Covey Leadership Center. The book grew out of the firm's Path of Dialogue course, which it ran company-wide at Lockheed Martin in 1997, while the company was competing for the Joint Strike Fighter contract.
+The four authors founded VitalSmarts, a training firm in Provo, Utah, that renamed itself Crucial Learning in 2021. Patterson and Switzler had taught in Brigham Young University's organizational behavior master's program in its early years, the 1970s; McMillan and Grenny had been colleagues at the Covey Leadership Center. The book grew out of the firm's Path of Dialogue course, which it ran company-wide at Lockheed Martin while the company was competing for the Joint Strike Fighter contract.
 
 Their subject is the moment a talk turns crucial: a lot rides on the outcome, the people involved see the issue differently, and feelings are running high. Under that strain people tend to fall back on their habitual style, at work and at home, and the authors treat handling these talks well as a learnable set of skills. The skills run in order: get your own motives straight, keep the other person feeling safe, question the story in your head, speak and listen with care, then turn the talk into a decision.
 
@@ -163,7 +163,7 @@ The research offered in support of the method includes work by the authors' own 
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. The pass confirmed the founders' history, the course at Lockheed Martin, the tools and the critique against the listed Crucial Learning, BYU Magazine, AHRQ and Cybersecurity Canon pages, and cut details none of them confirm. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. The pass confirmed the founders' history, the course at Lockheed Martin, the tools and the critique against the listed Crucial Learning, BYU Magazine, AHRQ and Cybersecurity Canon pages, and cut details none of them confirm. The scoring pass then cut the year of the Lockheed Martin training, which no listed source dates. Not a substitute for reading the book.
 
 ## How it made the list
 

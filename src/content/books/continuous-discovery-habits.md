@@ -58,7 +58,7 @@ Her company, Product Talk, published the book in 2021. It packs roughly eight ye
 
 ### 1. Weekly contact, led by the trio · Transcends
 
-Torres defines continuous discovery as "weekly touch points with customers by the team building the product," and each round of small research is meant to move the team toward an outcome it has chosen. Two choices in that definition carry the book. The rhythm is weekly, so research becomes a standing habit that runs alongside the work. And the people who decide what to build do the research themselves. That group is the product trio, usually one product manager, one designer and one software engineer, who lead discovery for a larger team that then builds what they choose. The trio interviews customers together and hears from them firsthand. The payoff is that whenever a decision comes up, the deciders have heard from a customer recently.
+Torres defines continuous discovery as "weekly touch points with customers by the team building the product," and each round of small research is meant to move the team toward an outcome it has chosen. Two choices in that definition carry the book. The rhythm is weekly, so research becomes a standing habit that runs alongside the work. And the people who decide what to build do the research themselves. That group is the product trio, usually one product manager, one designer and one software engineer, who lead discovery for a larger team that then builds what they choose. The payoff is that whenever a decision comes up, the deciders have heard from a customer recently.
 
 *Why it transcends:* AI can summarize what customers said, but a trio that hears customers every week builds judgment no summary hands over.
 
@@ -96,7 +96,7 @@ Building a full solution to see if it works is slow and costly, so the book has 
 
 *AI analysis*
 
-*Continuous Discovery Habits* was written for teams where building was the slow, costly part, so the method protects engineering time by testing ideas first. AI shifts that balance. When a prototype takes an hour, rituals built around scarce build time compress, and the scarce input becomes recent, specific evidence from real customers. That evidence is the book's core, which is why the panel ranked it above *Sprint*.
+*Continuous Discovery Habits* was written for teams where building was the slow, costly part, so the method protects engineering time by testing ideas first. AI shifts that balance. When a prototype takes an hour, rituals built around scarce build time compress, and the scarce input becomes recent, specific evidence from real customers. That evidence is the book's core.
 
 What holds: weekly contact, outcomes, story-based interviews and comparing options. What changes: assumption tests and real releases converge, and AI can draft trees, snapshots and syntheses, which helps only if the team has done its own thinking first.
 
