@@ -42,7 +42,7 @@ joe_note: null
 
 ## At a glance
 
-**Attention on screens now shifts about every 47 seconds, and Mark's answer is not all-day focus but balance: treat attention as a limited resource, work with your daily rhythms, notice why you interrupt yourself, and build in rest.**
+**Attention on screens now shifts about every 47 seconds; Mark sets aside all-day focus as a goal and argues for balance: treat attention as a limited resource, work with your daily rhythms, notice why you interrupt yourself, and build in rest.**
 
 Gloria Mark · 2023 · Habits, Focus and Performance · 7-minute read
 
@@ -70,9 +70,9 @@ Mark treats attention as a finite store of mental resources. In her summary of t
 
 Mark sorts attention by two measures, how engaged a person is and how challenged, which yields four states. Two carry most of her argument. Focus, engaged and stretched, is where hard work gets done and where stress tends to show up. Rote, engaged but easy, covers things like a crossword, solitaire or knitting. In a 2014 study of 32 information workers at a large US company, people felt happiest during rote activity and least happy when bored, while most reports of stress came during focus. A few minutes of mindless activity, then, lets the mind recover. She borrows Maya Angelou's "big mind" and "little mind" for this, and warns that rote activity needs a stopping point or it becomes a rabbit hole.
 
-*Why it transcends:* The need to alternate hard and easy effort comes from how minds recover, not from the tools on the desk.
+*Why it transcends:* The need to alternate hard and easy effort comes from how minds recover, so it holds whatever tools sit on the desk.
 
-### 4. Rhythm, not flow · Transcends
+### 4. Aim for rhythm · Transcends
 
 Flow, the absorbed state in which challenge meets skill and time seems to vanish, is the ideal many productivity books chase. Mark argues it is rare in ordinary knowledge work, which runs on analysis and decisions. A better target is rhythm. For most people focus climbs through the later morning and peaks again around 2 to 3 p.m., and in her 2014 study boredom peaked around 1 p.m. Chronotype moves these peaks earlier or later, so her advice is to find your own, with a simple log if needed, and put the hardest work there.
 
@@ -84,7 +84,7 @@ In the same Next Big Idea Club piece she writes: "We are as likely to interrupt 
 
 *Why it evolves:* An assistant one keystroke away is a new outlet for curiosity, and it can feel like work while it pulls you off course.
 
-### 6. Distraction is cultural, not just personal · Evolves
+### 6. Distraction is cultural as well as personal · Evolves
 
 Mark looks past willpower. The web's linked structure mirrors how memory associates ideas, which makes rabbit holes easy; adaptive algorithms learn what holds each person; and people check messages partly to keep up social ties. People check email about 77 times a day on average. In a 2012 study, civilian employees at an Army research center who went five days without email switched windows about 18 times an hour instead of 37. A later study she led found that batching email did not lower stress. She favors shared remedies instead: team quiet hours and right-to-disconnect laws like those in France, Ireland and Ontario.
 
@@ -102,7 +102,7 @@ Much device use is automatic, so the book's remedy starts with catching yourself
 
 This section is our own reading; the book was written before today's AI assistants.
 
-The research ages well because it measures behavior, not any one device. AI assistants are another screen to switch to. Supervising an assistant's output is also focus work, so it draws from the same tank.
+The research ages well because it measures how people behave, whatever the device. AI assistants are another screen to switch to. Supervising an assistant's output is also focus work, so it draws from the same tank.
 
 One finding cuts the other way. If AI takes over routine tasks, it removes some of the rote work Mark found people happiest doing and useful for resting between bouts of focus. A day of nothing but judgment calls may be harder to sustain, which makes her case for planned breaks and empty space more urgent. Her move from flow to rhythm also helps: rather than chasing long, perfect sessions, plan the day around when you think best and hand off the rest.
 
@@ -160,7 +160,7 @@ When I bring a plan or a bad day, ask about my energy, sleep and when the switch
 
 ## Critiques and caveats
 
-The 47-second figure counts how often people switch screens, not how long they can concentrate. Science journalist David Adam makes this point in a 2026 feature reprinted by *Scientific American*, noting that lab tests show no decline in the capacity to concentrate, including a 2024 meta-analysis that pooled over 21,000 participants. Cornell psychologist James Cutting told CBS News there is no data showing attention spans have changed. And the publisher's 25-minute recovery figure stretches the 2005 study: that was the average wait before people came back, the same day, to work they had set aside, usually after about two other projects in between.
+The 47-second figure counts how often people switch screens. How long they can concentrate is a separate measure. Science journalist David Adam makes this point in a 2026 feature reprinted by *Scientific American*, noting that lab tests show no decline in the capacity to concentrate, including a 2024 meta-analysis that pooled over 21,000 participants. Cornell psychologist James Cutting told CBS News there is no data showing attention spans have changed. And the publisher's 25-minute recovery figure stretches the 2005 study: that was the average wait before people came back, the same day, to work they had set aside, usually after about two other projects in between.
 
 ## Read it or skip it
 

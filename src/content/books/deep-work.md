@@ -91,7 +91,7 @@ Shallow work cannot be abolished, so Newport fences it in. He assigns the whole 
 
 This section is our own reading.
 
-*Deep Work* was written against email, instant messaging and social feeds, but its core claim travels well. If AI makes routine knowledge work cheap, the value moves further toward what Newport describes as hard to copy: learning difficult things quickly and producing work of real quality. Attention residue and the training of concentration are about how human minds work, not about any particular gadget.
+*Deep Work* was written against email, instant messaging and social feeds, but its core claim travels well. If AI makes routine knowledge work cheap, the value moves further toward what Newport describes as hard to copy: learning difficult things quickly and producing work of real quality. Attention residue and the training of concentration are about how human minds work, and they apply to whatever gadget is doing the distracting.
 
 Two things change. First, the line between deep and shallow moves. Some work that fits the book's idea of deep, such as a first draft or a working prototype, can now start from a machine, and the deep part becomes judging, shaping and checking that output. Second, the craftsman's test gets harder to apply, because AI tools sit inside core work rather than beside it. The book's method still helps: name the few things that matter most and ask whether a tool clearly serves them.
 

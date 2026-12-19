@@ -49,7 +49,7 @@ Her target is the usual order of leadership development: reflect, work out who y
 
 ### 1. Outsight: act first, think later · Transcends
 
-Ibarra takes a cue from the management writer Richard Pascale: people usually change how they think after they change how they behave, not before. In her words: "Simply put, change happens from the outside in, not from the inside out." Insight draws on past experience and inner reflection; outsight draws on new experience and knowledge from outside. The mechanism is social. Someone takes on leadership work, other people notice and start treating them as a leader, and over time that reputation becomes part of how they see themselves. Reflection still matters, but it pays off once there is new material to reflect on.
+Ibarra takes a cue from the management writer Richard Pascale: people usually change how they behave first, and how they think changes after. In her words: "Simply put, change happens from the outside in, not from the inside out." Insight draws on past experience and inner reflection; outsight draws on new experience and knowledge from outside. The mechanism is social. Someone takes on leadership work, other people notice and start treating them as a leader, and over time that reputation becomes part of how they see themselves. Reflection still matters, but it pays off once there is new material to reflect on.
 
 *Why it transcends:* An AI can rehearse a hard conversation with someone, but it cannot be the peer whose changed reaction tells them they now count as a leader.
 
@@ -147,7 +147,7 @@ When I bring you a plan or a problem, push me toward a small action I can try th
 
 ## Critiques and caveats
 
-The evidence leans on Ibarra's own course participants, interviews and a self-reported alumni survey, not a controlled test of whether acting first makes better leaders. Tom Otley of *Business Traveller* expected to dislike the book and balked at coined terms such as outsight, yet recommended it for its practical advice once past the jargon. Daniel Gross of *strategy+business* noted that not every organization grants reliable slack for side projects, and Ibarra told strategy+business that walking up to strangers to network comes more easily in the United States than in France. Captain Alexander Shand, reviewing for the British Army's Centre for Army Leadership, suggested the playful-self idea may be the hardest to put into practice.
+The evidence leans on Ibarra's own course participants, interviews and a self-reported alumni survey; it includes no controlled test of whether acting first makes better leaders. Tom Otley of *Business Traveller* expected to dislike the book and balked at coined terms such as outsight, yet recommended it for its practical advice once past the jargon. Daniel Gross of *strategy+business* noted that not every organization grants reliable slack for side projects, and Ibarra told strategy+business that walking up to strangers to network comes more easily in the United States than in France. Captain Alexander Shand, reviewing for the British Army's Centre for Army Leadership, suggested the playful-self idea may be the hardest to put into practice.
 
 ## Read it or skip it
 

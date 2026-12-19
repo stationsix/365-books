@@ -62,7 +62,7 @@ In a red ocean the industry's boundaries are settled and everyone plays by the s
 
 This is the book's cornerstone, and it attacks a trade-off most strategy treats as fixed. A company can stand apart and run cheaper in the same move, as long as both come from the same choices. The method is to strip out costly things the industry competes on that buyers do not really reward, and spend on the few that give buyers a jump in value. Cirque du Soleil is the signature case. It dropped animal acts and star performers, which lowered its costs, and borrowed the artistic richness of theater. That drew adults and corporate clients willing to pay several times what a circus charged.
 
-*Why it transcends:* Asking which costs buyers actually reward is a question about people, not technology. AI shifts what is cheap to provide, which gives the question new answers.
+*Why it transcends:* Asking which costs buyers actually reward is a question about people. AI shifts what is cheap to provide, which gives that same question new answers.
 
 ### 3. The strategy canvas and the four actions framework · Transcends
 
@@ -72,7 +72,7 @@ The strategy canvas puts an industry on one page. The factors companies compete 
 
 ### 4. The six paths · Evolves
 
-Blue oceans, the authors argue, are found by looking across the lines an industry draws around itself rather than deeper inside them. The six paths framework names six such lines, from alternative industries to trends unfolding over time. NetJets looked across alternatives: buyers weighed owning a corporate jet against flying commercial, so it sold shares in private jets, giving much of the convenience of ownership at a cost closer to commercial travel. Intuit saw the pencil, not rival software, as the real competitor for household finances, and built Quicken to be intuitive enough to beat it. The authors stress that "None of these paths requires special vision or foresight about the future."
+Blue oceans, the authors argue, are found by looking across the lines an industry draws around itself rather than deeper inside them. The six paths framework names six such lines, from alternative industries to trends unfolding over time. NetJets looked across alternatives: buyers weighed owning a corporate jet against flying commercial, so it sold shares in private jets, giving much of the convenience of ownership at a cost closer to commercial travel. Intuit saw past rival software to its real competitor for household finances, the pencil, and built Quicken to be intuitive enough to beat it. The authors stress that "None of these paths requires special vision or foresight about the future."
 
 *Why it evolves:* AI makes scanning adjacent industries and buyer groups cheap, so everyone can walk the paths, and the edge shifts from finding an idea to acting first.
 
@@ -98,7 +98,7 @@ Execution runs into four hurdles, from people not seeing the need for change to 
 
 *AI analysis*
 
-*Blue Ocean Strategy* holds up because its central question is about buyers, not technology: what do people actually value, and what is an industry spending money on that they would happily give up? AI does not answer that. It does change both sides of the equation, since it makes some factors suddenly cheap to offer and others, like personal service, newly valuable.
+*Blue Ocean Strategy* holds up because its central question is about buyers: what do people actually value, and what is an industry spending money on that they would happily give up? AI does not answer that. It does change both sides of the equation, since it makes some factors suddenly cheap to offer and others, like personal service, newly valuable.
 
 The weak point is time. The book's new markets stayed open long enough to build big businesses. When imitation is cheap, rivals see a blue ocean almost as soon as you do, so the execution half of the book matters more than the discovery half.
 
@@ -132,7 +132,7 @@ Ask me what my buyers complain about and what my business spends most on, one qu
 
 ### 3. Find your noncustomers
 
-Look at the people who do not buy, not just the ones who do.
+Look at the people who do not buy, alongside the ones who do.
 
 ```text
 Kim and Mauborgne sort noncustomers into three tiers by how far they sit from a market, from reluctant buyers on its edge to people the industry has never seen as buyers. The goal is to find what the tiers have in common, so one offer can win more than one of them.
