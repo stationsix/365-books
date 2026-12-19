@@ -81,7 +81,7 @@ Another habit keeps a person in the loop: check the output, catch the confident 
 
 *Why it evolves:* Staying in the loop still matters, but checking gets harder as AI output grows longer and more expert. Mollick's 2025 wizards essay argues that people will often be unable to verify what they receive and will have to judge results by whether they are good enough for the purpose.
 
-### 6. Context, not costume · Expires
+### 6. Context matters more than costume · Expires
 
 The book also advises briefing AI the way you would brief a person, including telling it who it should be. In the Stanford podcast interview, Mollick explains that without context the models give bland, generic answers, and a role is a quick way to add some: his example casts the AI as a marketing expert working in India.
 

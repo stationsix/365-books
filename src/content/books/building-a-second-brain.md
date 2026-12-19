@@ -60,7 +60,7 @@ Forte's capture advice is mostly about restraint. He compares a good note collec
 
 *Why it transcends:* Capture is now free and endless, which makes judgment about what deserves your attention the main skill.
 
-### 3. PARA: organize by action, not by topic · Evolves
+### 3. PARA: organize by closeness to action · Evolves
 
 Filing by subject feels natural, but Forte argues that a subject says nothing about when you will need a note. PARA sorts everything into four places by how close it sits to action. Projects are the efforts you are pushing to a finish line now. Areas are the parts of work and life you keep looking after with no end date, such as health or a team. Resources hold material on subjects you are curious about. Archives are cold storage for anything that has gone quiet. Notes for this week's work stay nearest to hand, and the rest drifts back.
 
@@ -92,7 +92,7 @@ This section is our own reading; the book was published before today's AI assist
 
 Much of the labor this book teaches is now automatic. Capturing a passage, finding a note, summarizing a long article and suggesting connections all take seconds. If the Second Brain were only a store of notes, AI would have replaced it.
 
-Forte's stronger claims survive. His capture filters are about judgment, not storage. His filing system is about what you are trying to finish, not what a note is about. And his closing tools are about converging and shipping, which a larger pile of material makes harder, not easier. That last point is where the book's rival on this list, *How to Take Smart Notes*, goes further: the panel's Modernist first backed Forte, then switched, arguing that when capture is free, the scarce skill is writing your own connections. Forte's method goes part of the way, since his final summary pass asks for your own words, but most of it is about making notes findable, and findability is what machines now supply.
+Forte's stronger claims survive. His capture filters are about judgment, which matters more than storage. His filing system sorts notes by what you are trying to finish, whatever their subject. And his closing tools are about converging and shipping, which a larger pile of material only makes harder. That last point is where the book's rival on this list, *How to Take Smart Notes*, goes further: the panel's Modernist first backed Forte, then switched, arguing that when capture is free, the scarce skill is writing your own connections. Forte's method goes part of the way, since his final summary pass asks for your own words, but most of it is about making notes findable, and findability is what machines now supply.
 
 The practical reading: keep PARA, the capture filters, Intermediate Packets and the Hemingway Bridge; let software do the bolding.
 
