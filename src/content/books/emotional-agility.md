@@ -53,7 +53,7 @@ David's case is that the trouble lies in the handling of difficult feelings: pus
 
 ### 1. Getting hooked · Transcends
 
-A hook, in David's account, is a thought, feeling or story that grabs a person and starts running their behavior. She names a handful of common ones. Monkey mind is the spiral of regret, worry and self-judgment. Outgrown ideas are old beliefs about oneself that keep operating long after they stopped being true. A hook can show up as missing the feeling entirely, drowning in it, or fighting it off without end. Getting free starts with simply noticing that a hook has caught you.
+A hook, in David's account, is a thought, feeling or story that grabs a person and starts running their behavior. She names a handful of common ones. Monkey mind is the spiral of regret, worry and self-judgment. Outgrown ideas are old beliefs about oneself that keep operating long after they stopped being true. Getting free starts with simply noticing that a hook has caught you.
 
 *Why it transcends:* The stories people tell themselves after a rejection or a failed launch run on the same machinery they always have. Noticing them is a skill each person has to practice for themselves.
 
@@ -65,7 +65,7 @@ David sees two default strategies that fail. Bottlers push a feeling aside to ge
 
 ### 3. Showing up: name it precisely · Transcends
 
-The first movement is to turn toward thoughts and feelings with curiosity and kindness instead of suppressing them or papering over them. Self-compassion matters because it lets a person learn what a feeling signals about their needs and boundaries. Precision matters because a broad label hides the real problem. "Stressed" can cover frustration or hopelessness, and David argues that people who name the specific emotion find a way to act on it more readily.
+The first movement is to turn toward thoughts and feelings with curiosity and kindness instead of suppressing them or papering over them. Self-compassion is part of that turn. Precision matters because a broad label hides the real problem. "Stressed" can cover frustration or hopelessness, and David argues that people who name the specific emotion find a way to act on it more readily.
 
 *Why it transcends:* An accurate label is still the first step to doing anything useful about a feeling, and only the person feeling it can supply one.
 
@@ -126,7 +126,7 @@ Ask me four questions about the situation, what I felt and what I did next. Then
 Turn a vague "stressed" into something you can act on.
 
 ```text
-Susan David argues that precise emotional labels help people solve problems: "stressed" can hide frustration, hopelessness, loneliness or fear, and each points somewhere different. Feelings carry information about what a person values; they are signals to read before deciding what to do.
+Susan David argues that precise emotional labels help people solve problems: "stressed" can hide frustration or hopelessness, and each points somewhere different. Feelings carry information about what a person values; they are signals to read before deciding what to do.
 
 Ask me three questions about what is weighing on me and when it shows up most. Then offer three to five more precise words for what I might be feeling, say what value each one might point to, and suggest one small action for the label that fits best.
 ```
@@ -155,7 +155,7 @@ When I bring you a decision or a reaction I am stuck on: ask what I am feeling a
 
 ## Critiques and caveats
 
-The core ideas come from acceptance and commitment therapy, as the HBR article itself says. Theodore Kinni, reviewing the book for *strategy+business* in November 2016, wrote that David builds her case from a weave of studies and stops short of definitive proof, and called her social contagion passage on obesity controversial territory. The blogger Ashley Peterson, who recommended the book and found it consistent with ACT, rejected its advice to speak up at work, having seen organizations attack employees who raised concerns. Kinni also puts a condition on job crafting: it helps only when the job already suits the person.
+The core ideas come from acceptance and commitment therapy, as the HBR article itself says. Theodore Kinni, reviewing the book for *strategy+business* in November 2016, wrote that David builds her case from a weave of studies and stops short of definitive proof, and called her social contagion passage on obesity controversial territory. The blogger Ashley Peterson, who recommended the book and found it consistent with ACT, rejected its advice to speak up at work, having seen organizations attack employees who raised concerns. Kinni also notes a limit on job crafting: it helps as long as the job is not entirely wrong for the person in the first place.
 
 ## Read it or skip it
 

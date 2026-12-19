@@ -78,7 +78,7 @@ Reacting means escaping the discomfort as fast as possible. Responding means pau
 
 ### 5. Honest appraisal and quiet confidence · Transcends
 
-Overrating what you can handle sets you up to fold. Magness asks for a frank read of the demand and of your own ability, which gives the mind better information to plan with. Confidence, in this account, needs evidence. Gritting your teeth and pushing on can carry someone through easy tasks and gives way when a challenge truly stretches them. He uses the climber Alex Honnold, who called off a climb when he did not feel ready, as an example of the tough call. Secure people tend to stay quiet about their strength, while insecure people tend to broadcast it.
+Overrating what you can handle sets you up to fold. Magness asks for a frank read of the demand and of your own ability, which gives the mind better information to plan with. Confidence, in this account, needs evidence. He uses the climber Alex Honnold, who called off a climb when he did not feel ready, as an example of the tough call. Secure people tend to stay quiet about their strength, while insecure people tend to broadcast it.
 
 *Why it transcends:* An honest view of what you and your team can really do is where every sound plan starts, and no tool can make that call about your nerve.
 
@@ -111,7 +111,7 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Size up a challenge and set a goal you can actually build on.
 
 ```text
-In "Do Hard Things," Steve Magness argues that real toughness starts with an honest appraisal: overrating what you can handle leads to discouragement and quitting. He suggests setting goals you can actually meet and building confidence from evidence. Secure confidence is quiet, and pushing on through gritted teeth works only on easy tasks.
+In "Do Hard Things," Steve Magness argues that real toughness starts with an honest appraisal: overrating what you can handle leads to discouragement and quitting. He suggests setting goals you can actually meet and building confidence from evidence. Secure confidence is quiet.
 
 Ask me four questions about the challenge I am facing, what I have done before that resembles it, and what I am afraid of. Then give me a frank appraisal of the demands against my current ability, a modest goal I can hit every week, a stretch goal, and the evidence I should collect to build real confidence.
 
@@ -167,7 +167,7 @@ The case against fear-based coaching is well made; the harder question is the st
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This pass confirmed both quotes, the author details, the studies and the critiques against the listed pages, corrected the fake-toughness examples, the special forces line and the Goodreads critique, added the Queen's University brief on the NBA study, and cut details no free page confirmed (study sample sizes, the heated probe, learned helplessness, suitable peers, chapter how-to sections). Confidence is medium because no publisher excerpt is available. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This pass confirmed both quotes, the author details, the studies and the critiques against the listed pages, corrected the fake-toughness examples, the special forces line and the Goodreads critique, added the Queen's University brief on the NBA study, and cut details no free page confirmed (study sample sizes, the heated probe, learned helplessness, suitable peers, chapter how-to sections). Confidence is medium because no publisher excerpt is available. The scoring pass then cut a line on pushing through gritted teeth, which no listed source confirmed. Not a substitute for reading the book.
 
 ## How it made the list
 

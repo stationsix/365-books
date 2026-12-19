@@ -143,7 +143,7 @@ When I bring a plan, incentive or decision about my team or my own work: say whi
 
 ## Critiques and caveats
 
-The research Pink builds on is still disputed. Deci, Koestner and Ryan's 1999 meta-analysis of 128 experiments found that tangible rewards promised in advance weakened intrinsic motivation. In a 2001 meta-analysis, Judy Cameron, Katherine Banko and W. David Pierce found harm mainly when a tangible reward was promised beforehand and loosely linked to how well people did; rewards for reaching a set standard lifted intrinsic motivation. Venkatesh Rao, reviewing the book at Ribbonfarm, wrote that it moves "a little too rapidly from diagnosis to prescription" and saw purpose as a softer, more abstract kind of goal.
+The research Pink builds on is still disputed. Deci, Koestner and Ryan's 1999 meta-analysis of 128 experiments found that tangible rewards promised in advance weakened intrinsic motivation. In a 2001 meta-analysis, Judy Cameron, Katherine Banko and W. David Pierce found harm mainly when a tangible reward was promised beforehand and loosely linked to how well people did. Venkatesh Rao, reviewing the book at Ribbonfarm, wrote that it moves "a little too rapidly from diagnosis to prescription" and saw purpose as a softer, more abstract kind of goal.
 
 ## Read it or skip it
 
@@ -158,7 +158,7 @@ The research Pink builds on is still disputed. Deci, Koestner and Ryan's 1999 me
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. The review confirmed the studies, examples and critiques against the listed sources, cut details no free source confirmed (Motivation 1.0, the advice on explaining routine tasks, unexpected rewards), corrected the Encarta line and reworded the meta-analysis findings to match the papers. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. The review confirmed the studies, examples and critiques against the listed sources, cut details no free source confirmed (Motivation 1.0, the advice on explaining routine tasks, unexpected rewards), corrected the Encarta line and reworded the meta-analysis findings to match the papers. The scoring pass then cut a line on rewards for reaching a set standard, which the Cameron, Banko and Pierce abstract does not state. Not a substitute for reading the book.
 
 ## How it made the list
 
