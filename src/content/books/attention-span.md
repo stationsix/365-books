@@ -72,7 +72,7 @@ Mark sorts attention by two measures, how engaged a person is and how challenged
 
 *Why it transcends:* The need to alternate hard and easy effort comes from how minds recover, so it holds whatever tools sit on the desk.
 
-### 4. Aim for rhythm · Transcends
+### 4. Rhythm over flow · Transcends
 
 Flow, the absorbed state in which challenge meets skill and time seems to vanish, is the ideal many productivity books chase. Mark argues it is rare in ordinary knowledge work, which runs on analysis and decisions. A better target is rhythm. For most people focus climbs through the later morning and peaks again around 2 to 3 p.m., and in her 2014 study boredom peaked around 1 p.m. Chronotype moves these peaks earlier or later, so her advice is to find your own, with a simple log if needed, and put the hardest work there.
 

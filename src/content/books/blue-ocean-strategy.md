@@ -62,7 +62,7 @@ In a red ocean the industry's boundaries are settled and everyone plays by the s
 
 This is the book's cornerstone, and it attacks a trade-off most strategy treats as fixed. A company can stand apart and run cheaper in the same move, as long as both come from the same choices. The method is to strip out costly things the industry competes on that buyers do not really reward, and spend on the few that give buyers a jump in value. Cirque du Soleil is the signature case. It dropped animal acts and star performers, which lowered its costs, and borrowed the artistic richness of theater. That drew adults and corporate clients willing to pay several times what a circus charged.
 
-*Why it transcends:* Asking which costs buyers actually reward is a question about people. AI shifts what is cheap to provide, which gives that same question new answers.
+*Why it transcends:* Asking which costs buyers actually reward is a question about people that holds whatever the technology. AI shifts what is cheap to provide, which gives that same question new answers.
 
 ### 3. The strategy canvas and the four actions framework · Transcends
 
