@@ -38,23 +38,23 @@ Marcus Buckingham and Curt Coffman · 1999 · Management, Teams and Culture · 7
 
 ## The big idea
 
-Marcus Buckingham and Curt Coffman, both of the Gallup Organization, built this book on two strands of Gallup research. One surveyed more than a million employees about what the most productive people need from a workplace. The other drew on interviews with more than 80,000 managers, gathered over some 25 years in Fortune 500 companies and small firms alike, and compared excellent managers with average ones on measures such as sales, profit, turnover and customer satisfaction.
+Marcus Buckingham and Curt Coffman, both of the Gallup Organization, built this book on two strands of Gallup research. One surveyed more than a million employees about what the most talented people need from a workplace. The other drew on interviews with more than 80,000 managers, gathered over some 25 years in Fortune 500 companies and small firms alike, and compared excellent managers with average ones on measures such as sales, profit, turnover and customer satisfaction.
 
-The result at the center of the book is easy to state. Gifted people do their best work for great managers, and a person's tenure and output depend heavily on the relationship with whoever supervises them directly. Great managers vary widely in style and background, yet the authors found one shared trait, a readiness to break rules that conventional management treats as settled. Each of them treats people as individuals and builds on what is already in each person.
+The result at the center of the book is easy to state. Gifted people do their best work for great managers, and a person's tenure and output depend heavily on the relationship with whoever supervises them directly. Great managers vary widely in style and background, yet the authors found one shared trait, a readiness to break rules that conventional management treats as settled. Each of them works from the strengths a person already has.
 
-The book moves from a short set of statements that mark a strong workplace to the four keys great managers use. A later Gallup Press edition adds updated meta-analytic research.
+The book moves from a short set of statements that mark a strong workplace to the four keys great managers use. A later re-release adds updated meta-analytic research.
 
 ## Key concepts
 
 ### 1. The immediate manager decides whether people stay · Transcends
 
-In this account, each manager creates a culture inside their own department, so one company can hold strong and weak units side by side. A single mediocre manager can drive the most talented people out the door whatever the company offers. Buckingham and Coffman call the manager's job the catalyst role and break it into four activities, selecting a person, setting expectations, motivating and developing, which become the four keys. They also separate managing from leading. Leaders face outward, toward competitors, strategy and the future. Managers face inward, toward each person on the team and what sets that person apart.
+In this account, each manager creates a culture inside their own department, so one company can hold strong and weak units side by side. A single mediocre manager can do serious damage even in an otherwise strong organization. Buckingham and Coffman call the manager's job the catalyst role and break it into four activities, selecting a person, setting expectations, motivating and developing, which become the four keys. They also separate managing from leading. Leaders face outward, toward competitors, strategy and the future. Managers face inward, toward each person on the team and what sets that person apart.
 
 *Why it transcends:* Work still reaches most people through one boss, and a good or bad one shapes the week more than any company policy.
 
 ### 2. Twelve statements mark a strong workplace · Evolves
 
-From the employee surveys, Gallup distilled twelve statements whose answers tracked productivity, profit, turnover and customer satisfaction. They begin with the plain basics of knowing what the job asks and having the tools to do it, and climb toward a sense of mission and personal growth. The book pictures them as a mountain climb that starts at Base Camp, and argues that great managers secure the lower items before anything else. Gallup still sells the items as its Q12 survey and reports that raising the share of employees who strongly agree they know what is expected of them could cut turnover by 22 percent.
+From the employee surveys, Gallup distilled twelve statements whose answers tracked productivity, profit, turnover and customer satisfaction. They begin with the plain basics of knowing what the job asks and having the tools to do it, and run up to a sense of mission and personal growth. The book calls the first two Base Camp, since little else matters until they are in place, and says great managers put most of their effort into the first six. Gallup still sells the items as its Q12 survey and reports that lifting the share of employees who strongly agree that their expectations at work are clear from one in two to eight in ten could cut turnover by 22 percent.
 
 *Why it evolves:* The tools people need now include software and AI assistants, and an annual survey is slow next to the signals managers can gather weekly.
 
@@ -66,7 +66,7 @@ Conventional wisdom hires for experience, intelligence and determination. Great 
 
 ### 4. Set expectations by outcomes · Transcends
 
-The conventional manager controls work by prescribing the steps. Great managers make the result the standard and leave each person to find a route to it. Forcing one best way on everyone, the authors argue, ignores how differently talented people work and cuts off the learning that comes from choosing a method. The manager's job becomes describing what good looks like and then accepting that people will reach it in ways the manager would never have picked.
+The conventional manager controls work by prescribing the steps. Great managers make the result the standard and leave each person to find a route to it. Forcing one best way on everyone, the authors argue, ignores how differently talented people work and cuts off the learning that comes from choosing a method. Once the result is the standard, the manager no longer has to standardize the method.
 
 *Why it transcends:* Delegating to a person or to an AI system starts with the same discipline: a clear description of what done looks like.
 
@@ -78,7 +78,7 @@ The conventional way to motivate is to find a person's weaknesses and fix them. 
 
 ### 6. Find the right fit · Evolves
 
-The conventional way to develop people is to promote them to the next level. Great managers help each person find the role that suits their talents, even when that role is off the ladder, because doing well on one rung says little about the next. The authors want excellence honored inside a role, so a superb performer can stay in work they do well and still be recognized; their phrase is to create heroes in every role. In the book's picture, the employee is the star and the manager acts as the agent.
+The conventional way to develop people is to promote them to the next level. Great managers help each person find the role that suits their talents, even when that role is off the ladder, because doing well on one rung says little about the next. The authors want excellence honored inside a role, so a superb performer can stay in work they do well and still be recognized; their phrase for this is "create heroes in every role." In the book's picture, the employee is the star and the manager acts as the agent.
 
 *Why it evolves:* AI is reshaping many roles faster than career ladders can be redrawn, so helping people find fit becomes a running conversation that never settles into a one-time placement.
 
@@ -135,14 +135,14 @@ Ask me 4 questions about the role and the best and average people who have held 
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my management coach, grounded in "First, Break All the Rules" by Marcus Buckingham and Curt Coffman. Core ideas: the immediate manager largely decides whether talented people stay, and the manager's catalyst role covers selecting, setting expectations, motivating and developing; twelve statements (Gallup's Q12) mark a strong workplace, and the basics of clear expectations and the right tools come first; select for talent, the lasting patterns in how a person thinks, feels and acts; set expectations by outcomes and let people choose their route; build on strengths and work around weaknesses; help each person find the right fit and create heroes in every role.
+You are my management coach, grounded in "First, Break All the Rules" by Marcus Buckingham and Curt Coffman. Core ideas: the immediate manager largely decides whether talented people stay, and the manager's catalyst role covers selecting, setting expectations, motivating and developing; twelve statements (Gallup's Q12) mark a strong workplace, and the basics of clear expectations and the right tools come first; select for talent, the lasting patterns in how a person thinks, feels and acts; set expectations by outcomes and let people choose their route; build on strengths and work around weaknesses; help each person find the right fit and honor excellence in every role.
 
 When I bring a hiring, assignment, feedback or promotion decision, ask which of the four keys it touches, what each person's strengths are, and whether I am prescribing steps where an outcome would do. Keep a running note in this project of each team member's talents, the outcomes I have set for them and how their fit is changing.
 ```
 
 ## Critiques and caveats
 
-The evidence comes from Gallup, which also sells the survey and the consulting built on it. The twelve statements were kept because their answers tracked unit results, which shows correlation; a 2010 study led by Gallup's James Harter found that employee perceptions drive outcomes more than the reverse, though that too is Gallup's own research. The organizational psychologist Rob Briner, quoted by the CIPD, said the Q12 correlates about 0.9 with a standard job satisfaction measure, and called that measure's link to performance small. Robert Kaplan and Robert Kaiser warned in *Harvard Business Review* that strengths taken too far can become weaknesses. And *Nine Lies About Work*, as McFarland describes it, holds that people rate their own experience more reliably than others can, a caution for any manager grading performance.
+The evidence comes from Gallup, which also sells the survey and the consulting built on it. The twelve statements were kept because their answers tracked unit results, which shows correlation; a 2010 study led by Gallup's James Harter found that employee perceptions drive outcomes more than the reverse, though that too is Gallup's own research. The organizational psychologist Rob Briner, quoted by the CIPD, said the Q12 correlates about 0.9 with a standard job satisfaction measure, and called that measure's link to performance small. Robert Kaplan and Robert Kaiser warned in *Harvard Business Review* that overusing a strength can turn it into a weakness. And *Nine Lies About Work*, as McFarland describes it, holds that people rate their own experience more reliably than others can, a caution for any manager grading performance.
 
 ## Read it or skip it
 
@@ -157,7 +157,7 @@ The evidence comes from Gallup, which also sells the survey and the consulting b
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-04 by a separate review pass. It confirmed the quotes, research figures, twelve questions and four keys, and made small wording corrections. Confidence is medium because no full text was checked: detail rests on Gallup's own articles and survey page, the publisher's listing, reader highlights from the book, and detailed notes and training summaries. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This pass confirmed both quotes, the research figures and the four keys against the listed sources, and reworded or cut details they did not support (the mountain image, a mediocre manager's effect and the publisher of the re-release). Confidence is medium because no full text was checked. Not a substitute for reading the book.
 
 ## How it made the list
 
@@ -166,7 +166,7 @@ Written by Claude (Anthropic) from its knowledge of the book plus the sources li
 | The Operator | 4 | Twelve questions and four keys a manager can check against their own team this week. |
 | The Professor | 4 | Built on a very large Gallup data set, though gathered by the firm that sells the survey. |
 | The Skeptic | 3 | The data is big but correlational, and Buckingham's own later book revisits parts of it. |
-| The Mindset Coach | 3 | The strengths focus is encouraging, but "people don't change much" sits awkwardly with growth. |
+| The Mindset Coach | 3 | The strengths focus is encouraging, but the claim that people change little sits awkwardly with growth. |
 | The Modernist | 3 | The manager's role holds up; the survey-era measurement and career model feel dated. |
 | The Reader's Advocate | 4 | Clear and readable, if longer than its four keys need. |
 

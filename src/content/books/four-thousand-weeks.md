@@ -59,13 +59,13 @@ Farrar, Straus and Giroux published it in the US in August 2021, and The Bodley 
 
 ### 1. A life is a finite stretch of time · Transcends
 
-Burkeman traces how time became a resource. Medieval people worked by task orientation, letting the job at hand set the pace; clocks later turned hours into a quantity to spend, save and waste. Against that habit he sets Heidegger's view that a person is made of a limited span of time and holds no separate supply of it, so every choice shuts the door on others. He names the upshot the paradox of limitation: the more squarely someone faces their finitude, the more meaning and joy their weeks hold.
+Burkeman traces how time became a resource. Medieval people worked by task orientation, letting the job at hand set the pace; clocks later turned hours into a quantity to spend, save and waste. Against that habit he sets Heidegger's view that a person is made of a limited span of time and holds no separate supply of it, so every choice shuts the door on others. He calls the upshot a paradox of limitation: facing finitude squarely is what gives a person's weeks their meaning and joy.
 
 *Why it transcends:* No tool adds weeks to a life, so deciding what a limited life is for remains a human question.
 
 ### 2. The efficiency trap · Evolves
 
-In 1930 John Maynard Keynes expected rising wealth to shrink the working week to about 15 hours. Burkeman explains why that never came. Following Parkinson's observation that work expands to fill the time available, he argues that getting faster at tasks mainly generates more tasks: answer email quickly and more email arrives. He borrows the anthropologist Edward T. Hall's image of time as a conveyor belt that never stops delivering. Convenience carries a hidden cost as well. A taxi app or an online birthday card removes the friction that once made the act personal.
+In 1930 John Maynard Keynes predicted that rising wealth would shrink working hours drastically. Burkeman explains why that never came. Following Parkinson's observation that work expands to fill the time available, he argues that getting faster at tasks mainly generates more tasks: answer email quickly and more email arrives. He pictures modern time as a conveyor belt that never stops delivering. Convenience carries a hidden cost as well: efficiency pursued for its own sake can strip away the effort that was part of what people valued in an activity.
 
 *Why it evolves:* Assistants that draft and reply in seconds speed the belt up more than anything Burkeman described, so the trap now catches more people.
 
@@ -77,25 +77,25 @@ Since most possible tasks will always go undone, Burkeman wants readers to grow 
 
 ### 4. Attention is the stuff of life · Evolves
 
-In April 2016 about three million people watched two BuzzFeed reporters wrap rubber bands around a watermelon until the 686th band made it burst. Burkeman uses the scene to argue that a life consists of whatever a person attends to, and the attention economy profits by steering that attention toward what is compelling at the expense of what is valued. He then turns inward. Much distraction is an inside job: meaningful work brings discomfort and exposes how little control anyone has, so people flee to easier tasks and screens.
+In April 2016 about three million people watched two BuzzFeed reporters wrap rubber bands around a watermelon until the 686th band made it burst. Burkeman uses the scene to argue that a life consists of whatever a person attends to, and the attention economy profits by steering that attention toward what is compelling at the expense of what is valued. He then turns inward. Much distraction is an inside job: meaningful work brings discomfort, and people flee that discomfort toward easier tasks and screens.
 
 *Why it evolves:* Feeds now sit beside tools that can fill every idle moment with fresh output, so the inner urge to escape discomfort has more places to go.
 
 ### 5. Holding the future lightly · Transcends
 
-Hofstadter's law says tasks take longer than expected even after allowing for Hofstadter's law. Burkeman argues that worry and heavy planning try to secure a future that never fully arrives. A plan, in his telling, is a statement of intent made today and carries no guarantee. Treating every hour as an investment in later turns people into what Alan Watts pictured as donkeys chasing a carrot. He recommends atelic activities, done for their own sake, a term he takes from the philosopher Kieran Setiya, and a dose of cosmic insignificance therapy: on the scale of the universe, how anyone spends their weeks matters very little, which can come as a relief.
+Hofstadter's law says tasks take longer than expected even after allowing for Hofstadter's law. Burkeman argues that worry and heavy planning try to secure a future that never fully arrives. A plan, in his telling, only says what someone means to do; it guarantees nothing about later. Treating every hour as an investment in later turns people into what Alan Watts pictured as donkeys chasing a carrot. He recommends atelic activities, done for their own sake, a term he takes from the philosopher Kieran Setiya, and a dose of cosmic insignificance therapy: on the scale of the universe, how anyone spends their weeks matters very little, which can come as a relief.
 
 *Why it transcends:* Forecasting tools can sharpen a prediction, yet the present hour still has to be worth living for its own sake.
 
 ### 6. Patience as power · Transcends
 
-On his own site Burkeman calls patience a superpower, the willingness to let work move at its natural pace. He sets out rules of patience. One is radical incrementalism, working on a big project in short daily sessions and stopping when the time is up, drawn from the psychologist Robert Boice's finding that the most productive academics wrote a little every day. Another comes from the photographer Arno Minkkinen's parable of the Helsinki bus station, where lines share the same early stops: early work looks derivative, and only those who stay on the bus reach the stretch where their route becomes their own.
+On his own site Burkeman calls patience a superpower, the willingness to let work move at its natural pace. He sets out rules of patience. One is radical incrementalism, working on a big project in short daily sessions and stopping when the time is up, drawn from the psychologist Robert Boice's finding that the most productive academics wrote a little every day. Another comes from Arno Minkkinen's parable of the Helsinki bus station, where lines share the same early stops: early work looks derivative, and only those who stay on the bus reach the stretch where their route becomes their own.
 
 *Why it transcends:* Instant drafts make the slow middle of skill-building look optional, which makes the people who sit through it rarer and more valuable.
 
 ### 7. Time is a network good · Evolves
 
-Time gains value when others share it, Burkeman argues, so total freedom over a schedule can isolate. In a 2013 study, Terry Hartig of Uppsala University matched Swedish holiday patterns with antidepressant prescriptions and found wellbeing rose further when more people were off at once. The Soviet Union's 1929 continuous week, which split workers into staggered groups so factories never stopped, disrupted family and social life. Nomads travel in groups, while digital nomads often report loneliness. Swedish fika, the shared daily coffee break, is his model of time held in common.
+Time gains value when others share it, Burkeman argues, so total freedom over a schedule can isolate. In a 2013 study, Terry Hartig of Uppsala University matched Swedish holiday patterns with antidepressant prescriptions and found wellbeing rose further when more people were off at once. The Soviet Union's 1929 continuous week, which split workers into staggered groups so factories never stopped, disrupted family and social life. Digital nomads, free to work anywhere, often report loneliness. Swedish fika, the shared daily coffee break, is his model of time held in common.
 
 *Why it evolves:* Remote work and always-on software make schedules more individual than ever, so shared time now has to be designed on purpose.
 
@@ -134,7 +134,7 @@ Ask me 5 questions about my role, what I most want my time to count for, and wha
 See whether a new tool or habit will free time or just bring more work.
 
 ```text
-Oliver Burkeman's "Four Thousand Weeks" describes the efficiency trap: work expands to fill the time available, and getting faster at a task usually brings more of it, like a conveyor belt that keeps delivering. Answering email faster brings more email. Convenience can also strip out the friction that made an activity personal.
+Oliver Burkeman's "Four Thousand Weeks" describes the efficiency trap: work expands to fill the time available, and getting faster at a task usually brings more of it, like a conveyor belt that keeps delivering. Answering email faster brings more email. Convenience can also strip away effort that was part of what made an activity worth doing.
 
 Ask me 4 questions about the tool, shortcut or process I want to adopt and what I hope to do with the time it saves. Then tell me how it might generate more of the same work, what effort it removes that I might actually miss, and one limit I could set in advance so the saved time goes where I intend.
 
@@ -146,7 +146,7 @@ Ask me 4 questions about the tool, shortcut or process I want to adopt and what 
 Set up a long project for slow, steady progress in short daily sessions.
 
 ```text
-In "Four Thousand Weeks," Burkeman treats patience as a form of power. Radical incrementalism means working on a big project in short, regular daily sessions and stopping when the time is up. The photographer Arno Minkkinen's Helsinki bus station image says early work looks like everyone else's, and only those who stay on the bus reach the stretch where it becomes their own.
+In "Four Thousand Weeks," Burkeman treats patience as a form of power. Radical incrementalism means working on a big project in short, regular daily sessions and stopping when the time is up. Arno Minkkinen's Helsinki bus station image says early work looks like everyone else's, and only those who stay on the bus reach the stretch where it becomes their own.
 
 Ask me 4 questions about the project, my available time, and where I tend to give up. Then design a daily session length and an upper limit on it, name the stage where I am likely to feel unoriginal and want to switch, and suggest how I will notice progress that is too slow to see day to day.
 
@@ -180,7 +180,7 @@ In the *Wall Street Journal*, Barbara Spindel found Burkeman's diagnosis of the 
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-07 by a separate review pass. The check confirmed the publishing record, contents, studies and critiques, credited the conveyor belt image to Edward T. Hall, set the convenience, Buffett and cosmic insignificance lines to what sources support, and turned one quote that only readers' notes carry into a paraphrase. Confidence is medium because no full text was checked: detail rests on the library catalog's table of contents, the publisher's German reading sample, Burkeman's own adapted excerpts in the *Guardian*, *TIME* and Literary Hub, his site and interviews, chapter guides and reader notes, and reviews from the *Guardian*, *Evening Standard*, *New York Times*, *Wall Street Journal* and *The Times*. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This review pass confirmed the publishing record, studies, examples and critiques against the listed sources, and cut or softened details none of them confirmed (the Edward T. Hall credit, the taxi and birthday card examples, the exact 15 hours, the nomad contrast). Confidence is medium because no full text was checked. Not a substitute for reading the book.
 
 ## How it made the list
 

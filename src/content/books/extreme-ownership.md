@@ -43,7 +43,7 @@ Jocko Willink and Leif Babin · 2015 · Leadership · 7-minute read
 
 ## The big idea
 
-Jocko Willink and Leif Babin are former U.S. Navy SEAL officers. Willink served from 1990 to 2010, starting as an enlisted SEAL, and in 2006 commanded SEAL Team Three's Task Unit Bruiser in Ramadi, Iraq. Babin, a 1998 Naval Academy graduate, led one of its platoons. The publisher calls Bruiser the most highly decorated special forces unit of the Iraq War. After the Navy the two founded Echelon Front, a firm that teaches leadership to companies, and this 2015 book, a New York Times bestseller, sets out what they teach.
+Jocko Willink and Leif Babin are former U.S. Navy SEAL officers. Willink served from 1990 to 2010, starting as an enlisted SEAL, and in 2006 commanded SEAL Team Three's Task Unit Bruiser in Ramadi, Iraq. Babin, a 1998 Naval Academy graduate, led one of its platoons. The publisher credits Bruiser with more decorations than any other special forces unit in the Iraq War. After the Navy the two founded Echelon Front, a firm that teaches leadership to companies, and this 2015 book, a New York Times bestseller, sets out what they teach.
 
 The thesis is blunt: leadership decides whether a team wins or loses. The book moves from the leader's own mindset to the rules for how teams fight together, which the authors call the Laws of Combat, and then to keeping a winning team winning. Each lesson follows the same pattern: a story from combat or training, the principle drawn from it, then that principle at work in a company the authors advised.
 
@@ -57,19 +57,19 @@ The book opens on the worst day of Willink's deployment. During an operation in 
 
 ### 2. No bad teams, only bad leaders · Transcends
 
-Babin's evidence comes from Hell Week in SEAL training, where crews of seven race heavy inflatable boats. Boat Crew II almost always won; Boat Crew VI almost always came in last. A senior chief had the two crew leaders trade places. Over the next hour Crew VI took first in almost every heat, and Crew II stayed competitive without winning. The same men performed differently under a different leader. The authors conclude that a team's real standard is whatever its leader accepts. Babin put it to a conference audience this way: "It's not what you preach; it's what you tolerate."
+Babin's evidence comes from Hell Week in SEAL training, where crews of seven race heavy inflatable boats. Boat Crew II almost always won; Boat Crew VI almost always came in last. A senior chief had the two crew leaders trade places. In the races that followed, Crew VI won nearly every time, and Crew II stayed competitive without taking first. The same men performed differently under a different leader. The authors conclude that a team's real standard is whatever its leader accepts. Babin put it to a conference audience this way: "It's not what you preach; it's what you tolerate."
 
 *Why it transcends:* Whatever a team is made of, it drifts toward the standard its leader actually enforces, whatever the written policy says.
 
 ### 3. Believe, and check the ego · Transcends
 
-A leader can only carry a team toward a mission the leader believes in. When an order from above seems wrong, the authors want the leader to work out the reasoning behind it and then pass that reasoning down, so the team understands the decision too. Ego works against the whole job. In the authors' account it is the main reason leaders dodge blame, and it fuels friction between people who should be working together. A leader who keeps it in check can admit mistakes and own them in front of the team.
+A leader can only carry a team toward a mission the leader believes in. When an order from above makes no sense, the leader's job is to ask up the chain until the reasoning is clear, then pass that reasoning down so the team understands the decision too. Ego works against the whole job. The authors trace most of the trouble inside a team back to it, and Willink ties it directly to ownership: a leader has to set ego aside to take the heat for a mistake in front of the team.
 
 *Why it transcends:* Belief in the mission and control of the ego are about how people follow people, which no change in tools removes.
 
 ### 4. Cover and move, and keep it simple · Evolves
 
-Cover and Move is the basic tactic of fire and movement: one element covers while another moves, then they trade. In a company it means each department does its part so the others can advance, and the leader keeps every group pointed at the larger goal. Simple answers the chaos of real operations. A plan has to be clear to everyone who carries it out, and when the team is confused, the authors put the fault on whoever wrote the plan.
+Cover and Move is the basic tactic of fire and movement: one teammate shoots to cover another who moves to a better position. In a company it means each department does its part so the others can advance. Simple answers the chaos of real operations. A plan has to be clear to everyone who carries it out, and if the team doesn't grasp it, the leader who briefed it has failed.
 
 *Why it evolves:* Handoffs now run between people and automated systems too, and instructions to software must be plainer still, since a confused tool rarely says so.
 
@@ -81,13 +81,13 @@ When problems pile up, the authors tell leaders to take them one at a time in or
 
 ### 6. Decentralized command, built on intent · Evolves
 
-The authors push decisions down to the leaders closest to the action. That works only when those leaders understand the commander's intent, the purpose behind the orders, and know where their authority stops. In a podcast interview Willink describes a team on a rooftop that, knowing the intent, moved inside and covered a road without waiting to be told. Senior leaders have to give up small decisions too: Willink would accept a subordinate's plan when his own was only slightly better, so the subordinate owned it. A standard planning checklist gives everyone a baseline to adapt from.
+The authors push decisions down to the leaders closest to the action. That works only when those leaders understand the commander's intent, the purpose behind the orders, and know where their authority stops. In a podcast interview Willink offers an example: a team sent to an exposed rooftop to watch a road for enemy movement, knowing that intent, moves down a floor to a room whose windows face the same road and reports the change afterward. Senior leaders have to give up small decisions too: Willink would accept a subordinate's plan when his own was only slightly better, so the subordinate owned it. A standard planning method gives everyone a starting point to adapt from.
 
 *Why it evolves:* Commander's intent is now also the brief an AI agent works from; the habit of stating purpose and limits up front carries over, and the range of who, or what, acts on it has widened.
 
 ### 7. Lead up and down, decide, and stay disciplined · Transcends
 
-Leading down means explaining the bigger picture and the reasons behind decisions. Leading up means that when the boss is not giving you what you need, you first ask whether you explained the need well enough, and you invite senior leaders to see the front line for themselves. Leaders rarely get a complete picture, so they decide with what they have, act, and adjust in small steps as more comes in. The authors also argue that discipline equals freedom: routines and standard procedures let a trained team move fast without asking permission.
+Leading down means explaining the bigger picture and the reasons behind decisions. Leading up means that when the boss is not giving you what you need, you first ask whether you explained the need well enough, and you invite senior leaders to see the front line for themselves. Leaders rarely get a complete picture, so they decide with what they have, act, and adjust in small steps as more comes in. The authors also argue that discipline equals freedom: a team drilled in routines and standard procedures gains more room to act.
 
 *Why it transcends:* Working with a boss, deciding without full information and keeping disciplined routines are the everyday stuff of leading, and none of them depends on the tools.
 
@@ -150,14 +150,14 @@ Ask me 3 questions about my goals and constraints right now. Then rank the probl
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my leadership coach, grounded in Jocko Willink and Leif Babin's "Extreme Ownership." Core ideas: leaders own everything in their world and look at their own part first; there are no bad teams, only bad leaders, and standards are what the leader tolerates; believe in the mission and explain the why; check the ego; support other teams (cover and move); keep plans simple; prioritize and execute one problem at a time; decentralize command through clear commander's intent; lead up as well as down; decide without perfect information; discipline equals freedom.
+You are my leadership coach, grounded in Jocko Willink and Leif Babin's "Extreme Ownership." Core ideas: leaders own everything in their world and look at their own part first; a team's performance reflects its leader, and standards are what the leader tolerates; believe in the mission and explain the why; check the ego; support other teams (cover and move); keep plans simple; prioritize and execute one problem at a time; decentralize command through clear commander's intent; lead up as well as down; decide without perfect information; discipline equals freedom.
 
 When I bring a problem, ask first what part of it I own, then help me plan simply and decide. Push back if I am blaming others, and also if I am blaming myself for things a system or someone else truly controls. Keep a running note in this project of my debriefs, the standards I am enforcing or tolerating, and the decisions I have handed down.
 ```
 
 ## Critiques and caveats
 
-The evidence is the authors' own stories, and the business cases come from their own consulting. Amit Netanel, who liked the narration and the core ideas, found military jargon applied to office politics jarring, pointed out that a failed product can simply be replaced, and objected to enemies killed being counted as a measure of success. Felix Stocker, who likes the ownership idea and compares it to Andy Grove's thinking, says the authors overreach by presenting it as right for every leader: people who already put too much pressure on themselves can turn total ownership into self-destructive blame.
+The evidence is the authors' own stories, and the business cases come from their own consulting. Amit Netanel, who liked the narration and the core ideas, saw a severe mismatch between hard-edged military jargon and ordinary office politics, pointed out that a failed product can simply be replaced, and objected to enemies killed being counted as a measure of success. Felix Stocker, who likes the ownership idea and links it to Andy Grove's *High Output Management*, says the authors overreach by calling their advice universal: for leaders who are already too hard on themselves, total ownership can become self-destructive.
 
 ## Read it or skip it
 
@@ -173,7 +173,7 @@ The evidence is the authors' own stories, and the business cases come from their
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-09 by a separate review pass. The check confirmed the authors' service details, the chapter structure, the combat and Hell Week stories and both critiques, and corrected the first chapter's debrief (teammates blamed themselves, not others), the wording of the first quote to the publisher's excerpt, and smaller details of the planning, simplicity and decentralized command chapters. Confidence is medium because the book is in copyright and no full text was checked: detail rests on the WorldCat record, the publisher's pages and description, a published table of contents, the publisher's excerpt of the first chapter and a news site's excerpt of its opening story, the authors' biographies, a news account of the Hell Week story, reviews, third-party summaries and readers' published highlights. Both quotes appear in more than one of those records; the first follows the publisher's excerpt. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This review confirmed the authors' service details, the Ramadi and Hell Week stories, both quotes and both critiques against the listed sources, and reworded the ego, simplicity, rooftop and discipline passages to match what those sources say. Not a substitute for reading the book.
 
 ## How it made the list
 

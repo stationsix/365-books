@@ -176,7 +176,7 @@ Salovey and Mayer felt Goleman stretched their idea. "The claims made for emotio
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-19 by a separate review pass. This pass confirmed the figures, stories and critiques against the listed pages and cut details none of them supported, including an unsourced Stanford label, Rosenthal's university and a claim that Dobson was Goleman's friend. Confidence is medium because the detail comes from publisher material, reviews, press coverage and Goleman's own articles, without the full text. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This pass confirmed the figures, stories and critiques against the listed pages and cut details none of them supported, including an unsourced Stanford label, Rosenthal's university and a claim that Dobson was Goleman's friend. Confidence is medium because the detail comes from publisher material, reviews, press coverage and Goleman's own articles, without the full text. Not a substitute for reading the book.
 
 ## How it made the list
 
