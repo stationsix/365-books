@@ -39,7 +39,7 @@ Hamilton Helmer holds a Yale PhD in economics and worked at Bain & Company. His 
 
 Helmer defines Power as "the set of conditions creating the potential for persistent differential returns." Strategy, for him, is about finding lasting Power in a market large enough to be worth it. He compresses the argument into what he calls the Fundamental Equation of Strategy: a business is worth the scale of its market over time, multiplied by the share it can hold and the extra margin it can keep earning over the long run. Power is what protects those last two terms.
 
-The book runs to about 200 pages in two parts. Statics describes the seven Powers; dynamics explains how and when a company acquires them. Its unit of analysis is one business, not a portfolio of them.
+The book runs to about 200 pages in two parts. Statics describes the seven Powers; dynamics explains how and when a company acquires them. Its unit of analysis is the single business. Portfolios of businesses sit outside its scope.
 
 ## Key concepts
 
@@ -93,7 +93,7 @@ Every Power begins with an invention, of a product, process, brand or business m
 
 The benefit and barrier test, counter-positioning, branding and the Power Progression transcend: they filter out AI strategies that rely on being first or slightly better, and they explain why firms with seat-based or hourly pricing hesitate. Scale, switching costs, cornered resources and process power still hold but evolve, as compute costs, fast migration and copyable processes change the arithmetic.
 
-The AI reading here is ours, not the book's, though its framework makes it easier.
+This AI reading is our own, made easier by the book's framework.
 
 Verdict: 4 of 7 key concepts transcend and 3 evolve. None expire.
 

@@ -55,7 +55,7 @@ joe_note: null
 
 ## At a glance
 
-**A business is a small world you get to design: start with what you have, serve the people in front of you, turn down anything that isn't a clear yes, and remember that the aim is a good life, not a big company.**
+**A business is a small world you get to design: start with what you have, serve the people in front of you, turn down anything that isn't a clear yes, and remember that the aim is a good life, whatever size the company stays.**
 
 Derek Sivers · 2011 · Entrepreneurship · 7-minute read
 
@@ -83,7 +83,7 @@ Sivers has no patience for waiting on funding. He started CD Baby with $500 and 
 
 Sivers spent twelve years pushing projects uphill before one caught on and seemed to sell itself. His lesson is about what persistence should mean: keep reworking and inventing, rather than keep pushing a thing people don't want. Put each new idea in front of people; if several light up and offer to pay, go ahead, and if not, drop it and try the next. The same instinct sits behind his best-known rule, first posted in 2009: "If you're not saying 'HELL YEAH!' about something, say no." Saying no to the lukewarm leaves room for the rare project worth everything.
 
-*Why it evolves:* When a test version takes an afternoon, founders can try far more ideas, so dropping the lukewarm ones matters more, not less.
+*Why it evolves:* When a test version takes an afternoon, founders can try far more ideas, so dropping the lukewarm ones matters even more.
 
 ### 4. Ideas multiply execution · Evolves
 
@@ -99,7 +99,7 @@ Trying to please everyone, Sivers argues, is why so many businesses go unnoticed
 
 ### 6. Care about customers more than yourself · Transcends
 
-Asked at a conference how he would stop musicians from selling on their own sites, which would make CD Baby pointless, Sivers said he cared about the musicians, not the company; if they stopped needing it, he would close it. In practice, customers first means conceding arguments with upset customers, since loud critics often become loud fans; never promising what you can't control, a lesson from 2003, when an Apple deal looked lost and he refunded about $200,000 that musicians had prepaid; and polishing small details. A shipping email he spent twenty minutes rewriting as a comic tale of CDs lifted with sterile gloves onto a satin pillow brought, he says, thousands of customers.
+Asked at a conference how he would stop musicians from selling on their own sites, which would make CD Baby pointless, Sivers said he cared about the musicians and put the company second; if they stopped needing it, he would close it. In practice, customers first means conceding arguments with upset customers, since loud critics often become loud fans; never promising what you can't control, a lesson from 2003, when an Apple deal looked lost and he refunded about $200,000 that musicians had prepaid; and polishing small details. A shipping email he spent twenty minutes rewriting as a comic tale of CDs lifted with sterile gloves onto a satin pillow brought, he says, thousands of customers.
 
 *Why it transcends:* Generosity and a human voice stand out more when most messages are automated.
 

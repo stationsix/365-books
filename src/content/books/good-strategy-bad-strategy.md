@@ -36,7 +36,7 @@ Richard Rumelt · 2011 · Strategy · 7-minute read
 
 ## The big idea
 
-Rumelt, a professor emeritus of strategy at UCLA Anderson, opens at Trafalgar in 1805. Outnumbered 27 ships to 33, Nelson sent two columns straight through the French and Spanish line, betting that the enemy's less practiced gunners would struggle in the heavy swell. The enemy lost 22 ships and the British none. Nelson's plan was a sharp answer to a specific problem, not a statement of ambition.
+Rumelt, a professor emeritus of strategy at UCLA Anderson, opens at Trafalgar in 1805. Outnumbered 27 ships to 33, Nelson sent two columns straight through the French and Spanish line, betting that the enemy's less practiced gunners would struggle in the heavy swell. The enemy lost 22 ships and the British none. Nelson's plan was a sharp, concrete answer to a specific problem.
 
 That is the thesis. Good strategy finds the few issues that decide the outcome and lines up effort behind them. Bad strategy, which Rumelt finds far more common, swaps that work for slogans, financial targets and wish lists, mostly because choosing means giving something up. As he puts it, "good strategy is the exception, not the rule." The book takes bad strategy apart, shows where good strategy gets its power, then turns to how a strategist thinks, teaching through cases from business, government and war.
 
@@ -50,7 +50,7 @@ Rumelt catalogs the signs of bad strategy. Fluff wraps an obvious point in buzzw
 
 ### 2. The kernel: diagnosis, guiding policy, coherent action · Transcends
 
-Against all that, Rumelt sets a three-part kernel. The diagnosis is a judgment about what is really going on, one that singles out the few factors that matter most so a messy situation becomes workable. The guiding policy is the chosen route past those obstacles; he likens it to a signpost that points the way without mapping every step. Coherent action means commitments of money, people and policy that fit together and push the same way, and Rumelt counts them as part of the strategy, not a later implementation step. His Nvidia case (also in his 2011 McKinsey article) shows all three: the company judged it was losing the performance race to a rival, set a policy of bringing out new chips about three times as fast as the industry norm, and backed it with overlapping development teams and large simulation facilities.
+Against all that, Rumelt sets a three-part kernel. The diagnosis is a judgment about what is really going on, one that singles out the few factors that matter most so a messy situation becomes workable. The guiding policy is the chosen route past those obstacles; he likens it to a signpost that points the way without mapping every step. Coherent action means commitments of money, people and policy that fit together and push the same way, and Rumelt counts them as part of the strategy itself, so implementation sits inside the kernel. His Nvidia case (also in his 2011 McKinsey article) shows all three: the company judged it was losing the performance race to a rival, set a policy of bringing out new chips about three times as fast as the industry norm, and backed it with overlapping development teams and large simulation facilities.
 
 *Why it transcends:* AI can speed up diagnosis by pulling in more data, faster. But data doesn't pick the few factors that matter or decide what to give up, and that judgment is exactly what the kernel asks a leader to own.
 
@@ -146,7 +146,7 @@ L Rudolf L, reviewing the book on LessWrong in December 2024, judged the sources
 
 ## Read it or skip it
 
-**Read the full book** if you write, approve or critique strategy, or if you need words for why a plan feels hollow. **Skip it** if you want templates or step-by-step frameworks; this book teaches judgment, not fill-in-the-blanks.
+**Read the full book** if you write, approve or critique strategy, or if you need words for why a plan feels hollow. **Skip it** if you want templates or step-by-step frameworks; this book teaches judgment through cases.
 
 ## Related books
 
