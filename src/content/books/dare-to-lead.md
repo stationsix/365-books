@@ -165,7 +165,7 @@ Brown builds theory from interviews through grounded theory, as the methods appe
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. The review confirmed the study figures, tools, values exercise, trust finding and critiques against Brown's site, glossary and podcasts, the Rotman excerpt, SHRM and two published reviews, and corrected her research topics, the SHRM armor line and the Turn and Learn purpose. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. The review confirmed the study figures, tools, values exercise, trust finding and critiques against Brown's site, glossary and podcasts, the Rotman excerpt, SHRM and two published reviews, and corrected her research topics, the SHRM armor line and the Turn and Learn purpose. Not a substitute for reading the book.
 
 ## How it made the list
 

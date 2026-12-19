@@ -171,7 +171,7 @@ Amos Zeeberg, writing in *Nautilus* in September 2013, called many of the cases 
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. The pass confirmed the studies, figures, cases, the one quote and the critiques against the listed sources, corrected George Wright's role at Blendtec to a new marketing hire, tied Kit Kat to coffee as the sources do, and cut an unsupported line comparing reminded and interesting products. The scoring pass then cut the steakhouse's name and a line on anti-drug ads, which no listed source confirmed. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. The pass confirmed the studies, figures, cases, the one quote and the critiques against the listed sources, corrected George Wright's role at Blendtec to a new marketing hire, tied Kit Kat to coffee as the sources do, and cut an unsupported line comparing reminded and interesting products. The scoring pass then cut the steakhouse's name and a line on anti-drug ads, which no listed source confirmed. Not a substitute for reading the book.
 
 ## How it made the list
 

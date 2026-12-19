@@ -168,7 +168,7 @@ The book flags its own limits. The 3M comparison was quasi-experimental, rested 
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. That pass checked the figures, studies, definitions and the one quote against von Hippel's free chapters and the listed critiques, and corrected details on the windsurfers, lead users, the Apache study, contracts, library data, policy and toolkit limits. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. That pass checked the figures, studies, definitions and the one quote against von Hippel's free chapters and the listed critiques, and corrected details on the windsurfers, lead users, the Apache study, contracts, library data, policy and toolkit limits. Not a substitute for reading the book.
 
 ## How it made the list
 

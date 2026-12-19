@@ -163,7 +163,7 @@ The research offered in support of the method includes work by the authors' own 
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. The pass confirmed the founders' history, the course at Lockheed Martin, the tools and the critique against the listed Crucial Learning, BYU Magazine, AHRQ and Cybersecurity Canon pages, and cut details none of them confirm. The scoring pass then cut the year of the Lockheed Martin training, which no listed source dates. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. The pass confirmed the founders' history, the course at Lockheed Martin, the tools and the critique against the listed Crucial Learning, BYU Magazine, AHRQ and Cybersecurity Canon pages, and cut details none of them confirm. The scoring pass then cut the year of the Lockheed Martin training, which no listed source dates. Not a substitute for reading the book.
 
 ## How it made the list
 

@@ -159,3 +159,21 @@ date,run,slug,kind,reading_words,book_describing_words,quotes,sources_listed,sou
 2026-12-18,batch08/ranks-23-25,building-distinctive-brand-assets,rescore,1457,844,1,18,15,2,,,~30000,~100000,4.5,5,5,4.5,4.5,4.5,5,4.71,yes,passes after one fix round by the drafter; 20 of 20 claims confirmed
 2026-12-18,batch08/ranks-23-25,confessions-of-the-pricing-man,new,1335,730,1,11,10,1,no,12,~270000,~100000,4.5,5,5,4.5,4.5,4.5,5,4.71,yes,"scored 4.57 with accuracy 4 on five unconfirmed findings, none wrong; passages cut (cut instead of fail) and a separate pass confirmed the cuts"
 2026-12-18,batch08/ranks-23-25,high-output-management,gold-control,,,,,,,,,,~110000,4.5,3.5,5,4.5,4,4.5,5,4.43,,control for this run; -0.21 vs baseline 4.64; within 0.4; scorer marked the mission-oriented meeting line wrong and found a contrast reframe in the lens
+2026-12-18,cleanup-08,crucial-conversations,baseline,1210,627,1,15,,,,,,,4,4,5,4.5,4,4.5,1,3.86,no,published version before cleanup 08 (run b08-crucial-conversations-s1)
+2026-12-18,cleanup-08,dare-to-lead,baseline,1561,964,4,21,,,,,,,4.5,5,4.5,4,3,4,1,3.71,no,published version before cleanup 08 (run b08-dare-to-lead-s1)
+2026-12-18,cleanup-08,daring-greatly,baseline,1355,704,3,29,,,,,,,4,4,4.5,4.5,3.5,4,1,3.64,no,published version before cleanup 08 (run b08-daring-greatly-s1)
+2026-12-18,cleanup-08,democratizing-innovation,baseline,1380,788,2,7,,,,,,,4,5,5,4,3.5,4,1,3.79,no,published version before cleanup 08 (run b08-democratizing-innovation-s1)
+2026-12-18,cleanup-08,contagious,rescore,1398,742,1,20,,1,,,~450000,~240000,4.5,5,5,4.5,4.5,4.5,5,4.71,yes,"retry from cleanup-07; old scores reused (3.71); started from draft2; scored 4.57 with accuracy 4 on two unconfirmed details (the steakhouse's name; a line on anti-drug ads); cut under step 3a, no rescore"
+2026-12-18,cleanup-08,continuous-discovery-habits,rescore,1375,840,1,23,,2,,,~600000,~470000,4.5,5,5,5,5,5,5,4.93,yes,"retry from cleanup-07; old scores reused (4.21); started from draft2 with the critique attribution fixed; try 1 4.79 but filler 4.5 below old 5; try 2 cut an off-topic aside and a repeated line, 4.93"
+2026-12-18,cleanup-08,crucial-conversations,rescore,1299,719,1,13,,1,,,~450000,~240000,4.5,5,5,4.5,4.5,5,5,4.79,yes,"scored 4.64 with accuracy 4 on one unconfirmed detail (the year of the Lockheed Martin training); cut under step 3a, no rescore"
+2026-12-18,cleanup-08,dare-to-lead,rescore,1389,801,2,17,,1,,,~450000,~240000,4.5,5,5,4.5,4.5,4.5,5,4.71,yes,passes first run
+2026-12-18,cleanup-08,daring-greatly,rescore,1337,694,2,20,,2,,,~600000,~470000,4.5,5,5,4.5,4.5,4.5,5,4.71,yes,"try 1 4.64 failed wording 4 (6-word near-match with Brown's own line in the project starter); try 2 reworded it and hedged the Baran critique, 4.71"
+2026-12-18,cleanup-08,democratizing-innovation,rescore,1483,894,1,14,,1,,,~450000,~240000,4.5,5,5,4,4.5,4.5,5,4.64,yes,passes first run
+2026-12-18,cleanup-08,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.43,,control in run b08-contagious-s1; -0.21 vs baseline 4.64; within 0.4
+2026-12-18,cleanup-08,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.86,,control in run b08-continuous-discovery-habits-s1; 0.00 vs baseline 4.86; within 0.4
+2026-12-18,cleanup-08,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.86,,control in run b08-crucial-conversations-s1; +0.22 vs baseline 4.64; within 0.4
+2026-12-18,cleanup-08,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.86,,control in run b08-dare-to-lead-s1; 0.00 vs baseline 4.86; within 0.4
+2026-12-18,cleanup-08,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.57,,control in run b08-daring-greatly-s1; -0.07 vs baseline 4.64; within 0.4
+2026-12-18,cleanup-08,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.71,,control in run b08-democratizing-innovation-s1; -0.15 vs baseline 4.86; within 0.4
+2026-12-18,cleanup-08,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.57,,control in run b08-continuous-discovery-habits-s2; -0.07 vs baseline 4.64; within 0.4
+2026-12-18,cleanup-08,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.93,,control in run b08-daring-greatly-s2; +0.07 vs baseline 4.86; within 0.4

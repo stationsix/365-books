@@ -170,7 +170,7 @@ Erietta Sapounakis, who heads UX and product design in streaming media, weighed 
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. This pass confirmed the bio, the definition quote, the chapter details and the named conference critique against the listed pages, and corrected how that critique attributes its points and which one the speaker calls overstated. Medium confidence: chapter details rest on Product Talk's reading guides, the author's articles and a reader's chapter notes rather than the book's text. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This pass confirmed the bio, the definition quote, the chapter details and the named conference critique against the listed pages, and corrected how that critique attributes its points and which one the speaker calls overstated. Medium confidence: chapter details rest on Product Talk's reading guides, the author's articles and a reader's chapter notes rather than the book's text. Not a substitute for reading the book.
 
 ## How it made the list
 

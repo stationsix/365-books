@@ -164,7 +164,7 @@ The model comes from coded interviews, a method that builds categories from part
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. This review confirmed the bio, research method, quotes, AI comments and critiques against the listed sources, reworded a borrowed definition of shame, and cut unconfirmed details about trust and Kevin Surace. Confidence is medium because the free excerpt covers only the introduction, so chapter details rest on Brown's own site and talks and a reading guide. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This review confirmed the bio, research method, quotes, AI comments and critiques against the listed sources, reworded a borrowed definition of shame, and cut unconfirmed details about trust and Kevin Surace. Confidence is medium because the free excerpt covers only the introduction, so chapter details rest on Brown's own site and talks and a reading guide. Not a substitute for reading the book.
 
 ## How it made the list
 
