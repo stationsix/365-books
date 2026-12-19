@@ -85,7 +85,7 @@ Some innovations are only worth having if others have them too. For these intera
 
 ### 7. Consequences and the pro-innovation bias · Transcends
 
-The book opens with a campaign that failed. In the Peruvian village of Los Molinas, a health worker named Nelida spent two years urging the 200 families to boil their drinking water. Local beliefs sorted foods and drinks into hot and cold, and boiled water was for the sick. She visited 21 families again and again, and 11 took up the habit, about 5 percent of the village. Rogers turns the same scrutiny on his own field and names its pro-innovation bias: the habit of treating every innovation as something everyone ought to take up quickly and unchanged. Rogers sorts consequences along three lines, including anticipated against unanticipated. His steel axes case shows the reach: among Aboriginal Australians, women and young men got steel axes at missions in exchange for work, which broke the older men's hold on the trade in stone axes.
+One of the book's cases is a campaign that failed. In the Peruvian village of Los Molinas, a health worker named Nelida spent two years urging the 200 families to boil their drinking water. She visited 21 families again and again, and 11 took up the habit, about 5 percent of the village. Rogers turns the same scrutiny on his own field and names its pro-innovation bias: the habit of treating every innovation as something everyone ought to take up quickly and unchanged. Rogers sorts consequences along three lines, including anticipated against unanticipated. His steel axes case shows the reach: among Aboriginal Australians, women and young men got steel axes at missions in exchange for work, which broke the older men's hold on the trade in stone axes.
 
 *Why it transcends:* Any AI rollout can produce gains for some and losses for others, and asking about indirect, unanticipated consequences is still the discipline most launches skip.
 
@@ -167,7 +167,7 @@ Rogers raised several criticisms himself, in a section on his field's biases: pr
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This pass confirmed the biography, the Los Molinas figures, the adopter percentages and each critique against the listed sources, cut unconfirmed edition years, and corrected Beal and Bohlen's affiliation and the wording of the Waisbord critique. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This pass confirmed the biography, the Los Molinas figures, the adopter percentages and each critique against the listed sources, cut unconfirmed edition years, and corrected Beal and Bohlen's affiliation and the wording of the Waisbord critique. The scoring pass then cut a detail about local beliefs on boiled water and a claim about how the book opens, which no listed source confirmed. Not a substitute for reading the book.
 
 ## How it made the list
 
