@@ -55,7 +55,7 @@ Ann Handley co-founded ClickZ, an early news site for people doing marketing onl
 
 Her starting point is that writing has stopped being a specialist's job. Web pages, emails and social posts are all writing, so anyone who makes them is a writer, and the words a business puts out work as its currency. Writing well, she argues, comes from practice, from a dependable process and from caring more about the reader than about yourself.
 
-The book is built as many short, self-contained chapters, about 95 in the revised edition by reviewer Mark Schaefer's count, so readers can dip in wherever they need help. This summary follows the revised second edition (Wiley, October 2022) and notes where the 2014 original differed.
+The book is built as many short, self-contained chapters, so readers can dip in wherever they need help. This summary follows the revised second edition (Wiley, October 2022) and notes where the 2014 original differed.
 
 ## Key concepts
 

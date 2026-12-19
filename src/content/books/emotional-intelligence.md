@@ -50,7 +50,7 @@ Daniel Goleman · 1995 · Mindset for Builders · 7-minute read
 
 ## The big idea
 
-Goleman, a Harvard-trained psychologist who covered behavior and the brain for *The New York Times*, set out to explain why people with high IQs often flounder while people of modest IQ do surprisingly well. His answer is a different way of being smart, built from self-awareness, self-discipline and empathy, and he argues that these skills can be learned at any age.
+Goleman, a Harvard-trained psychologist who covered behavior and the brain for *The New York Times*, set out to explain why people with high IQs often flounder while people of modest IQ do surprisingly well. His answer is a second kind of intelligence, built from knowing one's own feelings, self-control and empathy, and he argues that these skills can be learned at any age.
 
 He took the term **emotional intelligence** from the psychologists Peter Salovey and John Mayer, whose 1990 paper described a group of skills for reading feelings accurately, regulating them in oneself and others, and putting them to work in thinking. Goleman widened the idea for a general reader and carried it from the brain into marriage, work, parenting and the classroom. In October 1995 *Time* ran a long story on it, "The EQ Factor." His workplace books came later: *Working with Emotional Intelligence* (1998), the 1998 HBR article "What Makes a Leader?" and *Primal Leadership*, written with Richard Boyatzis and Annie McKee.
 
@@ -62,9 +62,9 @@ Goleman treats emotional intelligence as a set of abilities apart from IQ that d
 
 *Why it evolves:* The case for skills beyond raw intellect gets stronger as software handles more analysis, but the precise claims about how much each kind of smart counts have not held up well.
 
-### 2. Anatomy of an emotional hijacking · Evolves
+### 2. The emotional hijack · Evolves
 
-Joseph LeDoux at New York University had traced a shortcut in the brain that lets a signal reach the amygdala, an old emotional center, before the neocortex has worked out what is going on. *Time*'s account of the book uses a hiker who leaps back from a stick that looks like a snake: the amygdala fires first, and the cortex settles things a moment later. Goleman calls the extreme case a hijacking, when that alarm takes charge and a person reacts far out of proportion. The prefrontal lobes can often damp the surge once they catch up.
+Joseph LeDoux at New York University had traced a shortcut in the brain that lets a signal reach the amygdala, an old emotional center, before the neocortex has worked out what is going on. *Time*'s account of the book uses a hiker who leaps back from a stick mistaken for a snake: the amygdala fires first, and the cortex settles things a moment later. Goleman calls the extreme case a hijacking, when that alarm takes charge and a person reacts far out of proportion. The prefrontal lobes can often damp the surge once they catch up.
 
 *Why it evolves:* The practical point, that a strong surge can outrun judgment, still holds. The brain science has moved on, and LeDoux himself has since warned against calling the amygdala a fear center.
 
@@ -74,25 +74,25 @@ Self-awareness comes first among the five domains. Goleman means the habit of ca
 
 *Why it transcends:* No tool can tell someone what they are feeling in a tense meeting. That remains a human skill, and the other domains lean on it, since a feeling nobody notices is hard to manage or to spot in someone else.
 
-### 4. The master aptitude · Evolves
+### 4. Self-control and optimism · Evolves
 
 Goleman argues that emotions can sharpen or wreck thinking. Some anxiety works as rehearsal for a real danger; past a point it jams the mind, as with a salesperson so afraid of failing that the calls never get made. His headline evidence is the marshmallow study: four-year-olds offered a second treat if they waited were followed into adolescence, and those who held out were described as more dependable and better adjusted. *Time*'s story on the book put their SAT advantage at an average of 210 points. Martin Seligman's work at Metropolitan Life adds optimism: new sales hires who failed the company's screening test but scored as strong optimists outsold pessimists by 21 percent in their first year and 57 percent in their second.
 
 *Why it evolves:* Self-control and optimism still matter, but the marshmallow evidence has shrunk under later study (see the critiques).
 
-### 5. Empathy and the social arts · Transcends
+### 5. Reading and handling others · Transcends
 
-Empathy, in Goleman's account, is inborn and then shaped by experience: babies a few months old grow upset when another baby cries. Most emotional signals travel through tone, gesture and expression, and Robert Rosenthal built a test of how well people read them; high scorers did better at work and in relationships, and high-scoring children were more popular. The social arts build on that reading. The book's best-loved story shows a conflict calmed: on a Tokyo train, Terry Dobson, an American studying aikido, was ready to fight a drunk laborer, until an elderly man drew the drunk into a warm chat about sake and his garden and the rage drained away.
+Empathy, in Goleman's account, is inborn and then shaped by experience. Most emotional signals travel through tone, gesture and expression, and Robert Rosenthal built a test of how well people read them; high scorers did better at work and in relationships, and high-scoring children were more popular. The social arts build on that reading. One story in the book shows a conflict calmed: on a Tokyo train, Terry Dobson, an American studying aikido, was ready to fight a drunk laborer, until an elderly man drew the drunk into a warm chat about sake and his garden and the rage drained away.
 
 *Why it transcends:* AI can draft a message in a warm tone, but reading the room and handling a hard conversation still happen between people.
 
-### 6. Managing with heart · Transcends
+### 6. Emotional skill at work · Transcends
 
 Goleman carries the same skills into management, where they show up most plainly in how a boss gives feedback. His model comes from the consultant Harry Levinson. Its core is to tie criticism to one concrete event and pair it with a suggested remedy, since hearing only that one's work falls short is demoralizing. Levinson adds rules about how and where to deliver it, and Goleman notes that managers short on empathy are the ones most likely to wound. Criticism saved up until frustration boils over, he warns, tends to come out harsh and backfire.
 
 *Why it transcends:* Performance reviews written with an assistant's help still land on a person. Concrete, fixable criticism delivered with care works whoever drafts the words.
 
-### 7. Schooling the emotions · Evolves
+### 7. Teaching emotional skills · Evolves
 
 The book ends on children. Goleman points to grim trends of the time, including steep rises in youth violence and youth suicide, and argues that schools should build emotional skills into ordinary teaching for every student. The brain circuits that govern how people act on feelings keep maturing into the teenage years, he notes, which makes childhood a window for learning them. His showcase is a Nueva Learning Center class called Self Science, where feelings themselves are the subject, and he cites pilot programs in New York City and Oakland that teach conflict resolution and impulse control.
 
@@ -162,7 +162,7 @@ When I bring you a decision, a conflict or a message I'm about to send: ask what
 
 ## Critiques and caveats
 
-Salovey and Mayer felt Goleman stretched their idea. "The claims made for emotional intelligence were unrelated to anything we have ever claimed," Mayer told *Salon* in 1999, adding that the claim it predicts success better than IQ appears nowhere in their writing. *Kirkus* found Goleman's tone glib when he cited statistics, *Publishers Weekly* doubted the skills add up to one well-defined trait, and the Harvard psychologist Jerome Kagan told *Time* that emotional skills should not be averaged into one score. A 2018 study of more than 900 children by Tyler Watts and colleagues found the marshmallow link to later achievement small, and it vanished once family background was taken into account. LeDoux has since argued that the amygdala detects threats while the feeling of fear is assembled elsewhere.
+Salovey and Mayer felt Goleman stretched their idea. "The claims made for emotional intelligence were unrelated to anything we have ever claimed," Mayer told *Salon* in 1999. *Kirkus* found Goleman's tone glib when he cited statistics, *Publishers Weekly* doubted the skills add up to one well-defined trait, and the Harvard psychologist Jerome Kagan told *Time* that emotional skills should not be averaged into one score. A 2018 study of more than 900 children by Tyler Watts and colleagues found the marshmallow link to later achievement small, and it vanished once family background was taken into account. LeDoux has since argued that the amygdala detects threats while the feeling of fear is assembled elsewhere.
 
 ## Read it or skip it
 
