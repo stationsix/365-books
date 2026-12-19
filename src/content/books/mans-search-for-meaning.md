@@ -56,7 +56,7 @@ The tone is calm and clinical. Frankl rarely lingers on suffering for its own sa
 
 The camps could strip a prisoner of nearly everything. What Frankl says they could not take was the inner response. He remembers prisoners who went from hut to hut consoling others and gave up their final scrap of bread, and he reads them as proof that one power survives every loss, "the last of the human freedoms": deciding what stance to take toward whatever is happening. Circumstances set the conditions; they do not settle the reply.
 
-*Why it transcends:* This is a claim about human agency, not about any economy or technology. When work changes faster than people can control, the freedom to choose a response is often the only freedom left, and it still matters.
+*Why it transcends:* This is a claim about human agency, so it applies under any economy or technology. When work changes faster than people can control, the freedom to choose a response is often the only freedom left, and it still matters.
 
 ### 2. The will to meaning · Transcends
 
@@ -72,7 +72,7 @@ Logotherapy recognizes three broad routes to meaning. Two are familiar, roughly 
 
 ### 4. Having a why · Transcends
 
-Frankl borrows a line from Nietzsche: "He who has a why to live for can bear with almost any how." In the camps, he observed, prisoners who kept hold of a goal in the future held out better than those who stopped believing in one. Hope pinned to a date could kill. He reports that the camp's chief doctor saw deaths spike in the week after Christmas 1944, and blamed not food or work but the collapse of a naive hope of being home by Christmas.
+Frankl borrows a line from Nietzsche: "He who has a why to live for can bear with almost any how." In the camps, he observed, prisoners who kept hold of a goal in the future held out better than those who stopped believing in one. Hope pinned to a date could kill. He reports that the camp's chief doctor saw deaths spike in the week after Christmas 1944 and blamed the collapse of a naive hope of being home by Christmas. In the doctor's view, food and work were not the cause.
 
 *Why it transcends:* A purpose tied to the future still predicts persistence through hard periods, at work and elsewhere. It is the most practical idea in the book.
 
@@ -80,7 +80,7 @@ Frankl borrows a line from Nietzsche: "He who has a why to live for can bear wit
 
 Frankl diagnoses an inner emptiness spreading through the twentieth century, an **existential vacuum** that is often felt as boredom. Animals are steered by instinct, and earlier generations were steered by custom; modern people have lost both, so many drift into copying what others do or obeying what others demand. He calls one everyday version **Sunday neurosis**: the low mood that arrives when the working week stops and there is finally time to notice how little the days add up to.
 
-*Why it evolves:* The diagnosis holds, but its scale could change. If AI frees time or displaces roles that gave people structure and identity, the vacuum Frankl described becomes a management and policy question, not only a personal one.
+*Why it evolves:* The diagnosis holds, but its scale could change. If AI frees time or displaces roles that gave people structure and identity, the vacuum Frankl described becomes a management and policy question as well as a personal one.
 
 ### 6. Success as a by-product · Transcends
 
@@ -94,7 +94,7 @@ In a preface he wrote for the 1992 edition, at 87, Frankl warns readers against 
 
 *Man's Search for Meaning* was written about the most extreme loss of control a person can face, which makes it an unusual but strong test for an era when many people feel their work slipping out of their control.
 
-What holds is almost everything. The freedom to choose a response, the need for a reason to keep going and the idea that meaning has to be found rather than given are claims about human beings, not about any industry. None of them depend on how work gets done.
+What holds is almost everything. The freedom to choose a response, the need for a reason to keep going and the idea that meaning has to be found rather than given are claims about human beings that apply across industries. None of them depend on how work gets done.
 
 What changes is where people look for meaning. Frankl's work route to meaning assumed that people made the things they took pride in. As AI takes on more of that making, meaning at work will lean more on judgment, responsibility for outcomes and relationships with the people served. His existential vacuum also becomes a practical question for leaders: if a role shrinks, what reason does a person have to come in tomorrow?
 

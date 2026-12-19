@@ -177,3 +177,22 @@ date,run,slug,kind,reading_words,book_describing_words,quotes,sources_listed,sou
 2026-12-18,cleanup-08,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.71,,control in run b08-democratizing-innovation-s1; -0.15 vs baseline 4.86; within 0.4
 2026-12-18,cleanup-08,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.57,,control in run b08-continuous-discovery-habits-s2; -0.07 vs baseline 4.64; within 0.4
 2026-12-18,cleanup-08,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.93,,control in run b08-daring-greatly-s2; +0.07 vs baseline 4.86; within 0.4
+2026-12-18,cleanup-09,designing-your-life,baseline,1371,742,4,27,,,,,,,4,3,5,4,3,3.5,1,3.36,no,published version before cleanup 09 (run b09-designing-your-life-s1)
+2026-12-18,cleanup-09,diffusion-of-innovations,baseline,1379,780,1,16,,,,,,,4,3.5,4.5,4,4,4,1,3.57,no,published version before cleanup 09 (run b09-diffusion-of-innovations-s1)
+2026-12-18,cleanup-09,digital-minimalism,baseline,1386,792,1,23,,,,,,,4,4,4.5,4,3,4.5,1,3.57,no,published version before cleanup 09 (run b09-digital-minimalism-s1)
+2026-12-18,cleanup-09,do-hard-things,baseline,1471,842,2,21,,,,,,,4.5,3.5,5,4,3,4.5,1,3.64,no,published version before cleanup 09 (run b09-do-hard-things-s1)
+2026-12-18,cleanup-09,drive,baseline,1238,702,1,9,,,,,,,4,4,4.5,3.5,4,4,1,3.57,no,published version before cleanup 09 (run b09-drive-s1)
+2026-12-18,cleanup-09,emotional-agility,baseline,1412,798,4,19,,,,,,,4.5,3.5,5,4.5,3.5,4.5,2,3.93,no,published version before cleanup 09 (run b09-emotional-agility-s1)
+2026-12-18,cleanup-09,designing-your-life,rescore,1447,794,2,22,,1,,,~450000,~240000,4.5,5,5,4,4.5,5,5,4.71,yes,passes first run
+2026-12-18,cleanup-09,diffusion-of-innovations,rescore,1445,858,0,15,,1,,,~450000,~240000,4.5,5,4.5,4.5,4.5,4,5,4.57,yes,"scored 4.43 with accuracy 4 on two unconfirmed details (local beliefs on boiled water; how the book opens); cut under step 3a, no rescore"
+2026-12-18,cleanup-09,digital-minimalism,rescore,1458,846,1,16,,1,,,~450000,~240000,5,5,5,5,4.5,5,5,4.93,yes,passes first run
+2026-12-18,cleanup-09,do-hard-things,rescore,1360,747,2,17,,1,,,~450000,~240000,4.5,5,5,4,4.5,4.5,5,4.64,yes,"scored 4.50 with accuracy 4 on one unconfirmed detail (pushing through gritted teeth, in a concept and a prompt); cut under step 3a, no rescore"
+2026-12-18,cleanup-09,drive,rescore,1314,736,1,12,,1,,,~450000,~240000,4.5,5,5,4.5,5,4.5,5,4.79,yes,"scored 4.64 with accuracy 4 on one unconfirmed detail (rewards for reaching a set standard, in a critique); cut under step 3a, no rescore"
+2026-12-18,cleanup-09,emotional-agility,rescore,1373,768,2,16,,2,,,~600000,~470000,4.5,3.5,5,4.5,4.5,4.5,5,4.50,no,"two strikes: try 1 4.64 failed accuracy (Kinni's job-crafting condition overstated; three details unconfirmed); try 2 4.50 failed accuracy (that caveat is the book's own, credited to Kinni); restored to published version"
+2026-12-18,cleanup-09,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.64,,control in run b09-designing-your-life-s1; 0.00 vs baseline 4.64; within 0.4
+2026-12-18,cleanup-09,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.57,,control in run b09-diffusion-of-innovations-s1; -0.29 vs baseline 4.86; within 0.4
+2026-12-18,cleanup-09,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.71,,control in run b09-digital-minimalism-s1; +0.07 vs baseline 4.64; within 0.4
+2026-12-18,cleanup-09,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.93,,control in run b09-do-hard-things-s1; +0.07 vs baseline 4.86; within 0.4
+2026-12-18,cleanup-09,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.86,,control in run b09-drive-s1; +0.22 vs baseline 4.64; within 0.4
+2026-12-18,cleanup-09,the-design-of-everyday-things,gold-control,,,,,,,,,,~120000,,,,,,,,4.71,,control in run b09-emotional-agility-s1; -0.15 vs baseline 4.86; within 0.4; scorer marked the Emotional Design year unconfirmed
+2026-12-18,cleanup-09,high-output-management,gold-control,,,,,,,,,,~120000,,,,,,,,4.50,,control in run b09-emotional-agility-s2; -0.14 vs baseline 4.64; within 0.4

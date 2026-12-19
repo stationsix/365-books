@@ -62,7 +62,7 @@ The authors' definition is "prioritizing speed over efficiency in the face of un
 
 ### 2. First-scaler advantage · Evolves
 
-The prize is not being first to market but being first to scale. Once a company leads, talent and capital start flowing its way: strong people see more impact at the leader, and investors grow more confident as scale shrinks the unknowns. Amazon is the model, growing from 151 employees in 1996 to 7,600 by 1999. In a 2018 *Fortune* interview Hoffman put it plainly: most startups face real or coming competition, and getting to scale first is what counts.
+The prize goes to the first company to scale; being first to market does not earn it. Once a company leads, talent and capital start flowing its way: strong people see more impact at the leader, and investors grow more confident as scale shrinks the unknowns. Amazon is the model, growing from 151 employees in 1996 to 7,600 by 1999. In a 2018 *Fortune* interview Hoffman put it plainly: most startups face real or coming competition, and getting to scale first is what counts.
 
 *Why it evolves:* Leads in AI-era markets can be overturned quickly when a cheaper or open rival appears, so a lead lasts only when it rests on something hard to copy, such as network effects.
 
@@ -80,7 +80,7 @@ The book tracks a company through five stages named for human communities, from 
 
 ### 5. Counterintuitive rules · Evolves
 
-Fast growth breaks normal management advice, so the book offers nine rules that sound wrong on purpose. The spirit is to embrace chaos rather than fight it. Hire the person who can do the job now, not the perfect long-term fit. Let small fires burn so the team can put out the ones that threaten the business. Even customers can wait for a while: Hoffman told *Fortune* that PayPal knew its complaint emails were growing exponentially and lived with it, while warning that a company that ignores customers forever dies.
+Fast growth breaks normal management advice, so the book offers nine rules that sound wrong on purpose. The spirit is to embrace chaos rather than fight it. Hire the person who can do the job now, even if they are a less than perfect long-term fit. Let small fires burn so the team can put out the ones that threaten the business. Even customers can wait for a while: Hoffman told *Fortune* that PayPal knew its complaint emails were growing exponentially and lived with it, while warning that a company that ignores customers forever dies.
 
 *Why it evolves:* Several rules were workarounds for scarce people. AI-assisted support makes ignoring customers less necessary, so the judgment moves to which shortcuts still pay off.
 
@@ -94,7 +94,7 @@ The closing section admits that speed creates harm and asks founders to sort the
 
 *AI analysis*
 
-This section is our own reading. *Blitzscaling* (2018) is not about AI, but both authors have spoken about it since, reported here as theirs. In a 2023 *TIME* interview, reported by Business Insider, Hoffman argued that the blitzscaling approach fits AI and that speed to scale decides who wins. In *Superagency* (2025, with Greg Beato), he argued for attention to what could go right with AI. In a January 2026 Glasp interview, Yeh said technological revolutions produce blitzscaling by opening new markets, and that AI lets small teams get further before they raise money or hire.
+This section is our own reading. *Blitzscaling* (2018) leaves AI aside, but both authors have spoken about it since, reported here as theirs. In a 2023 *TIME* interview, reported by Business Insider, Hoffman argued that the blitzscaling approach fits AI and that speed to scale decides who wins. In *Superagency* (2025, with Greg Beato), he argued for attention to what could go right with AI. In a January 2026 Glasp interview, Yeh said technological revolutions produce blitzscaling by opening new markets, and that AI lets small teams get further before they raise money or hire.
 
 Our reading: the book's economics hold. Growth factors, product/market fit and the founder's changing role do not depend on any technology, and the risk framework matters more when products spread fast. What shifts is where speed comes from: when anyone can build quickly, the advantage moves to distribution, network effects and capital.
 

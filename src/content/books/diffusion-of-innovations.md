@@ -14,7 +14,6 @@ panel: { operator: 3, professor: 5, skeptic: 4, coach: 2, modernist: 4, advocate
 nominated_by: "Public lists (1 of 7)"
 sources:
   - "https://bookshop.org/p/books/diffusion-of-innovations-5th-edition-everett-m-rogers/951236"
-  - "https://www.everand.com/book/225112693/Diffusion-of-Innovations-5th-Edition"
   - "https://toc.uni.li/FLMF019075.pdf"
   - "https://www.simonandschuster.ca/books/Diffusion-of-Innovations-4th-Edition/Everett-M-Rogers/9781451602470"
   - "https://utminers.utep.edu/asinghal/Singhal-2012-%20Ev%20Rogers%20-%20Intercultural%20Life%20-%20IJIR.pdf"
@@ -36,69 +35,69 @@ joe_note: null
 
 ## At a glance
 
-**New ideas spread less on their merits than through people: how others perceive an innovation, who tells whom, and how a community's norms shape the decision decide how fast it travels.**
+**New ideas spread through people: how they perceive an innovation, who tells whom, and the norms of their community set how fast it travels.**
 
 Everett M. Rogers · 1962 · Innovation and Technology · 7-minute read
 
 ## The big idea
 
-Everett Rogers was born in 1931 on a farm near Carroll, Iowa. His father resisted hybrid seed corn for eight years, even though it yielded about a quarter more, until the 1936 drought left the neighbors' hybrid corn standing while the Rogers crop wilted. At Iowa State, where Bryce Ryan and Neal Gross's 1943 study of hybrid corn in two Iowa communities had helped found the field, Rogers took a PhD in rural sociology in 1957. The first edition grew out of his dissertation's literature review and appeared in 1962, while he was teaching at Ohio State. He later taught at Michigan State, Stanford, USC and the University of New Mexico, and died in 2004.
+Everett Rogers was born in 1931 on a farm in Carroll, Iowa. For eight years his father refused to plant hybrid seed corn, though it yielded about 25 percent more, and in the 1936 drought the neighbors' hybrid corn stood tall while the Rogers crop wilted. Rogers earned his PhD at Iowa State in 1957 and turned his dissertation's literature review into the first edition, published by Free Press in 1962 while he taught at Ohio State. He went on to Michigan State, Stanford, USC and the University of New Mexico, and died in 2004.
 
-This summary follows the fifth and last edition (Free Press, 2003). The 1962 book drew on 405 publications; later versions appeared in 1971 (as *Communication of Innovations*, with F. Floyd Shoemaker), 1983 and 1995, and by 2003 Rogers put the count at more than 5,200. The fifth edition runs to more than 550 pages and adds the Internet. Its eleven chapters run from the elements of diffusion to consequences.
+The book synthesizes a whole research field: the publisher's page for the fourth edition describes a critical review of about 5,000 diffusion publications. A 1971 version appeared as *Communication of Innovations*, with F. Floyd Shoemaker. This summary follows the fifth and last edition (2003), a 576-page book that adds how the Internet is changing diffusion. Its argument is that adoption is a social process, and the people around an innovation shape its fate as much as its design does.
 
 ## Key concepts
 
-### 1. Four elements and the S-curve · Transcends
+### 1. How an idea travels · Transcends
 
-Rogers defines diffusion as the process in which an innovation is communicated through certain channels over time among the members of a social system. That sentence holds the four elements: innovation, communication channels, time and social system. An innovation only has to be perceived as new by the people deciding. Plot adopters over time and the cumulative count traces an S: slow at first, then a steep climb as adopters persuade their peers, then a flattening as few holdouts remain. In Ryan and Gross's study, hybrid corn took more than a decade to spread.
+Rogers treats diffusion as a kind of communication. A new idea passes from person to person through some channel, over a stretch of time, inside a particular community. Those four ingredients organize the book. Newness lives in the eye of the adopter: an idea counts as an innovation for anyone who sees it as new, however old it is elsewhere. Count adopters over time and the running total traces an S, slow at first, then steep as adopters persuade their peers, then flat as few holdouts remain. In Bryce Ryan and Neal Gross's study of two Iowa communities, hybrid corn took about thirteen years to reach almost every farmer.
 
-*Why it transcends:* Every new tool, AI assistants included, still has to travel through people, channels and communities over time, and the S still describes the shape.
+*Why it transcends:* AI assistants still travel through people, channels and communities over time, and team by team their uptake still traces the S.
 
-### 2. Five perceived attributes · Transcends
+### 2. Perception sets the pace · Transcends
 
-Rogers argues that five qualities, as people perceive them, explain much of how fast an innovation spreads. Relative advantage is how much better it seems than what it replaces. Compatibility is its fit with existing values, past experience and needs. Complexity is how hard it is to understand and use. Trialability is whether it can be tried on a small scale first. Observability is whether others can see the results. Preventive innovations, whose payoff is a bad thing that does not happen later, have low perceived advantage and spread slowly.
+Rogers argues that how fast an innovation spreads depends on how the people weighing it see it, whatever its engineering merits. He names five perceived attributes that shape the rate of adoption. Two do a lot of work: whether people can test the idea on a small scale before committing, and whether they can watch someone else's results. Rogers's father got the second lesson when the neighbors' hybrid corn survived the drought. The other three weigh the gain over the current way, the fit with existing habits and values, and how hard the thing is to grasp. Because each attribute is a perception, a launch can change it.
 
-*Why it transcends:* The checklist works on any launch, and it explains why a tool that is easy to try but hard to judge spreads in odd ways.
+*Why it transcends:* AI tools score high on the first of those two, since anyone can try one in minutes, and low on the second, since much use is private and answer quality is hard to judge from outside. That gap explains a lot of uneven adoption.
 
 ### 3. The innovation-decision process · Evolves
 
-Iowa State's farm studies of the 1950s described adoption in five stages: awareness, interest, evaluation, trial and adoption. The fifth edition's innovation-decision process names five: knowledge, persuasion, decision, implementation and confirmation. Implementation is where re-invention happens, as users change an innovation to suit themselves, and Rogers insists re-invention is not necessarily bad. Confirmation allows for discontinuance, when people drop an innovation they had adopted. A new section covers how the Internet is changing the process.
+Rogers follows each person from first hearing about an idea to living with it afterward. Iowa State sociologists George Beal and Joe Bohlen had published a five-step farm model in 1957 that ended at adoption. Rogers's process keeps going after the decision. In implementation, people put the idea to work and often re-invent it, bending it to their own needs, and a section of the book defends re-invention. In confirmation, they weigh the choice again, and some reverse it.
 
-*Why it evolves:* An AI assistant can now answer the knowledge questions on demand and help with re-invention, which shortens the early stages but leaves the decision and the doubts afterward with people.
+*Why it evolves:* An AI assistant can answer the early questions on demand and help users re-invent a tool for their own work, which shortens the first steps. The decision and the second thoughts afterward still sit with people.
 
 ### 4. Adopter categories · Evolves
 
-Rogers sorts adopters by innovativeness, how early they adopt relative to others, into five ideal types: venturesome innovators (2.5 percent), respected early adopters (13.5), deliberate early majority (34), skeptical late majority (34) and traditional laggards (16). Rogers ties the split to the normal, bell-shaped distribution of adopters behind the S-curve. Peers look to early adopters. Later writers built on this map: Geoffrey Moore's *Crossing the Chasm* (1991) placed a gap between early adopters and the early majority.
+Rogers sorts adopters into five categories, from innovators to laggards, by innovativeness: how soon a person moves on a new idea relative to the people around them. He treats the categories as ideal types and gives each a precise share of the population, starting with innovators at 2.5 percent and early adopters at 13.5 percent. Les Robinson's widely used summary of the theory calls these figures notional. Geoffrey Moore's *Crossing the Chasm* (1991) built on the map and argued that a chasm separates early adopters from the early majority. Rogers disagreed: he saw innovativeness as continuous, with no sharp breaks between categories.
 
 *Why it evolves:* The categories still help with targeting, but the same person can be an innovator with one AI use and a laggard with another, so the label fits a use better than a person.
 
-### 5. Opinion leaders, homophily and change agents · Evolves
+### 5. Networks carry ideas · Evolves
 
-Ideas move mostly through networks. Opinion leaders are the people others turn to. The book profiles them by their outside contacts, accessibility, status and innovativeness, and shows that how innovative they are depends on their system's norms. Homophily, the degree to which people who interact are similar, makes talk easy but can trap ideas inside a group, and the strength-of-weak-ties theory shows how new information crosses between groups. Change agents, such as extension workers, succeed through client orientation, empathy and credibility, often by working through opinion leaders and aides closer to their clients' status.
+A new idea feels uncertain and risky, so most people wait to see how it works out for someone like themselves. That makes networks the real channel. Opinion leaders are the people a group turns to for advice and example. Rogers's term for the pull between similar people is homophily: it makes talk easy, and the book shows how it can also wall an idea inside one circle, while weaker ties to people who differ carry news across groups. Change agents, such as extension workers, often do best by working through local opinion leaders.
 
-*Why it evolves:* People now ask an AI assistant as well as a colleague, which adds a new kind of adviser but does not replace the trusted peer whose example carries persuasion.
+*Why it evolves:* People now ask an AI assistant as well as a colleague, which adds a new kind of adviser. The trusted peer whose example persuades still carries the decision.
 
 ### 6. Critical mass · Transcends
 
-For interactive innovations such as the fax and the Internet, each adopter's benefit depends on how many others have adopted. Once enough people have adopted, at the critical mass, further adoption becomes self-sustaining. The book covers individual thresholds and strategies for reaching that point.
+Some innovations are only worth having if others have them too. For these interactive innovations, such as the fax and the Internet, each new user adds value for everyone already on board. Past a certain number of adopters, the critical mass, the spread starts to carry itself. Rogers also looks at each person's tipping point for joining and at strategies for reaching critical mass.
 
 *Why it transcends:* Shared conventions inside a team, such as a common way of working with an AI assistant, still need enough people on board before they pay off.
 
 ### 7. Consequences and the pro-innovation bias · Transcends
 
-The book opens with a failure. In the Peruvian village of Los Molinas, a health worker named Nelida spent two years urging its 200 families to boil drinking water. Local hot-and-cold beliefs reserved boiled water for the sick. "Nelida talked to villagers about germ theory, which they could not (and did not need to) understand." Of the 21 families she worked with most intensively, 11 adopted. Rogers names the field's own bias: assuming an innovation should be adopted by all. He sorts consequences as desirable or undesirable, direct or indirect, anticipated or unanticipated. In the steel axes case, women and young men could get steel axes at missions instead of relying on older men for stone axes, which unsettled the elders' authority.
+One of the book's cases is a campaign that failed. In the Peruvian village of Los Molinas, a health worker named Nelida spent two years urging the 200 families to boil their drinking water. She visited 21 families again and again, and 11 took up the habit, about 5 percent of the village. Rogers turns the same scrutiny on his own field and names its pro-innovation bias: the habit of treating every innovation as something everyone ought to take up quickly and unchanged. Rogers sorts consequences along three lines, including anticipated against unanticipated. His steel axes case shows the reach: among Aboriginal Australians, women and young men got steel axes at missions in exchange for work, which broke the older men's hold on the trade in stone axes.
 
-*Why it transcends:* Any AI rollout can produce gains for some and losses for others, and asking about unanticipated, indirect consequences is still the discipline most launches skip.
+*Why it transcends:* Any AI rollout can produce gains for some and losses for others, and asking about indirect, unanticipated consequences is still the discipline most launches skip.
 
 ## The AI-era lens
 
 *AI analysis*
 
-Rogers died before today's AI assistants, so what follows is our reading, applying his framework, not his view. His model fits them unusually well. Relative advantage is easy to show in a demo, and trialability is high: many people can try an assistant in minutes. Observability is the weak spot. Much use happens privately and answer quality is hard to judge from outside, so peers see less than they would of a neighbor's corn.
+Rogers died in 2004, years before today's AI assistants, so this section is our own reading of his framework. His model fits them unusually well. The gain over the old way is easy to show in a demo, and anyone can try an assistant in minutes. Visibility is the weak spot. Much use happens privately and answer quality is hard to judge from outside, so peers see less than they would of a neighbor's corn.
 
-Re-invention is central: users shape these tools through prompts and workflows. The innovation-decision process speeds up at the knowledge stage, while confirmation and discontinuance matter more, since people try a tool, hit a bad answer and drop it.
+Re-invention is central: users shape these tools through prompts and workflows, and the confirmation stage gains weight, since people try a tool, hit a bad answer and drop it.
 
-The consequences chapter may be the most important for AI. Its warnings about pro-innovation bias and about gains flowing to those already ahead apply to any rollout that measures adoption rather than results.
+The book's treatment of consequences may matter most for AI. Its warnings about pro-innovation bias and about gains flowing to those already ahead apply to any rollout that counts adoption and skips results.
 
 Verdict: 4 of 7 key concepts transcend and 3 evolve.
 
@@ -111,7 +110,7 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Find what will speed up or slow down adoption of something you are launching.
 
 ```text
-In "Diffusion of Innovations," Everett Rogers argues that five perceived qualities explain much of how fast an innovation spreads: relative advantage (better than what it replaces), compatibility (fits values, experience and needs), complexity (hard to understand or use), trialability (can be tried small) and observability (others can see the results). Perception matters more than objective quality.
+In "Diffusion of Innovations," Everett Rogers argues that five qualities, as the intended users perceive them, shape how fast an innovation spreads: relative advantage (the gain over what people use now), compatibility (fit with their habits, values and needs), complexity (how hard it is to grasp and use), trialability (whether they can test it small first) and observability (whether they can see other people's results). Because these are perceptions, a launch can change them.
 
 Ask me four questions about the innovation, who it is for and what it replaces. Then score it 1 to 5 on each attribute as those people would see it, name the weakest attribute, and suggest three concrete changes to the product or the launch that would raise it.
 
@@ -123,7 +122,7 @@ Ask me four questions about the innovation, who it is for and what it replaces. 
 Find the opinion leaders and the gaps in your network before you launch.
 
 ```text
-"Diffusion of Innovations" says ideas spread through networks. Opinion leaders, whom peers look to, carry ideas inside a group; homophily (similar people talking to each other) makes talk easy but traps ideas, so new ideas enter through ties to different people. Early adopters, about 13.5 percent of a population, are the respected ones others watch.
+"Diffusion of Innovations" says ideas spread through networks. Opinion leaders, whom peers turn to for advice and example, carry ideas inside a group; homophily (similar people talking mostly to each other) makes talk easy but can trap an idea in one circle, so new ideas cross between groups through weaker ties to people who differ. Early adopters, about 13.5 percent of a population in Rogers's notional figures, are the ones others watch.
 
 Ask me three questions about the group I want to reach and how its members talk to each other. Then name the likely opinion leaders or the traits to look for, show where my idea may get stuck inside one group, and propose a plan to reach early adopters first.
 
@@ -135,9 +134,9 @@ Ask me three questions about the group I want to reach and how its members talk 
 Look for unanticipated effects before a rollout.
 
 ```text
-"Diffusion of Innovations" warns against pro-innovation bias, the assumption that everyone should adopt an innovation, and sorts consequences as desirable or undesirable, direct or indirect, and anticipated or unanticipated. In one case, women and young men could get steel axes at missions instead of relying on older men for stone axes, which unsettled the elders' authority.
+"Diffusion of Innovations" warns against pro-innovation bias, the habit of assuming everyone should adopt an innovation quickly and unchanged, and asks about consequences that are undesirable, indirect or unanticipated. In one case, women and young men could get steel axes at missions in exchange for work, which broke the older men's hold on the stone axe trade.
 
-Ask me four questions about the rollout, who it affects and how power and work are shared now. Then list likely consequences in each category, flag anyone who could lose status or income, and suggest how to measure results rather than adoption alone.
+Ask me four questions about the rollout, who it affects and how power and work are shared now. Then list the likely consequences, marking which are indirect or unanticipated, flag anyone who could lose status or income, and suggest how to measure results as well as adoption.
 
 [paste a description of your rollout here]
 ```
@@ -147,14 +146,14 @@ Ask me four questions about the rollout, who it affects and how power and work a
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my adoption adviser, grounded in Everett Rogers's "Diffusion of Innovations." Core ideas: diffusion is an innovation communicated through channels over time in a social system, and cumulative adoption follows an S-curve; five perceived attributes (relative advantage, compatibility, complexity, trialability, observability) drive the rate of adoption; people move through knowledge, persuasion, decision, implementation and confirmation, and re-invent what they adopt; opinion leaders and early adopters carry ideas through networks, while homophily can trap them; interactive innovations need critical mass; consequences can be undesirable, indirect and unanticipated, so beware pro-innovation bias.
+You are my adoption adviser, grounded in Everett Rogers's "Diffusion of Innovations." Core ideas: an innovation spreads by passing through channels between people over time within a community, and cumulative adoption follows an S-curve; five perceived attributes, including trialability and observability, set the rate of adoption; each person moves from first hearing of an idea to deciding, putting it to use (often re-inventing it) and confirming or reversing the choice; opinion leaders and early adopters carry ideas through networks, while homophily can trap them; interactive innovations need critical mass; consequences can be undesirable, indirect and unanticipated, so watch for pro-innovation bias.
 
-When I bring you a launch or a change: ask how the intended users perceive it, who they listen to, what stage they are in, and who could lose from it. Keep a running note in this project of the innovations we're tracking, their attribute scores, the opinion leaders we've identified and the consequences we're watching.
+When I bring you a launch or a change: ask how the intended users perceive it, who they listen to, where they are in their decision, and who could lose from it. Keep a running note in this project of the innovations we're tracking, their attribute scores, the opinion leaders we've identified and the consequences we're watching.
 ```
 
 ## Critiques and caveats
 
-Rogers raised the main criticisms himself: pro-innovation bias, an individual-blame bias that faults adopters rather than systems, reliance on people's recall of when they adopted, and neglect of equality. In a 1996 talk published by Arvind Singhal and Sweety Law, he admitted he had seldom looked at resistance to innovations. Critics such as Silvio Waisbord have faulted diffusion work for treating communication as top-down transmission of expert knowledge, and the management scholar Eric Abrahamson (1991) asked why inefficient innovations spread while efficient ones are rejected. The adopter percentages are notional, as Les Robinson's widely used summary of the theory notes. Some cases have been revisited: the anthropologist John Taylor's follow-up, "Goods and Gods," found totemic beliefs still alive at Edward River decades later, contrary to Lauriston Sharp's prediction that the steel axe would bring them down.
+Rogers raised several criticisms himself, in a section on his field's biases: pro-innovation bias, an individual-blame bias that holds adopters responsible for failures a system may cause, reliance on people's memory of when they adopted, and neglect of equality. In a 1996 talk published by Arvind Singhal and Sweety Law, he admitted he had seldom studied resistance to innovations. Silvio Waisbord (2008) faults modernization and diffusion approaches for treating communities as passive recipients of plans drawn up by outside experts. Eric Abrahamson (1991) asked why inefficient innovations spread while efficient ones get rejected. And John Taylor's follow-up study at Edward River found totemic beliefs still alive, contrary to Lauriston Sharp's prediction that steel axes would bring them down.
 
 ## Read it or skip it
 
@@ -168,7 +167,7 @@ Rogers raised the main criticisms himself: pro-innovation bias, an individual-bl
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-11-27 by a separate review pass. The check corrected the study counts, swapped a fourth-edition quote for the fifth edition's wording and tightened two case studies. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-18 by a separate review pass. This pass confirmed the biography, the Los Molinas figures, the adopter percentages and each critique against the listed sources, cut unconfirmed edition years, and corrected Beal and Bohlen's affiliation and the wording of the Waisbord critique. The scoring pass then cut a detail about local beliefs on boiled water and a claim about how the book opens, which no listed source confirmed. Not a substitute for reading the book.
 
 ## How it made the list
 
