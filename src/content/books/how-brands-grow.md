@@ -26,9 +26,7 @@ sources:
   - "https://medium.com/comms-planning/what-you-dont-know-about-your-competitors-1e9a3e6d497"
   - "https://contagious.com/iq/article/how-brands-grow"
   - "https://sharley.substack.com/p/summary-how-brands-grow-by-byron"
-  - "https://www.supersummary.com/how-brands-grow/summary/"
   - "https://srh.agency/understanding-ford-chevy-owners-insights-for-customers/"
-  - "https://www.goodreads.com/notes/44655994-how-brands-grow/59656628-rudro-mukherjee?page=2"
   - "https://winzarh.github.io/Breakthrough_Business_Intelligence/How_Brands_Grow_Part_1.html"
   - "https://www.marketingweek.com/?p=679992"
   - "https://www.marketingscience.info/mark-ritson-we-should-thank-byron-sharp-not-attack-him/"
@@ -44,57 +42,57 @@ joe_note: null
 
 ## At a glance
 
-**Brands grow mainly by winning more buyers, most of them light and occasional, so the job is to be easy to notice and easy to buy, not to deepen loyalty or chase meaningful difference.**
+**Brands grow mainly by winning more buyers, most of them light and occasional, so marketing's job is to help every buyer in the category spot it, remember it and buy it.**
 
 Byron Sharp · 2010 · Marketing and Brand · 7-minute read
 
 ## The big idea
 
-Byron Sharp, born in New Zealand, has led the Ehrenberg-Bass Institute for Marketing Science in Adelaide since it began in 1995 as the Marketing Science Centre; it took its current name in 2005. That name honors Frank Bass and Andrew Ehrenberg, whose studies of consumer purchase data from the late 1950s onward found that buying follows regular, predictable patterns. Oxford University Press published the book in 2010 under Sharp's name, though institute colleagues wrote some chapters, such as John Dawes and John Scriven on price promotions.
+Byron Sharp, born in New Zealand, has directed the Ehrenberg-Bass Institute for Marketing Science in Adelaide since it was set up in 1995 as the Marketing Science Centre; it took its present name in 2005. The name honors Andrew Ehrenberg, whose 1959 paper on the pattern of consumer purchases showed that buying can be modeled, and Frank Bass, known for his model of how new products spread. Oxford University Press published the book in 2010 under Sharp's name, with chapters by institute colleagues such as John Dawes and John Scriven, who wrote on price promotions.
 
-The book's charge is that marketing runs on beliefs nobody has tested, which it likens to medieval bloodletting. In their place it offers empirical "laws" found to hold across conditions, countries and decades. Thirteen chapters take on the usual questions: who the customers are, who the real competitors are, whether consumers are committed, what advertising, price promotions and loyalty programs actually do. It ends on mental and physical availability and a short list of rules.
+The charge is that marketers act on beliefs nobody has tested, much as medicine once trusted bloodletting. In their place the book sets out empirical "laws" drawn from decades of purchase data: patterns in who buys a brand, how often, and what else they buy. Those patterns drive its verdicts on targeting, loyalty, differentiation, advertising and discounts. The book ends with practical rules for making a brand easy to think of and easy to buy.
 
 ## Key concepts
 
 ### 1. Double Jeopardy: growth comes from penetration · Transcends
 
-The book's anchor is a law Ehrenberg described: smaller brands have far fewer buyers, and those buyers are also slightly less loyal. Small brands are hit twice; big ones benefit twice. Loyalty figures such as purchase frequency vary only a little between rival brands, while the number of buyers varies enormously. So a brand with low sales almost always has a penetration problem, not a loyalty problem. Sharp applies the same logic to losing customers: big brands lose more buyers in absolute numbers but gain more too, which is why he doubts that retention is the cheaper road to growth.
+The book's anchor is the Double Jeopardy law: smaller brands have far fewer buyers, and those buyers are also slightly less loyal. Small brands are hit twice; big ones benefit twice. Loyalty measures such as how often people buy differ only a little between rival brands, while the number of buyers differs enormously. So when a brand's sales are low, the cause is almost always too few buyers. A plan to grow by making existing customers more devoted is working the weaker lever.
 
 *Why it transcends:* The pattern comes from how people buy in crowded markets, and nothing about new media or tools has made a small brand's buyers more loyal than a big brand's.
 
 ### 2. Light buyers matter most · Transcends
 
-Most of a brand's buyers buy it rarely. The familiar claim that 20 percent of customers deliver 80 percent of sales does not hold up in the data the book reports: the top fifth bring in something like half to 60 percent. The heavy buyers also do not stay heavy. Under what the book calls the law of buyer moderation, heavy buyers tend to drift lighter next period and light buyers heavier, so targeting today's best customers chases a group that will shrink on its own. Light buyers also favor the market leader, which the book calls the natural monopoly law.
+Most of a brand's buyers buy it rarely. The familiar claim that 20 percent of customers deliver 80 percent of sales fails in the data the book reports, where the top fifth bring in slightly more than half. The heavy buyers also do not stay heavy. Under what the book calls the law of buyer moderation, heavy buyers tend to drift lighter next period and light buyers heavier, so targeting today's best customers chases a group that will shrink on its own. Light buyers also favor the market leader, which the book calls the natural monopoly law.
 
-*Why it transcends:* Data on who buys more often is now everywhere, which makes the heavy-buyer trap easier to fall into, not less real.
+*Why it transcends:* AI tools now rank customers by value at the push of a button, which makes the heavy-buyer trap easier to fall into; the drift of heavy buyers toward the middle still happens whatever the ranking says.
 
 ### 3. Duplication of purchase: who you really compete with · Transcends
 
-Under the duplication of purchase law, brands share their customers with other brands in line with those brands' size: every brand shares a lot of its buyers with big brands and few with small ones. Sharp extends this to buyer profiles: rival brands' customers look alike. A 1959 study by Franklin B. Evans found the personality and demographic profiles of Ford and Chevrolet owners essentially identical, a result later work kept confirming.
+Under the duplication of purchase law, how many customers two brands have in common depends on how big the other brand is: every brand overlaps heavily with the big brands and only a little with the small ones. Sharp extends this to buyer profiles: rival brands' customers look alike. A 1959 study by Franklin B. Evans could find almost no difference in personality or demographics between people who bought Fords and people who bought Chevrolets, and later work kept finding the same.
 
 *Why it transcends:* It replaces guesses about rivals with a check anyone can run on purchase data, and that check does not depend on any channel.
 
 ### 4. Mental and physical availability · Evolves
 
-If loyalty and differentiation are weaker levers than marketers assume, what drives growth? Sharp's answer is availability. Mental availability is the chance a buyer notices or thinks of the brand in a buying situation. Physical availability is how easy the brand is to find and buy, which takes broad and deep distribution. His closing rules follow from this: reach all buyers of the category, make the brand easy to buy, get noticed, refresh and build memory structures, use distinctive assets, stay consistent while staying fresh, and give buyers no reason to reject the brand.
+If loyalty and differentiation are weaker levers than marketers assume, what drives growth? Sharp's answer is availability, in two forms. Mental availability is about memory: how readily the brand springs to mind, and gets spotted, at the moment someone is about to buy in the category. Physical availability is about the store and the screen: how easy the brand is to find and buy, which depends on distribution that is both wide and deep. The book closes with a short set of rules that turn these two ideas into habits, from reaching every buyer in the category to keeping the brand's look consistent over the years.
 
 *Why it evolves:* The two availabilities still decide sales, but more buying now starts with an AI assistant's short list, a new place where a brand can be present or missing.
 
 ### 5. Distinctiveness over differentiation · Evolves
 
-The most argued-over chapter says buyers seldom see much difference between competing brands, and they buy without needing to. In the book's words, "Rather than striving for meaningful, perceived differentiation, marketers should seek meaningless distinctiveness." Distinctive assets such as colors, logos, packaging, sounds and taglines help a brand get noticed and recognized, and they build up only through consistent use over time.
+One of the book's most debated claims is that buyers seldom see much difference between competing brands, and they buy without needing to. In the book's words, "Rather than striving for meaningful, perceived differentiation, marketers should seek meaningless distinctiveness." Distinctive assets such as colors, logos, packaging, sounds and taglines help a brand get noticed and recognized, and they build up only through consistent use over time.
 
 *Why it evolves:* Recognizable cues still matter on a shelf or screen, but an AI assistant comparing products reads claims and reviews rather than colors, so some real reason to choose a brand may count for more.
 
 ### 6. Reach everyone, and advertising refreshes memory · Evolves
 
-Sharp argues against the craft advice to target a loyal niche. Advertising works less by persuading and more by refreshing the memories that make a brand come to mind, so it works best when it reaches as many category buyers as possible, especially light buyers and non-buyers of the brand. The book takes on Philip Kotler and others who called mass marketing old-fashioned and favored loyal, heavier buyers, and rejects the emotional bonds of Kevin Roberts' *Lovemarks*.
+Sharp argues against the craft advice to target a loyal niche. In his account, advertising's main work is refreshing and building the memories that bring a brand to mind, so it does best when it reaches as many category buyers as possible, especially light buyers and people who have not bought the brand. The book takes on Philip Kotler and others who called mass marketing old-fashioned and favored loyal, heavier buyers, and rejects the emotional bonds of Kevin Roberts' *Lovemarks*.
 
 *Why it evolves:* The case for reach still stands, but digital ad platforms optimized for clicks tend to narrow reach, so buying reach now takes deliberate choices the book did not have to spell out.
 
 ### 7. Promotions and loyalty programs rarely grow brands · Transcends
 
-Price promotions give a quick spike in sales that ends when the discount does. Almost everyone who buys on promotion has bought the brand before, so discounts mostly reward existing buyers and pull purchases forward. Loyalty programs, which the book's chapter title says don't work, skew toward the brand's existing, heavier buyers and leave light buyers and non-buyers largely untouched, so their effect is slight.
+Price promotions give a quick spike in sales that ends when the discount does. The people who buy on promotion are mostly people who have bought the brand before, so discounts largely reward existing buyers and borrow sales from later weeks. Loyalty programs, which the book's chapter title says don't work, skew toward the brand's existing, heavier buyers and leave light buyers and non-buyers largely untouched, so their effect is slight.
 
 *Why it transcends:* Personalized offers can now be targeted with great precision, but they still mostly reach people who would have bought anyway.
 
@@ -104,7 +102,7 @@ Price promotions give a quick spike in sales that ends when the discount does. A
 
 This section is our own reading. Sharp has spoken about AI separately: in a long November 2026 interview with the French site La Réclame, he said most senior marketers he talks to do not think it is that big a deal, repeated his earlier line "No one is going to use AI to decide which brand of frozen peas to buy," reasoned that even a shopping robot would come back with the brands people already like, and saw the biggest threat falling on paid search. He also warned that ad algorithms set to chase clicks or conversions deliver far less reach. Nothing below is credited to him.
 
-The laws are about how people buy, and the book's best defense is that they held across categories and decades. That gives them a good chance of holding as buying moves partly into AI assistants. What changes is availability. An assistant answering "which one should I buy?" becomes a new gatekeeper, closer to a shelf than to an ad, and a brand that is widely sold, widely discussed and easy to describe is easier for it to surface. Distinctive colors and jingles do less work in that answer; plain, checkable facts do more.
+The laws are about how people buy, and the book's best defense is that they held across categories and decades. That gives them a good chance of holding as buying moves partly into AI assistants. What changes is availability. An assistant asked to recommend a product becomes a new gatekeeper, closer to a shelf than to an ad, and a brand that is widely sold, widely discussed and easy to describe is easier for it to surface. Distinctive colors and jingles do less work in that answer; plain, checkable facts do more.
 
 Verdict: 4 of 7 key concepts transcend and 3 evolve. None expire.
 
@@ -117,7 +115,7 @@ Copy a prompt into your AI assistant. Each prompt carries the book's key ideas, 
 Find out whether your growth problem is too few buyers or too little loyalty.
 
 ```text
-In "How Brands Grow," Byron Sharp argues from decades of buying data that brands grow mainly by adding buyers (penetration). Under the Double Jeopardy law, small brands have fewer buyers who are also slightly less loyal, so low sales are usually a penetration problem. Most buyers are light, heavy buyers drift lighter over time, and the top 20 percent of buyers bring in roughly half to 60 percent of sales, not 80.
+In "How Brands Grow," Byron Sharp argues from decades of buying data that brands grow mainly by adding buyers (penetration). Under the Double Jeopardy law, small brands have fewer buyers who are also slightly less loyal, so low sales are usually a penetration problem. Most buyers are light, heavy buyers drift lighter over time, and the top 20 percent of buyers bring in slightly more than half of sales, well short of the 80 percent often claimed.
 
 Ask me 5 questions about my category, my brand's size, my buyer numbers and how often they buy. Then compare my figures with what these patterns would predict, say whether my problem looks like penetration or loyalty, and suggest two ways to reach more light buyers and non-buyers.
 
@@ -129,7 +127,7 @@ Ask me 5 questions about my category, my brand's size, my buyer numbers and how 
 Check how easy your brand is to think of and to buy.
 
 ```text
-"How Brands Grow" by Byron Sharp says the key marketing task is making a brand easy to buy. Mental availability is the chance a buyer notices or thinks of the brand in a buying situation; physical availability is how easy it is to find and buy. His rules: reach all category buyers, be easy to buy, get noticed, refresh memory structures, use distinctive assets, stay consistent but fresh, give no reason to reject the brand.
+"How Brands Grow" by Byron Sharp says the key marketing task is making a brand easy to buy. Mental availability is how readily the brand comes to mind and gets noticed when someone is about to buy in the category; physical availability means the brand is easy to find and purchase, through wide and deep distribution. Growth comes from reaching all buyers of the category, including light buyers and non-buyers, with consistent, recognizable branding.
 
 Ask me 5 questions about where and how people buy in my category, including whether they ask an AI assistant. Then score my brand on mental and physical availability, name the biggest gaps, and suggest the three fixes with the widest reach.
 
@@ -160,7 +158,7 @@ When I bring a plan, a campaign or a target audience, ask what evidence supports
 
 ## Critiques and caveats
 
-Peter Reeves of Salford Business School, reviewing the book, praised it but noted that it leaves out the statistical procedures and that its positivist "laws" may cause discomfort for scholars outside marketing science. Around the turn of 2017, Marie Oldham of VCCP Media argued in *Campaign* that many winning brands break Sharp's rules, saying half of the 39 winning IPA Effectiveness Awards cases for 2016 showed clear targeting. Mark Ritson, a supporter, replied in *Marketing Week* in January 2017 that Sharp's rules might need revising but that marketers should thank him. The strongest attack came in October 2024 from Felipe Thomaz of Oxford's Saïd Business School, who argued the book describes how big brands keep share, not how they gain it, since Ehrenberg's models assume stable markets, and who reported that across more than 1,000 campaigns, reach-optimized plans averaged a business lift under 2 percent.
+Peter Reeves of Salford Business School praised the book but found it a demanding read and warned that its positivist "laws" may sit uneasily with scholars outside marketing science. In January 2017, after Marie Oldham of VCCP Media argued in *Campaign* that half of the 2016 IPA Effectiveness winners, 39 cases in all, used clear targeting, Mark Ritson granted in *Marketing Week* that Sharp's rules invite challenge and revision, yet said marketers owe him thanks. In October 2024 Felipe Thomaz of Oxford's Saïd Business School said the title misleads, since Ehrenberg's models assume stable markets, and reported that, in his study of more than 1,000 campaigns, plans built for reach averaged under 2 percent business lift.
 
 ## Read it or skip it
 
@@ -176,7 +174,7 @@ Peter Reeves of Salford Business School, reviewing the book, praised it but note
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-14 by a separate review pass. The check confirmed the laws, figures, rules and critiques, and corrected the institute's history, the Kotler and Reeves points, Sharp's AI remarks and the reach figure, and cut a claim about market partitions it could not confirm. Confidence is medium because the book is in copyright and no full text was checked: the content rests on the publisher's pages and table of contents, Ehrenberg-Bass and university pages, a published academic review, reading notes with page references, published summaries and press coverage of the debate. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-19 by a separate review pass. This pass confirmed the institute's history, the top-fifth sales figure, the promotion findings, Sharp's AI remarks and the three critiques against the listed pages, corrected Marie Oldham's employer to VCCP Media, and reworded three passages that tracked a source too closely. Confidence is medium because the book is in copyright and no full text was checked. Not a substitute for reading the book.
 
 ## How it made the list
 

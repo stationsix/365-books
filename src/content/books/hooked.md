@@ -25,22 +25,16 @@ sources:
   - "https://en.wikipedia.org/wiki/Product_Hunt"
   - "https://fs.blog/2014/03/hooked/"
   - "https://visme.co/blog/hooked-book/"
-  - "https://www.mindtools.com/aapqtdb/the-hook-model-of-behavioral-design/"
-  - "https://www.supersummary.com/hooked/summary/"
-  - "https://www.supersummary.com/hooked/important-quotes/"
   - "https://www.goodreads.com/notes/22919017-hooked/85286898-ashok"
   - "https://www.goodreads.com/notes/22919017-hooked/13711413-gary-thaller?page=2"
   - "https://www.nirandfar.com/tag/matrix"
   - "https://www.nirandfar.com/hooking-users-in-3-steps/"
-  - "https://www.shortform.com/blog/hooked-loop/"
-  - "https://www.shortform.com/blog/hooked-investment/"
-  - "https://www.shortform.com/blog/hooked-model-examples/"
+  - "https://www.nirandfar.com/the-art-of-manipulation/"
   - "https://techcrunch.com/?p=1008756"
   - "https://www.technologyreview.com/2015/03/23/249095/compulsive-behavior-sells/"
   - "https://tech-human.squarespace.com/resource-bank/hooked-by-nir-eyal"
   - "https://axbom.com/nir-eyal-habit-danger/"
   - "https://theweek.com/articles/737813/how-silicon-valley-hooks"
-  - "https://pipedot.org/4SSDR"
   - "https://www.penguinrandomhouse.com/books/234876/the-attention-merchants-by-tim-wu/9780804170048/"
 joe_read: null
 joe_rating: null
@@ -55,51 +49,51 @@ Nir Eyal with Ryan Hoover · 2014 · Marketing and Brand · 7-minute read
 
 ## The big idea
 
-Nir Eyal worked in video gaming and advertising; after a Stanford MBA in 2008 he co-founded a company that placed ads on Facebook, which got him interested in user psychology. He then consulted on product design and taught at Stanford's business school and its design school. A shorter self-published version came out first, around the turn of 2014, and Portfolio published the revised edition, with a new case study, in November 2014. Ryan Hoover, who founded Product Hunt in 2013, is credited as editor.
+After finishing his Stanford MBA in 2008, Nir Eyal and fellow students started a company that placed ads on Facebook, and that work turned his attention to user psychology. He went on to consult on product design and to teach at Stanford's business school and its design school. A shorter self-published version came out around the turn of 2014, and Portfolio published a revised edition, with a new case study, in November 2014. Ryan Hoover, who founded Product Hunt in November 2013, edited it.
 
-Eyal's starting claim is that habits are a business asset: a product used out of habit brings people back unprompted, without paying to advertise to them each time. He takes habits to be automatic behaviors triggered by situational cues, and argues that the most engaging products are built around a four-step cycle he calls the Hook Model. A chapter on each step is followed by ethics, a case study of the YouVersion Bible app and a habit-testing method.
+The book starts from a business premise: a product people use by habit brings them back on their own, so the company pays less to win each visit. Eyal reads habits as behaviors that run on cues, close to autopilot, and claims the stickiest products share one repeating cycle with four steps, the Hook Model. He then weighs the ethics of using it and tests the model on the YouVersion Bible app.
 
 ## Key concepts
 
 ### 1. The Habit Zone · Evolves
 
-Not every product needs to form a habit, Eyal argues, and the ones that do sit in what he calls the Habit Zone: a behavior done often enough, with enough perceived usefulness over the alternatives, that it becomes automatic. Google is the example of frequency: rival search engines are not much worse, but people search so often that the habit makes Google the default. Amazon is used less often, but its perceived utility is high. He also separates vitamins, nice to have, from painkillers, which relieve an obvious need, and says habit-forming products often start as vitamins and become painkillers through use.
+Eyal argues that only some products need to become habits, and he sorts them on two axes: how often the behavior happens and how useful it seems next to the alternatives. A product high enough on both lands in his Habit Zone, where use turns automatic. Google shows the pull of frequency: comparable search engines such as Bing struggle because people search so often that Google became the default. He also contrasts vitamins, nice to have, with painkillers, which relieve an obvious need, and notes that habit-forming products often start as the first and turn into the second through repeated use.
 
-*Why it evolves:* Frequency and usefulness still decide what becomes a default, but an AI assistant can now sit between the user and many products, so the habit may form around the assistant rather than the brand.
+*Why it evolves:* Frequency and usefulness still decide what becomes a default, but an AI assistant can now sit between the user and many products, so the habit may attach to the assistant, with the brand one step behind it.
 
 ### 2. From external to internal triggers · Transcends
 
-A trigger starts the behavior. External triggers carry information about what to do next: an email, a link, an app icon, a notification. The goal is to move users to internal triggers, where a feeling prompts the behavior with no outside nudge. Negative emotions are the strongest: boredom and loneliness send people to Facebook or Twitter for instant connection. In the book's words, "Internal triggers tell the user what to do next through associations stored in the user's memory." The design task is to know which pain the product relieves and to be there when it hits.
+Every cycle starts with a trigger. External triggers, such as an email, a link or an app icon, prompt the next step from outside the person. Eyal's aim is to move people to internal triggers, where a feeling alone sets off the behavior. Negative emotions work hardest: boredom and loneliness send people to Facebook or Twitter for quick connection. In the book's words, "Internal triggers tell the user what to do next through associations stored in the user's memory." The design task is to know which discomfort the product eases and to be at hand the moment it arrives.
 
 *Why it transcends:* Every product, AI tools included, still competes to become the automatic answer to a feeling.
 
 ### 3. Action: make it easier than thinking · Transcends
 
-For the action step Eyal borrows B. J. Fogg's Behavior Model: a behavior happens when motivation, ability and a trigger are present at the same time. Since raising motivation is hard and costly, he puts the weight on ability, meaning simplicity. Fogg's six elements of simplicity are time, money, physical effort, mental effort, social acceptability and how far the action departs from routine, and the scarcest of these at the moment decides whether the action happens.
+For the action step Eyal borrows the Behavior Model of Stanford's B. J. Fogg: a behavior happens when motivation, ability and a trigger arrive together, and it fails if any one is missing. Raising motivation is slow and costly, so Eyal puts the weight on ability, which he treats as simplicity. He names six factors that make an action simple, among them time, money and mental effort.
 
 *Why it transcends:* Removing steps remains the most reliable way to change behavior, and a typed or spoken request to an assistant is the furthest that idea has gone.
 
-### 4. Variable rewards: the tribe, the hunt and the self · Evolves
+### 4. Variable rewards of tribe, hunt and self · Evolves
 
-A reward that varies keeps people coming back where a predictable one does not; slot machines and lotteries are the classic cases. Eyal sorts variable rewards into three types. Rewards of the tribe are social, such as likes and comments. Rewards of the hunt are the search for resources and information, as in hunting for a deal. Rewards of the self are mastery and completion, as in finishing a puzzle or a lesson. He warns that variable rewards are no magic fairy dust: they must fit why the user came, which is why Mahalo's cash payments for answers failed while Quora's upvotes worked.
+Rewards that change from one visit to the next pull people back harder than predictable ones; slot machines and lotteries are the classic cases. Eyal groups them into three kinds. Rewards of the tribe come from other people, such as likes and comments. Rewards of the hunt come from the chase itself, as when someone scrolls for a deal or a useful answer. Rewards of the self come from mastery and finishing, as in clearing a puzzle. He warns that variability alone does not build a habit: a reward has to fit why the user came, which is why Mahalo's cash payments for answers flopped while Quora's upvotes took off.
 
 *Why it evolves:* Generated feeds and chat replies can vary without end, which makes the tool far stronger and the ethical stakes higher than when the book was written.
 
 ### 5. Investment and stored value · Evolves
 
-The last step asks the user to put something in after the reward: time, data, effort, social capital or money. Eyal draws on research showing that people value what they have worked on, the IKEA effect among it, and says the product should improve with use, storing value as content, data, followers, reputation or skill. Investment also loads the next trigger, so that what the user put in brings them back. He advises asking for small amounts of work, staged over time, after the reward rather than before.
+The last step asks the user to put something into the product after the reward. Eyal cites Dan Ariely's IKEA effect, the finding that a little of our own labor raises what we think a thing is worth. Each investment stores value that makes the product better the more it is used, and it sets up the next trigger. In the Bible app, highlighting, bookmarking, commenting and sharing are that investment: the more a reader marks up, the more the app holds that is theirs.
 
 *Why it evolves:* An assistant that remembers your history is stored value at its strongest, which raises the switching cost and the question of who owns that memory.
 
 ### 6. The Manipulation Matrix · Evolves
 
-Eyal faces the charge of manipulation directly and gives makers a test. He warns, "If used irresponsibly, bad habits can quickly degenerate into mindless, zombielike addictions." The matrix asks two questions: would I use this product myself, and does it materially improve users' lives? A yes to both makes you a facilitator. Believing it helps users without using it yourself makes you a peddler; using it yourself without claiming it helps makes you an entertainer. Answering no to both makes you a dealer, which Eyal treats as exploitation. In a 2014 TechCrunch essay he went further, arguing that companies with usage data should spot addicted users and step in.
+Eyal accepts that consumer tech companies are in the business of persuading people, and he gives makers a test for their own work, first sketched in a 2012 essay. His Manipulation Matrix crosses two judgments: whether the maker would use the product, and whether it makes users' lives meaningfully better. A maker who can say yes to both is a facilitator of healthy habits. One who can say yes to neither is a dealer, which Eyal calls exploitation. The two mixed corners hold makers who believe in a product they skip and makers who enjoy a product without claiming it helps. In a 2014 TechCrunch essay he went further, arguing that companies that can see overuse in their data carry a social responsibility to spot addicted users and step in.
 
 *Why it evolves:* The questions are a fair start, but a test makers grade themselves is weak when products that talk back can shape feelings at scale.
 
 ### 7. Habit Testing · Transcends
 
-Eyal closes with a method for checking whether a habit has formed. First identify: who are the product's habitual users? Then codify: find the steps those devoted users shared that turned them into regulars. Then modify: change the product to move more users down that path, and test again. The Bible app case shows the full loop: daily verse notifications, the Bible chunked into small reading plans, a calendar ticked off for each day read, and highlights and notes users invest in.
+The book ends with a way to check whether a habit has formed, which Eyal first set out in a 2012 essay. A team finds its devoted users, works out the sequence of actions those users had in common on the way to becoming regulars, then changes the product to steer newcomers down the same path and measures again. In that post he suggested that devotion among about 5 percent of users is a sound first benchmark, and pointed to Twitter, which found that new users who followed enough accounts were far more likely to stay.
 
 *Why it transcends:* Studying the users who already return, then designing for the path they took, is sound practice for any product, with or without AI.
 
@@ -136,7 +130,7 @@ Ask me 4 questions about my users, the pain my product relieves and how often th
 Test whether a habit you are designing helps the people who will form it.
 
 ```text
-"Hooked" by Nir Eyal gives makers two questions: would I use this product myself, and does it materially improve users' lives? Yes to both is a facilitator; helping users without using it yourself is a peddler; using it without claiming it helps is an entertainer; no to both is a dealer. Critics note that makers grading themselves is a weak test.
+Nir Eyal's Manipulation Matrix in "Hooked" asks makers two things: would they use the product themselves, and does it make users' lives meaningfully better? Yes to both makes a facilitator; no to both makes a dealer, which Eyal calls exploitation; the mixed corners hold makers who believe in a product they skip, or enjoy one without claiming it helps. Critics note that makers grading themselves is a weak test.
 
 Ask me 5 questions about who uses my product, how often, and what changes in their lives. Then place me on the matrix, list the evidence for and against that placement, say what outside evidence I would need to be sure, and suggest one safeguard for users who overuse it.
 
@@ -148,7 +142,7 @@ Ask me 5 questions about who uses my product, how often, and what changes in the
 Find your habitual users and the path that made them regulars.
 
 ```text
-In "Hooked," Nir Eyal's Habit Testing has three steps: identify (who are the habitual users, and how often should a regular use the product?), codify (what steps did those users take to become regulars?) and modify (change the product to move more users down that path, then test again).
+In "Hooked," Nir Eyal's Habit Testing is a loop: find your devoted users and decide how often a regular should use the product, work out the actions those users shared on the way to becoming regulars, then change the product to move newcomers down that path and measure again.
 
 Ask me 4 questions about my product and the data I have. Then define what a habitual user looks like for my product, list the analyses I should run to find their path, and propose three experiments to move new users toward it.
 
@@ -160,18 +154,18 @@ Ask me 4 questions about my product and the data I have. Then define what a habi
 Paste this into a project or the custom instructions in your AI tool to keep working with the book's ideas over time.
 
 ```text
-You are my product habits adviser, grounded in Nir Eyal's "Hooked." Core ideas: habits form when a behavior is frequent and useful enough (the Habit Zone); triggers move from external prompts to internal feelings; actions should be as simple as possible, since behavior needs motivation, ability and a trigger at once; variable rewards come from the tribe, the hunt and the self, and must fit why the user came; investment stores value and loads the next trigger; and every maker should run the Manipulation Matrix, asking whether they would use the product and whether it improves users' lives.
+You are my product habits adviser, grounded in Nir Eyal's "Hooked." Core ideas: habits form when a behavior is frequent and useful enough (the Habit Zone); triggers move from external prompts to internal feelings; actions should be as simple as possible, since behavior needs motivation, ability and a trigger at once; variable rewards come from other people (the tribe), from searching (the hunt) and from mastery (the self), and must fit why the user came; investment stores value and loads the next trigger; and every maker should run the Manipulation Matrix on their own work.
 
-When I bring a feature, notification or engagement plan, ask what pain it relieves and how often users should return, then check it against the four steps. Flag any tactic that would put me in the peddler, entertainer or dealer quadrant, and push me for outside evidence that users benefit. Keep a running note in this project of my habitual-user definition, my experiments and their results.
+When I bring a feature, notification or engagement plan, ask what pain it relieves and how often users should return, then check it against the four steps. Flag any tactic that falls short of the facilitator corner of the matrix, and push me for outside evidence that users benefit. Keep a running note in this project of my habitual-user definition, my experiments and their results.
 ```
 
 ## Critiques and caveats
 
-The main worry: a method for building habits is also a description of how apps capture attention. Designer Per Axbom, writing in 2019, argued that the Manipulation Matrix is not a valid ethical test, since makers grading themselves are poorly placed to judge harm to others, and that Eyal's later *Indistractable* puts too much responsibility on users. Jonathan Ebsworth of TechHuman (2020) found the ethics too thin and read the Bible app case as implying that good ends justify manipulation. A 2017 *Guardian* feature, reprinted in *The Week*, noted that Eyal taught a course on habit-forming design while an outlet timer cut off his own home internet each day. For the wider context, read it with Tim Wu's *The Attention Merchants* (2016), a history of capturing attention and selling it to advertisers. Eyal's own reply is *Indistractable* (2019), written for users, which James Williams, reviewing it in *The Guardian*, said let tech off the hook. On evidence, Eyal told *MIT Technology Review* in 2015 that he does no original research; the book builds on others' studies and his consulting.
+The main worry is that a method for building habits doubles as a manual for capturing attention. Designer Per Axbom (2019) rejects the Manipulation Matrix as an ethics test, since he does not judge harm by asking whether he would use a product himself, and finds that Eyal's later *Indistractable* leaves too much of the burden on users. Jonathan Ebsworth of TechHuman (2020) calls the book's ethics slightly naive and reads the Bible app case as good ends excusing manipulation. A *Guardian* feature, excerpted in *The Week* in 2017, noted that Eyal sold a course on habit-forming design while a timer cut off his own home internet each day. On evidence, Eyal told *MIT Technology Review* in 2015 that he does no original research.
 
 ## Read it or skip it
 
-**Read the full book** if you design, build or market a digital product and want a clear model of why people come back, plus a set of questions to test your own design, ethics included. **Skip it** if you want the debate over the attention economy rather than a method; start with *The Attention Merchants* instead.
+**Read the full book** if you design, build or market a digital product and want a clear model of why people come back, plus a set of questions to test your own design, ethics included. **Skip it** if what you want is the debate over the attention economy; for that, start with *The Attention Merchants*.
 
 ## Related books
 
@@ -183,7 +177,7 @@ The main worry: a method for building habits is also a description of how apps c
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-14 by a separate review pass. The check confirmed the model, the matrix and the critiques, cut a 2016 Eyal interview on chat bots from the AI-era lens as not about AI, and corrected a few examples and attributions. Confidence is medium because the book is in copyright and no full text was checked: the content rests on the publisher's pages, an excerpt published by Stanford, Eyal's own essays and interviews, reader highlights, reviews and published summaries. The year is that of the Portfolio first edition (November 2014); a shorter self-published version came first, listed by booksellers as December 2013 and by *MIT Technology Review* as January 2014. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-19 by a separate review pass. That pass confirmed the remaining claims against the listed sources, cut an unconfirmed quote, the video-games detail and a list of what users invest, and corrected the wording of Eyal's 2014 TechCrunch argument. Confidence is medium because no full text of the book was checked. The scoring pass then corrected when Eyal finished his MBA and cut two details it could not confirm: the Kurt Lewin line and the Amazon example. Not a substitute for reading the book.
 
 ## How it made the list
 
