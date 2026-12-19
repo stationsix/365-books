@@ -78,7 +78,7 @@ Clear describes three layers where change can happen: outcomes, processes and id
 
 *Why it transcends:* Who you believe you are shapes what you keep doing. That is a point about people, and no change in tools touches it.
 
-### 4. Design your cues and surroundings · Evolves
+### 4. Design the cue so willpower matters less · Evolves
 
 Plenty of people who think they lack motivation, Clear argues, are really missing a decision about when and where they will act. His remedy is the implementation intention, a plan that fixes the behavior, the time and the place in advance. Habit stacking, an idea he credits to BJ Fogg, hooks the new habit onto an existing routine so the old habit becomes the cue. Surroundings, he holds, often outweigh motivation. In a study by Anne Thorndike at Massachusetts General Hospital, adding water beside the registers and around the cafeteria cut soda sales by 11.4 percent over three months while bottled water sales rose 25.8 percent. Breaking a habit runs the other way: take its cue out of sight.
 

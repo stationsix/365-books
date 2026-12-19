@@ -36,7 +36,7 @@ Richard Rumelt · 2011 · Strategy · 7-minute read
 
 ## The big idea
 
-Rumelt, a professor emeritus of strategy at UCLA Anderson, opens at Trafalgar in 1805. Outnumbered 27 ships to 33, Nelson sent two columns straight through the French and Spanish line, betting that the enemy's less practiced gunners would struggle in the heavy swell. The enemy lost 22 ships and the British none. Nelson's plan was a sharp, concrete answer to a specific problem.
+Rumelt, a professor emeritus of strategy at UCLA Anderson, opens at Trafalgar in 1805. Outnumbered 27 ships to 33, Nelson sent two columns straight through the French and Spanish line, betting that the enemy's less practiced gunners would struggle in the heavy swell. The enemy lost 22 ships and the British none. Nelson's plan was a sharp answer to a specific problem, with no statement of ambition in it.
 
 That is the thesis. Good strategy finds the few issues that decide the outcome and lines up effort behind them. Bad strategy, which Rumelt finds far more common, swaps that work for slogans, financial targets and wish lists, mostly because choosing means giving something up. As he puts it, "good strategy is the exception, not the rule." The book takes bad strategy apart, shows where good strategy gets its power, then turns to how a strategist thinks, teaching through cases from business, government and war.
 

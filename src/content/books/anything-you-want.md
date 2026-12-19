@@ -99,7 +99,7 @@ Trying to please everyone, Sivers argues, is why so many businesses go unnoticed
 
 ### 6. Care about customers more than yourself · Transcends
 
-Asked at a conference how he would stop musicians from selling on their own sites, which would make CD Baby pointless, Sivers said he cared about the musicians and put the company second; if they stopped needing it, he would close it. In practice, customers first means conceding arguments with upset customers, since loud critics often become loud fans; never promising what you can't control, a lesson from 2003, when an Apple deal looked lost and he refunded about $200,000 that musicians had prepaid; and polishing small details. A shipping email he spent twenty minutes rewriting as a comic tale of CDs lifted with sterile gloves onto a satin pillow brought, he says, thousands of customers.
+Asked at a conference how he would stop musicians from selling on their own sites, which would make CD Baby pointless, Sivers said the musicians were what he cared about, and the company mattered only while it served them; if they stopped needing it, he would close it. In practice, customers first means conceding arguments with upset customers, since loud critics often become loud fans; never promising what you can't control, a lesson from 2003, when an Apple deal looked lost and he refunded about $200,000 that musicians had prepaid; and polishing small details. A shipping email he spent twenty minutes rewriting as a comic tale of CDs lifted with sterile gloves onto a satin pillow brought, he says, thousands of customers.
 
 *Why it transcends:* Generosity and a human voice stand out more when most messages are automated.
 
