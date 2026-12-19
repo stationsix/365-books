@@ -50,9 +50,9 @@ Bill Burnett and Dave Evans · 2016 · Mindset for Builders · 7-minute read
 
 ## The big idea
 
-Bill Burnett runs the Design Program at Stanford and was once a product leader for Apple's PowerBook line. Dave Evans, a lecturer in the same program, led the design of Apple's first mouse. The two founded the Stanford Life Design Lab, and their course, *Designing Your Life*, became one of the university's most popular electives, which Evans estimated in 2016 drew about one undergraduate in seven. Knopf published the book in September 2016, and it reached number one on the *New York Times* list.
+Bill Burnett runs the Design Program at Stanford and was once a product leader for Apple's PowerBook line. Dave Evans, a lecturer in the same program, headed the team that designed Apple's first mouse. The two founded the Stanford Life Design Lab, and their course, *Designing Your Life*, became one of the university's most popular electives, which Evans estimated in 2016 drew about one undergraduate in seven. Knopf published the book in September 2016, and it reached number one on the *New York Times* list.
 
-The authors bring the engineer's habits to the question of what to do with one's life. They treat a career as a wicked problem: human, shifting, and with no answer that can be copied from someone else. Burnett's line is that people cannot think their way into the future, but they can build their way there. The book offers a handful of mindsets, curiosity and a bias to action among them, and a sequence of exercises meant to be done with friends or a small group, written, Evans says, for readers from 18 to 88.
+The authors bring the engineer's habits to the question of what to do with one's life. They treat a career as a wicked problem, the deeply human kind whose criteria keep moving. Burnett's line is that people cannot think their way into the future, but they can build their way there. The book offers a handful of mindsets, curiosity and a bias to action among them, and a sequence of exercises meant to be done with friends or a small group, written, Evans says, for readers from 18 to 88.
 
 ## Key concepts
 
@@ -82,19 +82,19 @@ The first clues to direction, the authors argue, are engagement and energy. For 
 
 ### 5. Odyssey Plans · Evolves
 
-The book's signature exercise asks for three quite different five-year sketches of a life. Burnett insists on three plans every time. One sketch extends the current path, a second imagines that path suddenly gone, and a third is the wildcard. Each is then rated on a few gauges, such as whether the resources exist and how much the person likes it. The point is that many lives could suit a person well.
+The book's signature exercise asks for three quite different five-year sketches of a life. Burnett insists on three plans, never just one. One sketch extends the current path, a second imagines that path suddenly gone, and a third is the wildcard. Each is then rated on a few gauges, such as whether the resources exist and how much the person likes it. The point is that many lives could suit a person well.
 
 *Why it evolves:* An assistant can draft a dozen plausible lives in a minute, so generating options costs almost nothing. The scarce work moves to judging them honestly and choosing which one deserves a real test.
 
 ### 6. Prototype conversations and experiences · Evolves
 
-Burnett's advice is to prototype instead of planning. A prototype conversation, which the book also calls a Life Design Interview, means asking someone who already lives the life in question to tell their story, with no request for a job attached. A prototype experience is a small trial run: sitting in on a class, shadowing someone for a day, a short project. Each test should answer one question. The authors also point out that most jobs reach people through their networks.
+Burnett's advice is to prototype instead of planning. A prototype conversation, which the book also calls a Life Design Interview, means asking someone who already lives the life in question to tell their story, with no request for a job attached. A prototype experience is a small trial run: sitting in on a class, shadowing someone for a day, a short project. Each test should answer one question. The authors also steer job seekers away from posted openings and toward work found through conversations.
 
 *Why it evolves:* A conversation can be rehearsed with a machine first, which sharpens the questions. The data that settles a decision still comes from real people and real days of work.
 
 ### 7. Choosing well and letting go · Transcends
 
-The book's choosing process widens the options, narrows them to a handful, picks one and then lets the others go. The authors suggest a short list of three to five, since minds struggle with more. Burnett cites Dan Gilbert's experiment with art prints: people who could swap their print later liked it less than people whose choice was final. *Publishers Weekly* singled out the last step: "The fourth step in the process is to let go." The book also sorts failures into kinds, so routine slips can be shrugged off and repeated patterns studied.
+The book's choosing process widens the options, narrows them to a handful, picks one and then lets the others go. The authors suggest a short list of three to five, since minds struggle with more. Burnett cites Dan Gilbert's experiment with art prints: people who could swap their print later liked it less than people whose choice was final. *Publishers Weekly* singled out the last step: "The fourth step in the process is to let go." The book also sorts failures into three kinds, from routine slips to recurring flaws to errors worth learning from.
 
 *Why it transcends:* More options and more information raise the cost of committing. Choosing and then letting go becomes a rarer and more valuable skill as choices multiply.
 
@@ -102,7 +102,7 @@ The book's choosing process widens the options, narrows them to a handful, picks
 
 *AI analysis*
 
-The 2016 book does not discuss AI. Burnett has since: on *The Mel Robbins Podcast* in February 2026, he said AI would change the job market completely, told listeners to start learning it now, and predicted a creative renaissance as anyone becomes able to make a video, a drawing or a song. This section is our own reading of how the book's method holds up.
+The 2016 book does not discuss AI. Burnett has since: on *The Mel Robbins Podcast* in February 2026, he said jobs are going to change and everything will be different in the age of AI, told listeners to start learning it now, and predicted a creative renaissance as anyone becomes able to make a video, a drawing or a song. This section is our own reading of how the book's method holds up.
 
 The method was built for uncertainty, which suits a period when roles keep changing shape. The inner work holds steady: rewriting stuck beliefs, separating gravity from problems, noticing what engages and energizes a person, and committing once a choice is made. The middle of the process changes the most. Plans are nearly free to generate and conversations easy to simulate, so the real prototype, a day spent with real people doing the work, becomes the step most worth protecting. A reader who lets an assistant do the sketching should spend the saved time on more prototype conversations.
 
@@ -173,7 +173,7 @@ Lee Vinsel, a Virginia Tech scholar of science and technology, wrote in a 2017 M
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-11-30 by a separate review pass. The check confirmed the concepts, quotes and AI remarks, and corrected the course date, several examples and how two critiques were reported. Confidence is medium because no publisher excerpt was available as text, so the concepts rest on reviews, reader highlights, the authors' interviews and talks, and their course materials rather than the book itself. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. This pass confirmed the authors' backgrounds, examples, quotes and critiques against the listed sources, and corrected how Burnett's AI remarks, the job-search advice and the failure types were described. Not a substitute for reading the book.
 
 ## How it made the list
 

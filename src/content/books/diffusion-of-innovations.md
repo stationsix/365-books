@@ -41,9 +41,9 @@ Everett M. Rogers · 1962 · Innovation and Technology · 7-minute read
 
 ## The big idea
 
-Everett Rogers was born in 1931 on a farm in Carroll, Iowa. His father held out against hybrid seed corn for eight years, though it yielded about 25 percent more, and in the 1936 drought the neighbors' hybrid corn stood tall while the Rogers crop wilted. Rogers earned his PhD at Iowa State in 1957 and turned his dissertation's literature review into the first edition, published by Free Press in 1962 while he taught at Ohio State. He went on to Michigan State, Stanford, USC and the University of New Mexico, and died in 2004.
+Everett Rogers was born in 1931 on a farm in Carroll, Iowa. For eight years his father refused to plant hybrid seed corn, though it yielded about 25 percent more, and in the 1936 drought the neighbors' hybrid corn stood tall while the Rogers crop wilted. Rogers earned his PhD at Iowa State in 1957 and turned his dissertation's literature review into the first edition, published by Free Press in 1962 while he taught at Ohio State. He went on to Michigan State, Stanford, USC and the University of New Mexico, and died in 2004.
 
-The book synthesizes a whole research field: the publisher's page for the fourth edition describes a critical review of about 5,000 diffusion publications. A 1971 version appeared as *Communication of Innovations*, with F. Floyd Shoemaker, and new editions followed in 1983, 1995 and 2003. This summary follows the fifth and last, a 576-page edition that adds how the Internet is changing diffusion. Its argument is that adoption is a social process, and the people around an innovation shape its fate as much as its design does.
+The book synthesizes a whole research field: the publisher's page for the fourth edition describes a critical review of about 5,000 diffusion publications. A 1971 version appeared as *Communication of Innovations*, with F. Floyd Shoemaker. This summary follows the fifth and last edition (2003), a 576-page book that adds how the Internet is changing diffusion. Its argument is that adoption is a social process, and the people around an innovation shape its fate as much as its design does.
 
 ## Key concepts
 
@@ -61,7 +61,7 @@ Rogers argues that how fast an innovation spreads depends on how the people weig
 
 ### 3. The innovation-decision process · Evolves
 
-Rogers follows each person from first hearing about an idea to living with it afterward. Iowa State extension sociologists George Beal and Joe Bohlen had published a five-step farm model in 1957 that ended at adoption. Rogers's process keeps going after the decision. In implementation, people put the idea to work and often re-invent it, bending it to their own needs, and a section of the book defends re-invention. In confirmation, they weigh the choice again, and some reverse it.
+Rogers follows each person from first hearing about an idea to living with it afterward. Iowa State sociologists George Beal and Joe Bohlen had published a five-step farm model in 1957 that ended at adoption. Rogers's process keeps going after the decision. In implementation, people put the idea to work and often re-invent it, bending it to their own needs, and a section of the book defends re-invention. In confirmation, they weigh the choice again, and some reverse it.
 
 *Why it evolves:* An AI assistant can answer the early questions on demand and help users re-invent a tool for their own work, which shortens the first steps. The decision and the second thoughts afterward still sit with people.
 
@@ -153,7 +153,7 @@ When I bring you a launch or a change: ask how the intended users perceive it, w
 
 ## Critiques and caveats
 
-Rogers raised several criticisms himself, in a section on his field's biases: pro-innovation bias, an individual-blame bias that holds adopters responsible for failures a system may cause, reliance on people's memory of when they adopted, and neglect of equality. In a 1996 talk published by Arvind Singhal and Sweety Law, he admitted he had seldom studied resistance to innovations. Silvio Waisbord (2008) faults the diffusion tradition for casting communities as recipients of plans drawn up by outside experts. Eric Abrahamson (1991) asked why inefficient innovations spread while efficient ones get rejected. And John Taylor's follow-up study at Edward River found totemic beliefs still alive, contrary to Lauriston Sharp's prediction that steel axes would bring them down.
+Rogers raised several criticisms himself, in a section on his field's biases: pro-innovation bias, an individual-blame bias that holds adopters responsible for failures a system may cause, reliance on people's memory of when they adopted, and neglect of equality. In a 1996 talk published by Arvind Singhal and Sweety Law, he admitted he had seldom studied resistance to innovations. Silvio Waisbord (2008) faults modernization and diffusion approaches for treating communities as passive recipients of plans drawn up by outside experts. Eric Abrahamson (1991) asked why inefficient innovations spread while efficient ones get rejected. And John Taylor's follow-up study at Edward River found totemic beliefs still alive, contrary to Lauriston Sharp's prediction that steel axes would bring them down.
 
 ## Read it or skip it
 
@@ -167,7 +167,7 @@ Rogers raised several criticisms himself, in a section on his field's biases: pr
 
 ## How this summary was made
 
-Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-11-27 by a separate review pass. The check corrected the study counts, swapped a fourth-edition quote for the fifth edition's wording and tightened two case studies. Not a substitute for reading the book.
+Written by Claude (Anthropic) from its knowledge of the book plus the sources listed above, then checked on 2026-12-16 by a separate review pass. This pass confirmed the biography, the Los Molinas figures, the adopter percentages and each critique against the listed sources, cut unconfirmed edition years, and corrected Beal and Bohlen's affiliation and the wording of the Waisbord critique. Not a substitute for reading the book.
 
 ## How it made the list
 
